@@ -2,14 +2,16 @@
   "country": "US",
   "name": "United States",
   "authority": "U.S. Office of Personnel Management（Federal Holidays）",
-  "note": "Federal holidays, including observed days.",
+  "note": "Federal holidays. When a holiday falls on a weekend, both the day itself and the observed weekday are listed.",
   "next_year_by": 9,
   "recheck_days": null,
   "years": {
     "2026": {
       "status": "official",
-      "checked_on": null,
-      "sources": [],
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+      ],
       "holidays": [
         {"date": "2026-01-01", "name": "New Year's Day"},
         {"date": "2026-01-19", "name": "Martin Luther King Jr. Day"},
@@ -28,8 +30,10 @@
     },
     "2027": {
       "status": "official",
-      "checked_on": null,
-      "sources": [],
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+      ],
       "holidays": [
         {"date": "2027-01-01", "name": "New Year's Day"},
         {"date": "2027-01-18", "name": "Martin Luther King Jr. Day"},

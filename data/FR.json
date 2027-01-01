@@ -8,8 +8,10 @@
   "years": {
     "2026": {
       "status": "computed",
-      "checked_on": null,
-      "sources": [],
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://calendrier.api.gouv.fr/jours-feries/metropole.json"
+      ],
       "holidays": [
         {"date": "2026-01-01", "name": "New Year's Day"},
         {"date": "2026-04-06", "name": "Easter Monday"},
@@ -27,8 +29,10 @@
     },
     "2027": {
       "status": "computed",
-      "checked_on": null,
-      "sources": [],
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://calendrier.api.gouv.fr/jours-feries/metropole.json"
+      ],
       "holidays": [
         {"date": "2027-01-01", "name": "New Year's Day"},
         {"date": "2027-03-29", "name": "Easter Monday"},
