@@ -8,8 +8,11 @@
   "years": {
     "2026": {
       "status": "computed",
-      "checked_on": null,
-      "sources": [],
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://innen.hessen.de/buerger-staat/feiertage",
+        "https://www.bundestag.de/resource/blob/408418/b8343bb1420b9fce7d97581a6e4b4f03/wd-6-217-14-pdf-data.pdf"
+      ],
       "holidays": [
         {"date": "2026-01-01", "name": "New Year's Day"},
         {"date": "2026-04-03", "name": "Good Friday"},
@@ -25,8 +28,11 @@
     },
     "2027": {
       "status": "computed",
-      "checked_on": null,
-      "sources": [],
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://innen.hessen.de/buerger-staat/feiertage",
+        "https://www.bundestag.de/resource/blob/408418/b8343bb1420b9fce7d97581a6e4b4f03/wd-6-217-14-pdf-data.pdf"
+      ],
       "holidays": [
         {"date": "2027-01-01", "name": "New Year's Day"},
         {"date": "2027-03-26", "name": "Good Friday"},

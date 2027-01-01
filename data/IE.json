@@ -2,14 +2,17 @@
   "country": "IE",
   "name": "Ireland",
   "authority": "Government of Ireland",
-  "note": "",
+  "note": "Dates follow from the rules in the law. The law gives no fixed substitute day when a holiday falls on a weekend.",
   "next_year_by": null,
   "recheck_days": null,
   "years": {
     "2026": {
       "status": "computed",
-      "checked_on": null,
-      "sources": [],
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.irishstatutebook.ie/eli/1997/act/20/schedule/2/enacted/en/html",
+        "https://www.irishstatutebook.ie/eli/2022/si/50/made/en/print"
+      ],
       "holidays": [
         {"date": "2026-01-01", "name": "New Year's Day"},
         {"date": "2026-02-02", "name": "St Brigid's Day"},
@@ -26,8 +29,11 @@
     },
     "2027": {
       "status": "computed",
-      "checked_on": null,
-      "sources": [],
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.irishstatutebook.ie/eli/1997/act/20/schedule/2/enacted/en/html",
+        "https://www.irishstatutebook.ie/eli/2022/si/50/made/en/print"
+      ],
       "holidays": [
         {"date": "2027-01-01", "name": "New Year's Day"},
         {"date": "2027-02-01", "name": "St Brigid's Day"},

@@ -2,14 +2,17 @@
   "country": "CA",
   "name": "Canada",
   "authority": "Government of Canada（Public holidays）",
-  "note": "Most common days across provinces.",
+  "note": "Most common days across provinces. Not every day is a holiday everywhere: Easter Monday is not a general holiday under the Canada Labour Code, and it is optional in some provinces, as is Boxing Day. Substitute days for weekends are not included.",
   "next_year_by": 9,
   "recheck_days": null,
   "years": {
     "2026": {
       "status": "official",
-      "checked_on": null,
-      "sources": [],
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.alberta.ca/alberta-general-holidays",
+        "https://www.parl.ca/DocumentViewer/en/43-2/bill/C-5/royal-assent"
+      ],
       "holidays": [
         {"date": "2026-01-01", "name": "New Year's Day"},
         {"date": "2026-04-03", "name": "Good Friday"},
@@ -27,8 +30,11 @@
     },
     "2027": {
       "status": "official",
-      "checked_on": null,
-      "sources": [],
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.alberta.ca/alberta-general-holidays",
+        "https://www.parl.ca/DocumentViewer/en/43-2/bill/C-5/royal-assent"
+      ],
       "holidays": [
         {"date": "2027-01-01", "name": "New Year's Day"},
         {"date": "2027-03-26", "name": "Good Friday"},
