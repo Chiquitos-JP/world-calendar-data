@@ -1,0 +1,77 @@
+{
+  "country": "TW",
+  "name": "Taiwan",
+  "authority": "行政院人事行政總處（政府行政機關辦公日曆表）",
+  "note": "",
+  "next_year_by": 7,
+  "recheck_days": null,
+  "years": {
+    "2026": {
+      "status": "official",
+      "checked_on": null,
+      "sources": [],
+      "holidays": [
+        {"date": "2026-01-01", "name": "Founding Day of the ROC"},
+        {"date": "2026-02-14", "name": "Lunar New Year Holiday"},
+        {"date": "2026-02-15", "name": "Lunar New Year Holiday"},
+        {"date": "2026-02-16", "name": "Lunar New Year's Eve"},
+        {"date": "2026-02-17", "name": "Chinese New Year"},
+        {"date": "2026-02-18", "name": "Lunar New Year Holiday"},
+        {"date": "2026-02-19", "name": "Lunar New Year Holiday"},
+        {"date": "2026-02-20", "name": "Lunar New Year Holiday"},
+        {"date": "2026-02-21", "name": "Lunar New Year Holiday"},
+        {"date": "2026-02-22", "name": "Lunar New Year Holiday"},
+        {"date": "2026-02-27", "name": "Peace Memorial Day Holiday"},
+        {"date": "2026-02-28", "name": "Peace Memorial Day"},
+        {"date": "2026-04-03", "name": "Children's Day Holiday"},
+        {"date": "2026-04-04", "name": "Children's Day"},
+        {"date": "2026-04-05", "name": "Tomb Sweeping Day"},
+        {"date": "2026-04-06", "name": "Tomb Sweeping Day Holiday"},
+        {"date": "2026-05-01", "name": "Labor Day"},
+        {"date": "2026-06-19", "name": "Dragon Boat Festival"},
+        {"date": "2026-09-25", "name": "Mid-Autumn Festival"},
+        {"date": "2026-09-28", "name": "Teachers' Day"},
+        {"date": "2026-10-09", "name": "National Day Holiday"},
+        {"date": "2026-10-10", "name": "National Day"},
+        {"date": "2026-10-25", "name": "Taiwan Retrocession Day"},
+        {"date": "2026-10-26", "name": "Retrocession Day Holiday"},
+        {"date": "2026-12-25", "name": "Constitution Day"}
+      ],
+      "working_days": []
+    },
+    "2027": {
+      "status": "official",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.bnext.com.tw/article/91006"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "Founding Day of the ROC"},
+        {"date": "2027-02-04", "name": "Lunar New Year Holiday"},
+        {"date": "2027-02-05", "name": "Lunar New Year's Eve"},
+        {"date": "2027-02-06", "name": "Chinese New Year"},
+        {"date": "2027-02-07", "name": "Lunar New Year Holiday"},
+        {"date": "2027-02-08", "name": "Lunar New Year Holiday"},
+        {"date": "2027-02-09", "name": "Lunar New Year Holiday"},
+        {"date": "2027-02-10", "name": "Lunar New Year Holiday"},
+        {"date": "2027-02-28", "name": "Peace Memorial Day"},
+        {"date": "2027-03-01", "name": "Peace Memorial Day Holiday"},
+        {"date": "2027-04-04", "name": "Children's Day"},
+        {"date": "2027-04-05", "name": "Tomb Sweeping Day"},
+        {"date": "2027-04-06", "name": "Children's Day Holiday"},
+        {"date": "2027-04-30", "name": "Labor Day Holiday"},
+        {"date": "2027-05-01", "name": "Labor Day"},
+        {"date": "2027-06-09", "name": "Dragon Boat Festival"},
+        {"date": "2027-09-15", "name": "Mid-Autumn Festival"},
+        {"date": "2027-09-28", "name": "Teachers' Day"},
+        {"date": "2027-10-10", "name": "National Day"},
+        {"date": "2027-10-11", "name": "National Day Holiday"},
+        {"date": "2027-10-25", "name": "Taiwan Retrocession Day"},
+        {"date": "2027-12-24", "name": "Constitution Day Holiday"},
+        {"date": "2027-12-25", "name": "Constitution Day"},
+        {"date": "2027-12-31", "name": "Compensatory Holiday"}
+      ],
+      "working_days": []
+    }
+  }
+}

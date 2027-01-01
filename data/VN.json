@@ -1,0 +1,64 @@
+{
+  "country": "VN",
+  "name": "Vietnam",
+  "authority": "Bộ Nội vụ（Thông báo nghỉ Tết・Quốc khánh）",
+  "note": "The Lunar New Year break follows the schedule for public employees. Companies may choose other days.",
+  "next_year_by": 10,
+  "recheck_days": 120,
+  "years": {
+    "2026": {
+      "status": "official",
+      "checked_on": null,
+      "sources": [],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-14", "name": "Tet Holiday"},
+        {"date": "2026-02-15", "name": "Tet Holiday"},
+        {"date": "2026-02-16", "name": "Tet Holiday"},
+        {"date": "2026-02-17", "name": "Tet (Lunar New Year)"},
+        {"date": "2026-02-18", "name": "Tet Holiday"},
+        {"date": "2026-02-19", "name": "Tet Holiday"},
+        {"date": "2026-02-20", "name": "Tet Holiday"},
+        {"date": "2026-02-21", "name": "Tet Holiday"},
+        {"date": "2026-02-22", "name": "Tet Holiday"},
+        {"date": "2026-04-26", "name": "Hung Kings Commemoration Day"},
+        {"date": "2026-04-27", "name": "Substitute Holiday"},
+        {"date": "2026-04-30", "name": "Reunification Day"},
+        {"date": "2026-05-01", "name": "International Labour Day"},
+        {"date": "2026-08-29", "name": "National Day Holiday"},
+        {"date": "2026-08-30", "name": "National Day Holiday"},
+        {"date": "2026-08-31", "name": "National Day Holiday"},
+        {"date": "2026-09-01", "name": "National Day Holiday"},
+        {"date": "2026-09-02", "name": "National Day"},
+        {"date": "2026-11-24", "name": "Vietnam Culture Day"}
+      ],
+      "working_days": []
+    },
+    "2027": {
+      "status": "official",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.vietnamplus.vn/chot-lich-nghi-dip-ngay-van-hoa-viet-nam-2026-tet-nguyen-dan-va-quoc-khanh-nam-2027-post1139707.vnp"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-04", "name": "Tet Holiday"},
+        {"date": "2027-02-05", "name": "Tet Holiday"},
+        {"date": "2027-02-06", "name": "Tet (Lunar New Year)"},
+        {"date": "2027-02-07", "name": "Tet Holiday"},
+        {"date": "2027-02-08", "name": "Tet Holiday"},
+        {"date": "2027-02-09", "name": "Tet Holiday"},
+        {"date": "2027-02-10", "name": "Tet Holiday"},
+        {"date": "2027-04-16", "name": "Hung Kings Commemoration Day"},
+        {"date": "2027-04-30", "name": "Reunification Day"},
+        {"date": "2027-05-01", "name": "International Labour Day"},
+        {"date": "2027-05-03", "name": "Substitute Holiday"},
+        {"date": "2027-07-27", "name": "War Invalids and Martyrs' Day"},
+        {"date": "2027-09-02", "name": "National Day"},
+        {"date": "2027-09-03", "name": "National Day Holiday"},
+        {"date": "2027-11-24", "name": "Vietnam Culture Day"}
+      ],
+      "working_days": []
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "country": "TH",
+  "name": "Thailand",
+  "authority": "ธนาคารแห่งประเทศไทย・閣議決定",
+  "note": "2027 follows the Bank of Thailand list. The cabinet may add special holidays later.",
+  "next_year_by": 8,
+  "recheck_days": 120,
+  "years": {
+    "2026": {
+      "status": "official",
+      "checked_on": null,
+      "sources": [],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "Special Holiday"},
+        {"date": "2026-03-03", "name": "Makha Bucha Day"},
+        {"date": "2026-04-06", "name": "Chakri Memorial Day"},
+        {"date": "2026-04-13", "name": "Songkran Festival"},
+        {"date": "2026-04-14", "name": "Songkran Festival"},
+        {"date": "2026-04-15", "name": "Songkran Festival"},
+        {"date": "2026-05-01", "name": "National Labour Day"},
+        {"date": "2026-05-04", "name": "Coronation Day"},
+        {"date": "2026-05-31", "name": "Visakha Bucha Day"},
+        {"date": "2026-06-01", "name": "Substitute Holiday"},
+        {"date": "2026-06-03", "name": "Queen Suthida's Birthday"},
+        {"date": "2026-07-28", "name": "King Vajiralongkorn's Birthday"},
+        {"date": "2026-07-29", "name": "Asarnha Bucha Day"},
+        {"date": "2026-08-12", "name": "Queen Mother's Birthday"},
+        {"date": "2026-10-13", "name": "King Bhumibol Memorial Day"},
+        {"date": "2026-10-23", "name": "Chulalongkorn Day"},
+        {"date": "2026-12-05", "name": "King Bhumibol's Birthday"},
+        {"date": "2026-12-07", "name": "Substitute Holiday"},
+        {"date": "2026-12-10", "name": "Constitution Day"},
+        {"date": "2026-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": []
+    },
+    "2027": {
+      "status": "official",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.nationthailand.com/news/general/40070369"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-21", "name": "Makha Bucha Day"},
+        {"date": "2027-02-22", "name": "Substitute Holiday"},
+        {"date": "2027-04-06", "name": "Chakri Memorial Day"},
+        {"date": "2027-04-13", "name": "Songkran Festival"},
+        {"date": "2027-04-14", "name": "Songkran Festival"},
+        {"date": "2027-04-15", "name": "Songkran Festival"},
+        {"date": "2027-05-01", "name": "National Labour Day"},
+        {"date": "2027-05-03", "name": "Substitute Holiday"},
+        {"date": "2027-05-04", "name": "Coronation Day"},
+        {"date": "2027-05-20", "name": "Visakha Bucha Day"},
+        {"date": "2027-06-03", "name": "Queen Suthida's Birthday"},
+        {"date": "2027-07-18", "name": "Asarnha Bucha Day"},
+        {"date": "2027-07-19", "name": "Substitute Holiday"},
+        {"date": "2027-07-28", "name": "King Vajiralongkorn's Birthday"},
+        {"date": "2027-08-12", "name": "Queen Mother's Birthday"},
+        {"date": "2027-10-13", "name": "King Bhumibol Memorial Day"},
+        {"date": "2027-10-23", "name": "Chulalongkorn Day"},
+        {"date": "2027-10-25", "name": "Substitute Holiday"},
+        {"date": "2027-12-05", "name": "King Bhumibol's Birthday"},
+        {"date": "2027-12-06", "name": "Substitute Holiday"},
+        {"date": "2027-12-10", "name": "Constitution Day"},
+        {"date": "2027-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": []
+    }
+  }
+}

@@ -1,0 +1,24 @@
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - run: python3 -m unittest discover tests
+      # Only the countries this change touches can block it. A problem elsewhere gets its own issue (watch.yml).
+      - env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          git cat-file -e "$BASE^{commit}" 2>/dev/null || BASE=$(git hash-object -t tree /dev/null)
+          codes=$(git diff --name-only --diff-filter=d "$BASE" HEAD -- 'data/*.json' | xargs -r -n1 basename -s .json)
+          if [ -z "$codes" ]; then echo "no calendar changed"; exit 0; fi
+          python3 scripts/check.py $codes

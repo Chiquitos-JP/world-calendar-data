@@ -1,0 +1,21 @@
+# Rules
+
+Each rule has a number, the reason, and how it is kept.
+
+1. **One calendar never affects another.** One country is one file. Nothing is merged into a shared file, every
+   country is checked on its own, a source is read only for its own country, and each country has its own issue.
+   *Why:* a closed site or a typo in one country must not freeze the rest.
+   *Kept by:* `tests/test_check.py` (`Isolation`), `check.yml` (only changed countries can block a change).
+2. **Dates come from the announcement, read by a person or checked against the source.** A machine reports that
+   something is due. It does not rewrite dates.
+   *Why:* a misread page would reach everyone who uses the data.
+3. **Say how sure we are.** `official` (an announcement), `computed` (fixed by a rule in law), `estimated` (not
+   announced yet). `checked_on` is null when nobody recorded the check.
+   *Why:* an estimate that looks official stays wrong for months.
+4. **"Could not check" is a finding.** It is never reported as fine.
+5. **The layout is stable.** Fields are added, not renamed or removed. A change that breaks readers gets a new folder.
+
+## For readers of the data
+
+Fetch only the countries you need, one file each. If a file cannot be fetched or parsed, keep your last good copy of
+that country and go on with the others.

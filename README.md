@@ -1,0 +1,39 @@
+# world-calendar-data
+
+Public holidays and working-day swaps, one file per country, each with its source and the date it was checked.
+
+世界の祝日と、振替の出勤日のデータです。国ごとに 1 ファイルで、出典と確かめた日を付けています。
+
+```json
+{
+  "country": "CN",
+  "years": {
+    "2027": {
+      "status": "official",
+      "checked_on": "2027-01-02",
+      "sources": ["https://…"],
+      "holidays": [{"date": "2027-01-01", "name": "New Year's Day"}],
+      "working_days": ["2027-02-14"]
+    }
+  }
+}
+```
+
+- `status`: `official` (announced), `computed` (fixed by a rule in law) or `estimated` (not announced yet)
+- `checked_on`: null when no check has been recorded yet
+- `working_days`: weekend days that become working days
+- `note`: what the file covers. Regional days are usually not included
+
+Countries: AU, BR, CA, CN, DE, ES, FR, GB (England and Wales), IE, JP, KR, MY, NZ, TH, TW, US, VN. Years: 2026 and 2027.
+
+Countries are independent of each other: if one stops, the rest keep working. See [docs/rules.md](docs/rules.md).
+
+```bash
+python3 scripts/check.py            # format and consistency
+python3 scripts/check.py --fresh    # what needs a new look
+python3 -m unittest discover tests
+```
+
+Found a wrong date? Please open an issue with a link to the official announcement.
+
+This is not an official calendar. Please confirm important dates with the source.

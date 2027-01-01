@@ -1,0 +1,48 @@
+{
+  "country": "NZ",
+  "name": "New Zealand",
+  "authority": "New Zealand Government (Employment New Zealand)",
+  "note": "Provincial anniversary days are not included.",
+  "next_year_by": null,
+  "recheck_days": null,
+  "years": {
+    "2026": {
+      "status": "computed",
+      "checked_on": null,
+      "sources": [],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "Day after New Year's Day"},
+        {"date": "2026-02-06", "name": "Waitangi Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-27", "name": "Anzac Day"},
+        {"date": "2026-06-01", "name": "King's Birthday"},
+        {"date": "2026-07-10", "name": "Matariki"},
+        {"date": "2026-10-26", "name": "Labour Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-28", "name": "Boxing Day"}
+      ],
+      "working_days": []
+    },
+    "2027": {
+      "status": "computed",
+      "checked_on": null,
+      "sources": [],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-04", "name": "Day after New Year's Day"},
+        {"date": "2027-02-08", "name": "Waitangi Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-26", "name": "Anzac Day"},
+        {"date": "2027-06-07", "name": "King's Birthday"},
+        {"date": "2027-06-25", "name": "Matariki"},
+        {"date": "2027-10-25", "name": "Labour Day"},
+        {"date": "2027-12-27", "name": "Christmas Day"},
+        {"date": "2027-12-28", "name": "Boxing Day"}
+      ],
+      "working_days": []
+    }
+  }
+}

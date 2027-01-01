@@ -1,0 +1,105 @@
+{
+  "country": "CN",
+  "name": "China",
+  "authority": "国务院办公厅（部分节假日安排的通知）",
+  "note": "working_days are weekend days that become working days.",
+  "next_year_by": 11,
+  "recheck_days": null,
+  "years": {
+    "2026": {
+      "status": "official",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.news.cn/politics/20251104/88bcffd88ae249e58c699b8772548e3d/c.html"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday"},
+        {"date": "2026-01-03", "name": "New Year Holiday"},
+        {"date": "2026-02-15", "name": "Spring Festival Holiday"},
+        {"date": "2026-02-16", "name": "Spring Festival Eve"},
+        {"date": "2026-02-17", "name": "Chinese New Year"},
+        {"date": "2026-02-18", "name": "Spring Festival Holiday"},
+        {"date": "2026-02-19", "name": "Spring Festival Holiday"},
+        {"date": "2026-02-20", "name": "Spring Festival Holiday"},
+        {"date": "2026-02-21", "name": "Spring Festival Holiday"},
+        {"date": "2026-02-22", "name": "Spring Festival Holiday"},
+        {"date": "2026-02-23", "name": "Spring Festival Holiday"},
+        {"date": "2026-04-04", "name": "Qingming Festival Holiday"},
+        {"date": "2026-04-05", "name": "Qingming Festival"},
+        {"date": "2026-04-06", "name": "Qingming Festival Holiday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-02", "name": "Labour Day Holiday"},
+        {"date": "2026-05-03", "name": "Labour Day Holiday"},
+        {"date": "2026-05-04", "name": "Labour Day Holiday"},
+        {"date": "2026-05-05", "name": "Labour Day Holiday"},
+        {"date": "2026-06-19", "name": "Dragon Boat Festival"},
+        {"date": "2026-06-20", "name": "Dragon Boat Festival Holiday"},
+        {"date": "2026-06-21", "name": "Dragon Boat Festival Holiday"},
+        {"date": "2026-09-25", "name": "Mid-Autumn Festival"},
+        {"date": "2026-09-26", "name": "Mid-Autumn Festival Holiday"},
+        {"date": "2026-09-27", "name": "Mid-Autumn Festival Holiday"},
+        {"date": "2026-10-01", "name": "National Day"},
+        {"date": "2026-10-02", "name": "National Day Holiday"},
+        {"date": "2026-10-03", "name": "National Day Holiday"},
+        {"date": "2026-10-04", "name": "National Day Holiday"},
+        {"date": "2026-10-05", "name": "National Day Holiday"},
+        {"date": "2026-10-06", "name": "National Day Holiday"},
+        {"date": "2026-10-07", "name": "National Day Holiday"}
+      ],
+      "working_days": [
+        "2026-01-04",
+        "2026-02-14",
+        "2026-02-28",
+        "2026-05-09",
+        "2026-09-20",
+        "2026-10-10"
+      ]
+    },
+    "2027": {
+      "status": "official",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.cn/zhengce/content/202611/content_7085101.htm"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "New Year Holiday"},
+        {"date": "2027-01-03", "name": "New Year Holiday"},
+        {"date": "2027-02-05", "name": "Spring Festival Eve"},
+        {"date": "2027-02-06", "name": "Chinese New Year"},
+        {"date": "2027-02-07", "name": "Spring Festival Holiday"},
+        {"date": "2027-02-08", "name": "Spring Festival Holiday"},
+        {"date": "2027-02-09", "name": "Spring Festival Holiday"},
+        {"date": "2027-02-10", "name": "Spring Festival Holiday"},
+        {"date": "2027-02-11", "name": "Spring Festival Holiday"},
+        {"date": "2027-02-12", "name": "Spring Festival Holiday"},
+        {"date": "2027-02-13", "name": "Spring Festival Holiday"},
+        {"date": "2027-04-03", "name": "Qingming Festival Holiday"},
+        {"date": "2027-04-04", "name": "Qingming Festival Holiday"},
+        {"date": "2027-04-05", "name": "Qingming Festival"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-02", "name": "Labour Day Holiday"},
+        {"date": "2027-05-03", "name": "Labour Day Holiday"},
+        {"date": "2027-05-04", "name": "Labour Day Holiday"},
+        {"date": "2027-05-05", "name": "Labour Day Holiday"},
+        {"date": "2027-06-09", "name": "Dragon Boat Festival"},
+        {"date": "2027-09-15", "name": "Mid-Autumn Festival"},
+        {"date": "2027-10-01", "name": "National Day"},
+        {"date": "2027-10-02", "name": "National Day Holiday"},
+        {"date": "2027-10-03", "name": "National Day Holiday"},
+        {"date": "2027-10-04", "name": "National Day Holiday"},
+        {"date": "2027-10-05", "name": "National Day Holiday"},
+        {"date": "2027-10-06", "name": "National Day Holiday"},
+        {"date": "2027-10-07", "name": "National Day Holiday"}
+      ],
+      "working_days": [
+        "2027-01-31",
+        "2027-02-14",
+        "2027-05-08",
+        "2027-09-26",
+        "2027-10-09"
+      ]
+    }
+  }
+}
