@@ -2,14 +2,16 @@
   "country": "ES",
   "name": "Spain",
   "authority": "Gobierno de España",
-  "note": "National days only. Regional and local days are not included.",
+  "note": "Days shared by all regions in the yearly government list. A national day that falls on a Sunday may be left out of that list. Regional and local days are not included.",
   "next_year_by": null,
   "recheck_days": null,
   "years": {
     "2026": {
-      "status": "computed",
-      "checked_on": null,
-      "sources": [],
+      "status": "official",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667"
+      ],
       "holidays": [
         {"date": "2026-01-01", "name": "New Year's Day"},
         {"date": "2026-01-06", "name": "Epiphany"},
@@ -17,23 +19,22 @@
         {"date": "2026-05-01", "name": "Labour Day"},
         {"date": "2026-08-15", "name": "Assumption Day"},
         {"date": "2026-10-12", "name": "National Day of Spain"},
-        {"date": "2026-11-01", "name": "All Saints' Day"},
-        {"date": "2026-12-06", "name": "Constitution Day"},
         {"date": "2026-12-08", "name": "Immaculate Conception"},
         {"date": "2026-12-25", "name": "Christmas Day"}
       ],
       "working_days": []
     },
     "2027": {
-      "status": "computed",
-      "checked_on": null,
-      "sources": [],
+      "status": "official",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254"
+      ],
       "holidays": [
         {"date": "2027-01-01", "name": "New Year's Day"},
         {"date": "2027-01-06", "name": "Epiphany"},
         {"date": "2027-03-26", "name": "Good Friday"},
         {"date": "2027-05-01", "name": "Labour Day"},
-        {"date": "2027-08-15", "name": "Assumption Day"},
         {"date": "2027-10-12", "name": "National Day of Spain"},
         {"date": "2027-11-01", "name": "All Saints' Day"},
         {"date": "2027-12-06", "name": "Constitution Day"},

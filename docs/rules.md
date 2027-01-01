@@ -14,6 +14,10 @@ Each rule has a number, the reason, and how it is kept.
    *Why:* an estimate that looks official stays wrong for months.
 4. **"Could not check" is a finding.** It is never reported as fine.
 5. **The layout is stable.** Fields are added, not renamed or removed. A change that breaks readers gets a new folder.
+6. **A yearly list beats a fixed date.** Where a government publishes a list for the year, use that list even for days
+   that never move.
+   *Why:* Spain leaves some national days out of the shared list when they fall on a Sunday; the fixed dates were wrong.
+   *Kept by:* the person who checks; `sources` links the list of that year.
 
 ## For readers of the data
 
