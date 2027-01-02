@@ -1,0 +1,148 @@
+{
+  "country": "CD",
+  "name": "Democratic Republic of the Congo",
+  "authority": "Ordonnance n° 23/042 du 30 mars 2023 fixant la liste des jours fériés légaux; ministère de l'Emploi et du Travail (communiqués)",
+  "note": "The decree of 2023 says that a holiday on a Sunday is taken the day before, and says nothing about Saturdays. In 2026 the ministry of labour gave the next Monday instead, for Saturdays and Sundays, by a notice each time. These Mondays are shown as pending until a notice is found.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://acp.cd/?s=ch%C3%B4m%C3%A9e+et+pay%C3%A9e", "what": "Notices of the ministry of labour (journée chômée et payée), a few days before each holiday"}
+  ],
+  "pages": [
+    {"url": "https://acp.cd/?s=ch%C3%B4m%C3%A9e+et+pay%C3%A9e", "find": "(?i)ch[ôo]m[ée]e? et pay", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.droitcongolais.info": {"name": "Droit congolais (copy of the decree)", "type": "law_copy"},
+    "acp.cd": {"name": "Agence congolaise de presse", "type": "news"},
+    "actualite.cd": {"name": "Actualite.cd", "type": "news"},
+    "ouragan.cd": {"name": "Ouragan", "type": "news"},
+    "www.forumdesas.cd": {"name": "Forum des As", "type": "news"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "The ministry decides by a notice each time whether the Friday or the Monday is given for a holiday on a weekend. January 16 and 17, 2027 are a Saturday and a Sunday, and no notice was found by January 3, 2027.", "look_again": "2027-01-15"},
+    {"kind": "may_change", "text": "False notices are common. The press agency denied those for June 3 and June 17, 2026.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "August 2, day of remembrance of the Genocost: no text makes it a day off"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The notices of the ministry of labour for holidays on a weekend"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "http://www.droitcongolais.info/files/143.03.23_Ordonnance-du-30-mars-2023_jours-feries.pdf",
+        "https://actualite.cd/2026/01/05/lerreur-de-droit-dans-les-communiques-du-ministre-de-lemploi-et-du-travail-en-matiere-de",
+        "https://acp.cd/nation/rdc-les-journees-de-vendredi-16-et-lundi-19-janvier-declarees-chomees-et-payees/",
+        "https://acp.cd/nation/qualification-des-leopards-rdc-le-mercredi-1er-avril-declare-chome-et-paye/",
+        "https://www.forumdesas.cd/sites/default/files/2026-05/FDA%20N%C3%82%C2%B07664%20du%20Jeudi%2014%20mai%202026.pdf",
+        "https://acp.cd/a-la-une/trois-questions-au-pr-kumbu-professeur-de-droit-du-travail-a-luniversite-de-kinshasa-unikin/",
+        "https://ouragan.cd/2026/12/les-25-decembre-1er-et-4-janvier-decretes-jours-feries-chomes-et-payes"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-04", "name": "Martyrs of Independence Day"},
+        {"date": "2026-01-05", "name": "Martyrs of Independence Day (in lieu)"},
+        {"date": "2026-01-16", "name": "Laurent-Désiré Kabila Day"},
+        {"date": "2026-01-17", "name": "Patrice Emery Lumumba Day"},
+        {"date": "2026-01-19", "name": "Patrice Emery Lumumba Day (in lieu)"},
+        {"date": "2026-04-01", "name": "Day off for the World Cup qualification (one time only)"},
+        {"date": "2026-04-06", "name": "Simon Kimbangu and African Consciousness Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-17", "name": "Armed Forces and Revolution Day"},
+        {"date": "2026-05-18", "name": "Armed Forces Day (in lieu)"},
+        {"date": "2026-06-30", "name": "Independence Day"},
+        {"date": "2026-08-01", "name": "Parents' Day"},
+        {"date": "2026-08-03", "name": "Parents' Day (in lieu)"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "http://www.droitcongolais.info/files/143.03.23_Ordonnance-du-30-mars-2023_jours-feries.pdf",
+        "https://ouragan.cd/2026/12/les-25-decembre-1er-et-4-janvier-decretes-jours-feries-chomes-et-payes"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-04", "name": "Martyrs of Independence Day"},
+        {"date": "2027-01-16", "name": "Laurent-Désiré Kabila Day"},
+        {"date": "2027-01-17", "name": "Patrice Emery Lumumba Day"},
+        {"date": "2027-04-06", "name": "Simon Kimbangu and African Consciousness Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-17", "name": "Armed Forces and Revolution Day"},
+        {"date": "2027-06-30", "name": "Independence Day"},
+        {"date": "2027-08-01", "name": "Parents' Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Laurent-Désiré Kabila Day; Patrice Emery Lumumba Day (in lieu, if declared)", "expected": "2027-01-18"},
+        {"name": "Labour Day (in lieu, if declared)", "expected": "2027-05-03"},
+        {"name": "Parents' Day (in lieu, if declared)", "expected": "2027-08-02"},
+        {"name": "Christmas Day (in lieu, if declared)", "expected": "2027-12-27"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "http://www.droitcongolais.info/files/143.03.23_Ordonnance-du-30-mars-2023_jours-feries.pdf",
+        "https://acp.cd/a-la-une/trois-questions-au-pr-kumbu-professeur-de-droit-du-travail-a-luniversite-de-kinshasa-unikin/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-04", "name": "Martyrs of Independence Day"},
+        {"date": "2028-01-16", "name": "Laurent-Désiré Kabila Day"},
+        {"date": "2028-01-17", "name": "Patrice Emery Lumumba Day"},
+        {"date": "2028-04-06", "name": "Simon Kimbangu and African Consciousness Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-17", "name": "Armed Forces and Revolution Day"},
+        {"date": "2028-06-30", "name": "Independence Day"},
+        {"date": "2028-08-01", "name": "Parents' Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "New Year's Day (in lieu, if declared)", "expected": "2028-01-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "http://www.droitcongolais.info/files/143.03.23_Ordonnance-du-30-mars-2023_jours-feries.pdf",
+        "https://acp.cd/a-la-une/trois-questions-au-pr-kumbu-professeur-de-droit-du-travail-a-luniversite-de-kinshasa-unikin/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-04", "name": "Martyrs of Independence Day"},
+        {"date": "2029-01-16", "name": "Laurent-Désiré Kabila Day"},
+        {"date": "2029-01-17", "name": "Patrice Emery Lumumba Day"},
+        {"date": "2029-04-06", "name": "Simon Kimbangu and African Consciousness Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-17", "name": "Armed Forces and Revolution Day"},
+        {"date": "2029-06-30", "name": "Independence Day"},
+        {"date": "2029-08-01", "name": "Parents' Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Independence Day (in lieu, if declared)", "expected": "2029-07-02"}
+      ]
+    }
+  }
+}

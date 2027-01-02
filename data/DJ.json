@@ -1,0 +1,164 @@
+{
+  "country": "DJ",
+  "name": "Djibouti",
+  "authority": "Arrêté n° 77-347/INT/AA du 4 octobre 1977 réglementant les jours fériés, chômés et payés, changed by arrêtés n° 77-609 and n° 80-0931",
+  "note": "Weekends are Friday and Saturday. Each Eid has two days and Independence Day has two (June 27 and 28). No rule was found that replaces a holiday on a weekend. The Islamic holidays follow the moon.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8, 12, 1], "where": "https://djibouti.embassy.qa/en/the-embassy/official-holidays", "what": "The list of holidays of the embassy"},
+    {"when": "always", "months": [], "where": "https://www.journalofficiel.dj/textes", "what": "Decrees that declare one more day off, or change the list (search for fériée)"}
+  ],
+  "pages": [
+    {"url": "https://www.journalofficiel.dj/textes?q=f%C3%A9ri%C3%A9e", "find": "(?i)^(arrêté|décret|loi).*(fériée?|chômée)", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.journalofficiel.dj": {"name": "Journal Officiel de la République de Djibouti", "type": "law"},
+    "djibouti.embassy.qa": {"name": "Embassy of Qatar in Djibouti", "type": "public_body"},
+    "holibase.org": {"name": "Holibase, calendar site", "type": "other"},
+    "www.officeholidays.com": {"name": "Office Holidays, calendar site", "type": "other"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "The days of the Islamic holidays in 2026 come from calendar sites. No notice was found.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Arafat Day, which an embassy and calendar sites list; it is not in the decree"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.journalofficiel.dj/textes/arrete-n80-0931-pr-portant-rectificatif-de-larrete-n-77-347-pr-mi-du-4-10-1977-reglementant-les-jours-feries-chomes-et-payes-en-republique-de-djibouti",
+        "https://www.journalofficiel.dj/textes/arrete-n77-609-pr-cab-portant-additif-a-larrete-n77-0347-int-aa-du-04-octobre-1977-reglementant-les-jours-feries-chomes-et-payes-en-republique-de-djibouti",
+        "https://djibouti.embassy.qa/en/the-embassy/official-holidays",
+        "https://holibase.org/public-holidays/dj/",
+        "https://www.officeholidays.com/countries/djibouti/2026"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-16", "name": "Isra and Mi'raj"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2026-06-16", "name": "Islamic New Year"},
+        {"date": "2026-06-27", "name": "Independence Day"},
+        {"date": "2026-06-28", "name": "Independence Day Holiday"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2026-01-16", "name": "Isra and Mi'raj"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2026-06-16", "name": "Islamic New Year"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.journalofficiel.dj/textes/arrete-n80-0931-pr-portant-rectificatif-de-larrete-n-77-347-pr-mi-du-4-10-1977-reglementant-les-jours-feries-chomes-et-payes-en-republique-de-djibouti",
+        "https://www.journalofficiel.dj/textes/arrete-n77-609-pr-cab-portant-additif-a-larrete-n77-0347-int-aa-du-04-octobre-1977-reglementant-les-jours-feries-chomes-et-payes-en-republique-de-djibouti",
+        "https://djibouti.embassy.qa/en/the-embassy/official-holidays",
+        "https://holibase.org/public-holidays/dj/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-05", "name": "Isra and Mi'raj"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-06-27", "name": "Independence Day"},
+        {"date": "2027-06-28", "name": "Independence Day Holiday"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"},
+        {"date": "2027-12-25", "name": "Christmas Day; Isra and Mi'raj of the next Islamic year"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-01-05", "name": "Isra and Mi'raj"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"},
+        {"date": "2027-12-25", "name": "Isra and Mi'raj of the next Islamic year"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.journalofficiel.dj/textes/arrete-n80-0931-pr-portant-rectificatif-de-larrete-n-77-347-pr-mi-du-4-10-1977-reglementant-les-jours-feries-chomes-et-payes-en-republique-de-djibouti",
+        "https://www.journalofficiel.dj/textes/arrete-n77-609-pr-cab-portant-additif-a-larrete-n77-0347-int-aa-du-04-octobre-1977-reglementant-les-jours-feries-chomes-et-payes-en-republique-de-djibouti",
+        "https://djibouti.embassy.qa/en/the-embassy/official-holidays",
+        "https://holibase.org/public-holidays/dj/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-27", "name": "Independence Day"},
+        {"date": "2028-06-28", "name": "Independence Day Holiday"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Isra and Mi'raj", "expected": "2028-12-14"},
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2028-02-27"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2028-05-06"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.journalofficiel.dj/textes/arrete-n80-0931-pr-portant-rectificatif-de-larrete-n-77-347-pr-mi-du-4-10-1977-reglementant-les-jours-feries-chomes-et-payes-en-republique-de-djibouti",
+        "https://www.journalofficiel.dj/textes/arrete-n77-609-pr-cab-portant-additif-a-larrete-n77-0347-int-aa-du-04-octobre-1977-reglementant-les-jours-feries-chomes-et-payes-en-republique-de-djibouti",
+        "https://djibouti.embassy.qa/en/the-embassy/official-holidays",
+        "https://holibase.org/public-holidays/dj/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-06-27", "name": "Independence Day"},
+        {"date": "2029-06-28", "name": "Independence Day Holiday"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Isra and Mi'raj", "expected": "2029-12-03"},
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2029-02-15"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2029-04-25"},
+        {"name": "Islamic New Year", "expected": "2029-05-14"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}

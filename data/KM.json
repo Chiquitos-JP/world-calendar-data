@@ -1,0 +1,159 @@
+{
+  "country": "KM",
+  "name": "Comoros",
+  "authority": "Décret n° 25-147/PR du 19 décembre 2025 fixant la liste des jours fériés, chômés et payés",
+  "note": "Holidays stay on their date and are not replaced on a weekend. For the end of Ramadan the decree gives the three days after the 29th of Ramadan, so the first may come before the feast itself. A working day between two holidays, or between a holiday and a weekend, may be given by decree.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://munganyo.km/decrees", "what": "Decrees that give a single day off or change the list"}
+  ],
+  "pages": [
+    {"url": "https://munganyo.km/decrees?search=f%C3%A9ri%C3%A9s", "find": "(?i)f[ée]ri[ée]s?", "may_be_empty": false}
+  ],
+  "publishers": {
+    "munganyo.km": {"name": "Munganyo, portal of the government of the Comoros", "type": "government"},
+    "holibase.org": {"name": "Holibase, calendar site", "type": "other"},
+    "mail.lagazettedescomores.com": {"name": "La Gazette des Comores", "type": "news"},
+    "www.lagazettedescomores.com": {"name": "La Gazette des Comores", "type": "news"},
+    "www.habarizacomores.com": {"name": "HabarizaComores", "type": "news"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "The prayer of Eid al-Fitr 2026 was on March 21, so the three days after the 29th of Ramadan are taken as March 20 to 22. No notice was found that names them.", "look_again": null},
+    {"kind": "may_change", "text": "The Islamic New Year of 2026 was kept on June 17, a day later than in many countries. The Islamic days of 2027 may also be a day later.", "look_again": null},
+    {"kind": "missing_day", "text": "No decree for a single day off in 2026 was found, but the portal may not hold all of them.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "March 18 and Isra and Mi'raj, which the decree of 2025 no longer has"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://munganyo.km/decrees/526",
+        "https://mail.lagazettedescomores.com/assets/images2026/PDF/lgdc-5085.pdf",
+        "https://www.habarizacomores.com/2026/05/mutsamudu-le-president-azali-assoumani.html",
+        "https://www.lagazettedescomores.com/assets/images2026/PDF/lagazette-5143.pdf",
+        "https://www.habarizacomores.com/2026/08/un-grand-merci-la-delegation-de-nos.html"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-17", "name": "National Reconciliation Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2026-06-17", "name": "Islamic New Year"},
+        {"date": "2026-07-06", "name": "Independence Day"},
+        {"date": "2026-07-07", "name": "Day after Independence Day"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"},
+        {"date": "2026-11-12", "name": "Day of Admission to the United Nations"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday (3rd day)"}
+      ],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://munganyo.km/decrees/526",
+        "https://holibase.org/public-holidays/km/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-17", "name": "National Reconciliation Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-07-06", "name": "Independence Day"},
+        {"date": "2027-07-07", "name": "Day after Independence Day"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"},
+        {"date": "2027-11-12", "name": "Day of Admission to the United Nations"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://munganyo.km/decrees/526",
+        "https://holibase.org/public-holidays/km/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-17", "name": "National Reconciliation Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-07-06", "name": "Independence Day"},
+        {"date": "2028-07-07", "name": "Day after Independence Day"},
+        {"date": "2028-11-12", "name": "Day of Admission to the United Nations"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2028-02-27"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2028-02-28"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2028-05-06"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://munganyo.km/decrees/526",
+        "https://holibase.org/public-holidays/km/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-17", "name": "National Reconciliation Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-07-06", "name": "Independence Day"},
+        {"date": "2029-07-07", "name": "Day after Independence Day"},
+        {"date": "2029-11-12", "name": "Day of Admission to the United Nations"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2029-02-15"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2029-02-16"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2029-04-25"},
+        {"name": "Islamic New Year", "expected": "2029-05-14"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}

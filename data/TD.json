@@ -1,0 +1,148 @@
+{
+  "country": "TD",
+  "name": "Chad",
+  "authority": "Décret n° 97-413 du 30 septembre 1997 (March 8 added by décret n° 273 du 7 mars 2019); ministère de la Fonction publique (communiqués)",
+  "note": "When January 1, March 8, May 1, August 11 or December 1 falls on a Sunday, the next Monday is a holiday. Other holidays stay on their date. The ministry publishes a notice a day or a few days before each holiday.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8, 11, 12], "where": "https://tchadinfos.com/?s=f%C3%A9ri%C3%A9", "what": "Notices of the ministry of the public service (fériée, chômée)"}
+  ],
+  "pages": [
+    {"url": "https://tchadinfos.com/?s=f%C3%A9ri%C3%A9", "find": "(?i)f[ée]ri[ée]e?", "may_be_empty": false}
+  ],
+  "publishers": {
+    "web.archive.org": {"name": "ILO NATLEX, copy of the decree kept by the Internet Archive", "type": "law_copy"},
+    "www.alwihdainfo.com": {"name": "Alwihda Info", "type": "news"},
+    "tchadinfos.com": {"name": "Tchadinfos", "type": "news"},
+    "www.lepaystchad.com": {"name": "Le Pays", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The decree of 2019 that added March 8 was read in the press only.", "look_again": null},
+    {"kind": "no_yearly_list", "text": "There is no yearly list. The days of 2026 were compared with the notices in the press; none was found for January 1 and May 1, 2026.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://web.archive.org/web/20221207165912id_/https://www.ilo.org/dyn/natlex/docs/ELECTRONIC/97323/115433/F-316075167/TCD-97323.pdf",
+        "https://tchadinfos.com/2026/03/06/senafet-les-journees-des-8-et-9-mars-declarees-chomees-et-payees/",
+        "https://www.alwihdainfo.com/tchad-le-vendredi-20-mars-2026-declare-ferie-et-chome-a-l-occasion-de-l-aid-el-fitr-a148716/",
+        "https://www.lepaystchad.com/?s=lundi+de+p%C3%A2ques",
+        "https://tchadinfos.com/?p=387069",
+        "https://tchadinfos.com/2026/08/10/fete-de-lindependance-le-mardi-11-aout-declare-ferie-chome-et-paye/",
+        "https://tchadinfos.com/2026/08/24/tchad-le-mardi-25-aout-declare-chome/",
+        "https://www.alwihdainfo.com/tchad-le-samedi-28-novembre-2026-declare-jour-ferie-pour-la-fete-de-la-republique/",
+        "https://www.alwihdainfo.com/tchad-le-vendredi-25-decembre-2026-declare-jour-ferie-et-chome/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-03-09", "name": "International Women's Day (in lieu)"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-08-11", "name": "Independence Day"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-11-28", "name": "Republic Day"},
+        {"date": "2026-12-01", "name": "Freedom and Democracy Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://web.archive.org/web/20221207165912id_/https://www.ilo.org/dyn/natlex/docs/ELECTRONIC/97323/115433/F-316075167/TCD-97323.pdf",
+        "https://www.alwihdainfo.com/tchad-le-8-mars-declare-ferie-pour-la-journee-de-la-femme-a71248/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-08-11", "name": "Independence Day"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-11-28", "name": "Republic Day"},
+        {"date": "2027-12-01", "name": "Freedom and Democracy Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://web.archive.org/web/20221207165912id_/https://www.ilo.org/dyn/natlex/docs/ELECTRONIC/97323/115433/F-316075167/TCD-97323.pdf",
+        "https://www.alwihdainfo.com/tchad-le-8-mars-declare-ferie-pour-la-journee-de-la-femme-a71248/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-08-11", "name": "Independence Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-11-28", "name": "Republic Day"},
+        {"date": "2028-12-01", "name": "Freedom and Democracy Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://web.archive.org/web/20221207165912id_/https://www.ilo.org/dyn/natlex/docs/ELECTRONIC/97323/115433/F-316075167/TCD-97323.pdf",
+        "https://www.alwihdainfo.com/tchad-le-8-mars-declare-ferie-pour-la-journee-de-la-femme-a71248/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-08-11", "name": "Independence Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-11-28", "name": "Republic Day"},
+        {"date": "2029-12-01", "name": "Freedom and Democracy Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}

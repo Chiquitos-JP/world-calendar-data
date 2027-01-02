@@ -1,0 +1,153 @@
+{
+  "country": "CF",
+  "name": "Central African Republic",
+  "authority": "Loi n° 20.001 du 10 janvier 2020 et décret n° 20.367 du 22 octobre 2020; ministère du Travail (communiqués)",
+  "note": "Only May 1, August 13 and December 1 give the next Monday when they fall on a Sunday, as the ministry of labour said in October 2026. Other holidays stay on their date. The text of the law was not found, so the list comes from a labour law site that quotes it.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8, 11], "where": "https://lengosongo.cf/", "what": "Notices of the ministry of labour on holidays"}
+  ],
+  "pages": [
+    {"url": "https://lengosongo.cf/", "find": "(?i)f[ée]ri[ée]|ch[ôo]m[ée]", "may_be_empty": true}
+  ],
+  "publishers": {
+    "lengosongo.cf": {"name": "Radio Lengo Songo", "type": "news"},
+    "wageindicator.org": {"name": "WageIndicator (quotes the law)", "type": "other"},
+    "corbeaunews-centrafrique.org": {"name": "Corbeau News", "type": "news"},
+    "boxento.com": {"name": "Boxento, calendar site", "type": "other"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The law of January 10, 2020 and its decree of October 22, 2020 were not found in full.", "look_again": null},
+    {"kind": "missing_day", "text": "Easter Monday and Whit Monday are in a list of 2005 and in calendar sites, but not in the list that quotes the law of 2020. They are left out. June 30, a day of prayer, is left out for the same reason.", "look_again": null},
+    {"kind": "weak_source", "text": "Christmas Day is missing in the list that quotes the law, but older lists and calendar sites have it. It is kept. December 5 is in the quoted law only.", "look_again": null},
+    {"kind": "weak_source", "text": "The days of the two Eids in 2026 come from calendar sites. No notice was found.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "weekend_only", "text": "Mother's Day, the last Sunday of May"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the two Eids"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://wageindicator.org/fr-cf/travail-en-republique-centrafricaine/droit-du-travail/conge-annuel-et-vacances/",
+        "https://lengosongo.cf/2026/11/02/jours-feries-en-centrafrique-face-aux-rumeurs-fiez-vous-aux-communiques-officiels/",
+        "https://corbeaunews-centrafrique.org/la-peur-des-wagner-pousse-touadera-a-violer-la-loi-en-imposant-illegalement-un-jour-ferie-non-paye-le-30-mars-2026/",
+        "https://boxento.com/fr-cf/jours-feries/2026/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-29", "name": "Barthélemy Boganda Day"},
+        {"date": "2026-03-30", "name": "Inauguration of the President (one time only)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-08-13", "name": "Independence Day"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-12-01", "name": "Republic Day"},
+        {"date": "2026-12-05", "name": "National Reconciliation Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"}
+      ],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://wageindicator.org/fr-cf/travail-en-republique-centrafricaine/droit-du-travail/conge-annuel-et-vacances/",
+        "https://lengosongo.cf/2026/11/02/jours-feries-en-centrafrique-face-aux-rumeurs-fiez-vous-aux-communiques-officiels/",
+        "https://boxento.com/fr-cf/jours-feries/2026/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-29", "name": "Barthélemy Boganda Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-08-13", "name": "Independence Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-01", "name": "Republic Day"},
+        {"date": "2027-12-05", "name": "National Reconciliation Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://wageindicator.org/fr-cf/travail-en-republique-centrafricaine/droit-du-travail/conge-annuel-et-vacances/",
+        "https://lengosongo.cf/2026/11/02/jours-feries-en-centrafrique-face-aux-rumeurs-fiez-vous-aux-communiques-officiels/",
+        "https://boxento.com/fr-cf/jours-feries/2026/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-29", "name": "Barthélemy Boganda Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-08-13", "name": "Independence Day"},
+        {"date": "2028-08-14", "name": "Independence Day (in lieu)"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-12-01", "name": "Republic Day"},
+        {"date": "2028-12-05", "name": "National Reconciliation Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://wageindicator.org/fr-cf/travail-en-republique-centrafricaine/droit-du-travail/conge-annuel-et-vacances/",
+        "https://lengosongo.cf/2026/11/02/jours-feries-en-centrafrique-face-aux-rumeurs-fiez-vous-aux-communiques-officiels/",
+        "https://boxento.com/fr-cf/jours-feries/2026/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-29", "name": "Barthélemy Boganda Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-08-13", "name": "Independence Day"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-12-01", "name": "Republic Day"},
+        {"date": "2029-12-05", "name": "National Reconciliation Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"}
+      ]
+    }
+  }
+}
