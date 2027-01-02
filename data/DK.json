@@ -32,7 +32,8 @@
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.folkekirken.dk/aktuelt/nyheder/regeringen-vil-genindfoere-store-bededag-biskop-efterlyser-lovgivning",
-        "https://www.ema.europa.eu/system/files/documents/other/european-union-member-state-public-holidays-recorded-ctis-2027_en.pdf"
+        "https://www.ema.europa.eu/system/files/documents/other/european-union-member-state-public-holidays-recorded-ctis-2027_en.pdf",
+        "https://eur-lex.europa.eu/legal-content/DA/TXT/HTML/?uri=OJ%3AC_202606571"
       ],
       "holidays": [
         {"date": "2027-01-01", "name": "New Year's Day"},
