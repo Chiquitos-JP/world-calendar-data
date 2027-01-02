@@ -3,7 +3,7 @@
   "name": "Madagascar",
   "authority": "Code du travail (loi n° 2024-014), article 115, et le décret annuel fixant la liste des jours fériés, chômés et payés",
   "note": "Holidays on a weekend are not replaced. A decree of early January lists the holidays of the year. The two Eids are holidays for everyone, on the day set by the Muslim community and announced by the ministry of labour. Further days need a decree.",
-  "next_year_by": null,
+  "next_year_by": 12,
   "recheck_days": 60,
   "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
   "watch": [
@@ -21,7 +21,7 @@
   },
   "issues": [
     {"kind": "may_change", "text": "The decree for 2027 was not out on January 2, 2027. 2027 to 2029 follow the list of 2026.", "look_again": null},
-    {"kind": "missing_day", "text": "The decree of 2026 also names the Malagasy New Year (Taombaovao) and a national day of culture, with dates to be set. No date was found for 2026, so they are left out of all years.", "look_again": null},
+    {"kind": "missing_day", "text": "The decree of 2026 also names the Malagasy New Year (Taombaovao) and a national day of culture, with dates to be set. No date was found for 2026, so they are open in every year.", "look_again": null},
     {"kind": "may_change", "text": "September 25 was a day off in 2026 for the first anniversary of the events of 2025. Nothing says whether it comes back. October 14 was proposed and refused.", "look_again": null}
   ],
   "not_included": [
@@ -33,7 +33,7 @@
   "years": {
     "2026": {
       "status": "official",
-      "state": "confirmed",
+      "state": "partial",
       "checked_on": "2027-01-02",
       "sources": [
         "https://cnlegis.gov.mg/uploads/D2026-006-VF.pdf",
@@ -61,11 +61,14 @@
       ],
       "working_days": [],
       "may_move": [],
-      "pending": []
+      "pending": [
+        {"name": "Taombaovao Malagasy (Malagasy New Year)", "expected": null},
+        {"name": "National Day of Culture", "expected": null}
+      ]
     },
     "2027": {
       "status": "computed",
-      "state": "provisional",
+      "state": "partial",
       "checked_on": "2027-01-02",
       "sources": [
         "https://cnlegis.gov.mg/uploads/D2026-006-VF.pdf",
@@ -89,7 +92,10 @@
         {"date": "2027-03-09", "name": "Eid al-Fitr"},
         {"date": "2027-05-16", "name": "Eid al-Adha"}
       ],
-      "pending": []
+      "pending": [
+        {"name": "Taombaovao Malagasy (Malagasy New Year)", "expected": null},
+        {"name": "National Day of Culture", "expected": null}
+      ]
     },
     "2028": {
       "status": "computed",
@@ -115,7 +121,9 @@
       "may_move": [],
       "pending": [
         {"name": "Eid al-Fitr", "expected": "2028-02-26"},
-        {"name": "Eid al-Adha", "expected": "2028-05-05"}
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Taombaovao Malagasy (Malagasy New Year)", "expected": null},
+        {"name": "National Day of Culture", "expected": null}
       ]
     },
     "2029": {
@@ -142,7 +150,9 @@
       "may_move": [],
       "pending": [
         {"name": "Eid al-Fitr", "expected": "2029-02-14"},
-        {"name": "Eid al-Adha", "expected": "2029-04-24"}
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Taombaovao Malagasy (Malagasy New Year)", "expected": null},
+        {"name": "National Day of Culture", "expected": null}
       ]
     }
   }

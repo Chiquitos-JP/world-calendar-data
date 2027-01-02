@@ -3,7 +3,7 @@
   "name": "Pakistan",
   "authority": "Cabinet Division, circular on public and optional holidays; notifications for each Islamic holiday",
   "note": "The circular of the year came on January 19 in 2026. A notification a few days before each Islamic holiday sets the final days, which may differ from the circular. A holiday on a weekend is not replaced.",
-  "next_year_by": null,
+  "next_year_by": 12,
   "recheck_days": 30,
   "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
   "watch": [

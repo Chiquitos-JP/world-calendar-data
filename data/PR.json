@@ -3,7 +3,7 @@
   "name": "Puerto Rico",
   "authority": "Ley 26-2017, art. 2.05; yearly memo of OATRH; executive orders of the governor",
   "note": "These are the days that close the offices of the government of Puerto Rico. Federal offices and private businesses keep fewer of them. A holiday on a Sunday gives the Monday off; one on a Saturday is not moved. The governor may move a holiday to the nearest Monday or Friday, or give further days, by executive order.",
-  "next_year_by": null,
+  "next_year_by": 12,
   "recheck_days": 60,
   "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
   "watch": [

@@ -3,7 +3,7 @@
   "name": "Bahamas",
   "authority": "Public Holidays Act (Ch. 36), Majority Rule (Public Holiday) Act 2013; Cabinet Office (yearly notice)",
   "note": "A holiday on a Sunday is kept on the next Monday. The act says nothing about Saturdays, but the government also keeps Majority Rule Day, Independence Day and Boxing Day on the Monday when they fall on a Saturday. Holidays in the middle of the week stay on their date.",
-  "next_year_by": null,
+  "next_year_by": 12,
   "recheck_days": 60,
   "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
   "watch": [
