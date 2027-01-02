@@ -81,6 +81,10 @@ Each rule has a number, the reason, and how it is kept.
     *Why:* Canada Day is July 2 when July 1 is a Sunday. The calculation fitted 2026 to 2028, where that never happens, and
     was wrong for 2029.
     *Kept by:* a person, who reads the exceptions in the source and not only the comparison.
+20. **An issue that nobody is told about is not a notice.** Assign each issue that a machine opens to the owner.
+    *Why:* GitHub tells an owner who does not watch the repository only about what they take part in. An issue opened by
+    the weekly run would have waited unseen.
+    *Kept by:* `--assignee` in `scripts/report.sh` and `scripts/pages.py`; a test for the second.
 
 ## For readers of the data
 

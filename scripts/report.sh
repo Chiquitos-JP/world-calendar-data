@@ -4,6 +4,7 @@
 set -uo pipefail
 cd "$(dirname "$0")/.." || exit 2
 failed=0
+owner=${GITHUB_REPOSITORY_OWNER:-@me}   # an issue is assigned, or its owner may hear nothing (rule 20)
 for file in data/*.json; do
   code=$(basename "$file" .json)
   found=$(python3 scripts/check.py --fresh "$code"); rc=$?
@@ -19,7 +20,7 @@ for file in data/*.json; do
     gh issue edit "$open" --body "$body" > /dev/null || failed=1
   else
     gh label create "calendar:$code" --force > /dev/null || failed=1
-    gh issue create --title "$code: calendar needs a check" --label "calendar:$code" --body "$body" || failed=1
+    gh issue create --title "$code: calendar needs a check" --label "calendar:$code" --assignee "$owner" --body "$body" || failed=1
   fi
 done
 exit "$failed"

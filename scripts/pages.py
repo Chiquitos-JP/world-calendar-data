@@ -16,6 +16,7 @@ import concurrent.futures
 import datetime as dt
 import html.parser
 import json
+import os
 import pathlib
 import re
 import subprocess
@@ -154,7 +155,9 @@ def post(code, body, run=gh):
         run('issue', 'comment', number, '--body', body)
         return
     run('label', 'create', label, '--force')
-    run('issue', 'create', '--title', f'{code}: a watched page changed', '--label', label, '--body', body)
+    # Assigned, since GitHub tells an owner who does not watch the repository nothing else (docs/rules.md, rule 20).
+    run('issue', 'create', '--title', f'{code}: a watched page changed', '--label', label,
+        '--assignee', os.environ.get('GITHUB_REPOSITORY_OWNER', '@me'), '--body', body)
 
 
 def main(args, folder=DATA, today=None, fetch=patient, send=post):

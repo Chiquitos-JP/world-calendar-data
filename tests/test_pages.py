@@ -118,6 +118,11 @@ class Post(unittest.TestCase):
             pages.post('AA', 'x', lambda *a: calls.append(a[1]) or number)
             self.assertEqual(calls, expected)
 
+    def test_a_new_issue_is_assigned(self):
+        calls = []
+        pages.post('AA', 'x', lambda *a: calls.append(a) or '')
+        self.assertIn('--assignee', calls[-1])
+
 
 class Main(unittest.TestCase):
     def run_main(self, site, *args, send=None):
