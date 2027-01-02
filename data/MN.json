@@ -60,7 +60,9 @@
         {"date": "2026-11-26", "name": "Republic Day"},
         {"date": "2026-12-29", "name": "Independence Day"}
       ],
-      "working_days": [],
+      "working_days": [
+        "2026-02-28"
+      ],
       "may_move": [],
       "pending": []
     },
