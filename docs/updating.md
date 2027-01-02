@@ -50,7 +50,7 @@ python3 scripts/draft.py --show 2035 AT   # only print
 ```
 
 A rule is `12-25`, `easter-2`, `first sat from 06-20`, or `first mon from 02-01, but 02-01 on fri`. `check.py` refuses a
-file whose rules do not give the dates listed in it. A draft has `checked_on: null` until a person has looked whether the
+file whose rules and dates differ. A year with a one-off day is `official`, with the announcement in `sources`. A draft has `checked_on: null` until a person has looked whether the
 law changed; `--fresh` asks for that look.
 
 ## How far a machine can go

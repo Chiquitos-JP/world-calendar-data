@@ -128,6 +128,13 @@ class Rules(unittest.TestCase):
         c['years']['2027']['holidays'][1]['date'] = '2027-02-06'
         self.assertIn('2027-02-05', check.problems('AA', c)[0])
 
+    def test_a_missing_rule_is_found_but_a_one_off_day_may_be_announced(self):
+        c = self.by_rule()
+        c['rules'].pop()
+        self.assertIn('no rule gives 2027-02-05', check.problems('AA', c)[0])
+        c['years']['2027']['status'], c['outlook']['announced_through'] = 'official', 2027
+        self.assertEqual(check.problems('AA', c), [])
+
     def test_outlook_must_be_clear(self):
         for change in ({'by_rule': 'maybe'}, {'waits_for': ''}, {'announced_through': 2026}):
             c = country()
@@ -227,6 +234,7 @@ class Fresh(unittest.TestCase):
         self.assertEqual(check.stale('AA', country(recheck=120), DAY(2027, 4, 1)), [])
         self.assertIn('again', check.stale('AA', country(recheck=120), DAY(2027, 6, 1))[0])
         self.assertIn('never', check.stale('AA', country(checked=None, recheck=120), DAY(2027, 1, 4))[0])
+        self.assertIn('never', check.stale('AA', country(checked=None), DAY(2027, 1, 4))[0])
 
     def test_japan(self):
         csv = 'date,name\n' + '\n'.join(f'2027/{m}/{d},x' for m in range(1, 9) for d in (1, 2))

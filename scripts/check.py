@@ -96,9 +96,13 @@ def rule_problems(c):
         out.append('rules are only for countries where every day follows from a rule')
     for year, y in c['years'].items():
         listed = {h['date']: h['name'] for h in y['holidays']}
-        for h in rules.holidays(c['rules'], int(year)):
-            if listed.get(h['date']) != h['name']:
-                out.append(f"{year}: the rules give {h['date']} {h['name']}")
+        given = {h['date']: h['name'] for h in rules.holidays(c['rules'], int(year))}
+        for d in sorted(given):
+            if listed.get(d) != given[d]:
+                out.append(f'{year}: the rules give {d} {given[d]}')
+        # A one-off day comes from an announcement, so a year that has one is `official`, not `computed`.
+        if given and y['status'] == 'computed':
+            out += [f'{year}: no rule gives {d} {listed[d]}' for d in sorted(listed.keys() - given.keys())]
     return out
 
 
@@ -154,9 +158,8 @@ def stale(code, c, today):
             out.append(where + f"missing. See {c['authority']}{draft}")
         elif y['status'] == 'estimated':
             out.append(where + f"still an estimate. See {c['authority']}")
-        elif c['recheck_days'] and (
-                not y['checked_on']
-                or (today - dt.date.fromisoformat(y['checked_on'])).days > c['recheck_days']):
+        elif not y['checked_on'] or (c['recheck_days'] and (
+                today - dt.date.fromisoformat(y['checked_on'])).days > c['recheck_days']):
             out.append(where + f"check again, days may have been added (last: {y['checked_on'] or 'never'})")
     return out
 
