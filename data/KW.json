@@ -1,0 +1,146 @@
+{
+  "country": "KW",
+  "name": "Kuwait",
+  "authority": "مجلس الوزراء؛ ديوان الخدمة المدنية (تعاميم)",
+  "note": "Days off for ministries and public bodies, each set by the Cabinet and a circular of the Civil Service Commission days or weeks before. A holiday on a Friday or Saturday often moves to the next Sunday, and one in midweek may move to a Thursday. Private companies follow article 68 of the labour law, with the same holidays but not the extra days. Weekends are Friday and Saturday.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "proclamation", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 7, 8, 12], "where": "https://www.arabtimesonline.com/?s=Civil+Service+Commission+holiday", "what": "The decision of the Cabinet and the circular on each holiday, one to four weeks before"}
+  ],
+  "pages": [
+    {"url": "https://kuwaittimes.com/search?query=Civil+Service+Commission+holiday", "find": "(?i)(csc|civil service|cabinet).*holiday|holiday.*(csc|cabinet)", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.kuna.net.kw": {"name": "KUNA, state news agency", "type": "government"},
+    "www.arabtimesonline.com": {"name": "Arab Times", "type": "news"},
+    "kuwaittimes.com": {"name": "Kuwait Times", "type": "news"},
+    "www.cawtarclearinghouse.org": {"name": "CAWTAR (copy of the labour law)", "type": "law_copy"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "2026: the circulars for January and February were read at the state news agency; those for the Eids, the Islamic New Year and the Prophet's Birthday in the press.", "look_again": null},
+    {"kind": "may_change", "text": "2027: Liberation Day falls on a Friday. Sunday, February 28 may be given in its place.", "look_again": "2027-02-10"},
+    {"kind": "weak_source", "text": "The translation of the labour law that was opened leaves out Liberation Day; the circular of 2026 has it.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "Bank holidays, and the days of bodies with special work, which set their own"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "some", "waits_for": "The Cabinet decision on each holiday, and the moon for Islamic dates"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.kuna.net.kw/ArticleDetails.aspx?id=3267511&language=en",
+        "https://www.kuna.net.kw/ArticleDetails.aspx?id=3269472",
+        "https://www.kuna.net.kw/ar/News?newsId=3275289",
+        "https://www.arabtimesonline.com/news/civil-service-commission-announces-eid-al-fitr-holidays/",
+        "https://www.arabtimesonline.com/news/eid-al-adha-holidays-in-kuwait-from-may-26-31/",
+        "https://www.arabtimesonline.com/news/16th-june-marks-start-of-islamic-new-year-in-kuwait/",
+        "https://kuwaittimes.com/article/48004/kuwait/kuwait-csc-declares-thursday-aug-27-official-holiday-for-prophets-birthday/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-18", "name": "Isra and Mi'raj (in place of January 16)"},
+        {"date": "2026-02-25", "name": "National Day"},
+        {"date": "2026-02-26", "name": "Liberation Day"},
+        {"date": "2026-03-19", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-23", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-05-26", "name": "Day of Arafah"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-05-29", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-05-30", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-05-31", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-06-16", "name": "Islamic New Year"},
+        {"date": "2026-08-27", "name": "Prophet's Birthday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://kuwaittimes.com/article/55241/kuwait/other-news/cabinet-adopts-unified-property-reference-sets-january-holidays/",
+        "https://www.arabtimesonline.com/news/kuwait-sets-january-3-and-7-as-public-holidays-for-2027/",
+        "https://www.cawtarclearinghouse.org/storage/AttachementGender/The%20Law%20of%20Labor%20in%20the%20Private%20Sector.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-03", "name": "New Year's Day (in place of January 1)"},
+        {"date": "2027-01-07", "name": "Isra and Mi'raj (in place of January 5)"},
+        {"date": "2027-02-25", "name": "National Day"},
+        {"date": "2027-02-26", "name": "Liberation Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-02-26", "name": "Liberation Day"}
+      ],
+      "pending": [
+        {"name": "Eid al-Fitr (three days)", "expected": "2027-03-10"},
+        {"name": "Day of Arafah and Eid al-Adha (four days)", "expected": "2027-05-16"},
+        {"name": "Islamic New Year", "expected": "2027-06-06"},
+        {"name": "Prophet's Birthday", "expected": "2027-08-15"},
+        {"name": "Isra and Mi'raj of the next Islamic year", "expected": "2027-12-26"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.cawtarclearinghouse.org/storage/AttachementGender/The%20Law%20of%20Labor%20in%20the%20Private%20Sector.pdf",
+        "https://www.kuna.net.kw/ar/News?newsId=3275289"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-25", "name": "National Day"},
+        {"date": "2028-02-26", "name": "Liberation Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-25", "name": "National Day"},
+        {"date": "2028-02-26", "name": "Liberation Day"}
+      ],
+      "pending": [
+        {"name": "Eid al-Fitr (three days)", "expected": "2028-02-27"},
+        {"name": "Day of Arafah and Eid al-Adha (four days)", "expected": "2028-05-04"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"},
+        {"name": "Isra and Mi'raj", "expected": "2028-12-14"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.cawtarclearinghouse.org/storage/AttachementGender/The%20Law%20of%20Labor%20in%20the%20Private%20Sector.pdf",
+        "https://www.kuna.net.kw/ar/News?newsId=3275289"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-25", "name": "National Day"},
+        {"date": "2029-02-26", "name": "Liberation Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr (three days)", "expected": "2029-02-15"},
+        {"name": "Day of Arafah and Eid al-Adha (four days)", "expected": "2029-04-23"},
+        {"name": "Islamic New Year", "expected": "2029-05-15"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"},
+        {"name": "Isra and Mi'raj", "expected": "2029-12-04"}
+      ]
+    }
+  }
+}

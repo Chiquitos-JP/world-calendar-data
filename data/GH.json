@@ -1,0 +1,169 @@
+{
+  "country": "GH",
+  "name": "Ghana",
+  "authority": "Public Holidays and Commemorative Days Act, 2001 (Act 601), amended by Act 1142 of 2025; Ministry of the Interior",
+  "note": "The president may move a holiday on a Tuesday, Wednesday or Thursday to Friday or Monday, and give a Monday for one on a weekend. The two Eids stay on their day; Shaqq Day is the day after Eid ul-Fitr. The ministry announces each holiday again a few days before.",
+  "next_year_by": 12,
+  "recheck_days": 60,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [12, 1], "where": "https://mint.gov.gh/media/press-releases", "what": "The list of the Ministry of the Interior for the new year (December 2026 for 2027)"},
+    {"when": "before_event", "months": [1, 2, 3, 4, 5, 6, 9, 12], "where": "https://www.gbcghanaonline.com/?s=public+holiday", "what": "The declaration for each holiday; it may move the day"}
+  ],
+  "pages": [
+    {"url": "https://www.gbcghanaonline.com/?s=public+holiday", "find": "(?i)declare.*(holiday)|holiday.*declare|moves .*holiday", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.gbcghanaonline.com": {"name": "Ghana Broadcasting Corporation, state broadcaster", "type": "public_body"},
+    "gna.org.gh": {"name": "Ghana News Agency, state news agency", "type": "government"},
+    "citinewsroom.com": {"name": "Citi Newsroom", "type": "news"},
+    "www.myjoyonline.com": {"name": "MyJoyOnline", "type": "news"},
+    "3news.com": {"name": "3News", "type": "news"},
+    "colemanpublications.com": {"name": "Coleman Publications", "type": "news"},
+    "ghanaiantimes.com.gh": {"name": "Ghanaian Times, state newspaper", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The site of the Ministry of the Interior (mint.gov.gh) did not answer. The declarations of 2026 were read at the state broadcaster, the state news agency and in the press.", "look_again": null},
+    {"kind": "weak_source", "text": "2027: the list of the ministry was read in two news reports that agree, so the year is not marked official yet.", "look_again": "2027-02-01"}
+  ],
+  "not_included": [
+    {"kind": "optional", "text": "Commemorative days on which work goes on, such as African Union Day on May 25"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "some", "waits_for": "The yearly list, the days moved by Executive Instrument and the moon for the two Eids"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gbcghanaonline.com/general/friday-january-9-declared-public-holiday-to-mark-constitution-day/2026/",
+        "https://www.gbcghanaonline.com/general/independence-ghana/2026/",
+        "https://www.gbcghanaonline.com/general/friday-april-3-and-monday-april-6-declared-public-holidays-for-easter-celebrations/2026/",
+        "https://www.gbcghanaonline.com/general/september-21-declared-public-holiday-for-founders-day/2026/",
+        "https://www.gbcghanaonline.com/general/december-4-declared-public-holiday-for-ghanas-42nd-national-farmers-day/2026/",
+        "https://www.gbcghanaonline.com/news/government-declares-december-28-a-public-holiday-for-boxing-day/2026/",
+        "https://gna.org.gh/2026/06/friday-july-3-declared-public-holiday/",
+        "https://citinewsroom.com/2026/03/eid-al-fitr-holidays-set-for-march-20-and-march-23-interior-minister/",
+        "https://www.myjoyonline.com/interior-minister-declares-may-1-statutory-holiday-for-workers-day/",
+        "https://www.myjoyonline.com/interior-minister-declares-may-27-public-holiday-for-eid-ul-adha/",
+        "https://ghanaiantimes.com.gh/parliament-approves-public-holidays-and-commemorative-days-amendment-bill-2025"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-09", "name": "Constitution Day (in place of January 7)"},
+        {"date": "2026-03-06", "name": "Independence Day"},
+        {"date": "2026-03-20", "name": "Eid ul-Fitr"},
+        {"date": "2026-03-21", "name": "Shaqq Day"},
+        {"date": "2026-03-23", "name": "Shaqq Day (in place of March 21)"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "May Day"},
+        {"date": "2026-05-27", "name": "Eid ul-Adha"},
+        {"date": "2026-07-03", "name": "Republic Day (in place of July 1)"},
+        {"date": "2026-09-21", "name": "Founder's Day"},
+        {"date": "2026-12-04", "name": "Farmers' Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"},
+        {"date": "2026-12-28", "name": "Boxing Day (in place of December 26)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://colemanpublications.com/news/interior-ministry-releases-full-list-of-ghanas-2027-public-holidays-and-commemorative-days",
+        "https://3news.com/news/ghana-public-holidays-2027-dates"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-08", "name": "Constitution Day (in place of January 7)"},
+        {"date": "2027-03-08", "name": "Independence Day (in place of March 6)"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-03", "name": "May Day (in place of May 1)"},
+        {"date": "2027-07-02", "name": "Republic Day (in place of July 1)"},
+        {"date": "2027-09-24", "name": "Founder's Day (in place of September 21)"},
+        {"date": "2027-12-03", "name": "Farmers' Day"},
+        {"date": "2027-12-24", "name": "Christmas Day (in place of December 25)"},
+        {"date": "2027-12-27", "name": "Boxing Day (in place of December 26)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid ul-Fitr", "expected": "2027-03-10"},
+        {"name": "Shaqq Day", "expected": "2027-03-11"},
+        {"name": "Eid ul-Adha", "expected": "2027-05-17"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://ghanaiantimes.com.gh/parliament-approves-public-holidays-and-commemorative-days-amendment-bill-2025"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-07", "name": "Constitution Day"},
+        {"date": "2028-03-06", "name": "Independence Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "May Day"},
+        {"date": "2028-07-01", "name": "Republic Day"},
+        {"date": "2028-09-21", "name": "Founder's Day"},
+        {"date": "2028-12-01", "name": "Farmers' Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-07-01", "name": "Republic Day"},
+        {"date": "2028-09-21", "name": "Founder's Day"}
+      ],
+      "pending": [
+        {"name": "Eid ul-Fitr", "expected": "2028-02-27"},
+        {"name": "Shaqq Day", "expected": "2028-02-28"},
+        {"name": "Eid ul-Adha", "expected": "2028-05-05"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://ghanaiantimes.com.gh/parliament-approves-public-holidays-and-commemorative-days-amendment-bill-2025"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-07", "name": "Constitution Day"},
+        {"date": "2029-03-06", "name": "Independence Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "May Day"},
+        {"date": "2029-07-01", "name": "Republic Day"},
+        {"date": "2029-09-21", "name": "Founder's Day"},
+        {"date": "2029-12-07", "name": "Farmers' Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-01-07", "name": "Constitution Day"},
+        {"date": "2029-03-06", "name": "Independence Day"},
+        {"date": "2029-05-01", "name": "May Day"},
+        {"date": "2029-07-01", "name": "Republic Day"}
+      ],
+      "pending": [
+        {"name": "Eid ul-Fitr", "expected": "2029-02-15"},
+        {"name": "Shaqq Day", "expected": "2029-02-16"},
+        {"name": "Eid ul-Adha", "expected": "2029-04-24"}
+      ]
+    }
+  }
+}

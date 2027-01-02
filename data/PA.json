@@ -1,0 +1,152 @@
+{
+  "country": "PA",
+  "name": "Panama",
+  "authority": "Código de Trabajo, artículos 46 y 47 (Ley 55 de 2001; Ley 291 de 2022)",
+  "note": "A holiday on a Sunday gives the next Monday off; one on a Saturday gives nothing. The day a president takes office, every five years, is a holiday too: July 1, 2029.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [10, 11, 12], "where": "https://www.mitradel.gob.pa/", "what": "Notices of the Ministry of Labour on the holidays (open by hand: the site refuses scripts)"}
+  ],
+  "pages": [
+    {"url": "https://sertv.gob.pa/?s=descanso+obligatorio", "find": "(?i)descanso obligatorio|d.a de descanso", "may_be_empty": false}
+  ],
+  "publishers": {
+    "panama.justia.com": {"name": "Justia (copy of Ley 55)", "type": "law_copy"},
+    "docs.panama.justia.com": {"name": "Justia (copy of the Código de Trabajo)", "type": "law_copy"},
+    "gacetas.procuraduria-admon.gob.pa": {"name": "Gaceta Oficial, copy of the Procuraduría de la Administración", "type": "law"},
+    "sertv.gob.pa": {"name": "SERTV, state broadcaster", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "No official text of article 46 with all its changes was opened. The list joins Ley 55 of 2001 (national holidays) and the official gazette of March 31, 2022 (days of mourning).", "look_again": null},
+    {"kind": "watch_by_hand", "text": "The site of the Ministry of Labour refuses scripts.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "Days on which only public offices close or close early, such as Carnival Monday and November 2. November 4 (Flag Day) is a working day by law"},
+    {"kind": "regional", "text": "August 15 in Panama City and days of other towns"},
+    {"kind": "sector", "text": "Bank holidays"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://panama.justia.com/federales/leyes/55-de-2001-nov-14-2001/gdoc/",
+        "http://gacetas.procuraduria-admon.gob.pa/29507-B_57996.pdf",
+        "https://docs.panama.justia.com/federales/codigos/codigo-de-trabajo.pdf",
+        "https://sertv.gob.pa/nacionalfm/jornada-laboral-en-dias-nacionales-y-su-remuneracion-segun-el-codigo-de-trabajo/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-09", "name": "Martyrs' Day"},
+        {"date": "2026-02-17", "name": "Carnival Tuesday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-11-03", "name": "Separation from Colombia"},
+        {"date": "2026-11-05", "name": "Colón Day"},
+        {"date": "2026-11-10", "name": "First Cry of Independence"},
+        {"date": "2026-11-28", "name": "Independence from Spain"},
+        {"date": "2026-12-08", "name": "Mother's Day"},
+        {"date": "2026-12-20", "name": "National Day of Mourning"},
+        {"date": "2026-12-21", "name": "Day off for National Day of Mourning"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://panama.justia.com/federales/leyes/55-de-2001-nov-14-2001/gdoc/",
+        "http://gacetas.procuraduria-admon.gob.pa/29507-B_57996.pdf",
+        "https://docs.panama.justia.com/federales/codigos/codigo-de-trabajo.pdf",
+        "https://sertv.gob.pa/nacionalfm/jornada-laboral-en-dias-nacionales-y-su-remuneracion-segun-el-codigo-de-trabajo/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-09", "name": "Martyrs' Day"},
+        {"date": "2027-02-09", "name": "Carnival Tuesday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-11-03", "name": "Separation from Colombia"},
+        {"date": "2027-11-05", "name": "Colón Day"},
+        {"date": "2027-11-10", "name": "First Cry of Independence"},
+        {"date": "2027-11-28", "name": "Independence from Spain"},
+        {"date": "2027-11-29", "name": "Day off for Independence from Spain"},
+        {"date": "2027-12-08", "name": "Mother's Day"},
+        {"date": "2027-12-20", "name": "National Day of Mourning"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://panama.justia.com/federales/leyes/55-de-2001-nov-14-2001/gdoc/",
+        "http://gacetas.procuraduria-admon.gob.pa/29507-B_57996.pdf",
+        "https://docs.panama.justia.com/federales/codigos/codigo-de-trabajo.pdf",
+        "https://sertv.gob.pa/nacionalfm/jornada-laboral-en-dias-nacionales-y-su-remuneracion-segun-el-codigo-de-trabajo/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-09", "name": "Martyrs' Day"},
+        {"date": "2028-01-10", "name": "Day off for Martyrs' Day"},
+        {"date": "2028-02-29", "name": "Carnival Tuesday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-11-03", "name": "Separation from Colombia"},
+        {"date": "2028-11-05", "name": "Colón Day"},
+        {"date": "2028-11-06", "name": "Day off for Colón Day"},
+        {"date": "2028-11-10", "name": "First Cry of Independence"},
+        {"date": "2028-11-28", "name": "Independence from Spain"},
+        {"date": "2028-12-08", "name": "Mother's Day"},
+        {"date": "2028-12-20", "name": "National Day of Mourning"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://panama.justia.com/federales/leyes/55-de-2001-nov-14-2001/gdoc/",
+        "http://gacetas.procuraduria-admon.gob.pa/29507-B_57996.pdf",
+        "https://docs.panama.justia.com/federales/codigos/codigo-de-trabajo.pdf",
+        "https://sertv.gob.pa/nacionalfm/jornada-laboral-en-dias-nacionales-y-su-remuneracion-segun-el-codigo-de-trabajo/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-09", "name": "Martyrs' Day"},
+        {"date": "2029-02-13", "name": "Carnival Tuesday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-07-01", "name": "Inauguration of the President"},
+        {"date": "2029-07-02", "name": "Day off for Inauguration of the President"},
+        {"date": "2029-11-03", "name": "Separation from Colombia"},
+        {"date": "2029-11-05", "name": "Colón Day"},
+        {"date": "2029-11-10", "name": "First Cry of Independence"},
+        {"date": "2029-11-28", "name": "Independence from Spain"},
+        {"date": "2029-12-08", "name": "Mother's Day"},
+        {"date": "2029-12-20", "name": "National Day of Mourning"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

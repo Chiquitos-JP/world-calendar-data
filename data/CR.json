@@ -1,0 +1,131 @@
+{
+  "country": "CR",
+  "name": "Costa Rica",
+  "authority": "Código de Trabajo, artículo 148 (Ley 10050 de 2021)",
+  "note": "Holidays stay on their date, also on a weekend. August 2, August 31 and December 1 are holidays too, but workers paid by the week or the hour are not paid for them if they do not work. Some holidays were moved to a Monday from 2020 to 2024 only.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12], "where": "https://www.mtss.go.cr/", "what": "The letter of the Ministry of Labour on the holidays of the next year, feriados_calendario_<year>.pdf"}
+  ],
+  "pages": [
+    {"url": "https://www.pgrweb.go.cr/DOCS/NORMAS/1/NOVIGEN/L/1940-1949/1940-1944/1943/1F6D/149416.HTML", "find": "(?i)feriado", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.mtss.go.cr": {"name": "Ministerio de Trabajo y Seguridad Social", "type": "government"},
+    "www.pgrweb.go.cr": {"name": "Procuraduría General de la República, legal information system", "type": "law"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "A bill of May 2026 would move five holidays to Mondays. By press reports it had not passed in July 2026.", "look_again": "2027-04-01"}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "Single days off for public offices, such as May 8, 2026 (change of president)"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "easter-3", "name": "Maundy Thursday"}, {"day": "easter-2", "name": "Good Friday"}, {"day": "04-11", "name": "Juan Santamaría Day"}, {"day": "05-01", "name": "Labour Day"}, {"day": "07-25", "name": "Annexation of Nicoya"}, {"day": "08-02", "name": "Our Lady of the Angels"}, {"day": "08-15", "name": "Mother's Day"}, {"day": "08-31", "name": "Day of the Black Person and Afro-Costa Rican Culture"}, {"day": "09-15", "name": "Independence Day"}, {"day": "12-01", "name": "Army Abolition Day"}, {"day": "12-25", "name": "Christmas Day"}],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.mtss.go.cr/temas-laborales/feriados/feriados_calendario_2026.pdf",
+        "https://www.pgrweb.go.cr/DOCS/NORMAS/1/NOVIGEN/L/1940-1949/1940-1944/1943/1F6D/149416.HTML"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-02", "name": "Maundy Thursday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-11", "name": "Juan Santamaría Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-07-25", "name": "Annexation of Nicoya"},
+        {"date": "2026-08-02", "name": "Our Lady of the Angels"},
+        {"date": "2026-08-15", "name": "Mother's Day"},
+        {"date": "2026-08-31", "name": "Day of the Black Person and Afro-Costa Rican Culture"},
+        {"date": "2026-09-15", "name": "Independence Day"},
+        {"date": "2026-12-01", "name": "Army Abolition Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.mtss.go.cr/temas-laborales/feriados/feriados_calendario_2027.pdf",
+        "https://www.pgrweb.go.cr/DOCS/NORMAS/1/NOVIGEN/L/1940-1949/1940-1944/1943/1F6D/149416.HTML"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-25", "name": "Maundy Thursday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-04-11", "name": "Juan Santamaría Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-07-25", "name": "Annexation of Nicoya"},
+        {"date": "2027-08-02", "name": "Our Lady of the Angels"},
+        {"date": "2027-08-15", "name": "Mother's Day"},
+        {"date": "2027-08-31", "name": "Day of the Black Person and Afro-Costa Rican Culture"},
+        {"date": "2027-09-15", "name": "Independence Day"},
+        {"date": "2027-12-01", "name": "Army Abolition Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.pgrweb.go.cr/DOCS/NORMAS/1/NOVIGEN/L/1940-1949/1940-1944/1943/1F6D/149416.HTML"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-11", "name": "Juan Santamaría Day"},
+        {"date": "2028-04-13", "name": "Maundy Thursday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-07-25", "name": "Annexation of Nicoya"},
+        {"date": "2028-08-02", "name": "Our Lady of the Angels"},
+        {"date": "2028-08-15", "name": "Mother's Day"},
+        {"date": "2028-08-31", "name": "Day of the Black Person and Afro-Costa Rican Culture"},
+        {"date": "2028-09-15", "name": "Independence Day"},
+        {"date": "2028-12-01", "name": "Army Abolition Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.pgrweb.go.cr/DOCS/NORMAS/1/NOVIGEN/L/1940-1949/1940-1944/1943/1F6D/149416.HTML"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-29", "name": "Maundy Thursday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-11", "name": "Juan Santamaría Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-07-25", "name": "Annexation of Nicoya"},
+        {"date": "2029-08-02", "name": "Our Lady of the Angels"},
+        {"date": "2029-08-15", "name": "Mother's Day"},
+        {"date": "2029-08-31", "name": "Day of the Black Person and Afro-Costa Rican Culture"},
+        {"date": "2029-09-15", "name": "Independence Day"},
+        {"date": "2029-12-01", "name": "Army Abolition Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

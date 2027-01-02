@@ -1,0 +1,163 @@
+{
+  "country": "KZ",
+  "name": "Kazakhstan",
+  "authority": "Закон РК «О праздниках в Республике Казахстан»; Трудовой кодекс; Министерство труда и социальной защиты населения",
+  "note": "For a five-day week. A public holiday on a weekend moves to the next working day; Orthodox Christmas and Kurban Ait do not move. The ministry may also swap a Saturday for a weekday. From 2027 Constitution Day is March 15; the one on August 30 was dropped in 2026.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["working_day_swaps", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12], "where": "https://www.gov.kz/memleket/entities/enbek", "what": "The balance of working time for the next year, and the order on moved days off"}
+  ],
+  "pages": [
+    {"url": "https://www.gov.kz/article/33969?lang=ru", "find": "(?i)перенос|Курбан", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.gov.kz": {"name": "Government portal (Ministry of Labour and Social Protection)", "type": "government"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The texts of the law on holidays and of the order on moved days off were not opened: the legal database draws its pages with scripts. The calendars of the ministry repeat them.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "Calendar of the six-day week, where only a holiday on a Sunday moves"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "Days swapped by the ministry, and the date of Kurban Ait"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.kz/article/16887?lang=ru"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday"},
+        {"date": "2026-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-03-09", "name": "Day off for International Women's Day"},
+        {"date": "2026-03-21", "name": "Nauryz"},
+        {"date": "2026-03-22", "name": "Nauryz Holiday"},
+        {"date": "2026-03-23", "name": "Nauryz Holiday"},
+        {"date": "2026-03-24", "name": "Day off for Nauryz"},
+        {"date": "2026-03-25", "name": "Day off for Nauryz Holiday"},
+        {"date": "2026-05-01", "name": "Unity Day"},
+        {"date": "2026-05-07", "name": "Defender of the Fatherland Day"},
+        {"date": "2026-05-09", "name": "Victory Day"},
+        {"date": "2026-05-11", "name": "Day off for Victory Day"},
+        {"date": "2026-05-27", "name": "Kurban Ait (first day)"},
+        {"date": "2026-07-06", "name": "Capital Day"},
+        {"date": "2026-10-25", "name": "Republic Day"},
+        {"date": "2026-10-26", "name": "Day off for Republic Day"},
+        {"date": "2026-12-16", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.kz/org/enbek/documents/details/1119065?lang=ru",
+        "https://www.gov.kz/article/33969?lang=ru"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "New Year Holiday"},
+        {"date": "2027-01-04", "name": "Day off for New Year Holiday"},
+        {"date": "2027-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-03-15", "name": "Constitution Day"},
+        {"date": "2027-03-21", "name": "Nauryz"},
+        {"date": "2027-03-22", "name": "Nauryz Holiday"},
+        {"date": "2027-03-23", "name": "Nauryz Holiday"},
+        {"date": "2027-03-24", "name": "Day off for Nauryz"},
+        {"date": "2027-05-01", "name": "Unity Day"},
+        {"date": "2027-05-03", "name": "Day off for Unity Day"},
+        {"date": "2027-05-07", "name": "Defender of the Fatherland Day"},
+        {"date": "2027-05-09", "name": "Victory Day"},
+        {"date": "2027-05-10", "name": "Day off for Victory Day"},
+        {"date": "2027-05-16", "name": "Kurban Ait (first day)"},
+        {"date": "2027-07-05", "name": "Day off moved from July 3"},
+        {"date": "2027-07-06", "name": "Capital Day"},
+        {"date": "2027-10-25", "name": "Republic Day"},
+        {"date": "2027-12-16", "name": "Independence Day"},
+        {"date": "2027-12-17", "name": "Day off moved from December 11"}
+      ],
+      "working_days": [
+        "2027-07-03",
+        "2027-12-11"
+      ],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.kz/org/enbek/documents/details/1119065?lang=ru",
+        "https://www.gov.kz/article/33969?lang=ru"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-02", "name": "New Year Holiday"},
+        {"date": "2028-01-03", "name": "Day off for New Year's Day"},
+        {"date": "2028-01-04", "name": "Day off for New Year Holiday"},
+        {"date": "2028-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-03-15", "name": "Constitution Day"},
+        {"date": "2028-03-21", "name": "Nauryz"},
+        {"date": "2028-03-22", "name": "Nauryz Holiday"},
+        {"date": "2028-03-23", "name": "Nauryz Holiday"},
+        {"date": "2028-05-01", "name": "Unity Day"},
+        {"date": "2028-05-07", "name": "Defender of the Fatherland Day"},
+        {"date": "2028-05-08", "name": "Day off for Defender of the Fatherland Day"},
+        {"date": "2028-05-09", "name": "Victory Day"},
+        {"date": "2028-07-06", "name": "Capital Day"},
+        {"date": "2028-10-25", "name": "Republic Day"},
+        {"date": "2028-12-16", "name": "Independence Day"},
+        {"date": "2028-12-18", "name": "Day off for Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Kurban Ait (first day)", "expected": "2028-05-05"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.kz/org/enbek/documents/details/1119065?lang=ru",
+        "https://www.gov.kz/article/33969?lang=ru"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "New Year Holiday"},
+        {"date": "2029-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-03-15", "name": "Constitution Day"},
+        {"date": "2029-03-21", "name": "Nauryz"},
+        {"date": "2029-03-22", "name": "Nauryz Holiday"},
+        {"date": "2029-03-23", "name": "Nauryz Holiday"},
+        {"date": "2029-05-01", "name": "Unity Day"},
+        {"date": "2029-05-07", "name": "Defender of the Fatherland Day"},
+        {"date": "2029-05-09", "name": "Victory Day"},
+        {"date": "2029-07-06", "name": "Capital Day"},
+        {"date": "2029-10-25", "name": "Republic Day"},
+        {"date": "2029-12-16", "name": "Independence Day"},
+        {"date": "2029-12-17", "name": "Day off for Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Kurban Ait (first day)", "expected": "2029-04-24"}
+      ]
+    }
+  }
+}
