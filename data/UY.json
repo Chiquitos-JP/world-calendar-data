@@ -1,0 +1,109 @@
+{
+  "country": "UY",
+  "name": "Uruguay",
+  "authority": "Ley 12.590, artículo 18; Ley 16.805 (redacción de la Ley 17.414)",
+  "note": "Only the five paid holidays, when nobody has to work. They stay on their date, also on a weekend. On the other holidays of the country work goes on, and companies choose whether to close.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [12], "where": "https://www.gub.uy/ministerio-trabajo-seguridad-social/institucional/derecho-laboral-uruguayo/feriados", "what": "The page of the Ministry of Labour on holidays: still the same five paid days"}
+  ],
+  "pages": [
+    {"url": "https://www.impo.com.uy/bases/leyes/16805-1996", "find": "Redacci.n dada por|TEXTO ORIGINAL|Derogad", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.impo.com.uy": {"name": "IMPO, official legal publications", "type": "law"},
+    "www.gub.uy": {"name": "Ministerio de Trabajo y Seguridad Social", "type": "government"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "optional", "text": "Holidays on which work goes on: January 6, Carnival Monday and Tuesday, the Week of Tourism (Easter week), April 19, May 18, June 19, October 12 and November 2. April 19, May 18 and October 12 move to a Monday (law 16.805)"},
+    {"kind": "public_employees", "text": "Single days off for public offices"},
+    {"kind": "regional", "text": "Paid days for one town, such as its 100th anniversary"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "05-01", "name": "Workers' Day"}, {"day": "07-18", "name": "Constitution Day"}, {"day": "08-25", "name": "Independence Day"}, {"day": "12-25", "name": "Family Day (Christmas)"}],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.impo.com.uy/bases/leyes/12590-1958/18",
+        "https://www.impo.com.uy/bases/leyes/16805-1996",
+        "https://www.gub.uy/ministerio-trabajo-seguridad-social/institucional/derecho-laboral-uruguayo/feriados"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-05-01", "name": "Workers' Day"},
+        {"date": "2026-07-18", "name": "Constitution Day"},
+        {"date": "2026-08-25", "name": "Independence Day"},
+        {"date": "2026-12-25", "name": "Family Day (Christmas)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.impo.com.uy/bases/leyes/12590-1958/18",
+        "https://www.impo.com.uy/bases/leyes/16805-1996",
+        "https://www.gub.uy/ministerio-trabajo-seguridad-social/institucional/derecho-laboral-uruguayo/feriados"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-05-01", "name": "Workers' Day"},
+        {"date": "2027-07-18", "name": "Constitution Day"},
+        {"date": "2027-08-25", "name": "Independence Day"},
+        {"date": "2027-12-25", "name": "Family Day (Christmas)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.impo.com.uy/bases/leyes/12590-1958/18",
+        "https://www.impo.com.uy/bases/leyes/16805-1996",
+        "https://www.gub.uy/ministerio-trabajo-seguridad-social/institucional/derecho-laboral-uruguayo/feriados"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-05-01", "name": "Workers' Day"},
+        {"date": "2028-07-18", "name": "Constitution Day"},
+        {"date": "2028-08-25", "name": "Independence Day"},
+        {"date": "2028-12-25", "name": "Family Day (Christmas)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.impo.com.uy/bases/leyes/12590-1958/18",
+        "https://www.impo.com.uy/bases/leyes/16805-1996",
+        "https://www.gub.uy/ministerio-trabajo-seguridad-social/institucional/derecho-laboral-uruguayo/feriados"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-05-01", "name": "Workers' Day"},
+        {"date": "2029-07-18", "name": "Constitution Day"},
+        {"date": "2029-08-25", "name": "Independence Day"},
+        {"date": "2029-12-25", "name": "Family Day (Christmas)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

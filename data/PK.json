@@ -1,0 +1,140 @@
+{
+  "country": "PK",
+  "name": "Pakistan",
+  "authority": "Cabinet Division, circular on public and optional holidays; notifications for each Islamic holiday",
+  "note": "The circular of the year came on January 19 in 2026. A notification a few days before each Islamic holiday sets the final days, which may differ from the circular. A holiday on a weekend is not replaced.",
+  "next_year_by": null,
+  "recheck_days": 30,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [12, 1], "where": "https://cabinet.gov.pk/Detail/OTE2ODBiYmItZmI0MS00NDAwLWE5NGUtYmE1MGVjYzllMzAz", "what": "The circular \"Public and Optional Holidays for the Year\""},
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 7, 8], "where": "https://cabinet.gov.pk/Detail/OTE2ODBiYmItZmI0MS00NDAwLWE5NGUtYmE1MGVjYzllMzAz", "what": "The notification on each Islamic holiday, about three to seven days before"}
+  ],
+  "pages": [
+    {"url": "https://pakera.pk/public-holidays-2027-pakistan-expected-list/", "find": "(?i)notified|circular|notification", "may_be_empty": false}
+  ],
+  "publishers": {
+    "cabinet.gov.pk": {"name": "Cabinet Division", "type": "government"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "The circular for 2027 is not out yet. The fixed days are those of the circular for 2026.", "look_again": "2027-01-20"},
+    {"kind": "watch_by_hand", "text": "The site of the Cabinet Division opens in a browser, but the weekly check cannot verify its certificate. A page of a guide is watched instead.", "look_again": null},
+    {"kind": "no_shared_date", "text": "The circular is for public offices. Provinces and private companies usually follow it; no rule on this was read.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "Bank holidays: January 1, July 1 and the first day of Ramadan; staff work on them"},
+    {"kind": "optional", "text": "December 26, for Christians only, and the list of optional holidays"},
+    {"kind": "regional", "text": "Local holidays, such as April 9, 2026 in Islamabad"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "some", "waits_for": "The circular of the year in January, and a notification for each Islamic holiday"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://cabinet.gov.pk/SiteImage/Misc/files/Holidays/2026/Public-Holidays-2026.pdf",
+        "https://cabinet.gov.pk/SiteImage/Misc/files/Holidays/EidulFitr%202026.pdf",
+        "https://cabinet.gov.pk/SiteImage/Misc/files/Holidays/2026/Eid-ul-Azha-holidays-Notification-20_05_2026.pdf",
+        "https://cabinet.gov.pk/SiteImage/Misc/files/Press%20Release/Notification_Ashura%20Public%20Holiday%2C%202026.pdf",
+        "https://cabinet.gov.pk/SiteImage/Misc/files/Press%20Release/Notification-Eid-Milad-un-Nabi-2026.pdf",
+        "https://cabinet.gov.pk/SiteImage/Misc/files/Holidays/2026/Notification%20for%20Allama%20Iqbal%20Day_05-11-2026.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-02-05", "name": "Kashmir Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr"},
+        {"date": "2026-03-23", "name": "Pakistan Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-26", "name": "Eid al-Adha"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha; Youm-e-Takbeer"},
+        {"date": "2026-06-25", "name": "Ashura"},
+        {"date": "2026-06-26", "name": "Ashura"},
+        {"date": "2026-08-14", "name": "Independence Day"},
+        {"date": "2026-08-26", "name": "Prophet's Birthday"},
+        {"date": "2026-11-09", "name": "Allama Iqbal Day"},
+        {"date": "2026-12-25", "name": "Quaid-e-Azam Day; Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://cabinet.gov.pk/SiteImage/Misc/files/Holidays/2026/Public-Holidays-2026.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-02-05", "name": "Kashmir Day"},
+        {"date": "2027-03-23", "name": "Pakistan Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-28", "name": "Youm-e-Takbeer"},
+        {"date": "2027-08-14", "name": "Independence Day"},
+        {"date": "2027-11-09", "name": "Allama Iqbal Day"},
+        {"date": "2027-12-25", "name": "Quaid-e-Azam Day; Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr (two or three days)", "expected": "2027-03-10"},
+        {"name": "Eid al-Adha (three days)", "expected": "2027-05-17"},
+        {"name": "Ashura (two days)", "expected": "2027-06-15"},
+        {"name": "Prophet's Birthday", "expected": "2027-08-15"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://cabinet.gov.pk/SiteImage/Misc/files/Holidays/2026/Public-Holidays-2026.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-02-05", "name": "Kashmir Day"},
+        {"date": "2028-03-23", "name": "Pakistan Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-28", "name": "Youm-e-Takbeer"},
+        {"date": "2028-08-14", "name": "Independence Day"},
+        {"date": "2028-11-09", "name": "Allama Iqbal Day"},
+        {"date": "2028-12-25", "name": "Quaid-e-Azam Day; Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr (two or three days)", "expected": "2028-02-27"},
+        {"name": "Eid al-Adha (three days)", "expected": "2028-05-06"},
+        {"name": "Ashura (two days)", "expected": "2028-06-03"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://cabinet.gov.pk/SiteImage/Misc/files/Holidays/2026/Public-Holidays-2026.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-02-05", "name": "Kashmir Day"},
+        {"date": "2029-03-23", "name": "Pakistan Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-28", "name": "Youm-e-Takbeer"},
+        {"date": "2029-08-14", "name": "Independence Day"},
+        {"date": "2029-11-09", "name": "Allama Iqbal Day"},
+        {"date": "2029-12-25", "name": "Quaid-e-Azam Day; Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr (two or three days)", "expected": "2029-02-15"},
+        {"name": "Eid al-Adha (three days)", "expected": "2029-04-25"},
+        {"name": "Ashura (two days)", "expected": "2029-05-23"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}
