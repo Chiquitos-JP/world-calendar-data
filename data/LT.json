@@ -17,7 +17,7 @@
     "lrvalstybe.lt": {"name": "LR valstybė (copy of the law)", "type": "law_copy"}
   },
   "issues": [
-    {"kind": "weak_source", "text": "The official law sites (e-seimas.lrs.lt, e-tar.lt) refuse automated reading. The law was read on a copy, which equals the lists of two EU bodies for 2027.", "look_again": null},
+    {"kind": "weak_source", "text": "The official law sites (e-seimas.lrs.lt, e-tar.lt) and the ministries refuse automated reading. The law was read on a copy, which equals the lists of two EU bodies for 2027.", "look_again": null},
     {"kind": "may_change", "text": "A bill of 2025 would make January 13 a holiday. The lists for 2027 do not have it.", "look_again": null}
   ],
   "not_included": [],

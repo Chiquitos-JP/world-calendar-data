@@ -15,10 +15,11 @@
   ],
   "publishers": {
     "eur-lex.europa.eu": {"name": "EUR-Lex, Official Journal of the European Union", "type": "law"},
+    "www.inspectiamuncii.ro": {"name": "Inspecția Muncii (Labour Inspectorate)", "type": "government"},
     "www.rubinian.com": {"name": "Rubinian (copy of the law)", "type": "law_copy"}
   },
   "issues": [
-    {"kind": "weak_source", "text": "The official law site (legislatie.just.ro) refuses automated reading. The law was read on a copy, which equals the lists of two EU bodies for 2027.", "look_again": null},
+    {"kind": "weak_source", "text": "The official law site (legislatie.just.ro) refuses automated reading. The text of the Labour Inspectorate is that of March 2023, when January 6 and 7 were added. A newer copy has the same days, which equal the lists of two EU bodies for 2027.", "look_again": null},
     {"kind": "may_change", "text": "Two bills in parliament would add May 10 and December 24. If one passes, 2027 may already change.", "look_again": "2027-04-15"}
   ],
   "not_included": [
@@ -51,6 +52,7 @@
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
+        "https://www.inspectiamuncii.ro/documents/558066/58123041/CODUL+MUNCII+din+24+ianuarie+2003.pdf/74898488-ba66-483c-a185-1eab00d43892",
         "https://www.rubinian.com/codul-muncii-titlul-3-capitolul-2-sectiunea-3-articolul-139"
       ],
       "holidays": [
@@ -80,6 +82,7 @@
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
+        "https://www.inspectiamuncii.ro/documents/558066/58123041/CODUL+MUNCII+din+24+ianuarie+2003.pdf/74898488-ba66-483c-a185-1eab00d43892",
         "https://www.rubinian.com/codul-muncii-titlul-3-capitolul-2-sectiunea-3-articolul-139",
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606571"
       ],
@@ -111,6 +114,7 @@
       "state": "provisional",
       "checked_on": null,
       "sources": [
+        "https://www.inspectiamuncii.ro/documents/558066/58123041/CODUL+MUNCII+din+24+ianuarie+2003.pdf/74898488-ba66-483c-a185-1eab00d43892",
         "https://www.rubinian.com/codul-muncii-titlul-3-capitolul-2-sectiunea-3-articolul-139"
       ],
       "holidays": [
@@ -141,6 +145,7 @@
       "state": "provisional",
       "checked_on": null,
       "sources": [
+        "https://www.inspectiamuncii.ro/documents/558066/58123041/CODUL+MUNCII+din+24+ianuarie+2003.pdf/74898488-ba66-483c-a185-1eab00d43892",
         "https://www.rubinian.com/codul-muncii-titlul-3-capitolul-2-sectiunea-3-articolul-139"
       ],
       "holidays": [

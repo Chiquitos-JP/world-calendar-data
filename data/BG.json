@@ -14,12 +14,13 @@
     {"url": "https://trudipravo.bg/znanie-za-vas/kodeks-na-truda", "find": "^Чл\\. 154\\.|^\\d+ (януари|март|май|септември|ноември|декември) – |официалните празници по ал\\. 1|еднократно и други дни", "may_be_empty": false}
   ],
   "publishers": {
-    "bnrnews.bg": {"name": "Bulgarian National Radio", "type": "news"},
     "trudipravo.bg": {"name": "Труд и право (copy of the law)", "type": "law_copy"},
-    "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"}
+    "www.eea.government.bg": {"name": "Executive Environment Agency (text of the law)", "type": "government"},
+    "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"},
+    "www.government.bg": {"name": "Council of Ministers", "type": "government"}
   },
   "issues": [
-    {"kind": "weak_source", "text": "The Labour Code was read on the copy of a labour law publisher, and January 2, 2026 on the site of the national radio. The decision of the Council of Ministers was not opened.", "look_again": null}
+    {"kind": "weak_source", "text": "The text of the Labour Code on a government site stops at the changes of March 2022. Article 154 is the same there as on the newer copy of a labour law publisher, which is the one to watch.", "look_again": null}
   ],
   "not_included": [
     {"kind": "sector", "text": "November 1 (schools)"}
@@ -32,8 +33,9 @@
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
+        "https://www.eea.government.bg/bg/legislation/KODEKS_na_truda.pdf/",
         "https://trudipravo.bg/znanie-za-vas/kodeks-na-truda",
-        "https://bnrnews.bg/en/post/408519/2-january-2026-set-as-non-working-day-in-bulgaria-for-euro-transition"
+        "https://www.government.bg/special/bg/prestsentar/zasedaniya-na-ms/dneven-red-na-zasedanie-na-ministerskiya-savet-na-19-11-2025-g"
       ],
       "holidays": [
         {"date": "2026-01-01", "name": "New Year's Day"},
@@ -64,6 +66,7 @@
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
+        "https://www.eea.government.bg/bg/legislation/KODEKS_na_truda.pdf/",
         "https://trudipravo.bg/znanie-za-vas/kodeks-na-truda",
         "https://www.ema.europa.eu/system/files/documents/other/european-union-member-state-public-holidays-recorded-ctis-2027_en.pdf"
       ],
@@ -94,6 +97,7 @@
       "state": "provisional",
       "checked_on": "2027-01-02",
       "sources": [
+        "https://www.eea.government.bg/bg/legislation/KODEKS_na_truda.pdf/",
         "https://trudipravo.bg/znanie-za-vas/kodeks-na-truda"
       ],
       "holidays": [
@@ -124,6 +128,7 @@
       "state": "provisional",
       "checked_on": "2027-01-02",
       "sources": [
+        "https://www.eea.government.bg/bg/legislation/KODEKS_na_truda.pdf/",
         "https://trudipravo.bg/znanie-za-vas/kodeks-na-truda"
       ],
       "holidays": [
