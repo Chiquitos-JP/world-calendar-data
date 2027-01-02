@@ -1,0 +1,172 @@
+{
+  "country": "AS",
+  "name": "American Samoa",
+  "authority": "A.S.C.A. section 1.0501; A.S.A.C. sections 4.0503 and 4.0504; general memorandums of the governor",
+  "note": "The days that close the offices of the government of American Samoa. The governor announces each one a few days before by a general memorandum, and adds others. A holiday on a Saturday is observed on the Friday before, one on a Sunday on the Monday after.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [1, 2, 4, 5, 6, 7, 10, 11, 12], "where": "https://www.americansamoa.gov/generalmemorandums", "what": "The memorandum for each holiday, and for a day that is not in the law"}
+  ],
+  "pages": [
+    {"url": "https://www.americansamoa.gov/generalmemorandums", "find": "(?i)holiday|observance of", "may_be_empty": false}
+  ],
+  "publishers": {
+    "asbar.org": {"name": "American Samoa Bar Association (code and regulations)", "type": "law_copy"},
+    "www.osas.as": {"name": "Office of the Secretary of American Samoa", "type": "government"},
+    "www.americansamoa.gov": {"name": "American Samoa Government", "type": "government"}
+  },
+  "issues": [
+    {"kind": "missing_day", "text": "Press search results say that offices also closed on Thursday, April 16, 2026 for Flag Day. No memorandum was found on the official list, so the day is left out.", "look_again": null},
+    {"kind": "weak_source", "text": "Memorial Day and Flag Day 2026 follow from the law. No memorandum for them was found on the official list.", "look_again": null},
+    {"kind": "may_change", "text": "Flag Day 2027 is a Saturday. The regulation gives Friday, April 16. In 2021 the government took the Monday after.", "look_again": "2027-04-01"}
+  ],
+  "not_included": [
+    {"kind": "half_day", "text": "November 27 and December 31, 2026, from noon"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The memorandums of the governor, for Martin Luther King Jr. Day, Swains Island Day, Juneteenth and single days"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.americansamoa.gov/generalmemorandums",
+        "https://asbar.org/code-annotated/1-0501-public-holidays/",
+        "https://www.osas.as/asac-2024-edition-2/all-titles-2023-ed.",
+        "https://www.americansamoa.gov/_files/ugd/4bfff9_8629682abe2b4b70acbc74641850d03a.pdf",
+        "https://www.americansamoa.gov/_files/ugd/4bfff9_dbaa18725fe448f59dedf0eaf4f702ab.pdf",
+        "https://www.americansamoa.gov/_files/ugd/4bfff9_4f602d3410a6476b8fd91fbeecd2592b.pdf",
+        "https://www.americansamoa.gov/_files/ugd/4bfff9_180fcd9e4a314b98b9329e861c3dc215.pdf",
+        "https://www.americansamoa.gov/_files/ugd/4bfff9_1202671637c64b7593a8c7bf87af7a91.pdf",
+        "https://www.americansamoa.gov/_files/ugd/36d1c0_e03d69186bf14f5686f81f86ebda9c19.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "Day after New Year's Day (one time only)"},
+        {"date": "2026-01-19", "name": "Martin Luther King Jr. Day"},
+        {"date": "2026-02-16", "name": "Presidents' Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-17", "name": "Flag Day"},
+        {"date": "2026-05-13", "name": "Swains Island Day"},
+        {"date": "2026-05-25", "name": "Memorial Day"},
+        {"date": "2026-06-19", "name": "Juneteenth"},
+        {"date": "2026-07-03", "name": "Independence Day (observed)"},
+        {"date": "2026-07-04", "name": "Independence Day"},
+        {"date": "2026-07-16", "name": "Manu'a Islands Cession Day"},
+        {"date": "2026-09-07", "name": "Labor Day"},
+        {"date": "2026-10-12", "name": "Columbus Day"},
+        {"date": "2026-11-11", "name": "Veterans Day"},
+        {"date": "2026-11-26", "name": "Thanksgiving Day"},
+        {"date": "2026-12-24", "name": "Christmas Eve (one time only)"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://asbar.org/code-annotated/1-0501-public-holidays/",
+        "https://asbar.org/regulation/4-0503-holidays/",
+        "https://www.osas.as/asac-2024-edition-2/all-titles-2023-ed.",
+        "https://www.americansamoa.gov/_files/ugd/36d1c0_ced25dc0fcbf4929bc068a18bc434d4d.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-15", "name": "Presidents' Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-04-16", "name": "Flag Day (observed)"},
+        {"date": "2027-04-17", "name": "Flag Day"},
+        {"date": "2027-05-31", "name": "Memorial Day"},
+        {"date": "2027-07-04", "name": "Independence Day"},
+        {"date": "2027-07-05", "name": "Independence Day (observed)"},
+        {"date": "2027-07-16", "name": "Manu'a Islands Cession Day"},
+        {"date": "2027-09-06", "name": "Labor Day"},
+        {"date": "2027-10-11", "name": "Columbus Day"},
+        {"date": "2027-11-11", "name": "Veterans Day"},
+        {"date": "2027-11-25", "name": "Thanksgiving Day"},
+        {"date": "2027-12-24", "name": "Christmas Day (observed)"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-31", "name": "New Year's Day (observed)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-04-16", "name": "Flag Day (observed)"}
+      ],
+      "pending": [
+        {"name": "Martin Luther King Jr. Day", "expected": "2027-01-18"},
+        {"name": "Swains Island Day", "expected": "2027-05-13"},
+        {"name": "Juneteenth", "expected": "2027-06-18"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://asbar.org/code-annotated/1-0501-public-holidays/",
+        "https://asbar.org/regulation/4-0503-holidays/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-21", "name": "Presidents' Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Flag Day"},
+        {"date": "2028-05-29", "name": "Memorial Day"},
+        {"date": "2028-07-04", "name": "Independence Day"},
+        {"date": "2028-07-16", "name": "Manu'a Islands Cession Day"},
+        {"date": "2028-07-17", "name": "Manu'a Islands Cession Day (observed)"},
+        {"date": "2028-09-04", "name": "Labor Day"},
+        {"date": "2028-10-09", "name": "Columbus Day"},
+        {"date": "2028-11-10", "name": "Veterans Day (observed)"},
+        {"date": "2028-11-11", "name": "Veterans Day"},
+        {"date": "2028-11-23", "name": "Thanksgiving Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Martin Luther King Jr. Day", "expected": "2028-01-17"},
+        {"name": "Swains Island Day", "expected": "2028-05-13"},
+        {"name": "Juneteenth", "expected": "2028-06-19"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://asbar.org/code-annotated/1-0501-public-holidays/",
+        "https://asbar.org/regulation/4-0503-holidays/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-19", "name": "Presidents' Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-17", "name": "Flag Day"},
+        {"date": "2029-05-28", "name": "Memorial Day"},
+        {"date": "2029-07-04", "name": "Independence Day"},
+        {"date": "2029-07-16", "name": "Manu'a Islands Cession Day"},
+        {"date": "2029-09-03", "name": "Labor Day"},
+        {"date": "2029-10-08", "name": "Columbus Day"},
+        {"date": "2029-11-11", "name": "Veterans Day"},
+        {"date": "2029-11-12", "name": "Veterans Day (observed)"},
+        {"date": "2029-11-22", "name": "Thanksgiving Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Martin Luther King Jr. Day", "expected": "2029-01-15"},
+        {"name": "Swains Island Day", "expected": "2029-05-13"},
+        {"name": "Juneteenth", "expected": "2029-06-19"}
+      ]
+    }
+  }
+}

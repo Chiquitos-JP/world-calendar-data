@@ -1,0 +1,137 @@
+{
+  "country": "CK",
+  "name": "Cook Islands",
+  "authority": "Public Holidays Act 1999",
+  "note": "A holiday on a Saturday or Sunday is observed on the Monday after, or on Monday and Tuesday when two fall together. Anzac Day is never moved. Only the observed day is listed.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [1, 12], "where": "https://www.intaff.gov.ck/wp-content/uploads/2022/08/Public-Holidays-Fact-Sheet-18072022.pdf", "what": "The fact sheet of the ministry, and any change to the act"},
+    {"when": "before_event", "months": [4, 7, 8], "where": "https://www.cookislandsnews.com/internal/national/local/economy/anzac-day-public-holiday-to-be-observed-on-saturday-not-mondayised/", "what": "Notices on a holiday that falls on a weekend"}
+  ],
+  "pages": [],
+  "publishers": {
+    "parliament.gov.ck": {"name": "Parliament of the Cook Islands", "type": "law"},
+    "www.intaff.gov.ck": {"name": "Cook Islands Ministry of Internal Affairs", "type": "government"},
+    "www.cookislandsnews.com": {"name": "Cook Islands News", "type": "news"},
+    "www.cookislandsblog.com": {"name": "Cook Islands Blog", "type": "other"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "No official list with the dates of 2026 or 2027 was opened. The days were worked out from the act and agree with a local guide.", "look_again": "2027-06-01"},
+    {"kind": "watch_by_hand", "text": "No official page with news on holidays that a program can read was found.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Gospel Day of each island of the Cook Islands"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://parliament.gov.ck/wp-content/uploads/2022/05/Public-Holidays-Amdt-No.-17.pdf",
+        "https://parliament.gov.ck/wp-content/uploads/2022/06/Public-Holidays-Ra-o-te-Ui-Ariki-No.-4.pdf",
+        "https://www.intaff.gov.ck/wp-content/uploads/2022/08/Public-Holidays-Fact-Sheet-18072022.pdf",
+        "https://www.cookislandsnews.com/internal/national/local/economy/anzac-day-public-holiday-to-be-observed-on-saturday-not-mondayised/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "Day after New Year's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-25", "name": "Anzac Day"},
+        {"date": "2026-06-01", "name": "King's Birthday"},
+        {"date": "2026-07-03", "name": "Ra o te Ui Ariki"},
+        {"date": "2026-08-04", "name": "Constitution Day"},
+        {"date": "2026-10-26", "name": "Gospel Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-28", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://parliament.gov.ck/wp-content/uploads/2022/05/Public-Holidays-Amdt-No.-17.pdf",
+        "https://parliament.gov.ck/wp-content/uploads/2022/06/Public-Holidays-Ra-o-te-Ui-Ariki-No.-4.pdf",
+        "https://www.intaff.gov.ck/wp-content/uploads/2022/08/Public-Holidays-Fact-Sheet-18072022.pdf",
+        "https://www.cookislandsblog.com/guide/cook-islands-public-holidays"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-04", "name": "Day after New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-25", "name": "Anzac Day"},
+        {"date": "2027-06-07", "name": "King's Birthday"},
+        {"date": "2027-07-02", "name": "Ra o te Ui Ariki"},
+        {"date": "2027-08-04", "name": "Constitution Day"},
+        {"date": "2027-10-26", "name": "Gospel Day"},
+        {"date": "2027-12-27", "name": "Christmas Day"},
+        {"date": "2027-12-28", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://parliament.gov.ck/wp-content/uploads/2022/05/Public-Holidays-Amdt-No.-17.pdf",
+        "https://parliament.gov.ck/wp-content/uploads/2022/06/Public-Holidays-Ra-o-te-Ui-Ariki-No.-4.pdf",
+        "https://www.intaff.gov.ck/wp-content/uploads/2022/08/Public-Holidays-Fact-Sheet-18072022.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-03", "name": "New Year's Day"},
+        {"date": "2028-01-04", "name": "Day after New Year's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-04-25", "name": "Anzac Day"},
+        {"date": "2028-06-05", "name": "King's Birthday"},
+        {"date": "2028-07-07", "name": "Ra o te Ui Ariki"},
+        {"date": "2028-08-04", "name": "Constitution Day"},
+        {"date": "2028-10-26", "name": "Gospel Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://parliament.gov.ck/wp-content/uploads/2022/05/Public-Holidays-Amdt-No.-17.pdf",
+        "https://parliament.gov.ck/wp-content/uploads/2022/06/Public-Holidays-Ra-o-te-Ui-Ariki-No.-4.pdf",
+        "https://www.intaff.gov.ck/wp-content/uploads/2022/08/Public-Holidays-Fact-Sheet-18072022.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "Day after New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-25", "name": "Anzac Day"},
+        {"date": "2029-06-04", "name": "King's Birthday"},
+        {"date": "2029-07-06", "name": "Ra o te Ui Ariki"},
+        {"date": "2029-08-06", "name": "Constitution Day"},
+        {"date": "2029-10-26", "name": "Gospel Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

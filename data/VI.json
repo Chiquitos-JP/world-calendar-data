@@ -1,0 +1,181 @@
+{
+  "country": "VI",
+  "name": "U.S. Virgin Islands",
+  "authority": "1 V.I.C. section 171; proclamations of the governor",
+  "note": "The legal holidays of the territory. Federal offices keep fewer of them. A holiday on a Sunday gives the Monday off; the law does not move one on a Saturday. The governor also gives administrative leave to employees who are not essential, mostly around Christmas.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [3, 6, 10, 11, 12], "where": "https://www.vi.gov/", "what": "Notices of the governor on holidays and administrative leave"}
+  ],
+  "pages": [
+    {"url": "https://www.vi.gov/", "find": "(?i)holiday|administrative leave|offices? (to )?clos", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.vi.gov": {"name": "Government of the U.S. Virgin Islands", "type": "government"},
+    "www.dopusvi.org": {"name": "Virgin Islands Division of Personnel", "type": "government"},
+    "www.viwapa.vi": {"name": "Virgin Islands Water and Power Authority", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The code itself refuses programs. The list was read in the handbook of the Division of Personnel, which quotes it, and in the notices of the governor.", "look_again": null},
+    {"kind": "missing_day", "text": "The handbook is old. It also lists Organic Act Day, Supplication Day and Local Thanksgiving Day, which current lists do not have. They are left out.", "look_again": null},
+    {"kind": "watch_by_hand", "text": "The front page of the government shows only the newest notices, so a notice on a holiday can be missed. Look by hand in November and December.", "look_again": "2027-11-15"},
+    {"kind": "may_change", "text": "2027 is marked official because of the notice that gives January 4. That notice covers only the first days of January; the other days of 2027 follow the law.", "look_again": null},
+    {"kind": "may_change", "text": "How offices treat a holiday on a Saturday was not confirmed: in 2027 Juneteenth, Emancipation Day and Christmas Day.", "look_again": "2027-06-01"}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Administrative leave on one island only, such as for Carnival on St. Thomas and St. John and for the festival on St. Croix"},
+    {"kind": "half_day", "text": "December 31, 2026 on St. Thomas and St. John, from noon"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.vi.gov/governor-albert-bryan-jr-announces-government-office-closures-for-easter-holiday/",
+        "https://www.vi.gov/governor-bryan-joins-virgin-islands-community-in-recognizing-juneteenth-government-offices-to-close-friday/",
+        "https://www.vi.gov/governor-bryan-grants-administrative-leave-to-non-essential-government-employees-on-nov-2-and-nov-27/",
+        "https://www.vi.gov/governor-bryan-announces-updated-government-holiday-schedule-for-christmas-new-years-and-crucian-christmas-festival/",
+        "https://www.vi.gov/governor-bryan-announces-2025-26-holiday-work-schedule-and-administrative-leave/",
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/07/01/wapa-announces-office-closure-in-observance-of-emancipation-day",
+        "https://www.dopusvi.org/wp-content/uploads/2020/06/Employee-Handbook.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "Administrative leave for the Crucian Christmas Festival (one time only)"},
+        {"date": "2026-01-06", "name": "Three Kings Day"},
+        {"date": "2026-01-19", "name": "Martin Luther King Jr. Day"},
+        {"date": "2026-02-16", "name": "Presidents' Day"},
+        {"date": "2026-03-31", "name": "Transfer Day"},
+        {"date": "2026-04-02", "name": "Holy Thursday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-25", "name": "Memorial Day"},
+        {"date": "2026-06-19", "name": "Juneteenth"},
+        {"date": "2026-07-03", "name": "Emancipation Day"},
+        {"date": "2026-07-04", "name": "Independence Day"},
+        {"date": "2026-09-07", "name": "Labor Day"},
+        {"date": "2026-10-12", "name": "Columbus Day and Virgin Islands-Puerto Rico Friendship Day"},
+        {"date": "2026-11-01", "name": "D. Hamilton Jackson Day (Liberty Day)"},
+        {"date": "2026-11-02", "name": "D. Hamilton Jackson Day (Liberty Day) (in lieu)"},
+        {"date": "2026-11-11", "name": "Veterans Day"},
+        {"date": "2026-11-26", "name": "Thanksgiving Day"},
+        {"date": "2026-11-27", "name": "Day after Thanksgiving (one time only)"},
+        {"date": "2026-12-24", "name": "Christmas Eve (one time only)"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Christmas Second Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.vi.gov/governor-bryan-announces-updated-government-holiday-schedule-for-christmas-new-years-and-crucian-christmas-festival/",
+        "https://www.dopusvi.org/wp-content/uploads/2020/06/Employee-Handbook.pdf",
+        "https://www.vi.gov/governor-bryan-joins-virgin-islands-community-in-recognizing-juneteenth-government-offices-to-close-friday/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-04", "name": "Administrative leave for the inauguration of the governor (one time only)"},
+        {"date": "2027-01-06", "name": "Three Kings Day"},
+        {"date": "2027-01-18", "name": "Martin Luther King Jr. Day"},
+        {"date": "2027-02-15", "name": "Presidents' Day"},
+        {"date": "2027-03-25", "name": "Holy Thursday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-03-31", "name": "Transfer Day"},
+        {"date": "2027-05-31", "name": "Memorial Day"},
+        {"date": "2027-06-19", "name": "Juneteenth"},
+        {"date": "2027-07-03", "name": "Emancipation Day"},
+        {"date": "2027-07-04", "name": "Independence Day"},
+        {"date": "2027-07-05", "name": "Independence Day (in lieu)"},
+        {"date": "2027-09-06", "name": "Labor Day"},
+        {"date": "2027-10-11", "name": "Columbus Day and Virgin Islands-Puerto Rico Friendship Day"},
+        {"date": "2027-11-01", "name": "D. Hamilton Jackson Day (Liberty Day)"},
+        {"date": "2027-11-11", "name": "Veterans Day"},
+        {"date": "2027-11-25", "name": "Thanksgiving Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Christmas Second Day"},
+        {"date": "2027-12-27", "name": "Christmas Second Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.dopusvi.org/wp-content/uploads/2020/06/Employee-Handbook.pdf",
+        "https://www.vi.gov/governor-bryan-joins-virgin-islands-community-in-recognizing-juneteenth-government-offices-to-close-friday/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-06", "name": "Three Kings Day"},
+        {"date": "2028-01-17", "name": "Martin Luther King Jr. Day"},
+        {"date": "2028-02-21", "name": "Presidents' Day"},
+        {"date": "2028-03-31", "name": "Transfer Day"},
+        {"date": "2028-04-13", "name": "Holy Thursday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-29", "name": "Memorial Day"},
+        {"date": "2028-06-19", "name": "Juneteenth"},
+        {"date": "2028-07-03", "name": "Emancipation Day"},
+        {"date": "2028-07-04", "name": "Independence Day"},
+        {"date": "2028-09-04", "name": "Labor Day"},
+        {"date": "2028-10-09", "name": "Columbus Day and Virgin Islands-Puerto Rico Friendship Day"},
+        {"date": "2028-11-01", "name": "D. Hamilton Jackson Day (Liberty Day)"},
+        {"date": "2028-11-11", "name": "Veterans Day"},
+        {"date": "2028-11-23", "name": "Thanksgiving Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Christmas Second Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.dopusvi.org/wp-content/uploads/2020/06/Employee-Handbook.pdf",
+        "https://www.vi.gov/governor-bryan-joins-virgin-islands-community-in-recognizing-juneteenth-government-offices-to-close-friday/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-06", "name": "Three Kings Day"},
+        {"date": "2029-01-15", "name": "Martin Luther King Jr. Day"},
+        {"date": "2029-02-19", "name": "Presidents' Day"},
+        {"date": "2029-03-29", "name": "Holy Thursday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-03-31", "name": "Transfer Day"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-28", "name": "Memorial Day"},
+        {"date": "2029-06-19", "name": "Juneteenth"},
+        {"date": "2029-07-03", "name": "Emancipation Day"},
+        {"date": "2029-07-04", "name": "Independence Day"},
+        {"date": "2029-09-03", "name": "Labor Day"},
+        {"date": "2029-10-08", "name": "Columbus Day and Virgin Islands-Puerto Rico Friendship Day"},
+        {"date": "2029-11-01", "name": "D. Hamilton Jackson Day (Liberty Day)"},
+        {"date": "2029-11-11", "name": "Veterans Day"},
+        {"date": "2029-11-12", "name": "Veterans Day (in lieu)"},
+        {"date": "2029-11-22", "name": "Thanksgiving Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Christmas Second Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

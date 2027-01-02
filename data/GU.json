@@ -1,0 +1,153 @@
+{
+  "country": "GU",
+  "name": "Guam",
+  "authority": "1 GCA section 1000; executive orders of the governor",
+  "note": "The holidays of the government of Guam. Federal offices on the island follow the federal list, which has other days. A holiday on a Saturday is observed on the Friday before, one on a Sunday on the Monday after. The governor may add a day for one year by executive order, often shortly before it.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [7, 11, 12], "where": "https://col.guamcourts.gov/other-guam-laws/executive-orders", "what": "Executive orders that declare a holiday for one year"},
+    {"when": "yearly", "months": [1, 10], "where": "https://col.guamcourts.gov/sites/default/files/01gc010.pdf", "what": "Changes to the list in the law"}
+  ],
+  "pages": [
+    {"url": "https://col.guamcourts.gov/other-guam-laws/executive-orders", "find": "(?i)holiday", "may_be_empty": false}
+  ],
+  "publishers": {
+    "col.guamcourts.gov": {"name": "Compiler of Laws, Judiciary of Guam", "type": "law"},
+    "guamcourts.gov": {"name": "Judiciary of Guam", "type": "government"},
+    "pay.guam.gov": {"name": "Government of Guam", "type": "government"},
+    "www.islapublic.org": {"name": "Isla Public Media", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "Executive Orders 2026-05 and 2026-10 were not read themselves. The court order that quotes the first one and the press that reports the second were.", "look_again": null},
+    {"kind": "missing_day", "text": "January 4, 2027 is Gubernatorial Inauguration Day by 1 GCA section 1017. That section is not the list of holidays, and no order that closes offices was found. It is open until one is.", "look_again": "2027-01-15"}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "Federal holidays that Guam does not keep: Presidents' Day, Juneteenth and Columbus Day"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://col.guamcourts.gov/sites/default/files/01gc010.pdf",
+        "https://col.guamcourts.gov/other-guam-laws/executive-orders",
+        "https://guamcourts.gov/sites/default/files/Administrative%20Order%20No.%20ADM26-007.pdf",
+        "https://www.islapublic.org/news/2026-11-23/black-friday-declared-a-government-of-guam-holiday",
+        "https://www.islapublic.org/news/2026-12-20/governor-declares-extra-holidays-for-govguam-workers-on-dec-24-and-31"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "Day after New Year's Day (one time only)"},
+        {"date": "2026-01-19", "name": "Martin Luther King Jr. Day"},
+        {"date": "2026-03-02", "name": "Guam History and CHamoru Heritage Day"},
+        {"date": "2026-05-25", "name": "Memorial Day"},
+        {"date": "2026-07-03", "name": "Independence Day (observed)"},
+        {"date": "2026-07-04", "name": "Independence Day"},
+        {"date": "2026-07-20", "name": "Day before Liberation Day (one time only)"},
+        {"date": "2026-07-21", "name": "Liberation Day"},
+        {"date": "2026-09-07", "name": "Labor Day"},
+        {"date": "2026-11-02", "name": "All Souls' Day"},
+        {"date": "2026-11-11", "name": "Veterans Day"},
+        {"date": "2026-11-26", "name": "Thanksgiving Day"},
+        {"date": "2026-11-27", "name": "Day after Thanksgiving (one time only)"},
+        {"date": "2026-12-08", "name": "Our Lady of Camarin Day"},
+        {"date": "2026-12-24", "name": "Christmas Eve (one time only)"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-31", "name": "New Year's Eve (one time only)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://col.guamcourts.gov/sites/default/files/01gc010.pdf",
+        "https://pay.guam.gov/pg/holidays_help.aspx"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-18", "name": "Martin Luther King Jr. Day"},
+        {"date": "2027-03-01", "name": "Guam History and CHamoru Heritage Day"},
+        {"date": "2027-05-31", "name": "Memorial Day"},
+        {"date": "2027-07-04", "name": "Independence Day"},
+        {"date": "2027-07-05", "name": "Independence Day (observed)"},
+        {"date": "2027-07-21", "name": "Liberation Day"},
+        {"date": "2027-09-06", "name": "Labor Day"},
+        {"date": "2027-11-02", "name": "All Souls' Day"},
+        {"date": "2027-11-11", "name": "Veterans Day"},
+        {"date": "2027-11-25", "name": "Thanksgiving Day"},
+        {"date": "2027-12-08", "name": "Our Lady of Camarin Day"},
+        {"date": "2027-12-24", "name": "Christmas Day (observed)"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-31", "name": "New Year's Day (observed)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Gubernatorial Inauguration Day", "expected": "2027-01-04"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://col.guamcourts.gov/sites/default/files/01gc010.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-17", "name": "Martin Luther King Jr. Day"},
+        {"date": "2028-03-06", "name": "Guam History and CHamoru Heritage Day"},
+        {"date": "2028-05-29", "name": "Memorial Day"},
+        {"date": "2028-07-04", "name": "Independence Day"},
+        {"date": "2028-07-21", "name": "Liberation Day"},
+        {"date": "2028-09-04", "name": "Labor Day"},
+        {"date": "2028-11-02", "name": "All Souls' Day"},
+        {"date": "2028-11-10", "name": "Veterans Day (observed)"},
+        {"date": "2028-11-11", "name": "Veterans Day"},
+        {"date": "2028-11-23", "name": "Thanksgiving Day"},
+        {"date": "2028-12-08", "name": "Our Lady of Camarin Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://col.guamcourts.gov/sites/default/files/01gc010.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-15", "name": "Martin Luther King Jr. Day"},
+        {"date": "2029-03-05", "name": "Guam History and CHamoru Heritage Day"},
+        {"date": "2029-05-28", "name": "Memorial Day"},
+        {"date": "2029-07-04", "name": "Independence Day"},
+        {"date": "2029-07-20", "name": "Liberation Day (observed)"},
+        {"date": "2029-07-21", "name": "Liberation Day"},
+        {"date": "2029-09-03", "name": "Labor Day"},
+        {"date": "2029-11-02", "name": "All Souls' Day"},
+        {"date": "2029-11-11", "name": "Veterans Day"},
+        {"date": "2029-11-12", "name": "Veterans Day (observed)"},
+        {"date": "2029-11-22", "name": "Thanksgiving Day"},
+        {"date": "2029-12-07", "name": "Our Lady of Camarin Day (observed)"},
+        {"date": "2029-12-08", "name": "Our Lady of Camarin Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

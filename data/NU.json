@@ -1,0 +1,146 @@
+{
+  "country": "NU",
+  "name": "Niue",
+  "authority": "Circulars of the Niue Public Service Commission",
+  "note": "The Public Service Commission announces each holiday by a circular. Christmas, Boxing Day and New Year on a weekend are taken on the next working days. The public service has further days of its own between Christmas and the first week of January.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "proclamation", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [3, 5, 9, 10, 12], "where": "https://gov.nu/public-service-circulars", "what": "The circular for the next holidays"}
+  ],
+  "pages": [
+    {"url": "https://gov.nu/public-service-circulars", "find": "(?i)holiday", "may_be_empty": false}
+  ],
+  "publishers": {
+    "gov.nu": {"name": "Government of Niue", "type": "government"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The text of the law on holidays was not found. Days after January 1, 2027 follow the pattern of the circulars of 2025 and 2026.", "look_again": "2027-04-01"},
+    {"kind": "missing_day", "text": "Anzac Day 2026 was a Saturday and no circular names it. In 2025, a Friday, it was a holiday. From 2027 it is listed as not settled.", "look_again": "2027-04-01"},
+    {"kind": "may_change", "text": "The two Constitution holidays were October 18 and 20 in 2025 and October 19 and 20 in 2026. October 16, 2025 was added. The circular decides each year.", "look_again": "2027-10-01"}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "Days of the Public Service Commission: January 2 and December 29, 2026, and January 4, 2027"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The circulars of the Public Service Commission"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://gov.nu/public-service-circulars",
+        "https://gov.nu/media/pages/public-service-circulars/6a08d51b3a-1779767808/festive-season-2025-2026-public-holidays.pdf",
+        "https://gov.nu/media/pages/public-service-circulars/04ca0de77a-1779768358/official-psc-circular_public-holiday_state-funeral_hon.-sani-e.-lakatani.pdf",
+        "https://gov.nu/media/pages/public-service-circulars/f5c75118c3-1779768590/niue-public-service-circular-easter-holiday-2026.pdf",
+        "https://gov.nu/media/pages/public-service-circulars/cdb99fcf7e-1781154126/official-public-service-circular-king-charles-iii-birthday-public-holiday-2026.pdf",
+        "https://gov.nu/media/pages/public-service-circulars/d1e4a7faa4-1792104543/official-public-service-circular-constitution-holidays-and-peniamina-day-2026.pdf",
+        "https://gov.nu/media/pages/public-service-circulars/5db18b9938-1796329208/official-public-service-holiday-public-service-holidays-for-the-festive-season-2026-2027.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-30", "name": "State funeral of Sani Lakatani (one time only)"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-06-01", "name": "King's Birthday"},
+        {"date": "2026-10-19", "name": "Constitution Day"},
+        {"date": "2026-10-20", "name": "Constitution holiday, second day"},
+        {"date": "2026-10-26", "name": "Peniamina Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-28", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://gov.nu/public-service-circulars",
+        "https://gov.nu/media/pages/public-service-circulars/d1e4a7faa4-1792104543/official-public-service-circular-constitution-holidays-and-peniamina-day-2026.pdf",
+        "https://gov.nu/media/pages/public-service-circulars/5db18b9938-1796329208/official-public-service-holiday-public-service-holidays-for-the-festive-season-2026-2027.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-06-07", "name": "King's Birthday"},
+        {"date": "2027-10-19", "name": "Constitution Day"},
+        {"date": "2027-10-25", "name": "Peniamina Day"},
+        {"date": "2027-12-27", "name": "Christmas Day"},
+        {"date": "2027-12-28", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-10-19", "name": "Constitution Day"},
+        {"date": "2027-10-25", "name": "Peniamina Day"}
+      ],
+      "pending": [
+        {"name": "Anzac Day", "expected": "2027-04-25"},
+        {"name": "Constitution holiday, second day", "expected": null}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://gov.nu/public-service-circulars",
+        "https://gov.nu/media/pages/public-service-circulars/d1e4a7faa4-1792104543/official-public-service-circular-constitution-holidays-and-peniamina-day-2026.pdf",
+        "https://gov.nu/media/pages/public-service-circulars/5db18b9938-1796329208/official-public-service-holiday-public-service-holidays-for-the-festive-season-2026-2027.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-03", "name": "New Year's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-06-05", "name": "King's Birthday"},
+        {"date": "2028-10-19", "name": "Constitution Day"},
+        {"date": "2028-10-23", "name": "Peniamina Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-10-19", "name": "Constitution Day"},
+        {"date": "2028-10-23", "name": "Peniamina Day"}
+      ],
+      "pending": [
+        {"name": "Anzac Day", "expected": "2028-04-25"},
+        {"name": "Constitution holiday, second day", "expected": null}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://gov.nu/public-service-circulars",
+        "https://gov.nu/media/pages/public-service-circulars/d1e4a7faa4-1792104543/official-public-service-circular-constitution-holidays-and-peniamina-day-2026.pdf",
+        "https://gov.nu/media/pages/public-service-circulars/5db18b9938-1796329208/official-public-service-holiday-public-service-holidays-for-the-festive-season-2026-2027.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-06-04", "name": "King's Birthday"},
+        {"date": "2029-10-19", "name": "Constitution Day"},
+        {"date": "2029-10-22", "name": "Peniamina Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-10-19", "name": "Constitution Day"},
+        {"date": "2029-10-22", "name": "Peniamina Day"}
+      ],
+      "pending": [
+        {"name": "Anzac Day", "expected": "2029-04-25"},
+        {"name": "Constitution holiday, second day", "expected": null}
+      ]
+    }
+  }
+}

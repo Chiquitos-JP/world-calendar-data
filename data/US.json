@@ -28,7 +28,8 @@
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
-        "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+        "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+        "https://www.opm.gov/chcoc/latest-memos/closing-of-federal-government-executive-departments-and-agencies-on-thursday-december-24-2026.pdf"
       ],
       "holidays": [
         {"date": "2026-01-01", "name": "New Year's Day"},
@@ -42,6 +43,7 @@
         {"date": "2026-10-12", "name": "Columbus Day"},
         {"date": "2026-11-11", "name": "Veterans Day"},
         {"date": "2026-11-26", "name": "Thanksgiving Day"},
+        {"date": "2026-12-24", "name": "Day off by executive order (one time only)"},
         {"date": "2026-12-25", "name": "Christmas Day"}
       ],
       "working_days": [],
