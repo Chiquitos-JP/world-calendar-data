@@ -14,7 +14,13 @@ DAY = dt.date
 
 def country(code='AA', status='official', checked='2027-01-02', recheck=None):
     return {'country': code, 'name': 'Somewhere', 'authority': 'x', 'note': '', 'next_year_by': 11,
-            'recheck_days': recheck, 'years': {'2027': {
+            'recheck_days': recheck,
+            'upkeep': {'basis': 'law', 'machine_source': None, 'late_changes': ['law_change']},
+            'watch': [{'when': 'yearly', 'months': [11], 'where': 'https://example.org/next', 'what': 'the list'},
+                      {'when': 'always', 'months': [], 'where': 'https://example.org', 'what': 'changes'}],
+            'publishers': {'example.org': {'name': 'Somewhere', 'type': 'government'}},
+            'issues': [{'kind': 'may_change', 'text': 'a day may move', 'look_again': '2027-06-01'}],
+            'not_included': [{'kind': 'regional', 'text': 'local days'}], 'years': {'2027': {
                 'status': status, 'checked_on': checked, 'sources': ['https://example.org'],
                 'holidays': [{'date': '2027-01-01', 'name': 'New Year'}, {'date': '2027-02-05', 'name': 'Spring'}],
                 'working_days': ['2027-02-14']}}}
@@ -40,6 +46,44 @@ class Format(unittest.TestCase):
         self.assertTrue(broken(lambda y: y.update(sources=[])))
         self.assertTrue(broken(lambda y: y.update(status='maybe')))
         self.assertTrue(check.problems('BB', country('AA')))
+
+
+class Upkeep(unittest.TestCase):
+    """Rule 10: where, what and when to look is part of the data."""
+
+    def test_unclear_entries_are_found(self):
+        def broken(change):
+            c = country()
+            change(c)
+            return check.problems('AA', c)
+        self.assertTrue(broken(lambda c: c['publishers'].clear()))
+        self.assertTrue(broken(lambda c: c['publishers'].update({'other.org': {'name': 'x', 'type': 'news'}})))
+        self.assertTrue(broken(lambda c: c.update(watch=[])))
+        self.assertTrue(broken(lambda c: c['watch'][0].update(months=[])))
+        self.assertTrue(broken(lambda c: c['watch'][0].update(months=[13])))
+        self.assertTrue(broken(lambda c: c['watch'][0].update(where='somewhere')))
+        self.assertTrue(broken(lambda c: c['issues'][0].update(kind='hmm')))
+        self.assertTrue(broken(lambda c: c['upkeep'].update(basis='guess')))
+        self.assertTrue(broken(lambda c: c['not_included'][0].update(text=' ')))
+
+    def test_an_issue_is_reported_when_its_day_comes(self):
+        self.assertEqual(check.due_issues('AA', country(), DAY(2027, 5, 31)), [])
+        self.assertIn('a day may move', check.due_issues('AA', country(), DAY(2027, 6, 1))[0])
+
+    def test_agenda(self):
+        self.assertEqual(check.agenda('AA', country(), DAY(2027, 4, 1)), [])
+        self.assertIn('/next', check.agenda('AA', country(), DAY(2027, 11, 1))[0])
+        self.assertIn('2027-06-01', check.agenda('AA', country(), DAY(2027, 5, 10))[0])
+
+    def test_feeds(self):
+        gb = check.parse_gb('{"england-and-wales": {"events": [{"date": "2027-01-01"}]}}')
+        hk = check.parse_hk('{"vcalendar": [{"vevent": [{"dtstart": ["20270101", {}]}]}]}')
+        self.assertEqual((gb, hk, check.parse_fr('{"2027-01-01": "x"}')), ({'2027-01-01'},) * 3)
+        c = country()
+        self.assertEqual(len(check.feed_diff(gb, c, DAY(2027, 1, 4))), 1)
+        self.assertEqual(check.feed_diff(gb | {'2027-02-05'}, c, DAY(2027, 1, 4)), [])
+        self.assertEqual(len(check.feed_diff(set(), c, DAY(2027, 1, 4))), 1)
+        self.assertEqual(check.feed_diff(set(), c, DAY(2026, 1, 4)), [])
 
 
 class Isolation(unittest.TestCase):

@@ -5,6 +5,22 @@
   "note": "The Lunar New Year break follows the schedule for public employees. Companies may choose other days.",
   "next_year_by": 10,
   "recheck_days": 120,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["working_day_swaps", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [10, 11, 12], "where": "https://xaydungchinhsach.chinhphu.vn/", "what": "Lunar New Year and National Day breaks, with working weekend days"},
+    {"when": "before_event", "months": [4, 8], "where": "https://xaydungchinhsach.chinhphu.vn/", "what": "Swaps around April 30 and September 2"}
+  ],
+  "publishers": {
+    "hatinh.gov.vn": {"name": "Ha Tinh province", "type": "government"},
+    "www.vietnamplus.vn": {"name": "VietnamPlus (state news agency)", "type": "news"},
+    "xaydungchinhsach.chinhphu.vn": {"name": "Government policy portal", "type": "government"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "2027 rests on a state news agency report.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "Other days that companies choose for the Lunar New Year break"}
+  ],
   "years": {
     "2026": {
       "status": "official",

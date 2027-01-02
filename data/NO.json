@@ -3,8 +3,20 @@
   "name": "Norway",
   "authority": "Lovdata (Helligdagsfredloven; Lov om 1. og 17. mai)",
   "note": "Holidays under the two laws. A holiday on a weekend is not moved. In 2027 Constitution Day and Whit Monday fall on the same day.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://lovdata.no/dokument/NL/lov/1995-02-24-12", "what": "Changes to the two holiday laws"}
+  ],
+  "publishers": {
+    "lovdata.no": {"name": "Lovdata", "type": "law"},
+    "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "half_day", "text": "Afternoons before Easter, Whitsun and Christmas"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

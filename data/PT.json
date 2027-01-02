@@ -3,8 +3,22 @@
   "name": "Portugal",
   "authority": "Código do Trabalho, artigo 234.º",
   "note": "Mandatory holidays under the labour code. Carnival Tuesday and municipal holidays are optional and not included.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=1047A0234&nid=1047&tabela=leis", "what": "Changes to article 234"}
+  ],
+  "publishers": {
+    "www.pgdlisboa.pt": {"name": "Public Prosecutor, Lisbon district (copy of the law)", "type": "law_copy"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "The labour code was read on a copy.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "optional", "text": "Carnival Tuesday"},
+    {"kind": "regional", "text": "Municipal holidays, Azores and Madeira"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

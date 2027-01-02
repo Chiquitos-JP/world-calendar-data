@@ -5,6 +5,27 @@
   "note": "Includes days observed by most states. Islamic dates and Deepavali may move shortly before the day. Some states have a Friday-Saturday weekend. Replacement days differ in Sabah, Sarawak and some other states.",
   "next_year_by": 8,
   "recheck_days": 120,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [7, 8], "where": "https://www.kln.gov.my/web/jpn_tokyo/holidays", "what": "Federal holidays of the next year"},
+    {"when": "before_event", "months": [3, 5, 10, 11], "where": "https://www.bernama.com/", "what": "Aidilfitri, Aidiladha and Deepavali dates, and extra days announced by the Prime Minister"}
+  ],
+  "publishers": {
+    "bernama.com": {"name": "Bernama (national news agency)", "type": "news"},
+    "www.bernama.com": {"name": "Bernama (national news agency)", "type": "news"},
+    "www.humanresourcesonline.net": {"name": "Human Resources Online", "type": "news"},
+    "www.kln.gov.my": {"name": "Embassy of Malaysia, Tokyo", "type": "government"},
+    "www.nottingham.edu.my": {"name": "University of Nottingham Malaysia", "type": "other"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The list of the Prime Minister's Department could not be read.", "look_again": null},
+    {"kind": "weak_source", "text": "2027 rests on one news report.", "look_again": null},
+    {"kind": "may_change", "text": "2027: Aidilfitri may have moved; look again.", "look_again": "2027-03-15"},
+    {"kind": "may_change", "text": "2027: Aidiladha may have moved; look again.", "look_again": "2027-05-20"}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "State holidays and state replacement days"}
+  ],
   "years": {
     "2026": {
       "status": "official",

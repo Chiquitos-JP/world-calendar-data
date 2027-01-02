@@ -4,7 +4,19 @@
   "authority": "Macao SAR Government Portal (Public holidays)",
   "note": "Public holidays. Compensatory rest days and half days, which are for public employees, are not included.",
   "next_year_by": 7,
-  "recheck_days": null,
+  "recheck_days": 180,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [5, 6, 7], "where": "https://www.gov.mo/en/public-holidays/year-2027/", "what": "The page of the next year; the year is in the address"}
+  ],
+  "publishers": {
+    "www.gov.mo": {"name": "Macao SAR Government Portal", "type": "government"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "public_employees", "text": "Compensatory rest days"},
+    {"kind": "half_day", "text": "Afternoons of Lunar New Year's Eve and December 31"}
+  ],
   "years": {
     "2026": {
       "status": "official",

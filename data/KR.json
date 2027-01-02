@@ -5,6 +5,17 @@
   "note": "Temporary holidays may be declared during the year.",
   "next_year_by": 8,
   "recheck_days": 120,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [6, 7, 8], "where": "https://www.korea.kr/briefing/pressReleaseList.do", "what": "Yearly calendar announcement (월력요항)"},
+    {"when": "always", "months": [], "where": "https://www.korea.kr/briefing/pressReleaseList.do", "what": "Cabinet decisions on temporary holidays (임시공휴일), and election days"}
+  ],
+  "publishers": {
+    "astro.kasi.re.kr": {"name": "Korea Astronomy and Space Science Institute", "type": "public_body"},
+    "www.korea.kr": {"name": "Korea Policy Briefing (ministry releases)", "type": "government"}
+  },
+  "issues": [],
+  "not_included": [],
   "years": {
     "2026": {
       "status": "official",

@@ -3,8 +3,21 @@
   "name": "New Zealand",
   "authority": "New Zealand Government (Employment New Zealand)",
   "note": "Provincial anniversary days are not included.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 180,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [12], "where": "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates", "what": "Dates of the next year; Matariki is set by law year by year"},
+    {"when": "always", "months": [], "where": "https://www.employment.govt.nz/", "what": "One-off days of mourning"}
+  ],
+  "publishers": {
+    "www.employment.govt.nz": {"name": "Employment New Zealand", "type": "government"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "regional", "text": "Provincial anniversary days"},
+    {"kind": "observed", "text": "2026: the Saturday itself for people who normally work on it (Anzac Day, Boxing Day)"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

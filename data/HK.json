@@ -5,6 +5,18 @@
   "note": "General holidays. Every Sunday is also a general holiday and is not listed.",
   "next_year_by": 6,
   "recheck_days": null,
+  "upkeep": {"basis": "yearly_list", "machine_source": "https://www.1823.gov.hk/common/ical/en.json", "late_changes": ["declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [5, 6], "where": "https://www.gov.hk/en/about/abouthk/holiday/", "what": "General holidays of the next year"},
+    {"when": "always", "months": [], "where": "https://www.1823.gov.hk/common/ical/en.json", "what": "Compared by machine every week"}
+  ],
+  "publishers": {
+    "www.gov.hk": {"name": "GovHK", "type": "government"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "weekend_only", "text": "Sundays, which are general holidays too"}
+  ],
   "years": {
     "2026": {
       "status": "official",

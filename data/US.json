@@ -4,7 +4,19 @@
   "authority": "U.S. Office of Personnel Management（Federal Holidays）",
   "note": "Federal holidays. When a holiday falls on a weekend, both the day itself and the observed weekday are listed.",
   "next_year_by": 9,
-  "recheck_days": null,
+  "recheck_days": 180,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [9], "where": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/", "what": "Dates of the next year"},
+    {"when": "always", "months": [], "where": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/", "what": "Inauguration Day, and days off ordered by the President"}
+  ],
+  "publishers": {
+    "www.opm.gov": {"name": "Office of Personnel Management", "type": "government"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "regional", "text": "State holidays"}
+  ],
   "years": {
     "2026": {
       "status": "official",

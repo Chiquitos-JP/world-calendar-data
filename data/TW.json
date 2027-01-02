@@ -4,7 +4,22 @@
   "authority": "行政院人事行政總處（政府行政機關辦公日曆表）",
   "note": "",
   "next_year_by": 7,
-  "recheck_days": null,
+  "recheck_days": 180,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [6, 7], "where": "https://data.gov.tw/dataset/14718", "what": "Office calendar of the next year (CSV)"},
+    {"when": "always", "months": [], "where": "https://data.gov.tw/dataset/14718", "what": "Corrected versions of the CSV"}
+  ],
+  "publishers": {
+    "data.gov.tw": {"name": "Government open data platform", "type": "government"},
+    "www.dgpa.gov.tw": {"name": "Directorate-General of Personnel Administration", "type": "government"}
+  },
+  "issues": [
+    {"kind": "address_changes", "text": "The address of the CSV file changes every year; find it on the data.gov.tw page.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Typhoon days"}
+  ],
   "years": {
     "2026": {
       "status": "official",

@@ -5,6 +5,29 @@
   "note": "Central government offices in Delhi. Offices elsewhere share 14 of these days and choose the other three. States, banks and companies have their own lists. Islamic dates may change shortly before the day.",
   "next_year_by": 7,
   "recheck_days": 120,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [7, 8], "where": "https://dopt.gov.in/", "what": "Office memorandum with the holidays of the next year"},
+    {"when": "before_event", "months": [3, 4, 5, 6, 8], "where": "https://dopt.gov.in/", "what": "Notices that move Id-ul-Fitr, Bakrid, Muharram or Id-e-Milad, and the April 14 holiday"},
+    {"when": "always", "months": [], "where": "https://dopt.gov.in/", "what": "Closures of Delhi offices, such as for a summit"}
+  ],
+  "publishers": {
+    "dfe.gov.in": {"name": "Directorate of Forest Education (copy for Uttarakhand offices)", "type": "government"},
+    "dopt.gov.in": {"name": "Department of Personnel and Training", "type": "government"},
+    "utilities.cept.gov.in": {"name": "Department of Posts (copy of the memorandum)", "type": "government"},
+    "www.icmr.gov.in": {"name": "Indian Council of Medical Research (circular on the change)", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "2027: Id-ul-Fitr may have moved; look again.", "look_again": "2027-03-15"},
+    {"kind": "may_change", "text": "2027: Bakrid may have moved; look again.", "look_again": "2027-05-20"},
+    {"kind": "may_change", "text": "2027: April 14 (Ambedkar) was added only on April 9 in 2026; look for the same.", "look_again": "2027-04-10"},
+    {"kind": "weak_source", "text": "2026: the list is a poor scan from an office in Uttarakhand, read by eye.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "State holidays"},
+    {"kind": "sector", "text": "Bank and stock exchange holidays"},
+    {"kind": "optional", "text": "Restricted holidays"}
+  ],
   "years": {
     "2026": {
       "status": "official",

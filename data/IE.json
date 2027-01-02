@@ -3,8 +3,19 @@
   "name": "Ireland",
   "authority": "Government of Ireland",
   "note": "Dates follow from the rules in the law. The law gives no fixed substitute day when a holiday falls on a weekend.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://www.irishstatutebook.ie/", "what": "Changes to the schedule of public holidays"}
+  ],
+  "publishers": {
+    "www.irishstatutebook.ie": {"name": "Irish Statute Book", "type": "law"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "optional", "text": "Good Friday"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

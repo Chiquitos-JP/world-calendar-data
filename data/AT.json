@@ -3,8 +3,24 @@
   "name": "Austria",
   "authority": "Arbeitsruhegesetz § 7",
   "note": "Holidays for the whole country under the law on rest periods. A holiday on a weekend is not moved.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [12], "where": "https://www.wien.gv.at/amtshelfer/feiertage/", "what": "Dates of the next year"},
+    {"when": "always", "months": [], "where": "https://www.jusline.at/gesetz/arg/paragraf/7", "what": "Changes to section 7 of the law on rest periods"}
+  ],
+  "publishers": {
+    "www.jusline.at": {"name": "Jusline (copy of the law)", "type": "law_copy"},
+    "www.wien.gv.at": {"name": "City of Vienna", "type": "government"},
+    "www.wko.at": {"name": "Austrian Economic Chambers", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "The law was read on a copy; the official legal database did not answer.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "optional", "text": "December 24 and 31"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

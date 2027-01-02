@@ -5,6 +5,24 @@
   "note": "Regular holidays and special non-working days for the whole country. Eid'l Fitr and Eid'l Adha are declared shortly before the day, so 2027 does not have them yet. Special working days and local holidays are not included.",
   "next_year_by": 9,
   "recheck_days": 60,
+  "upkeep": {"basis": "proclamation", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [9], "where": "https://lawphil.net/executive/proc/proc2026/proc2026.html", "what": "Proclamation with the holidays of the next year; the year is in the address"},
+    {"when": "before_event", "months": [3, 5], "where": "https://lawphil.net/executive/proc/proc2026/proc2026.html", "what": "Proclamations for the two Eid days, one or two weeks before"},
+    {"when": "always", "months": [], "where": "https://lawphil.net/executive/proc/proc2026/proc2026.html", "what": "Added days, and election days"}
+  ],
+  "publishers": {
+    "lawphil.net": {"name": "Lawphil Project (copies of proclamations)", "type": "law_copy"}
+  },
+  "issues": [
+    {"kind": "missing_day", "text": "2027: Eid'l Fitr (around March 10) is not proclaimed yet.", "look_again": "2027-03-01"},
+    {"kind": "missing_day", "text": "2027: Eid'l Adha (around May 17) is not proclaimed yet.", "look_again": "2027-05-10"},
+    {"kind": "weak_source", "text": "Proclamations were read on a copy; the Official Gazette refuses automated reading.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Local holidays"},
+    {"kind": "sector", "text": "Special working days"}
+  ],
   "years": {
     "2026": {
       "status": "official",

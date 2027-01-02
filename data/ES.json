@@ -3,8 +3,19 @@
   "name": "Spain",
   "authority": "Gobierno de España",
   "note": "Days shared by all regions in the yearly government list. A national day that falls on a Sunday may be left out of that list. Regional and local days are not included.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": []},
+  "watch": [
+    {"when": "yearly", "months": [10, 11], "where": "https://www.boe.es/", "what": "The yearly resolution with the list of working holidays"}
+  ],
+  "publishers": {
+    "www.boe.es": {"name": "Official State Gazette (BOE)", "type": "law"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "regional", "text": "Regional and local days"}
+  ],
   "years": {
     "2026": {
       "status": "official",

@@ -3,8 +3,19 @@
   "name": "Sweden",
   "authority": "Lag (1989:253) om allmänna helgdagar",
   "note": "Holidays under the law. Midsummer Eve, Christmas Eve and New Year's Eve are days off for many people but are not holidays by this law.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/", "what": "Changes to the law"}
+  ],
+  "publishers": {
+    "www.riksdagen.se": {"name": "Riksdag (law text)", "type": "law"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "optional", "text": "Midsummer Eve, Christmas Eve and New Year's Eve"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

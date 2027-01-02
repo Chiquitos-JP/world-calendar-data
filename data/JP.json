@@ -5,6 +5,18 @@
   "note": "Names are in Japanese. Source: Cabinet Office \"syukujitsu.csv\".",
   "next_year_by": 2,
   "recheck_days": null,
+  "upkeep": {"basis": "yearly_list", "machine_source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv", "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [2], "where": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv", "what": "Dates of the next year"},
+    {"when": "always", "months": [], "where": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv", "what": "Compared by machine every week"}
+  ],
+  "publishers": {
+    "www8.cao.go.jp": {"name": "Cabinet Office", "type": "government"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "public_employees", "text": "Year-end days off for public offices"}
+  ],
   "years": {
     "2026": {
       "status": "official",

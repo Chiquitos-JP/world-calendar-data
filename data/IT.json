@@ -3,8 +3,23 @@
   "name": "Italy",
   "authority": "Presidenza del Consiglio dei Ministri",
   "note": "Dates follow from the law. Easter falls on a Sunday and is not listed. October 4 is a holiday from 2026. Local patron saint days are not included.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://www.normattiva.it/", "what": "Changes to law 260/1949; October 4 was added this way"}
+  ],
+  "publishers": {
+    "presidenza.governo.it": {"name": "Presidency of the Council of Ministers", "type": "government"},
+    "www.normattiva.it": {"name": "Normattiva", "type": "law"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "No yearly government list was found.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Patron saint days and South Tyrol"},
+    {"kind": "weekend_only", "text": "Easter Sunday"}
+  ],
   "years": {
     "2026": {
       "status": "computed",
