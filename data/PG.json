@@ -1,0 +1,145 @@
+{
+  "country": "PG",
+  "name": "Papua New Guinea",
+  "authority": "Public Holidays Act (Chapter 321); National Gazette",
+  "note": "Weekends are Saturday and Sunday. When a holiday falls on a Sunday, the next Monday is a holiday, unless the Head of State decides otherwise; if Christmas Day is a Sunday, the next Tuesday is free too. A holiday on a Saturday is not moved by the act, but the gazette may choose another day.",
+  "next_year_by": 12,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [8, 9, 10, 11, 12], "where": "https://www.businessadvantagepng.com/papua-new-guinea-public-holidays/", "what": "The list from the National Gazette for the next year, with the King's Birthday"},
+    {"when": "yearly", "months": [12, 1], "where": "https://www.ipa.gov.pg/public/Holidays.aspx", "what": "The list of the Investment Promotion Authority"}
+  ],
+  "pages": [
+    {"url": "https://www.ipa.gov.pg/public/Holidays.aspx", "find": "^\\d\\d/\\d\\d/20\\d\\d", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.ipa.gov.pg": {"name": "Investment Promotion Authority", "type": "public_body"},
+    "www.businessadvantagepng.com": {"name": "Business Advantage PNG (quotes the National Gazette)", "type": "news"},
+    "ausref.dev": {"name": "ausref (quotes the act)", "type": "law_copy"},
+    "news.pngfacts.com": {"name": "PNG Facts", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The site that holds the National Gazette (PacLII) refuses programs. The gazette and the act were read as quoted by others. So 2026 stays provisional.", "look_again": null},
+    {"kind": "weak_source", "text": "February 26 (Somare) is in the list taken from the gazette for 2026 and 2027, and the press reported the day in 2026. The list of the Investment Promotion Authority for 2027 does not have it, nor Easter Saturday.", "look_again": null},
+    {"kind": "may_change", "text": "Boxing Day 2027 is a Sunday. Monday, December 27 follows from the act; neither list prints it. General elections are due in 2027, and a day off may be declared.", "look_again": null},
+    {"kind": "may_change", "text": "2028 and 2029: the King's Birthday, Independence Day, Repentance Day and the Somare day are named by notice each year. In 2023, when June 17 was a Saturday, the King's Birthday was kept on Friday, June 16.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Easter Sunday"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The notice in the National Gazette"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.businessadvantagepng.com/papua-new-guinea-public-holidays/",
+        "https://news.pngfacts.com/2026/02/png-observes-public-holiday-to-honour.html"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-26", "name": "Sir Michael Somare Remembrance Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-04", "name": "Easter Saturday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-06-17", "name": "King's Birthday"},
+        {"date": "2026-07-23", "name": "National Remembrance Day"},
+        {"date": "2026-08-26", "name": "National Repentance Day"},
+        {"date": "2026-09-16", "name": "Independence Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.ipa.gov.pg/public/Holidays.aspx",
+        "https://www.businessadvantagepng.com/papua-new-guinea-public-holidays/",
+        "https://ausref.dev/pg/public-holidays"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-26", "name": "Sir Michael Somare Remembrance Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-27", "name": "Easter Saturday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-06-17", "name": "King's Birthday"},
+        {"date": "2027-07-23", "name": "National Remembrance Day"},
+        {"date": "2027-08-26", "name": "National Repentance Day"},
+        {"date": "2027-09-16", "name": "Independence Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"},
+        {"date": "2027-12-27", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-02-26", "name": "Sir Michael Somare Remembrance Day"},
+        {"date": "2027-12-27", "name": "Boxing Day (in lieu)"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.ipa.gov.pg/public/Holidays.aspx",
+        "https://www.businessadvantagepng.com/papua-new-guinea-public-holidays/",
+        "https://ausref.dev/pg/public-holidays"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-15", "name": "Easter Saturday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-07-23", "name": "National Remembrance Day"},
+        {"date": "2028-07-24", "name": "National Remembrance Day (in lieu)"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Sir Michael Somare Remembrance Day", "expected": "2028-02-26"},
+        {"name": "King's Birthday", "expected": "2028-06-17"},
+        {"name": "National Repentance Day", "expected": "2028-08-26"},
+        {"name": "Independence Day", "expected": "2028-09-16"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.ipa.gov.pg/public/Holidays.aspx",
+        "https://www.businessadvantagepng.com/papua-new-guinea-public-holidays/",
+        "https://ausref.dev/pg/public-holidays"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-03-31", "name": "Easter Saturday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-07-23", "name": "National Remembrance Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Sir Michael Somare Remembrance Day", "expected": "2029-02-26"},
+        {"name": "King's Birthday", "expected": "2029-06-17"},
+        {"name": "National Repentance Day", "expected": "2029-08-26"},
+        {"name": "Independence Day", "expected": "2029-09-16"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "country": "MN",
+  "name": "Mongolia",
+  "authority": "Law on public holidays and commemorative days (2003, as amended); government decisions that move a working day",
+  "note": "Weekends are Saturday and Sunday. Holidays stay on their date, and the law gives no day in lieu. The government may move a working day next to a feast. Three holidays follow the Mongolian lunar calendar, which can differ from the Chinese one by a day or a month.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "working_day_swaps", "law_change"]},
+  "watch": [
+    {"when": "before_event", "months": [1, 2, 6, 7], "where": "https://cabinet.gov.mn/", "what": "A decision that moves a working day around Tsagaan Sar or Naadam (амралтын өдөр)"},
+    {"when": "yearly", "months": [12, 1], "where": "https://legalinfo.mn/mn/detail/399", "what": "A change to the list in article 4"}
+  ],
+  "pages": [
+    {"url": "https://cabinet.gov.mn/", "find": "(?i)амраана|амарна|амрах|амралтын өдөр", "may_be_empty": true}
+  ],
+  "publishers": {
+    "legalinfo.mn": {"name": "Unified legal information system of Mongolia", "type": "law"},
+    "ikon.mn": {"name": "ikon.mn", "type": "news"},
+    "urug.mn": {"name": "Urug.mn", "type": "news"},
+    "newswire.mn": {"name": "Newswire.mn", "type": "news"},
+    "mongolia.gov.mn": {"name": "Government of Mongolia", "type": "government"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "An early presidential election is set for February 25, 2027. The election law gives the whole country a day off for a regular election (article 8.4); whether it holds for this early one was not confirmed, so the day is open.", "look_again": "2027-02-10"},
+    {"kind": "may_change", "text": "The expected lunar days for 2027 to 2029 are worked out with the published formula of the Mongolian calendar, which gave all three feasts of 2026. February 7, 2027 was also found in the press. The eve of Tsagaan Sar is not a holiday by law.", "look_again": null},
+    {"kind": "source_not_opened", "text": "The government resolution of January 21, 2026 on February 17 was read as reported by the press.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "July 16 and 17, 2026: the government freed its own staff and asked firms to do the same, with the hours made up later"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The dates of the Mongolian lunar calendar, and government decisions that move a working day"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://legalinfo.mn/mn/detail/399",
+        "https://urug.mn/206959/",
+        "https://ikon.mn/n/3kvg",
+        "https://mongolia.gov.mn/news/view/27675"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-17", "name": "Eve of Tsagaan Sar (working day moved to February 28)"},
+        {"date": "2026-02-18", "name": "Tsagaan Sar (Lunar New Year)"},
+        {"date": "2026-02-19", "name": "Tsagaan Sar Holiday (2nd day)"},
+        {"date": "2026-02-20", "name": "Tsagaan Sar Holiday (3rd day)"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-05-31", "name": "Buddha's Birthday"},
+        {"date": "2026-06-01", "name": "Children's Day"},
+        {"date": "2026-07-10", "name": "Naadam"},
+        {"date": "2026-07-11", "name": "Naadam Holiday (2nd day)"},
+        {"date": "2026-07-12", "name": "Naadam Holiday (3rd day)"},
+        {"date": "2026-07-13", "name": "Naadam Holiday (4th day)"},
+        {"date": "2026-07-14", "name": "Naadam Holiday (5th day)"},
+        {"date": "2026-07-15", "name": "Naadam Holiday (6th day)"},
+        {"date": "2026-11-10", "name": "Genghis Khan's Birthday"},
+        {"date": "2026-11-26", "name": "Republic Day"},
+        {"date": "2026-12-29", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://legalinfo.mn/mn/detail/399",
+        "https://newswire.mn/n/55298",
+        "https://ikon.mn/n/3sjh",
+        "https://legalinfo.mn/mn/detail?lawId=16106891958781"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-07", "name": "Tsagaan Sar (Lunar New Year)"},
+        {"date": "2027-02-08", "name": "Tsagaan Sar Holiday (2nd day)"},
+        {"date": "2027-02-09", "name": "Tsagaan Sar Holiday (3rd day)"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-05-20", "name": "Buddha's Birthday"},
+        {"date": "2027-06-01", "name": "Children's Day"},
+        {"date": "2027-07-10", "name": "Naadam"},
+        {"date": "2027-07-11", "name": "Naadam Holiday (2nd day)"},
+        {"date": "2027-07-12", "name": "Naadam Holiday (3rd day)"},
+        {"date": "2027-07-13", "name": "Naadam Holiday (4th day)"},
+        {"date": "2027-07-14", "name": "Naadam Holiday (5th day)"},
+        {"date": "2027-07-15", "name": "Naadam Holiday (6th day)"},
+        {"date": "2027-11-26", "name": "Republic Day"},
+        {"date": "2027-11-29", "name": "Genghis Khan's Birthday"},
+        {"date": "2027-12-29", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-02-07", "name": "Tsagaan Sar (Lunar New Year)"},
+        {"date": "2027-02-08", "name": "Tsagaan Sar Holiday (2nd day)"},
+        {"date": "2027-02-09", "name": "Tsagaan Sar Holiday (3rd day)"},
+        {"date": "2027-05-20", "name": "Buddha's Birthday"},
+        {"date": "2027-11-29", "name": "Genghis Khan's Birthday"}
+      ],
+      "pending": [
+        {"name": "Early presidential election", "expected": "2027-02-25"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://legalinfo.mn/mn/detail/399"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-06-01", "name": "Children's Day"},
+        {"date": "2028-07-10", "name": "Naadam"},
+        {"date": "2028-07-11", "name": "Naadam Holiday (2nd day)"},
+        {"date": "2028-07-12", "name": "Naadam Holiday (3rd day)"},
+        {"date": "2028-07-13", "name": "Naadam Holiday (4th day)"},
+        {"date": "2028-07-14", "name": "Naadam Holiday (5th day)"},
+        {"date": "2028-07-15", "name": "Naadam Holiday (6th day)"},
+        {"date": "2028-11-26", "name": "Republic Day"},
+        {"date": "2028-12-29", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Tsagaan Sar (Lunar New Year)", "expected": "2028-02-26"},
+        {"name": "Tsagaan Sar Holiday (2nd day)", "expected": "2028-02-27"},
+        {"name": "Tsagaan Sar Holiday (3rd day)", "expected": "2028-02-28"},
+        {"name": "Buddha's Birthday", "expected": "2028-06-07"},
+        {"name": "Genghis Khan's Birthday", "expected": "2028-11-17"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://legalinfo.mn/mn/detail/399"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-06-01", "name": "Children's Day"},
+        {"date": "2029-07-10", "name": "Naadam"},
+        {"date": "2029-07-11", "name": "Naadam Holiday (2nd day)"},
+        {"date": "2029-07-12", "name": "Naadam Holiday (3rd day)"},
+        {"date": "2029-07-13", "name": "Naadam Holiday (4th day)"},
+        {"date": "2029-07-14", "name": "Naadam Holiday (5th day)"},
+        {"date": "2029-07-15", "name": "Naadam Holiday (6th day)"},
+        {"date": "2029-11-26", "name": "Republic Day"},
+        {"date": "2029-12-29", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Tsagaan Sar (Lunar New Year)", "expected": "2029-02-14"},
+        {"name": "Tsagaan Sar Holiday (2nd day)", "expected": "2029-02-15"},
+        {"name": "Tsagaan Sar Holiday (3rd day)", "expected": "2029-02-16"},
+        {"name": "Buddha's Birthday", "expected": "2029-05-27"},
+        {"name": "Genghis Khan's Birthday", "expected": "2029-11-07"}
+      ]
+    }
+  }
+}

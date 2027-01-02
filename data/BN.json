@@ -1,0 +1,155 @@
+{
+  "country": "BN",
+  "name": "Brunei",
+  "authority": "Jabatan Perdana Menteri (circular \"Hari-Hari Kelepasan Awam\")",
+  "note": "Weekends of public offices are Friday and Sunday; Saturday is a working day. When a holiday falls on a Friday or a Sunday, the circular gives the next free working day instead, and this file shows that day with the words in lieu. A holiday on a Saturday is not moved. The start of Ramadan, Nuzul Al-Quran and the two Hari Raya are marked in the circular as open to change.",
+  "next_year_by": 11,
+  "recheck_days": 60,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [9, 10, 11], "where": "https://www.jpm.gov.bn/surat-keliling/", "what": "The circular with the public holidays of the next year (2026 came on September 24, 2025, and 2027 on November 10, 2026)"},
+    {"when": "before_event", "months": [2, 3, 5], "where": "https://www.jpm.gov.bn/surat-keliling/", "what": "A change to the start of Ramadan, Hari Raya Aidilfitri or Hari Raya Aidiladha"}
+  ],
+  "pages": [
+    {"url": "https://www.jpm.gov.bn/surat-keliling/", "find": "(?i)kelepasan awam|Bil: ?\\d+/20", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.jpm.gov.bn": {"name": "Jabatan Perdana Menteri (Prime Minister's Office)", "type": "government"},
+    "www.thestar.com.my": {"name": "The Star, with Borneo Bulletin", "type": "news"}
+  },
+  "issues": [
+    {"kind": "watch_by_hand", "text": "The circulars are scans. The list page shows that a new one is out, but its title does not always say that it holds the holidays (4/2026 does not).", "look_again": null},
+    {"kind": "weak_source", "text": "2026: March 21 for Hari Raya Aidilfitri was confirmed in the press. The start of Ramadan (February 19) and Hari Raya Aidiladha (May 27) follow the circular; no later notice of a change was found.", "look_again": null},
+    {"kind": "no_shared_date", "text": "Private firms often have other weekends. Their day in lieu may differ.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "The holiday itself when it falls on a Friday or a Sunday: March 22, May 31 and December 25, 2026; January 1, March 12, June 6, August 15 and December 26, 2027"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly circular of the Prime Minister's Office"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.jpm.gov.bn/wp-content/uploads/2025/10/jpmsk04-2025.pdf",
+        "https://www.jpm.gov.bn/surat-keliling/",
+        "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/19/hari-raya-begins-saturday-march-21-in-brunei"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-17", "name": "Isra and Mi'raj"},
+        {"date": "2026-02-17", "name": "Chinese New Year"},
+        {"date": "2026-02-19", "name": "First Day of Ramadan"},
+        {"date": "2026-02-23", "name": "National Day"},
+        {"date": "2026-03-07", "name": "Nuzul Al-Quran"},
+        {"date": "2026-03-21", "name": "Hari Raya Aidilfitri"},
+        {"date": "2026-03-23", "name": "Hari Raya Aidilfitri Holiday (3rd day)"},
+        {"date": "2026-03-24", "name": "Hari Raya Aidilfitri Holiday (in lieu of March 22)"},
+        {"date": "2026-05-27", "name": "Hari Raya Aidiladha"},
+        {"date": "2026-06-01", "name": "Armed Forces Day (in lieu)"},
+        {"date": "2026-06-17", "name": "Islamic New Year"},
+        {"date": "2026-07-15", "name": "Sultan's Birthday"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"},
+        {"date": "2026-12-26", "name": "Christmas Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.jpm.gov.bn/wp-content/uploads/2026/11/jpmsk04-2026.pdf",
+        "https://www.jpm.gov.bn/surat-keliling/"
+      ],
+      "holidays": [
+        {"date": "2027-01-02", "name": "New Year's Day (in lieu)"},
+        {"date": "2027-01-06", "name": "Isra and Mi'raj"},
+        {"date": "2027-02-06", "name": "Chinese New Year"},
+        {"date": "2027-02-08", "name": "First Day of Ramadan"},
+        {"date": "2027-02-23", "name": "National Day"},
+        {"date": "2027-02-24", "name": "Nuzul Al-Quran"},
+        {"date": "2027-03-10", "name": "Hari Raya Aidilfitri"},
+        {"date": "2027-03-11", "name": "Hari Raya Aidilfitri Holiday (2nd day)"},
+        {"date": "2027-03-13", "name": "Hari Raya Aidilfitri Holiday (in lieu of March 12)"},
+        {"date": "2027-05-17", "name": "Hari Raya Aidiladha"},
+        {"date": "2027-05-31", "name": "Armed Forces Day"},
+        {"date": "2027-06-07", "name": "Islamic New Year (in lieu)"},
+        {"date": "2027-07-15", "name": "Sultan's Birthday"},
+        {"date": "2027-08-16", "name": "Prophet's Birthday (in lieu)"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-27", "name": "Isra and Mi'raj (1449, in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-02-08", "name": "First Day of Ramadan"},
+        {"date": "2027-02-24", "name": "Nuzul Al-Quran"},
+        {"date": "2027-03-10", "name": "Hari Raya Aidilfitri"},
+        {"date": "2027-03-11", "name": "Hari Raya Aidilfitri Holiday (2nd day)"},
+        {"date": "2027-03-13", "name": "Hari Raya Aidilfitri Holiday (in lieu of March 12)"},
+        {"date": "2027-05-17", "name": "Hari Raya Aidiladha"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.jpm.gov.bn/wp-content/uploads/2026/11/jpmsk04-2026.pdf",
+        "https://www.jpm.gov.bn/surat-keliling/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-23", "name": "National Day"},
+        {"date": "2028-05-31", "name": "Armed Forces Day"},
+        {"date": "2028-07-15", "name": "Sultan's Birthday"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Chinese New Year", "expected": "2028-01-26"},
+        {"name": "First Day of Ramadan", "expected": "2028-01-28"},
+        {"name": "Nuzul Al-Quran", "expected": "2028-02-13"},
+        {"name": "Hari Raya Aidilfitri (three days)", "expected": "2028-02-27"},
+        {"name": "Hari Raya Aidiladha", "expected": "2028-05-06"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"},
+        {"name": "Isra and Mi'raj", "expected": "2028-12-14"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.jpm.gov.bn/wp-content/uploads/2026/11/jpmsk04-2026.pdf",
+        "https://www.jpm.gov.bn/surat-keliling/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-24", "name": "National Day (in lieu)"},
+        {"date": "2029-05-31", "name": "Armed Forces Day"},
+        {"date": "2029-07-16", "name": "Sultan's Birthday (in lieu)"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Chinese New Year", "expected": "2029-02-13"},
+        {"name": "First Day of Ramadan", "expected": "2029-01-16"},
+        {"name": "Nuzul Al-Quran", "expected": "2029-02-01"},
+        {"name": "Hari Raya Aidilfitri (three days)", "expected": "2029-02-15"},
+        {"name": "Hari Raya Aidiladha", "expected": "2029-04-25"},
+        {"name": "Islamic New Year", "expected": "2029-05-14"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"},
+        {"name": "Isra and Mi'raj", "expected": "2029-12-03"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "country": "BT",
+  "name": "Bhutan",
+  "authority": "Ministry of Home Affairs (yearly list of government holidays)",
+  "note": "Weekends are Saturday and Sunday. Holidays stay on their date and are not replaced on a weekend. Most feasts follow the Bhutanese lunar calendar, which differs from those of its neighbours. The ministry prints the list in November, after the astrologers have set the calendar.",
+  "next_year_by": 11,
+  "recheck_days": 60,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [10, 11, 12], "where": "https://www.moha.gov.bt/", "what": "The list and calendar for the next year, under announcements (a scan)"}
+  ],
+  "pages": [
+    {"url": "https://www.moha.gov.bt/", "find": "(?i)holiday|calend[ae]r.{0,20}20", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.moha.gov.bt": {"name": "Ministry of Home Affairs", "type": "government"}
+  },
+  "issues": [
+    {"kind": "watch_by_hand", "text": "The list is a scan in Dzongkha and English, so a person has to read it. The English table for 2027 prints the year 2026 for Losar and the birthday of Guru Rinpoche by mistake; the calendar pages behind it show both days in 2027.", "look_again": null},
+    {"kind": "may_change", "text": "The expected dates for 2028 and 2029 are worked out with the published formula of the Bhutanese calendar. It gave every lunar day of the lists for 2026 and 2027, except the birthday of Guru Rinpoche in 2027, which fell in a doubled month.", "look_again": null},
+    {"kind": "no_shared_date", "text": "Private firms may give fewer days than public offices.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Thimphu only: Drubchoe and Tshechu (September 21 to 23, 2026; October 6 and October 10 to 12, 2027). Each other district has its own tshechu days, set by its administration."}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly list of the Ministry of Home Affairs"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.moha.gov.bt/wp-content/uploads/2025/11/calender-2026.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-02", "name": "Winter Solstice"},
+        {"date": "2026-01-19", "name": "Traditional Day of Offering"},
+        {"date": "2026-02-18", "name": "Losar"},
+        {"date": "2026-02-19", "name": "Losar Holiday (2nd day)"},
+        {"date": "2026-02-21", "name": "Birth Anniversary of the King"},
+        {"date": "2026-02-22", "name": "Birth Anniversary of the King (2nd day)"},
+        {"date": "2026-02-23", "name": "Birth Anniversary of the King (3rd day)"},
+        {"date": "2026-04-26", "name": "Death Anniversary of Zhabdrung"},
+        {"date": "2026-05-02", "name": "Birth Anniversary of the Third Druk Gyalpo"},
+        {"date": "2026-05-31", "name": "Lord Buddha's Parinirvana"},
+        {"date": "2026-06-24", "name": "Birth Anniversary of Guru Rinpoche"},
+        {"date": "2026-07-18", "name": "First Sermon of Lord Buddha"},
+        {"date": "2026-09-23", "name": "Blessed Rainy Day"},
+        {"date": "2026-10-21", "name": "Dassain"},
+        {"date": "2026-11-01", "name": "Coronation of the King; Descending Day of Lord Buddha"},
+        {"date": "2026-11-11", "name": "Birth Anniversary of the Fourth Druk Gyalpo and Constitution Day"},
+        {"date": "2026-12-17", "name": "National Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.moha.gov.bt/wp-content/uploads/2026/11/Clender-for-Year-2027.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-02", "name": "Winter Solstice"},
+        {"date": "2027-01-08", "name": "Traditional Day of Offering"},
+        {"date": "2027-02-07", "name": "Losar"},
+        {"date": "2027-02-08", "name": "Losar Holiday (2nd day)"},
+        {"date": "2027-02-21", "name": "Birth Anniversary of the King"},
+        {"date": "2027-02-22", "name": "Birth Anniversary of the King (2nd day)"},
+        {"date": "2027-02-23", "name": "Birth Anniversary of the King (3rd day)"},
+        {"date": "2027-04-16", "name": "Death Anniversary of Zhabdrung"},
+        {"date": "2027-05-02", "name": "Birth Anniversary of the Third Druk Gyalpo"},
+        {"date": "2027-05-20", "name": "Lord Buddha's Parinirvana"},
+        {"date": "2027-07-13", "name": "Birth Anniversary of Guru Rinpoche"},
+        {"date": "2027-08-06", "name": "First Sermon of Lord Buddha"},
+        {"date": "2027-09-24", "name": "Blessed Rainy Day"},
+        {"date": "2027-10-10", "name": "Dassain"},
+        {"date": "2027-11-01", "name": "Coronation of the King"},
+        {"date": "2027-11-11", "name": "Birth Anniversary of the Fourth Druk Gyalpo and Constitution Day"},
+        {"date": "2027-11-20", "name": "Descending Day of Lord Buddha"},
+        {"date": "2027-12-17", "name": "National Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.moha.gov.bt/wp-content/uploads/2026/11/Clender-for-Year-2027.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-02-21", "name": "Birth Anniversary of the King"},
+        {"date": "2028-02-22", "name": "Birth Anniversary of the King (2nd day)"},
+        {"date": "2028-02-23", "name": "Birth Anniversary of the King (3rd day)"},
+        {"date": "2028-05-02", "name": "Birth Anniversary of the Third Druk Gyalpo"},
+        {"date": "2028-11-01", "name": "Coronation of the King"},
+        {"date": "2028-11-11", "name": "Birth Anniversary of the Fourth Druk Gyalpo and Constitution Day"},
+        {"date": "2028-12-17", "name": "National Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Winter Solstice", "expected": "2028-01-02"},
+        {"name": "Traditional Day of Offering", "expected": "2028-01-27"},
+        {"name": "Losar", "expected": "2028-02-26"},
+        {"name": "Losar Holiday (2nd day)", "expected": "2028-02-27"},
+        {"name": "Death Anniversary of Zhabdrung", "expected": "2028-05-04"},
+        {"name": "Lord Buddha's Parinirvana", "expected": "2028-06-07"},
+        {"name": "Birth Anniversary of Guru Rinpoche", "expected": "2028-07-01"},
+        {"name": "First Sermon of Lord Buddha", "expected": "2028-07-25"},
+        {"name": "Blessed Rainy Day", "expected": "2028-09-23"},
+        {"name": "Dassain", "expected": "2028-09-28"},
+        {"name": "Descending Day of Lord Buddha", "expected": "2028-11-09"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.moha.gov.bt/wp-content/uploads/2026/11/Clender-for-Year-2027.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-02-21", "name": "Birth Anniversary of the King"},
+        {"date": "2029-02-22", "name": "Birth Anniversary of the King (2nd day)"},
+        {"date": "2029-02-23", "name": "Birth Anniversary of the King (3rd day)"},
+        {"date": "2029-05-02", "name": "Birth Anniversary of the Third Druk Gyalpo"},
+        {"date": "2029-11-01", "name": "Coronation of the King"},
+        {"date": "2029-11-11", "name": "Birth Anniversary of the Fourth Druk Gyalpo and Constitution Day"},
+        {"date": "2029-12-17", "name": "National Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Winter Solstice", "expected": "2029-01-02"},
+        {"name": "Traditional Day of Offering", "expected": "2029-01-15"},
+        {"name": "Losar", "expected": "2029-02-14"},
+        {"name": "Losar Holiday (2nd day)", "expected": "2029-02-15"},
+        {"name": "Death Anniversary of Zhabdrung", "expected": "2029-04-23"},
+        {"name": "Lord Buddha's Parinirvana", "expected": "2029-05-27"},
+        {"name": "Birth Anniversary of Guru Rinpoche", "expected": "2029-06-21"},
+        {"name": "First Sermon of Lord Buddha", "expected": "2029-07-15"},
+        {"name": "Blessed Rainy Day", "expected": "2029-09-23"},
+        {"name": "Dassain", "expected": "2029-10-17"},
+        {"name": "Descending Day of Lord Buddha", "expected": "2029-10-29"}
+      ]
+    }
+  }
+}
