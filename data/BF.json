@@ -1,0 +1,146 @@
+{
+  "country": "BF",
+  "name": "Burkina Faso",
+  "authority": "Loi n° 001-2026/ALT du 9 janvier 2026; the ministry of public service (notices)",
+  "note": "The law of January 2026 cut the days off from 15 to 11 and ended the rule that gave the Monday after a holiday on a Sunday. Holidays stay on their date. The Islamic days follow the moon and are named by a notice a few days before.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8], "where": "https://burkina24.com/?s=ch%C3%B4m%C3%A9+et+pay%C3%A9", "what": "The notice of the ministry for the Islamic days, and days added by notice"}
+  ],
+  "pages": [
+    {"url": "https://burkina24.com/?s=ch%C3%B4m%C3%A9+et+pay%C3%A9", "find": "(?i)déclarée? (jour )?chôm", "may_be_empty": false}
+  ],
+  "publishers": {
+    "africapaierh.com": {"name": "Africa Paie RH (quotes the laws)", "type": "other"},
+    "burkina24.com": {"name": "Burkina 24", "type": "news"},
+    "www.an.bf": {"name": "Assemblée législative du Burkina Faso", "type": "government"},
+    "www.minute.bf": {"name": "Minute.bf", "type": "news"},
+    "www.wakatsera.com": {"name": "Wakat Séra", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The text of the law was not found online. The list comes from the page of the legislative assembly and from the press.", "look_again": null},
+    {"kind": "weak_source", "text": "No notice was found for Tabaski 2026. May 27 is the date of the federation of Islamic associations, and the law makes that day a holiday.", "look_again": null},
+    {"kind": "may_change", "text": "The minister may add a day off by notice. January 3, 2026 is listed because the old law was still in force on that day.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "January 3, August 4, August 5, October 15, October 31 and November 1: days of remembrance with normal work since January 2026. Easter Monday is no longer a holiday either"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.an.bf/545",
+        "https://www.wakatsera.com/burkina-les-deputes-valident-11-jours-chomes-et-payes/",
+        "https://burkina24.com/2026/03/19/burkina-faso-le-vendredi-20-mars-2026-declare-chome-et-paye-pour-la-celebration-de-laid-el-fitr/",
+        "https://burkina24.com/2026/05/18/aid-el-kebir-2026-les-musulmans-burkinabe-celebreront-la-tabaski-le-27-mai/",
+        "https://www.minute.bf/maouloud-2026-le-mercredi-26-aout-declare-chome-et-paye/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-03", "name": "Anniversary of the 1966 Popular Uprising (last time)"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-15", "name": "Day of Customs and Traditions"},
+        {"date": "2026-05-27", "name": "Tabaski (Eid al-Adha)"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-08-26", "name": "Prophet's Birthday"},
+        {"date": "2026-12-11", "name": "National Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.an.bf/545",
+        "https://www.wakatsera.com/burkina-les-deputes-valident-11-jours-chomes-et-payes/",
+        "https://africapaierh.com/jours-feries-conges-2027-burkina-faso/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-15", "name": "Day of Customs and Traditions"},
+        {"date": "2027-05-16", "name": "Tabaski (Eid al-Adha)"},
+        {"date": "2027-08-15", "name": "Assumption Day; Prophet's Birthday"},
+        {"date": "2027-12-11", "name": "National Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-05-16", "name": "Tabaski (Eid al-Adha)"},
+        {"date": "2027-08-15", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.an.bf/545",
+        "https://www.wakatsera.com/burkina-les-deputes-valident-11-jours-chomes-et-payes/",
+        "https://africapaierh.com/jours-feries-conges-2027-burkina-faso/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-15", "name": "Day of Customs and Traditions"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-12-11", "name": "National Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Tabaski (Eid al-Adha)", "expected": "2028-05-05"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-04"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.an.bf/545",
+        "https://www.wakatsera.com/burkina-les-deputes-valident-11-jours-chomes-et-payes/",
+        "https://africapaierh.com/jours-feries-conges-2027-burkina-faso/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-15", "name": "Day of Customs and Traditions"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-12-11", "name": "National Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Tabaski (Eid al-Adha)", "expected": "2029-04-24"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-25"}
+      ]
+    }
+  }
+}

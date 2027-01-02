@@ -1,0 +1,167 @@
+{
+  "country": "GM",
+  "name": "The Gambia",
+  "authority": "Office of the President (a declaration for each holiday)",
+  "note": "The president declares each holiday a few days before. Holidays stay on their date, also on a weekend. Koriteh and Tobaski have two days each.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8, 1, 12], "where": "https://op.gov.gm/", "what": "The press release \"Declaration of Public Holiday\""}
+  ],
+  "pages": [
+    {"url": "https://op.gov.gm/", "find": "(?i)public holiday", "may_be_empty": true}
+  ],
+  "publishers": {
+    "gambia.gov.gm": {"name": "Government of The Gambia", "type": "government"},
+    "gambiana.com": {"name": "Gambiana", "type": "news"},
+    "op.gov.gm": {"name": "Office of the President of The Gambia", "type": "government"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "There is no list for a year. A government page names the holidays, but without Assumption Day and Boxing Day, which the president declared in 2026.", "look_again": null},
+    {"kind": "source_not_opened", "text": "No declaration was found for January 1 and February 18, 2026. Both are on the list of the government.", "look_again": null},
+    {"kind": "missing_day", "text": "The presidential election was on Saturday December 5, 2026. Election Saturdays were made a holiday before (April 9, 2022), but no declaration was found for this one, so it is not listed.", "look_again": null},
+    {"kind": "may_change", "text": "The president, elected again on December 5, 2026, takes office in January 2027. No day off was found for it so far.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "The Night of Destiny (Lailat al-Qadr) and July 22, which some calendars list; no declaration was found for 2026"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, and a declaration of the president for each holiday"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://gambia.gov.gm/gambia-app/important-dates-2/",
+        "https://op.gov.gm/declaration-eid-ul-fitr-public-holidays",
+        "https://op.gov.gm/declaration-public-holidays",
+        "https://op.gov.gm/declaration-public-holiday",
+        "https://gambiana.com/president-declares-public-holidays-for-africa-day-and-tobaski/",
+        "https://op.gov.gm/declaration-public-holiday-0",
+        "https://op.gov.gm/declaration-public-holiday-1",
+        "https://op.gov.gm/declaration-public-holiday-2",
+        "https://op.gov.gm/office-president-announces-christmas-and-new-year-public-holidays-1"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-18", "name": "Independence Day"},
+        {"date": "2026-03-19", "name": "Koriteh (Eid al-Fitr)"},
+        {"date": "2026-03-20", "name": "Koriteh Holiday (2nd day)"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-25", "name": "Africa Day"},
+        {"date": "2026-05-27", "name": "Tobaski (Eid al-Adha)"},
+        {"date": "2026-05-28", "name": "Tobaski Holiday (2nd day)"},
+        {"date": "2026-06-25", "name": "Ashura"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-08-26", "name": "Prophet's Birthday"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://gambia.gov.gm/gambia-app/important-dates-2/",
+        "https://op.gov.gm/declaration-public-holiday-1",
+        "https://op.gov.gm/office-president-announces-christmas-and-new-year-public-holidays-1"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-18", "name": "Independence Day"},
+        {"date": "2027-03-09", "name": "Koriteh (Eid al-Fitr)"},
+        {"date": "2027-03-10", "name": "Koriteh Holiday (2nd day)"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-16", "name": "Tobaski (Eid al-Adha)"},
+        {"date": "2027-05-17", "name": "Tobaski Holiday (2nd day)"},
+        {"date": "2027-05-25", "name": "Africa Day"},
+        {"date": "2027-06-15", "name": "Ashura"},
+        {"date": "2027-08-15", "name": "Assumption Day; Prophet's Birthday"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Koriteh (Eid al-Fitr)"},
+        {"date": "2027-03-10", "name": "Koriteh Holiday (2nd day)"},
+        {"date": "2027-05-16", "name": "Tobaski (Eid al-Adha)"},
+        {"date": "2027-05-17", "name": "Tobaski Holiday (2nd day)"},
+        {"date": "2027-06-15", "name": "Ashura"},
+        {"date": "2027-08-15", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://gambia.gov.gm/gambia-app/important-dates-2/",
+        "https://op.gov.gm/declaration-public-holiday-1",
+        "https://op.gov.gm/office-president-announces-christmas-and-new-year-public-holidays-1"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-18", "name": "Independence Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Africa Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Koriteh (Eid al-Fitr)", "expected": "2028-02-26"},
+        {"name": "Koriteh Holiday (2nd day)", "expected": "2028-02-27"},
+        {"name": "Tobaski (Eid al-Adha)", "expected": "2028-05-05"},
+        {"name": "Tobaski Holiday (2nd day)", "expected": "2028-05-06"},
+        {"name": "Ashura", "expected": "2028-06-03"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-04"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://gambia.gov.gm/gambia-app/important-dates-2/",
+        "https://op.gov.gm/declaration-public-holiday-1",
+        "https://op.gov.gm/office-president-announces-christmas-and-new-year-public-holidays-1"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-18", "name": "Independence Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-25", "name": "Africa Day"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Koriteh (Eid al-Fitr)", "expected": "2029-02-14"},
+        {"name": "Koriteh Holiday (2nd day)", "expected": "2029-02-15"},
+        {"name": "Tobaski (Eid al-Adha)", "expected": "2029-04-24"},
+        {"name": "Tobaski Holiday (2nd day)", "expected": "2029-04-25"},
+        {"name": "Ashura", "expected": "2029-05-23"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-25"}
+      ]
+    }
+  }
+}

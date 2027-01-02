@@ -1,0 +1,159 @@
+{
+  "country": "GN",
+  "name": "Guinea",
+  "authority": "Décret D/2022/0526/PRG/CNRD/SGG du 2 novembre 2022, modifiant le décret D/250 de 1995; the ministry of labour (notices)",
+  "note": "When Independence Day, New Year's Day or Eid al-Fitr falls on a day without work, the next working day is a holiday. The other holidays are not replaced. The ministry gives a notice for each holiday shortly before. The Islamic days follow the moon and are named by a notice a few days before.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8, 9, 12], "where": "https://mediaguinee.com/?s=f%C3%A9ri%C3%A9", "what": "The notice of the ministry of labour: \"fériée, chômée et payée\""}
+  ],
+  "pages": [
+    {"url": "https://mediaguinee.com/?s=f%C3%A9ri%C3%A9", "find": "(?i)déclarée?s? férié", "may_be_empty": false}
+  ],
+  "publishers": {
+    "africapaierh.com": {"name": "Africa Paie RH (quotes the laws)", "type": "other"},
+    "allureinfo.net": {"name": "Allureinfo", "type": "news"},
+    "archive.org": {"name": "Internet Archive (scan of the decree)", "type": "law_copy"},
+    "es.ambaguinee.org": {"name": "Embassy of Guinea (news page)", "type": "government"},
+    "guineelive.com": {"name": "Guinée Live", "type": "news"},
+    "guineematin.com": {"name": "Guinée Matin", "type": "news"},
+    "mediaguinee.com": {"name": "Mediaguinee", "type": "news"},
+    "sn.ambaguinee.org": {"name": "Embassy of Guinea in Senegal (news page)", "type": "government"},
+    "www.guinee360.com": {"name": "Guinée 360", "type": "news"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "October 2, 2027 and January 1, 2028 are Saturdays. The labour code counts Saturday as a working day, so no extra Monday is listed, but the government may give one.", "look_again": null},
+    {"kind": "weak_source", "text": "No notice was found for May 25 and August 15, 2026. Both are in the decree.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "April 3 and November 1, which some calendars list; neither is in the decree of 2022"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://archive.org/details/d-2022-0526-prg-cnrd-221103-131021",
+        "https://guineematin.com/2022/11/02/jours-de-fetes-jours-feries-voici-la-nouvelle-reorganisation-decret/",
+        "https://guineelive.com/2026/03/14/nuit-de-lailatoul-qadr-la-journee-du-lundi-16-mars-2026-declaree-feriee-chomee-et-payee/",
+        "https://allureinfo.net/2026/03/19/fete-de-ramadan-vendredi-20-mars-declare-ferie-chome-et-paye-en-guinee/",
+        "https://www.guinee360.com/04/04/2026/guinee-le-lundi-de-paques-2026-declare-ferie-chome-et-paye/",
+        "https://mediaguinee.com/2026/05/tabaski-2026-les-journees-des-27-et-28-mai-declarees-feriees-chomees-et-payees-en-guinee/",
+        "https://mediaguinee.com/2026/08/maouloud-2026-le-mardi-25-aout-declare-ferie-chome-et-paye-en-guinee",
+        "https://es.ambaguinee.org/?p=141798",
+        "https://sn.ambaguinee.org/?p=124460"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-16", "name": "Day after the Night of Destiny"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-25", "name": "African Union Day"},
+        {"date": "2026-05-27", "name": "Tabaski (Eid al-Adha)"},
+        {"date": "2026-05-28", "name": "Tabaski Holiday (2nd day)"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-08-25", "name": "Day after the Night of the Prophet's Birthday"},
+        {"date": "2026-10-02", "name": "Independence Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://archive.org/details/d-2022-0526-prg-cnrd-221103-131021",
+        "https://guineematin.com/2022/11/02/jours-de-fetes-jours-feries-voici-la-nouvelle-reorganisation-decret/",
+        "https://africapaierh.com/jours-feries-conges-2027-guinee/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-06", "name": "Day after the Night of Destiny"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-16", "name": "Tabaski (Eid al-Adha)"},
+        {"date": "2027-05-17", "name": "Tabaski Holiday (2nd day)"},
+        {"date": "2027-05-25", "name": "African Union Day"},
+        {"date": "2027-08-14", "name": "Day after the Night of the Prophet's Birthday"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-10-02", "name": "Independence Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-06", "name": "Day after the Night of Destiny"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-05-16", "name": "Tabaski (Eid al-Adha)"},
+        {"date": "2027-05-17", "name": "Tabaski Holiday (2nd day)"},
+        {"date": "2027-08-14", "name": "Day after the Night of the Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://archive.org/details/d-2022-0526-prg-cnrd-221103-131021",
+        "https://guineematin.com/2022/11/02/jours-de-fetes-jours-feries-voici-la-nouvelle-reorganisation-decret/",
+        "https://africapaierh.com/jours-feries-conges-2027-guinee/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "African Union Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-10-02", "name": "Independence Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Day after the Night of Destiny", "expected": "2028-02-23"},
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Tabaski (Eid al-Adha)", "expected": "2028-05-05"},
+        {"name": "Tabaski Holiday (2nd day)", "expected": "2028-05-06"},
+        {"name": "Day after the Night of the Prophet's Birthday", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://archive.org/details/d-2022-0526-prg-cnrd-221103-131021",
+        "https://guineematin.com/2022/11/02/jours-de-fetes-jours-feries-voici-la-nouvelle-reorganisation-decret/",
+        "https://africapaierh.com/jours-feries-conges-2027-guinee/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-25", "name": "African Union Day"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-10-02", "name": "Independence Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Day after the Night of Destiny", "expected": "2029-02-11"},
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Tabaski (Eid al-Adha)", "expected": "2029-04-24"},
+        {"name": "Tabaski Holiday (2nd day)", "expected": "2029-04-25"},
+        {"name": "Day after the Night of the Prophet's Birthday", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}

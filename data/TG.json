@@ -1,0 +1,148 @@
+{
+  "country": "TG",
+  "name": "Togo",
+  "authority": "Ordonnance n° 79-10; Code du travail (loi n° 2021-012); the ministry of public service (notices)",
+  "note": "Holidays stay on their date and are not replaced on a weekend. The ministry confirms each day by a notice shortly before and sometimes adds a day between a holiday and a weekend. The Islamic days follow the moon and are named by a notice a few days before.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [1, 2, 3, 4, 5, 6], "where": "https://france.ambassadetogo.org/?s=f%C3%A9ri%C3%A9", "what": "The notice that the embassy is closed on a holiday in Togo"},
+    {"when": "yearly", "months": [12], "where": "https://www.republicoftogo.com/", "what": "A day added around New Year"}
+  ],
+  "pages": [
+    {"url": "https://france.ambassadetogo.org/?s=f%C3%A9ri%C3%A9", "find": "(?i)fériée? au Togo", "may_be_empty": false}
+  ],
+  "publishers": {
+    "africapaierh.com": {"name": "Africa Paie RH (quotes the laws)", "type": "other"},
+    "france.ambassadetogo.org": {"name": "Embassy of Togo in France", "type": "government"},
+    "launetogo.tg": {"name": "La Une Togo", "type": "news"},
+    "www.lqdd.org": {"name": "LQDD (guide to labour law)", "type": "other"},
+    "www.republicoftogo.com": {"name": "République togolaise (government news site)", "type": "government"},
+    "yop.l-frii.com": {"name": "YOP L-FRII", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "No official site shows the text that lists the holidays. The list is the one in use, from two guides to labour law that name their sources.", "look_again": null},
+    {"kind": "weak_source", "text": "2026: notices were found for January 2, Eid al-Fitr, April 27, May 1 and Tabaski. The other days come from the list in use.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "January 13 (Liberation Day), a working day since 2014, still shown by many calendars; September 24"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://france.ambassadetogo.org/?s=f%C3%A9ri%C3%A9",
+        "https://www.republicoftogo.com/toutes-les-rubriques/societe/vendredi-off",
+        "https://www.lqdd.org/jours-feries-au-togo/",
+        "https://yop.l-frii.com/togo-le-vendredi-2-janvier-2026-est-ferie/",
+        "https://launetogo.tg/fete-du-travail-le-1er-mai-2026-declare-ferie-chome-et-paye-sur-lensemble-du-territoire/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday (one time only)"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-27", "name": "Independence Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-05-27", "name": "Tabaski (Eid al-Adha)"},
+        {"date": "2026-06-21", "name": "Martyrs' Day"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.lqdd.org/jours-feries-au-togo/",
+        "https://africapaierh.com/jours-feries-conges-2027-togo/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-27", "name": "Independence Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-16", "name": "Tabaski (Eid al-Adha)"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-06-21", "name": "Martyrs' Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-05-16", "name": "Tabaski (Eid al-Adha)"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.lqdd.org/jours-feries-au-togo/",
+        "https://africapaierh.com/jours-feries-conges-2027-togo/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-04-27", "name": "Independence Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-06-21", "name": "Martyrs' Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Tabaski (Eid al-Adha)", "expected": "2028-05-05"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.lqdd.org/jours-feries-au-togo/",
+        "https://africapaierh.com/jours-feries-conges-2027-togo/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-27", "name": "Independence Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-06-21", "name": "Martyrs' Day"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Tabaski (Eid al-Adha)", "expected": "2029-04-24"}
+      ]
+    }
+  }
+}
