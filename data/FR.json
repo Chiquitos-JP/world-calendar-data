@@ -16,6 +16,20 @@
   "not_included": [
     {"kind": "regional", "text": "Alsace-Moselle and overseas territories"}
   ],
+  "outlook": {"announced_through": 2031, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "easter+1", "name": "Easter Monday"},
+    {"day": "05-01", "name": "Labour Day"},
+    {"day": "05-08", "name": "Victory Day"},
+    {"day": "easter+39", "name": "Ascension Day"},
+    {"day": "easter+50", "name": "Whit Monday"},
+    {"day": "07-14", "name": "Bastille Day"},
+    {"day": "08-15", "name": "Assumption Day"},
+    {"day": "11-01", "name": "All Saints' Day"},
+    {"day": "11-11", "name": "Armistice Day"},
+    {"day": "12-25", "name": "Christmas Day"}
+  ],
   "years": {
     "2026": {
       "status": "computed",
@@ -56,6 +70,27 @@
         {"date": "2027-11-01", "name": "All Saints' Day"},
         {"date": "2027-11-11", "name": "Armistice Day"},
         {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": []
+    },
+    "2028": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://calendrier.api.gouv.fr/jours-feries/metropole.json"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-08", "name": "Victory Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-07-14", "name": "Bastille Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-11-11", "name": "Armistice Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
       ],
       "working_days": []
     }

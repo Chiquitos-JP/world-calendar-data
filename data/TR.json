@@ -20,6 +20,8 @@
     {"kind": "half_day", "text": "Afternoons before the two feasts and Republic Day"},
     {"kind": "public_employees", "text": "Extra leave that joins a feast to a weekend"}
   ],
+  "outlook": {"announced_through": 2035, "by_rule": "most", "waits_for": "One-off closures. The dates of the two feasts are published up to 2035"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",

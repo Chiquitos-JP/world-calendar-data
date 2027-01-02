@@ -9,6 +9,8 @@ Every country file says how it is kept up to date, so that a person or a program
 | `publishers` | Who stands behind each address in `sources` |
 | `issues` | What is still open or weak, and the day to look again |
 | `not_included` | What the file leaves out, and could hold later |
+| `outlook` | How many years ahead the country can be known |
+| `rules` | The rule behind each day, where every day follows from the law |
 
 ## Where, what and when
 
@@ -25,12 +27,38 @@ python3 scripts/check.py --fresh        # what is overdue, and differences from 
 
 Every Monday `watch.yml` runs `--fresh` and keeps one issue per country that needs a look.
 
+## How many years ahead
+
+`python3 scripts/check.py --outlook` lists it for every country.
+
+- `outlook.announced_through`: the last year for which an official body has published dates (null: no such list found,
+  the law is enough)
+- `outlook.by_rule`: how much of a later year can be worked out now
+  - `all`: every day, for any year, until the law changes
+  - `most`: nearly all. `waits_for` names the rest
+  - `some`: fixed dates only. Wait for the yearly announcement
+- `outlook.waits_for`: what nobody can know before the announcement
+
+The further ahead, the more can change: laws change, and one-off days are declared. Use later years for planning and look
+again when the year comes near.
+
+## Drafting a year from the law
+
+```bash
+python3 scripts/draft.py 2028             # add 2028 to every country that has rules
+python3 scripts/draft.py --show 2035 AT   # only print
+```
+
+A rule is `12-25`, `easter-2`, `first sat from 06-20`, or `first mon from 02-01, but 02-01 on fri`. `check.py` refuses a
+file whose rules do not give the dates listed in it. A draft has `checked_on: null` until a person has looked whether the
+law changed; `--fresh` asks for that look.
+
 ## How far a machine can go
 
 | Case | How to see it in the file | What can be automatic |
 | --- | --- | --- |
-| A source that a machine can read | `upkeep.machine_source` is set | Comparing every week (now FR, GB, HK and JP). A person confirms the change |
-| Fixed by law | `upkeep.basis` is `law` | Working out the next year. Watch for changes to the law |
+| A source that a machine can read | `upkeep.machine_source` is set | Comparing every week (now FR, GB, HK, JP and TW), and noticing that the next year is out. A person confirms the change |
+| Fixed by law | `upkeep.basis` is `law` | Drafting any year (`scripts/draft.py`). Watch for changes to the law |
 | A list every year | `upkeep.basis` is `yearly_list` | Noticing that the page changed. The dates still need to be read |
 | Announced shortly before the day | `upkeep.basis` is `proclamation`, or `late_changes` is not empty | Reminding. The dates still need to be read |
 

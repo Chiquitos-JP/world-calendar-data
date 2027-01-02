@@ -22,6 +22,8 @@
     {"kind": "public_employees", "text": "Royal Ploughing Ceremony, Buddhist Lent Day"},
     {"kind": "regional", "text": "Bangkok-only holiday of 2026-10-16"}
   ],
+  "outlook": {"announced_through": 2027, "by_rule": "some", "waits_for": "Buddhist dates, substitute days and special holidays: cabinet decisions"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",

@@ -5,6 +5,7 @@
   python3 scripts/check.py JP CN       only these countries
   python3 scripts/check.py --fresh     also report years that are missing, estimated or due for a re-check,
                                        open issues whose day has come, and differences from machine-readable sources
+  python3 scripts/check.py --outlook   how many years ahead each country can be known
   python3 scripts/check.py --agenda    where to look this month, for what (always exits 0)
 
 Every country is checked on its own. A broken file or an unreachable source is reported for that
@@ -12,6 +13,7 @@ country, and the others are still checked (docs/rules.md, rule 1).
 
 One finding per line, "CODE<tab>text". Exit code 0: nothing found, 1: something found.
 """
+import csv
 import datetime as dt
 import json
 import pathlib
@@ -19,15 +21,18 @@ import re
 import sys
 import time
 import urllib.request
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
+
+import rules
 
 DATA = pathlib.Path(__file__).resolve().parent.parent / 'data'
 JP_URL = 'https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv'
 STATUS = {'official', 'computed', 'estimated'}
 KEYS = {'country', 'name', 'authority', 'note', 'next_year_by', 'recheck_days', 'years',
-        'upkeep', 'watch', 'publishers', 'issues', 'not_included'}
+        'upkeep', 'watch', 'publishers', 'issues', 'not_included', 'outlook', 'rules'}
 # What the words mean: docs/updating.md
 BASIS = {'yearly_list', 'law', 'proclamation'}
+BY_RULE = {'all', 'most', 'some'}
 LATE = {'islamic_dates', 'declared_days', 'law_change', 'working_day_swaps'}
 WHEN = {'yearly', 'before_event', 'always'}
 PUBLISHER = {'government', 'law', 'law_copy', 'public_body', 'news', 'other'}
@@ -76,6 +81,27 @@ def upkeep_problems(c):
     return out
 
 
+def rule_problems(c):
+    """How far ahead a country can be known, and whether its rules give the dates in the file."""
+    out = []
+    o = c['outlook']
+    if o.keys() != {'announced_through', 'by_rule', 'waits_for'} or o['by_rule'] not in BY_RULE:
+        return ['outlook is unclear']
+    if (o['by_rule'] != 'all') != bool(o['waits_for'].strip()):
+        out.append('outlook.waits_for must say what is not known from a rule, and only that')
+    last = max((int(y) for y, v in c['years'].items() if v['status'] == 'official'), default=0)
+    if last > (o['announced_through'] or 0):
+        out.append(f'outlook.announced_through is before {last}, which is official')
+    if c['rules'] and o['by_rule'] != 'all':
+        out.append('rules are only for countries where every day follows from a rule')
+    for year, y in c['years'].items():
+        listed = {h['date']: h['name'] for h in y['holidays']}
+        for h in rules.holidays(c['rules'], int(year)):
+            if listed.get(h['date']) != h['name']:
+                out.append(f"{year}: the rules give {h['date']} {h['name']}")
+    return out
+
+
 def problems(code, c):
     out = []
     bad = lambda text: out.append(f'{code}: {text}')
@@ -84,7 +110,7 @@ def problems(code, c):
         return out
     if c['country'] != code or not re.fullmatch('[A-Z]{2}', code):
         bad('country must match the file name')
-    for text in upkeep_problems(c):
+    for text in upkeep_problems(c) + rule_problems(c):
         bad(text)
     for year, y in c['years'].items():
         if y.keys() != YEAR_KEYS:
@@ -124,7 +150,8 @@ def stale(code, c, today):
         y = c['years'].get(str(year))
         where = f"{code} {year}: "
         if y is None:
-            out.append(where + f"missing. See {c['authority']}")
+            draft = f'. Draft it with: python3 scripts/draft.py {year} {code}' if c['rules'] else ''
+            out.append(where + f"missing. See {c['authority']}{draft}")
         elif y['status'] == 'estimated':
             out.append(where + f"still an estimate. See {c['authority']}")
         elif c['recheck_days'] and (
@@ -146,6 +173,11 @@ def agenda(code, c, today):
                   if i['look_again'] and dt.date.fromisoformat(i['look_again']) <= today + dt.timedelta(days=31)]
 
 
+def outlook(code, c, today):
+    o = c['outlook']
+    return [f"{code}\t{o['announced_through'] or '-'}\t{o['by_rule']}\t{o['waits_for'] or '-'}"]
+
+
 def parse_gb(text):
     return {e['date'] for e in json.loads(text)['england-and-wales']['events']}
 
@@ -159,9 +191,67 @@ def parse_hk(text):
     return {dt.datetime.strptime(d, '%Y%m%d').date().isoformat() for d in days}
 
 
+def tw_lists(text):
+    """Open data catalogue -> {year: address of the newest CSV}. Files made for Google Calendar are skipped."""
+    got = {}
+    for f in json.loads(text)['result']['distribution']:
+        m = re.match(r'(\d{3})年', f['resourceDescription'])
+        url = f['resourceDownloadUrl']
+        if not m or 'Google' in f['resourceDescription']:
+            continue
+        if not url.startswith('https://www.dgpa.gov.tw/'):
+            raise ValueError(f'unexpected address for the Taiwanese CSV: {url}')
+        got[int(m[1]) + 1911] = quote(url, safe=':/?&=%')
+    return got
+
+
+def parse_tw(raw):
+    """Office calendar CSV -> (days off worth listing, weekend days that are worked)."""
+    try:
+        text = raw.decode('utf-8-sig')
+    except UnicodeDecodeError:
+        text = raw.decode('cp950')
+    rows = list(csv.reader(text.splitlines()))
+    if rows[0][:4] != ['西元日期', '星期', '是否放假', '備註']:
+        raise ValueError('the Taiwanese CSV has other columns')
+    off, working = set(), set()
+    for day, _, flag, note, *_ in (r for r in rows[1:] if r and r[0]):
+        if flag not in ('0', '2'):
+            raise ValueError(f'the Taiwanese CSV has an unknown mark on {day}')
+        d = dt.datetime.strptime(day, '%Y%m%d').date()
+        weekend = d.weekday() > 4
+        if flag == '2' and (not weekend or note.strip()):
+            off.add(d.isoformat())
+        if flag == '0' and weekend:
+            working.add(d.isoformat())
+    if len(rows) < 366:
+        raise ValueError('the Taiwanese CSV is too short')
+    return off, working
+
+
+def tw_diff(c, today, fetch):
+    lists, live, working = tw_lists(fetch(c['upkeep']['machine_source']).decode('utf-8-sig')), set(), set()
+    if today.year not in lists:
+        raise ValueError(f'the Taiwanese catalogue has no list for {today.year}')
+    for year in (today.year, today.year + 1):
+        if year in lists:
+            off, work = parse_tw(fetch(lists[year]))
+            live |= off
+            working |= work
+    out = feed_diff(live, c, today)
+    for year, y in c['years'].items():
+        diff = {d for d in working if d.startswith(year)} ^ set(y['working_days'])
+        if int(year) in lists and int(year) >= today.year and diff:
+            out.append(f"TW {year}: working days differ on {', '.join(sorted(diff))}")
+    return out
+
+
 def feed_diff(live, c, today):
     """Compare the years from this one on. A year that the feed does not hold yet is skipped, except this year."""
     out = []
+    after = str(today.year + 1)
+    if after not in c['years'] and any(d.startswith(after) for d in live):
+        out.append(f"{c['country']} {after}: published, add it from {c['upkeep']['machine_source']}")
     for year, y in c['years'].items():
         days = {d for d in live if d.startswith(year)}
         if int(year) < today.year or (not days and int(year) > today.year):
@@ -217,6 +307,7 @@ def fetch(url):
 
 # Countries with a source a machine can compare with. Each reader is called only for its own country.
 LIVE = {'JP': lambda c, today: jp_diff(parse_jp(fetch(JP_URL).decode('cp932')), c, today),
+        'TW': lambda c, today: tw_diff(c, today, fetch),
         'GB': feed(parse_gb), 'FR': feed(parse_fr), 'HK': feed(parse_hk)}
 
 
@@ -242,10 +333,11 @@ def main(args):
     if not codes:
         print('no data')
         return 1
-    if '--agenda' in args:
+    report = agenda if '--agenda' in args else outlook if '--outlook' in args else None
+    if report:
         for code in codes:
             try:
-                lines = agenda(code, read(code), dt.date.today())
+                lines = report(code, read(code), dt.date.today())
             except Exception as e:  # noqa: BLE001 - one broken file must not hide the others
                 lines = [f'{code}\tcould not read: {type(e).__name__}: {e}']
             print(*lines, sep='\n', end='\n' if lines else '')

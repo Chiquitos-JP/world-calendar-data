@@ -23,6 +23,19 @@
     {"kind": "optional", "text": "Constitution Day (June 5) and December 24"},
     {"kind": "regional", "text": "Greenland and the Faroe Islands"}
   ],
+  "outlook": {"announced_through": 2027, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "easter-3", "name": "Maundy Thursday"},
+    {"day": "easter-2", "name": "Good Friday"},
+    {"day": "easter", "name": "Easter Sunday"},
+    {"day": "easter+1", "name": "Easter Monday"},
+    {"day": "easter+39", "name": "Ascension Day"},
+    {"day": "easter+49", "name": "Whit Sunday"},
+    {"day": "easter+50", "name": "Whit Monday"},
+    {"day": "12-25", "name": "Christmas Day"},
+    {"day": "12-26", "name": "Second Day of Christmas"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

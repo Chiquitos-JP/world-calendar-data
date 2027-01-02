@@ -17,6 +17,8 @@
   "not_included": [
     {"kind": "public_employees", "text": "Year-end days off for public offices"}
   ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The two equinox days: announced every February for the next year"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",

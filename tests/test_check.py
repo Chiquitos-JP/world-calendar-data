@@ -8,6 +8,8 @@ import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'scripts'))
 import check  # noqa: E402
+import draft  # noqa: E402
+import rules  # noqa: E402
 
 DAY = dt.date
 
@@ -20,6 +22,7 @@ def country(code='AA', status='official', checked='2027-01-02', recheck=None):
                       {'when': 'always', 'months': [], 'where': 'https://example.org', 'what': 'changes'}],
             'publishers': {'example.org': {'name': 'Somewhere', 'type': 'government'}},
             'issues': [{'kind': 'may_change', 'text': 'a day may move', 'look_again': '2027-06-01'}],
+            'outlook': {'announced_through': 2027, 'by_rule': 'some', 'waits_for': 'the list'}, 'rules': [],
             'not_included': [{'kind': 'regional', 'text': 'local days'}], 'years': {'2027': {
                 'status': status, 'checked_on': checked, 'sources': ['https://example.org'],
                 'holidays': [{'date': '2027-01-01', 'name': 'New Year'}, {'date': '2027-02-05', 'name': 'Spring'}],
@@ -84,6 +87,96 @@ class Upkeep(unittest.TestCase):
         self.assertEqual(check.feed_diff(gb | {'2027-02-05'}, c, DAY(2027, 1, 4)), [])
         self.assertEqual(len(check.feed_diff(set(), c, DAY(2027, 1, 4))), 1)
         self.assertEqual(check.feed_diff(set(), c, DAY(2026, 1, 4)), [])
+        both = gb | {'2027-02-05', '2028-01-01'}
+        self.assertIn('published', check.feed_diff(both, c, DAY(2027, 1, 4))[0])
+
+
+class Rules(unittest.TestCase):
+    def test_easter(self):
+        known = {2000: (4, 23), 2008: (3, 23), 2019: (4, 21), 2024: (3, 31), 2026: (4, 5), 2027: (3, 28), 2038: (4, 25)}
+        for year, day in known.items():
+            self.assertEqual(rules.easter(year), DAY(year, *day))
+
+    def test_every_kind_of_rule(self):
+        self.assertEqual(rules.resolve('12-25', 2028), DAY(2028, 12, 25))
+        self.assertEqual(rules.resolve('easter', 2027), DAY(2027, 3, 28))
+        self.assertEqual(rules.resolve('easter+39', 2027), DAY(2027, 5, 6))
+        self.assertEqual(rules.resolve('first sat from 06-20', 2026), DAY(2026, 6, 20))
+        self.assertEqual(rules.resolve('first sat from 06-20', 2027), DAY(2027, 6, 26))
+        odd = 'first mon from 02-01, but 02-01 on fri'
+        self.assertEqual(rules.resolve(odd, 2027), DAY(2027, 2, 1))
+        self.assertEqual(rules.resolve(odd, 2028), DAY(2028, 2, 7))
+        self.assertEqual(rules.resolve(odd, 2030), DAY(2030, 2, 1))
+        for bad in ('someday', 'first xyz from 02-01', '13-01', 'easter-2 '):
+            with self.assertRaises(ValueError):
+                rules.resolve(bad, 2027)
+
+    def test_two_holidays_on_one_day(self):
+        got = rules.holidays([{'day': '05-17', 'name': 'A'}, {'day': 'easter+50', 'name': 'B'}], 2027)
+        self.assertEqual(got, [{'date': '2027-05-17', 'name': 'A; B'}])
+
+    def by_rule(self):
+        c = country(status='computed')
+        c['outlook'] = {'announced_through': None, 'by_rule': 'all', 'waits_for': ''}
+        c['rules'] = [{'day': '01-01', 'name': 'New Year'}, {'day': '02-05', 'name': 'Spring'}]
+        c['years']['2027']['working_days'] = []
+        return c
+
+    def test_the_file_must_hold_what_the_rules_give(self):
+        c = self.by_rule()
+        self.assertEqual(check.problems('AA', c), [])
+        c['years']['2027']['holidays'][1]['date'] = '2027-02-06'
+        self.assertIn('2027-02-05', check.problems('AA', c)[0])
+
+    def test_outlook_must_be_clear(self):
+        for change in ({'by_rule': 'maybe'}, {'waits_for': ''}, {'announced_through': 2026}):
+            c = country()
+            c['outlook'].update(change)
+            self.assertTrue(check.problems('AA', c), change)
+
+    def test_draft_adds_one_year_and_keeps_the_rest(self):
+        text = json.dumps(self.by_rule(), indent=2) + '\n'
+        new = draft.add_year(text, 2028)
+        self.assertTrue(new.startswith(text[:-len('\n    }\n  }\n}\n')]))
+        c = json.loads(new)
+        self.assertEqual(check.problems('AA', c), [])
+        self.assertEqual([h['date'] for h in c['years']['2028']['holidays']], ['2028-01-01', '2028-02-05'])
+        self.assertIsNone(c['years']['2028']['checked_on'])
+        for year in (2026, 2027):
+            with self.assertRaises(ValueError):
+                draft.add_year(text, year)
+        with self.assertRaises(ValueError):
+            draft.add_year(json.dumps(country(), indent=2) + '\n', 2028)
+
+
+class Taiwan(unittest.TestCase):
+    CSV = '西元日期,星期,是否放假,備註\n' + '\n'.join(
+        f"{d:%Y%m%d},x,{2 if d.weekday() > 4 and d != DAY(2027, 2, 14) or d in (DAY(2027, 1, 1), DAY(2027, 2, 5)) else 0},"
+        for d in (DAY(2027, 1, 1) + dt.timedelta(n) for n in range(365)))
+
+    def catalogue(self, *items):
+        return json.dumps({'result': {'distribution': [
+            {'resourceDescription': n, 'resourceDownloadUrl': u} for n, u in items]}})
+
+    def test_newest_file_of_each_year(self):
+        base = 'https://www.dgpa.gov.tw/'
+        got = check.tw_lists(self.catalogue(('116年a', base + 'old'), ('116年a(更新)', base + 'new'),
+                                            ('116年a_Google', base + 'g')))
+        self.assertEqual(got, {2027: base + 'new'})
+        with self.assertRaises(ValueError):
+            check.tw_lists(self.catalogue(('116年a', 'https://example.org/x')))
+
+    def test_compare(self):
+        c = country('TW')
+        c['upkeep']['machine_source'] = 'list'
+        pages = {'list': self.catalogue(('116年a', 'https://www.dgpa.gov.tw/x')).encode(),
+                 'https://www.dgpa.gov.tw/x': self.CSV.encode('cp950')}
+        self.assertEqual(check.tw_diff(c, DAY(2027, 1, 4), pages.get), [])
+        c['years']['2027']['working_days'] = []
+        self.assertIn('2027-02-14', check.tw_diff(c, DAY(2027, 1, 4), pages.get)[0])
+        for bad in (b'<html>', b'a,b,c,d', self.CSV[:900].encode()):
+            with self.assertRaises(ValueError):
+                check.parse_tw(bad)
 
 
 class Isolation(unittest.TestCase):

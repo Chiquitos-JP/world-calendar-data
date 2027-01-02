@@ -16,6 +16,8 @@
   },
   "issues": [],
   "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "One-off days and election days. Lunar dates can be calculated"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",

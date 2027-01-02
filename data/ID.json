@@ -24,6 +24,8 @@
     {"kind": "collective_leave", "text": "Cuti bersama: 8 days in 2026 and 8 in 2027"},
     {"kind": "regional", "text": "Regional holidays"}
   ],
+  "outlook": {"announced_through": 2027, "by_rule": "some", "waits_for": "Islamic, Hindu and Buddhist dates: the yearly decree"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",

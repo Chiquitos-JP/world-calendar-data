@@ -19,6 +19,22 @@
     {"kind": "optional", "text": "Carnival Tuesday"},
     {"kind": "regional", "text": "Municipal holidays, Azores and Madeira"}
   ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "easter-2", "name": "Good Friday"},
+    {"day": "easter", "name": "Easter Sunday"},
+    {"day": "04-25", "name": "Freedom Day"},
+    {"day": "05-01", "name": "Labour Day"},
+    {"day": "easter+60", "name": "Corpus Christi"},
+    {"day": "06-10", "name": "Portugal Day"},
+    {"day": "08-15", "name": "Assumption Day"},
+    {"day": "10-05", "name": "Republic Day"},
+    {"day": "11-01", "name": "All Saints' Day"},
+    {"day": "12-01", "name": "Restoration of Independence"},
+    {"day": "12-08", "name": "Immaculate Conception"},
+    {"day": "12-25", "name": "Christmas Day"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

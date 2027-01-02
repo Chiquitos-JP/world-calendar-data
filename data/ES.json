@@ -16,6 +16,8 @@
   "not_included": [
     {"kind": "regional", "text": "Regional and local days"}
   ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "Which national days on a Sunday are moved, region by region: the yearly list"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",

@@ -21,6 +21,8 @@
     {"kind": "regional", "text": "Provincial days"},
     {"kind": "observed", "text": "Substitute days for weekends"}
   ],
+  "outlook": {"announced_through": 2028, "by_rule": "most", "waits_for": "One-off days"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",

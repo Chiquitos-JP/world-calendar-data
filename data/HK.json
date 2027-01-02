@@ -17,6 +17,8 @@
   "not_included": [
     {"kind": "weekend_only", "text": "Sundays, which are general holidays too"}
   ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly list confirms lunar dates and substitute days, which can be calculated"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",

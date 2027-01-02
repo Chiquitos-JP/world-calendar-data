@@ -26,9 +26,11 @@ Public holidays and working-day swaps, one file per country, each with its sourc
 - `publishers`: who stands behind each address in `sources`, and what kind of source it is
 - `issues`: what is still open or weak, and the day to look again
 - `not_included`: what the file leaves out, and could hold later
+- `outlook`: the last year an official body has published, and how far later years can be known
+- `rules`: the rule behind each day, where every day follows from the law
 - `watch`, `upkeep`: where to look, for what, and when. See [docs/updating.md](docs/updating.md)
 
-Countries and regions: AT, AU, BE, BR, CA, CN, CZ, DE, DK, ES, FI, FR, GB (England and Wales), HK, ID, IE, IN, IT, JP, KR, MO, MY, NL, NO, NZ, PH, PL, PT, SE, SG, TH, TR, TW, US, VN. Years: 2026 and 2027.
+Countries and regions: AT, AU, BE, BR, CA, CN, CZ, DE, DK, ES, FI, FR, GB (England and Wales), HK, ID, IE, IN, IT, JP, KR, MO, MY, NL, NO, NZ, PH, PL, PT, SE, SG, TH, TR, TW, US, VN. Years: 2026 and 2027, and 2028 for FR and GB.
 
 Countries are independent of each other: if one stops, the rest keep working. See [docs/rules.md](docs/rules.md).
 
@@ -36,6 +38,8 @@ Countries are independent of each other: if one stops, the rest keep working. Se
 python3 scripts/check.py            # format and consistency
 python3 scripts/check.py --fresh    # what needs a new look
 python3 scripts/check.py --agenda   # where to look this month, and for what
+python3 scripts/check.py --outlook  # how many years ahead each country can be known
+python3 scripts/draft.py --show 2035 SE   # dates that follow from the law, for any year
 python3 -m unittest discover tests
 ```
 
