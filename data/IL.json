@@ -7,6 +7,7 @@
   "recheck_days": 180,
   "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
   "watch": [
+    {"when": "yearly", "months": [11, 12], "where": "https://www.gov.il/BlobFolder/policy/calendar_2028/he/calendar_2028.pdf", "what": "The list of the next year by the Civil Service Commission (a PDF; the address carries the year)"},
     {"when": "yearly", "months": [1, 12], "where": "https://www.tase.co.il/en/content/knowledge_center/trading_vacation_schedule", "what": "The schedule of the year after next, and election days added to a year"}
   ],
   "pages": [
@@ -15,12 +16,13 @@
   "publishers": {
     "blogs.loc.gov": {"name": "Law Library of Congress (United States)", "type": "government"},
     "he.wikisource.org": {"name": "Hebrew Wikisource (copy of the laws)", "type": "law_copy"},
+    "www.gov.il": {"name": "Civil Service Commission", "type": "government"},
     "www.hebcal.com": {"name": "Hebcal (Hebrew calendar)", "type": "other"},
     "www.tase.co.il": {"name": "Tel Aviv Stock Exchange", "type": "other"}
   },
   "issues": [
-    {"kind": "weak_source", "text": "The laws were read on a copy: the files of the Knesset refuse automated reading, and the pages of gov.il are drawn by script.", "look_again": null},
-    {"kind": "no_yearly_list", "text": "No list by the government was opened. The schedule of the stock exchange stands in for it up to 2028; it leaves out holidays on a Saturday. 2029 is worked out from the Hebrew calendar.", "look_again": null}
+    {"kind": "weak_source", "text": "The laws were read on a copy: the files of the Knesset refuse automated reading.", "look_again": null},
+    {"kind": "no_yearly_list", "text": "2028: the Civil Service Commission gives out its list near the end of the year before. Until then the schedule of the stock exchange stands in for it, which leaves out holidays on a Saturday. 2029 is worked out from the Hebrew calendar.", "look_again": null}
   ],
   "not_included": [
     {"kind": "half_day", "text": "The eves of the holidays, and the days between the first and last day of Passover and of Sukkot"},
@@ -37,6 +39,7 @@
       "sources": [
         "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%A9%D7%9C%D7%98%D7%95%D7%9F_%D7%95%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
         "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%95%D7%9D_%D7%94%D7%A2%D7%A6%D7%9E%D7%90%D7%95%D7%AA",
+        "https://www.gov.il/BlobFolder/policy/calendar_2026/he/calendar_2026.pdf",
         "https://www.tase.co.il/en/content/knowledge_center/trading_vacation_schedule",
         "https://blogs.loc.gov/law/2026/10/falqs-israels-upcoming-election-on-october-27-2026/"
       ],
@@ -57,14 +60,13 @@
       "pending": []
     },
     "2027": {
-      "status": "computed",
+      "status": "official",
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%A9%D7%9C%D7%98%D7%95%D7%9F_%D7%95%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
         "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%95%D7%9D_%D7%94%D7%A2%D7%A6%D7%9E%D7%90%D7%95%D7%AA",
-        "https://www.tase.co.il/en/content/knowledge_center/trading_vacation_schedule",
-        "https://www.hebcal.com/holidays/2027?i=on"
+        "https://www.gov.il/BlobFolder/policy/calendar_2027/he/calendar_2027.pdf"
       ],
       "holidays": [
         {"date": "2027-04-22", "name": "Passover (First Day)"},

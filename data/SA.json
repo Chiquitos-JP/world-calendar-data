@@ -17,11 +17,10 @@
     "saudigazette.com.sa": {"name": "Saudi Gazette", "type": "news"},
     "www.hrsd.gov.sa": {"name": "Ministry of Human Resources and Social Development", "type": "law"},
     "www.khaleejtimes.com": {"name": "Khaleej Times", "type": "news"},
-    "www.sama.gov.sa": {"name": "Saudi Central Bank", "type": "public_body"},
-    "www.siasat.com": {"name": "The Siasat Daily", "type": "news"}
+    "www.sama.gov.sa": {"name": "Saudi Central Bank", "type": "public_body"}
   },
   "issues": [
-    {"kind": "weak_source", "text": "2026: the ministry gives its notices on a social network, so each was read in the press. All agree with the regulation, which was read on the site of the ministry.", "look_again": null},
+    {"kind": "weak_source", "text": "2026: the notice on Founding Day was read on the site of the ministry; those on the two Eids and National Day were not found there and were read in the press. All agree with the regulation, which was read on the site of the ministry.", "look_again": null},
     {"kind": "may_change", "text": "2027: Eid al-Adha may move by a day when the moon is sighted.", "look_again": "2027-05-08"}
   ],
   "not_included": [
@@ -38,7 +37,7 @@
       "sources": [
         "https://www.hrsd.gov.sa/sites/default/files/2025-04/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9%20%D9%84%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7.pdf",
         "https://www.sama.gov.sa/en-us/Supervision/pages/holidayschedules.aspx",
-        "https://www.siasat.com/saudi-arabia-announces-founding-day-holiday-for-private-non-profit-sectors-3358775/",
+        "https://www.hrsd.gov.sa/en/media-center/news/%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9-%E2%81%A7%E2%80%AB%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3",
         "https://saudigazette.com.sa/article/659444",
         "https://www.khaleejtimes.com/world/gulf/eid-al-adha-2026-holidays-announced-in-these-gulf-nations",
         "https://saudigazette.com.sa/article/664443"

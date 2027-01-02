@@ -12,17 +12,19 @@
   ],
   "pages": [
     {"url": "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays", "find": "January|Shawwal|Hijjah|Muharram|Awwal|December|Resolution", "may_be_empty": false},
-    {"url": "https://gulfnews.com/topic/uae-public-holidays", "find": "(announces?|announced|confirms?|declares?)\\b.*holiday", "may_be_empty": true}
+    {"url": "https://sharjah24.ae/en/tag/Ministry-of-Human-Resources-and-Emiratisation?tagId=%7B5409891F-C5B2-40C4-96EA-156C811082C0%7D", "find": "[Hh]oliday", "may_be_empty": true}
   ],
   "publishers": {
-    "en.aletihad.ae": {"name": "Aletihad News Center", "type": "news"},
     "gulfnews.com": {"name": "Gulf News", "type": "news"},
+    "sharjah24.ae": {"name": "Sharjah24 (news agency of the Government of Sharjah)", "type": "government"},
     "u.ae": {"name": "Official portal of the UAE Government", "type": "government"},
+    "www.fahr.gov.ae": {"name": "Federal Authority for Government Human Resources", "type": "government"},
     "www.khaleejtimes.com": {"name": "Khaleej Times", "type": "news"},
+    "www.wam.ae": {"name": "Emirates News Agency (WAM)", "type": "government"},
     "zetup.ae": {"name": "ZETUP (guide that quotes the resolution and the notices)", "type": "other"}
   },
   "issues": [
-    {"kind": "source_not_opened", "text": "The notices of the ministry (mohre.gov.ae) did not answer, those of the state news agency (wam.ae) are drawn by script, and the site of the laws (uaelegislation.gov.ae) refuses automated reading. The days were read in newspapers that report the notices, and the holidays themselves on the portal of the government.", "look_again": null},
+    {"kind": "source_not_opened", "text": "The notices of the ministry (mohre.gov.ae) did not answer, and the site of the laws (uaelegislation.gov.ae) refuses automated reading. The notices were read on the state news agency (wam.ae), whose text shows only in a browser, in a circular of the federal authority (fahr.gov.ae) and on the agency of Sharjah. Only the Hijri New Year of 2026, the start of Eid Al Fitr and the Prophet's birthday for the private sector rest on newspapers.", "look_again": null},
     {"kind": "may_change", "text": "2027: Eid Al Fitr is set by the sighting of the moon; add the announced days.", "look_again": "2027-03-09"},
     {"kind": "may_change", "text": "2027: Arafah Day and Eid Al Adha are set by the sighting of the moon; add the announced days.", "look_again": "2027-05-10"},
     {"kind": "may_change", "text": "2027: the Hijri New Year and the Prophet's birthday may be moved to the start or end of the week; add the announced days.", "look_again": "2027-05-31"},
@@ -40,13 +42,14 @@
       "checked_on": "2027-01-02",
       "sources": [
         "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays",
-        "https://gulfnews.com/uae/government/uae-announces-new-year-2026-holiday-for-private-sector-1.500376811",
+        "https://sharjah24.ae/en/Articles/2025/12/12/Ma06",
+        "https://www.wam.ae/en/article/byvw3i7-eid-fitr-holiday-announced-for-private-sector",
         "https://gulfnews.com/uae/uae-announces-first-day-of-eid-al-fitr-2026-1.500478780",
-        "https://en.aletihad.ae/news/uae/4666606/uae-announces-paid-eid-al-adha-holiday-for-private-sector-fr",
+        "https://sharjah24.ae/en/Articles/2026/05/18/aa2",
         "https://www.khaleejtimes.com/uae/uae-announces-hijri-new-year-holiday-for-public-and-private-sectors-on-june-15",
+        "https://www.fahr.gov.ae/wp-content/uploads/2026/08/Circular-No.-11-of-2026-Regarding-The-Holiday-of-the-Prophet-Mohammads-Birthday-1448-AH.pdf",
         "https://gulfnews.com/uae/government/uae-declares-public-holiday-for-prophets-birthday-1.500633530",
-        "https://gulfnews.com/uae/government/uae-announces-two-day-paid-eid-al-etihad-holiday-for-private-sector-1.500746419",
-        "https://zetup.ae/en/guides/uae-public-holidays"
+        "https://www.wam.ae/en/article/c38h3xn-december-2026-declared-official-holiday-for"
       ],
       "holidays": [
         {"date": "2026-01-01", "name": "New Year's Day"},
@@ -73,7 +76,7 @@
       "checked_on": "2027-01-02",
       "sources": [
         "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays",
-        "https://gulfnews.com/uae/uae-new-year-holiday-2027-public-private-sectors-1.500782147",
+        "https://www.wam.ae/en/article/c3qc3zq-friday-january-2027-announced-public-holiday-for",
         "https://zetup.ae/en/guides/uae-public-holidays"
       ],
       "holidays": [

@@ -111,6 +111,11 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
 ## Pitfalls
 
 - Some sites refuse automated reading. Do not try to get around it: use another official source.
+- Before settling for the press, search once more in the language of the country. Ministries often give the same notice out
+  again through the state news agency, an archive of documents or the civil service commission.
+- A search result may lead to "page not found" because a folder of the site was renamed. Look at the links on the home page,
+  and try the same last part of the address under the new folder.
+- A page that only a browser shows may be cited after someone has read it there. Say so in `issues`, and keep it out of `pages`.
   A labour inspectorate, a state gazette or the agenda of the cabinet often holds the same text. Say how old that text is.
 - Addresses often carry the year or a file number. Start from the page in `watch.where`, not from last year's file.
 - Before adding a page to `pages`, look at the lines that `find` catches: a page that prints today's date would be news every

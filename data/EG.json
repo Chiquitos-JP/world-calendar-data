@@ -7,23 +7,22 @@
   "recheck_days": 60,
   "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
   "watch": [
+    {"when": "yearly", "months": [1], "where": "https://www.presidency.eg/ar/%D9%85%D8%B5%D8%B1/%D8%A7%D9%84%D8%B9%D8%B7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9/", "what": "The list of the new year, in a browser: legal days and expected Islamic dates"},
     {"when": "before_event", "months": [1, 3, 4, 5, 6, 7, 8, 9, 10], "where": "https://sis.gov.eg/en/media-center/news/", "what": "Decision of the Prime Minister on each holiday, one to three weeks before it, with the day it is moved to"}
   ],
   "pages": [
     {"url": "https://en.amwalalghad.com/?s=holiday", "find": "(declares|announces|moves|shifts|grants|sets).*holiday", "may_be_empty": false}
   ],
   "publishers": {
-    "en.amwalalghad.com": {"name": "Amwal Al Ghad", "type": "news"},
+    "mediadr.sis.gov.eg": {"name": "State Information Service (archive of documents)", "type": "government"},
     "sis.gov.eg": {"name": "State Information Service", "type": "government"},
-    "www.arabfinance.com": {"name": "Arab Finance", "type": "news"},
     "www.cairo.gov.eg": {"name": "Governorate of Cairo", "type": "government"},
-    "www.legal500.com": {"name": "The Legal 500 (summary of the decree)", "type": "other"},
-    "www.masrawy.com": {"name": "Masrawy", "type": "news"}
+    "www.presidency.eg": {"name": "Presidency of the Republic", "type": "government"}
   },
   "issues": [
-    {"kind": "source_not_opened", "text": "The site of the Cabinet (cabinet.gov.eg) did not answer and that of the Presidency refuses automated reading. Six decisions were read on the State Information Service and one on the site of Cairo; Sinai Liberation Day, Eid al-Adha, June 30, July 23 and October 6 only in the press. The labour decree was read in a summary.", "look_again": null},
-    {"kind": "no_yearly_list", "text": "No decision covers a whole year, so a fixed day is known from the law but may be moved until shortly before it.", "look_again": null},
-    {"kind": "may_change", "text": "2027: no decision on January 7 was found yet. The day is a Thursday.", "look_again": "2027-01-07"},
+    {"kind": "source_not_opened", "text": "The site of the Cabinet (cabinet.gov.eg) did not answer. All decisions on 2026 were read on the State Information Service and the site of Cairo, and the labour decree in the text that the ministry gave out.", "look_again": null},
+    {"kind": "no_yearly_list", "text": "No decision covers a whole year. The Presidency shows a list of the current year, which opens only in a browser; it gives the legal days and expected Islamic dates, and a decision may still move each one shortly before it.", "look_again": null},
+    {"kind": "may_change", "text": "2027: no decision on January 7 was found yet. The day is a Thursday, and the list of the Presidency has it.", "look_again": "2027-01-07"},
     {"kind": "may_change", "text": "2027: January 25 is a Monday and may be moved to a Thursday.", "look_again": "2027-01-20"},
     {"kind": "may_change", "text": "2027: Eid al-Fitr is set by the sighting of the moon; add the days of the decision.", "look_again": "2027-03-08"},
     {"kind": "may_change", "text": "2027: look at the decisions on April 25, May 1, Arafah Day and Eid al-Adha.", "look_again": "2027-04-20"},
@@ -45,14 +44,14 @@
         "https://sis.gov.eg/en/media-center/news/cabinet-jan-29-paid-holiday-marking-january-25-revolution-anniversary-police-day/",
         "https://sis.gov.eg/en/media-center/news/pm-declares-march-19-23-paid-holiday-for-eid-al-fitr/",
         "https://www.cairo.gov.eg/en/news/news-eng/2026/3b7ca4dd41e243c888fa75480453fedb",
-        "https://www.arabfinance.com/en/news/newdetails/madbouly-announces-sinai-liberation-day-holiday",
+        "https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D9%86-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84-%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9-%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D8%B3%D9%8A%D9%86%D8%A7%D8%A1/",
         "https://sis.gov.eg/en/media-center/news/pm-shifts-labor-day-holiday-to-may-7/",
-        "https://en.amwalalghad.com/egypt-declares-eid-al-adha-holiday-from-26-to-31-may/",
+        "https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9-%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%A3%D8%B6%D8%AD%D9%89-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83-%D9%85%D9%86-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-26-%D9%85%D8%A7%D9%8A%D9%88-%D8%AD%D8%AA%D9%89-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-31-%D9%85%D8%A7%D9%8A%D9%88-2026/",
         "https://sis.gov.eg/en/media-center/news/pm-declares-june-18-public-holiday-for-hijri-new-year/",
-        "https://en.amwalalghad.com/egypt-declares-2-july-public-holiday-for-30-june-revolution-anniversary/",
-        "https://en.amwalalghad.com/egypt-declares-23-july-paid-holiday-for-revolution-anniversary/",
+        "https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-2-%D9%8A%D9%88%D9%84%D9%8A%D9%88-2026-%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9-%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%85%D8%AF%D9%81%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%AC%D8%B1-%D9%84%D9%84%D8%B9%D8%A7%D9%85%D9%84%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%AB%D9%88%D8%B1%D8%A9-30-%D9%8A%D9%88%D9%86%D9%8A%D9%88/",
+        "https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D9%86-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-23-%D9%8A%D9%88%D9%84%D9%8A%D9%88-%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9-%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%AB%D9%88%D8%B1%D8%A9-%D9%8A%D9%88%D9%84%D9%8A%D9%88/",
         "https://sis.gov.eg/en/media-center/news/pm-declares-thursday-august-27-official-holiday-marking-prophet-muhammad-s-birthday/",
-        "https://en.amwalalghad.com/egypt-declares-october-8-official-paid-holiday-for-armed-forces-day/"
+        "https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-8-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1-%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9-%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9/"
       ],
       "holidays": [
         {"date": "2026-01-07", "name": "Coptic Christmas Day"},
@@ -86,8 +85,8 @@
       "state": "partial",
       "checked_on": "2027-01-02",
       "sources": [
-        "https://www.legal500.com/intelligence/egypt/employment-and-hr/ministerial-decree-setting-official-paid-holidays-for-workers-no-294-of-2025",
-        "https://www.masrawy.com/official-holidays"
+        "https://mediadr.sis.gov.eg/bitstream/handle/123456789/117216/MOM20251226_0805.pdf?sequence=4&isAllowed=y",
+        "https://www.presidency.eg/ar/%D9%85%D8%B5%D8%B1/%D8%A7%D9%84%D8%B9%D8%B7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9/"
       ],
       "holidays": [
         {"date": "2027-01-07", "name": "Coptic Christmas Day"},
@@ -113,7 +112,7 @@
         {"name": "Arafah Day", "expected": "2027-05-15"},
         {"name": "Eid al-Adha", "expected": "2027-05-16"},
         {"name": "Islamic New Year", "expected": "2027-06-06"},
-        {"name": "Prophet's Birthday", "expected": "2027-08-15"}
+        {"name": "Prophet's Birthday", "expected": "2027-08-14"}
       ]
     },
     "2028": {
@@ -121,7 +120,7 @@
       "state": "partial",
       "checked_on": "2027-01-02",
       "sources": [
-        "https://www.legal500.com/intelligence/egypt/employment-and-hr/ministerial-decree-setting-official-paid-holidays-for-workers-no-294-of-2025"
+        "https://mediadr.sis.gov.eg/bitstream/handle/123456789/117216/MOM20251226_0805.pdf?sequence=4&isAllowed=y"
       ],
       "holidays": [
         {"date": "2028-01-07", "name": "Coptic Christmas Day"},
@@ -155,7 +154,7 @@
       "state": "partial",
       "checked_on": "2027-01-02",
       "sources": [
-        "https://www.legal500.com/intelligence/egypt/employment-and-hr/ministerial-decree-setting-official-paid-holidays-for-workers-no-294-of-2025"
+        "https://mediadr.sis.gov.eg/bitstream/handle/123456789/117216/MOM20251226_0805.pdf?sequence=4&isAllowed=y"
       ],
       "holidays": [
         {"date": "2029-01-07", "name": "Coptic Christmas Day"},
