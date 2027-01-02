@@ -1,0 +1,138 @@
+{
+  "country": "EE",
+  "name": "Estonia",
+  "authority": "Pühade ja tähtpäevade seadus",
+  "note": "National day and public holidays. A holiday on a weekend is not moved.",
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://www.riigiteataja.ee/en/eli/ee/513112013007/consolide/current", "what": "Changes to the law on public holidays"}
+  ],
+  "pages": [],
+  "publishers": {
+    "eur-lex.europa.eu": {"name": "EUR-Lex, Official Journal of the European Union", "type": "law"},
+    "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The law shows no text to a machine. The days rest on the lists of two EU bodies, which agree for 2027: https://www.riigiteataja.ee/en/eli/ee/513112013007/consolide/current", "look_again": null},
+    {"kind": "watch_by_hand", "text": "The law shows no text to a machine, and no other official page with the holidays was found.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "half_day", "text": "Working days shortened by three hours before some holidays"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "02-24", "name": "Independence Day"},
+    {"day": "easter-2", "name": "Good Friday"},
+    {"day": "easter", "name": "Easter Sunday"},
+    {"day": "05-01", "name": "Spring Day"},
+    {"day": "easter+49", "name": "Whit Sunday"},
+    {"day": "06-23", "name": "Victory Day"},
+    {"day": "06-24", "name": "Midsummer Day"},
+    {"day": "08-20", "name": "Independence Restoration Day"},
+    {"day": "12-24", "name": "Christmas Eve"},
+    {"day": "12-25", "name": "Christmas Day"},
+    {"day": "12-26", "name": "Second Day of Christmas"}
+  ],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.ema.europa.eu/en/documents/other/european-union-member-state-public-holidays-recorded-ctis-year-2026_en.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-24", "name": "Independence Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-05", "name": "Easter Sunday"},
+        {"date": "2026-05-01", "name": "Spring Day"},
+        {"date": "2026-05-24", "name": "Whit Sunday"},
+        {"date": "2026-06-23", "name": "Victory Day"},
+        {"date": "2026-06-24", "name": "Midsummer Day"},
+        {"date": "2026-08-20", "name": "Independence Restoration Day"},
+        {"date": "2026-12-24", "name": "Christmas Eve"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606571",
+        "https://www.ema.europa.eu/system/files/documents/other/european-union-member-state-public-holidays-recorded-ctis-2027_en.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-24", "name": "Independence Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-28", "name": "Easter Sunday"},
+        {"date": "2027-05-01", "name": "Spring Day"},
+        {"date": "2027-05-16", "name": "Whit Sunday"},
+        {"date": "2027-06-23", "name": "Victory Day"},
+        {"date": "2027-06-24", "name": "Midsummer Day"},
+        {"date": "2027-08-20", "name": "Independence Restoration Day"},
+        {"date": "2027-12-24", "name": "Christmas Eve"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-24", "name": "Independence Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-05-01", "name": "Spring Day"},
+        {"date": "2028-06-04", "name": "Whit Sunday"},
+        {"date": "2028-06-23", "name": "Victory Day"},
+        {"date": "2028-06-24", "name": "Midsummer Day"},
+        {"date": "2028-08-20", "name": "Independence Restoration Day"},
+        {"date": "2028-12-24", "name": "Christmas Eve"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-24", "name": "Independence Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-01", "name": "Easter Sunday"},
+        {"date": "2029-05-01", "name": "Spring Day"},
+        {"date": "2029-05-20", "name": "Whit Sunday"},
+        {"date": "2029-06-23", "name": "Victory Day"},
+        {"date": "2029-06-24", "name": "Midsummer Day"},
+        {"date": "2029-08-20", "name": "Independence Restoration Day"},
+        {"date": "2029-12-24", "name": "Christmas Eve"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

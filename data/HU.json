@@ -1,0 +1,142 @@
+{
+  "country": "HU",
+  "name": "Hungary",
+  "authority": "2012. évi I. törvény a munka törvénykönyvéről, 102. §",
+  "note": "Public holidays under the Labour Code, with days off and working Saturdays set by the minister's yearly decree. December 24 is a public holiday since 2026.",
+  "next_year_by": 10,
+  "recheck_days": 180,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "working_day_swaps"]},
+  "watch": [
+    {"when": "yearly", "months": [4, 5, 6, 7, 8, 9, 10], "where": "https://njt.jog.gov.hu/", "what": "The decree on the work schedule around public holidays of the next year; due by October 31"},
+    {"when": "always", "months": [], "where": "https://njt.jog.gov.hu/jogszabaly/2012-1-00-00", "what": "Changes to section 102 of the Labour Code"}
+  ],
+  "pages": [
+    {"url": "https://njt.jog.gov.hu/jogszabaly/2012-1-00-00", "find": "munkaszüneti nap: ", "may_be_empty": false},
+    {"url": "https://munkaugyiforum.hu/munkaugyi-segedanyagok/2027-evi-munkaszuneti-napok", "find": "segédanyagok 20\\d\\d$", "may_be_empty": false}
+  ],
+  "publishers": {
+    "eur-lex.europa.eu": {"name": "EUR-Lex, Official Journal of the European Union", "type": "law"},
+    "njt.jog.gov.hu": {"name": "Nemzeti Jogszabálytár", "type": "law"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "2027: no decree that moves working days was found. The law sets October 31, 2026 as the last day for it, and no holiday falls on a Tuesday or Thursday.", "look_again": null},
+    {"kind": "watch_by_hand", "text": "No page that lists only the yearly decree was found. The weekly look reads the law and a page of calendars of a labour law publisher.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "July 1 (Semmelweis Day, health care)"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "Days off and working Saturdays around holidays on a Tuesday or Thursday: the yearly decree"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://njt.jog.gov.hu/jogszabaly/2012-1-00-00",
+        "https://njt.jog.gov.hu/eli/R/2025/NGM/10",
+        "https://njt.jog.gov.hu/jogszabaly/2026-72-00-00.0"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday"},
+        {"date": "2026-03-15", "name": "1848 Revolution Memorial Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-08-20", "name": "State Foundation Day"},
+        {"date": "2026-08-21", "name": "State Foundation Day Holiday"},
+        {"date": "2026-10-23", "name": "1956 Revolution Memorial Day"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-12-24", "name": "Christmas Eve"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [
+        "2026-01-10",
+        "2026-08-08"
+      ],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://njt.jog.gov.hu/jogszabaly/2012-1-00-00",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606571"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-15", "name": "1848 Revolution Memorial Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-08-20", "name": "State Foundation Day"},
+        {"date": "2027-10-23", "name": "1956 Revolution Memorial Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-24", "name": "Christmas Eve"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://njt.jog.gov.hu/jogszabaly/2012-1-00-00"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-15", "name": "1848 Revolution Memorial Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-08-20", "name": "State Foundation Day"},
+        {"date": "2028-10-23", "name": "1956 Revolution Memorial Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-12-24", "name": "Christmas Eve"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://njt.jog.gov.hu/jogszabaly/2012-1-00-00"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-15", "name": "1848 Revolution Memorial Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-08-20", "name": "State Foundation Day"},
+        {"date": "2029-10-23", "name": "1956 Revolution Memorial Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-12-24", "name": "Christmas Eve"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Days off next to a holiday, and the Saturdays worked in return", "expected": null}
+      ]
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "country": "LV",
+  "name": "Latvia",
+  "authority": "Likums par svētku, atceres un atzīmējamām dienām",
+  "note": "Holidays under section 1 of the law. May 4, November 18 and the closing day of the national Song and Dance Festival are replaced by the next working day when they fall on a weekend.",
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam", "what": "Changes to section 1, and one-off days added to it"},
+    {"when": "yearly", "months": [5, 6, 7], "where": "https://www.vestnesis.lv/", "what": "The order that moves working days of state institutions, which may be given up"}
+  ],
+  "pages": [
+    {"url": "https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam", "find": "^\\d+\\. (janvār|maij|jūnij|novembr|decembr)|svētku dien|^\\d{4}\\. gada|noslēguma dien", "may_be_empty": false}
+  ],
+  "publishers": {
+    "eur-lex.europa.eu": {"name": "EUR-Lex, Official Journal of the European Union", "type": "law"},
+    "likumi.lv": {"name": "Likumi.lv, Latvijas Vēstnesis", "type": "law"},
+    "lvportals.lv": {"name": "LV portāls, Latvijas Vēstnesis", "type": "government"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "public_employees", "text": "Working days that the government moves for state institutions: in 2026 January 2 and one day in June"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "One-off days, and the closing day of the Song and Dance Festival every five years"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-05", "name": "Easter Sunday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-04", "name": "Independence Restoration Day"},
+        {"date": "2026-05-10", "name": "Mother's Day"},
+        {"date": "2026-05-24", "name": "Whit Sunday"},
+        {"date": "2026-06-23", "name": "Midsummer Eve"},
+        {"date": "2026-06-24", "name": "Midsummer Day"},
+        {"date": "2026-11-18", "name": "Proclamation Day"},
+        {"date": "2026-12-24", "name": "Christmas Eve"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Second Day of Christmas"},
+        {"date": "2026-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606571"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-28", "name": "Easter Sunday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-04", "name": "Independence Restoration Day"},
+        {"date": "2027-05-09", "name": "Mother's Day"},
+        {"date": "2027-05-16", "name": "Whit Sunday"},
+        {"date": "2027-06-23", "name": "Midsummer Eve"},
+        {"date": "2027-06-24", "name": "Midsummer Day"},
+        {"date": "2027-11-18", "name": "Proclamation Day"},
+        {"date": "2027-12-24", "name": "Christmas Eve"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Second Day of Christmas"},
+        {"date": "2027-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam",
+        "https://lvportals.lv/dienaskartiba/388469-nakamie-visparejie-latviesu-dziesmu-un-deju-svetki-notiks-2028-gada-vasara-2026"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-04", "name": "Independence Restoration Day"},
+        {"date": "2028-05-14", "name": "Mother's Day"},
+        {"date": "2028-06-04", "name": "Whit Sunday"},
+        {"date": "2028-06-23", "name": "Midsummer Eve"},
+        {"date": "2028-06-24", "name": "Midsummer Day"},
+        {"date": "2028-07-09", "name": "Closing Day of the Song and Dance Festival"},
+        {"date": "2028-07-10", "name": "Substitute Holiday"},
+        {"date": "2028-11-18", "name": "Proclamation Day"},
+        {"date": "2028-11-20", "name": "Substitute Holiday"},
+        {"date": "2028-12-24", "name": "Christmas Eve"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Second Day of Christmas"},
+        {"date": "2028-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-01", "name": "Easter Sunday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-04", "name": "Independence Restoration Day"},
+        {"date": "2029-05-13", "name": "Mother's Day"},
+        {"date": "2029-05-20", "name": "Whit Sunday"},
+        {"date": "2029-06-23", "name": "Midsummer Eve"},
+        {"date": "2029-06-24", "name": "Midsummer Day"},
+        {"date": "2029-11-18", "name": "Proclamation Day"},
+        {"date": "2029-11-19", "name": "Substitute Holiday"},
+        {"date": "2029-12-24", "name": "Christmas Eve"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Second Day of Christmas"},
+        {"date": "2029-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
