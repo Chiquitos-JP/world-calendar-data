@@ -76,6 +76,12 @@ Each rule has a number, the reason, and how it is kept.
     European Medicines Agency shows them, and still shows November 17, which stopped being a day of rest in 2025.
     *Kept by:* a person, who reads the law and not only a list; `, except in 2026` in a rule keeps the reason visible.
 
+19. **Years that fit do not prove a case they never had.** Before adding a year, list the holidays that fall on a weekend
+    in it, and read the source for each weekday that no earlier year had.
+    *Why:* Canada Day is July 2 when July 1 is a Sunday. The calculation fitted 2026 to 2028, where that never happens, and
+    was wrong for 2029.
+    *Kept by:* a person, who reads the exceptions in the source and not only the comparison.
+
 ## For readers of the data
 
 Fetch only the countries you need, one file each. If a file cannot be fetched or parsed, keep your last good copy of
