@@ -1,0 +1,140 @@
+{
+  "country": "MK",
+  "name": "North Macedonia",
+  "authority": "Закон за празниците (21/98, 18/07); програма за неработни денови на Министерството за економија и труд",
+  "note": "When a holiday falls on a Sunday, the next Monday is off too. One on a Saturday is not replaced.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [10, 11, 12], "where": "https://www.mtsp.gov.mk/", "what": "The programme of days off (неработни денови) for the next year"},
+    {"when": "before_event", "months": [3], "where": "https://republika.mk/", "what": "The day of Ramazan Bajram"}
+  ],
+  "pages": [
+    {"url": "https://neradni-dani.com/mk/nerabotni-denovi-{next_year}.php", "find": "(?i)паѓа во недела|Бајрам", "may_be_empty": true}
+  ],
+  "publishers": {
+    "kurir.mk": {"name": "Курир", "type": "news"},
+    "republika.mk": {"name": "Република", "type": "news"},
+    "centar.mk": {"name": "Центар", "type": "news"},
+    "www.femina.mk": {"name": "Femina", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The programme of the ministry was read in the press; it was not found on the site of the ministry. The law was not opened either.", "look_again": null},
+    {"kind": "weak_source", "text": "That a religious holiday on a Sunday also gives a Monday (January 8, 2029) follows from the list for 2024, when January 7 was a Sunday.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "optional", "text": "Days off for one faith or community only: Christmas Eve, Epiphany, Good Friday and the Dormition for Orthodox believers; Catholic feasts; Kurban Bajram for Muslims; Yom Kippur; the days of the Albanian, Turkish, Serbian, Roma, Vlach and Bosniak communities"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The moon, for Ramazan Bajram"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://kurir.mk/vesti/makedonija/nerabotni-denovi-vo-2026-godina/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2026-03-20", "name": "Ramazan Bajram (Eid al-Fitr)"},
+        {"date": "2026-04-13", "name": "Orthodox Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-24", "name": "Saints Cyril and Methodius Day"},
+        {"date": "2026-05-25", "name": "Saints Cyril and Methodius Day (in lieu)"},
+        {"date": "2026-08-02", "name": "Republic Day (Ilinden)"},
+        {"date": "2026-08-03", "name": "Republic Day (Ilinden) (in lieu)"},
+        {"date": "2026-09-08", "name": "Independence Day"},
+        {"date": "2026-10-11", "name": "Day of the People's Uprising"},
+        {"date": "2026-10-12", "name": "Day of the People's Uprising (in lieu)"},
+        {"date": "2026-10-23", "name": "Day of the Macedonian Revolutionary Struggle"},
+        {"date": "2026-12-08", "name": "Saint Clement of Ohrid Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://republika.mk/zhivot/2027-ke-pochne-so-prodolzhen-vikend-mtsp-ja-objavi-programata-na-nerabotni-denovi/",
+        "https://centar.mk/blog/2026/11/08/objaveni-nerabotnite-denovi-za-2027-godina-pet-prodolzheni-vikendi-dva-praznika-pagaat-vo-sabota-eve-go-tselosniot-spisok/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2027-03-09", "name": "Ramazan Bajram (Eid al-Fitr)"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-03", "name": "Orthodox Easter Monday"},
+        {"date": "2027-05-24", "name": "Saints Cyril and Methodius Day"},
+        {"date": "2027-08-02", "name": "Republic Day (Ilinden)"},
+        {"date": "2027-09-08", "name": "Independence Day"},
+        {"date": "2027-10-11", "name": "Day of the People's Uprising"},
+        {"date": "2027-10-23", "name": "Day of the Macedonian Revolutionary Struggle"},
+        {"date": "2027-12-08", "name": "Saint Clement of Ohrid Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Ramazan Bajram (Eid al-Fitr)"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://kurir.mk/vesti/makedonija/nerabotni-denovi-vo-2026-godina/",
+        "https://www.femina.mk/kalendar-so-nerabotni-denovi-za-2024-godina"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2028-04-17", "name": "Orthodox Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-24", "name": "Saints Cyril and Methodius Day"},
+        {"date": "2028-08-02", "name": "Republic Day (Ilinden)"},
+        {"date": "2028-09-08", "name": "Independence Day"},
+        {"date": "2028-10-11", "name": "Day of the People's Uprising"},
+        {"date": "2028-10-23", "name": "Day of the Macedonian Revolutionary Struggle"},
+        {"date": "2028-12-08", "name": "Saint Clement of Ohrid Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Ramazan Bajram (Eid al-Fitr)", "expected": "2028-02-26"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://kurir.mk/vesti/makedonija/nerabotni-denovi-vo-2026-godina/",
+        "https://www.femina.mk/kalendar-so-nerabotni-denovi-za-2024-godina"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2029-01-08", "name": "Orthodox Christmas Day (in lieu)"},
+        {"date": "2029-04-09", "name": "Orthodox Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-24", "name": "Saints Cyril and Methodius Day"},
+        {"date": "2029-08-02", "name": "Republic Day (Ilinden)"},
+        {"date": "2029-09-08", "name": "Independence Day"},
+        {"date": "2029-10-11", "name": "Day of the People's Uprising"},
+        {"date": "2029-10-23", "name": "Day of the Macedonian Revolutionary Struggle"},
+        {"date": "2029-12-08", "name": "Saint Clement of Ohrid Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Ramazan Bajram (Eid al-Fitr)", "expected": "2029-02-14"}
+      ]
+    }
+  }
+}

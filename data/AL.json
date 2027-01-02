@@ -1,0 +1,173 @@
+{
+  "country": "AL",
+  "name": "Albania",
+  "authority": "Ligji nr. 7651, datë 21.12.1992; Kodi i Punës, neni 87; Banka e Shqipërisë (calendar)",
+  "note": "A holiday on a Saturday or a Sunday gives the next working day off as well. Two on the same weekend give Monday and Tuesday. Easter Monday is off for this reason. In 2028 both Easters fall on the same Sunday and give one Monday.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12], "where": "https://www.bankofalbania.org/Shtypi/Kalendare/", "what": "The calendar of official holidays of the next year"},
+    {"when": "before_event", "months": [3, 5], "where": "https://www.bankofalbania.org/Shtypi/Kalendare/", "what": "A second notice if the day of one of the two Bajrams moves"}
+  ],
+  "pages": [
+    {"url": "https://www.bankofalbania.org/Shtypi/Kalendari_i_festave_zyrtare_per_vitin_2027/", "find": "\\d\\d\\.\\d\\d\\.20\\d\\d|është e mbyllur", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.bankofalbania.org": {"name": "Banka e Shqipërisë", "type": "public_body"},
+    "festazyrtare.al": {"name": "FestaZyrtare.al (quotes the laws)", "type": "other"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The two laws were read only as quoted by a calendar site. The lists for 2026 and 2027 are those of the central bank.", "look_again": null},
+    {"kind": "weak_source", "text": "No notice was found that confirms the two Bajrams of 2026. March 20 and May 27 come from the calendar of the central bank, made before the year.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The moon, for the two Bajrams"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.bankofalbania.org/Shtypi/Kalendari_i_festave_zyrtare_2026/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday"},
+        {"date": "2026-03-14", "name": "Summer Day"},
+        {"date": "2026-03-16", "name": "Summer Day (in lieu)"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-22", "name": "Nevruz"},
+        {"date": "2026-03-23", "name": "Nevruz (in lieu)"},
+        {"date": "2026-04-05", "name": "Catholic Easter Sunday"},
+        {"date": "2026-04-06", "name": "Catholic Easter Sunday (in lieu)"},
+        {"date": "2026-04-12", "name": "Orthodox Easter Sunday"},
+        {"date": "2026-04-13", "name": "Orthodox Easter Sunday (in lieu)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-09-05", "name": "Saint Teresa Day"},
+        {"date": "2026-09-07", "name": "Saint Teresa Day (in lieu)"},
+        {"date": "2026-11-22", "name": "Alphabet Day"},
+        {"date": "2026-11-23", "name": "Alphabet Day (in lieu)"},
+        {"date": "2026-11-28", "name": "Flag and Independence Day"},
+        {"date": "2026-11-29", "name": "Liberation Day"},
+        {"date": "2026-11-30", "name": "Flag and Independence Day (in lieu)"},
+        {"date": "2026-12-01", "name": "Liberation Day (in lieu)"},
+        {"date": "2026-12-08", "name": "National Youth Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.bankofalbania.org/Shtypi/Kalendari_i_festave_zyrtare_per_vitin_2027/",
+        "https://festazyrtare.al/dite-pushimi-2027.html"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "New Year Holiday"},
+        {"date": "2027-01-04", "name": "New Year Holiday (in lieu)"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-14", "name": "Summer Day"},
+        {"date": "2027-03-15", "name": "Summer Day (in lieu)"},
+        {"date": "2027-03-22", "name": "Nevruz"},
+        {"date": "2027-03-28", "name": "Catholic Easter Sunday"},
+        {"date": "2027-03-29", "name": "Catholic Easter Sunday (in lieu)"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-02", "name": "Orthodox Easter Sunday"},
+        {"date": "2027-05-03", "name": "Labour Day (in lieu)"},
+        {"date": "2027-05-04", "name": "Orthodox Easter Sunday (in lieu)"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha (in lieu)"},
+        {"date": "2027-09-05", "name": "Saint Teresa Day"},
+        {"date": "2027-09-06", "name": "Saint Teresa Day (in lieu)"},
+        {"date": "2027-11-22", "name": "Alphabet Day"},
+        {"date": "2027-11-28", "name": "Flag and Independence Day"},
+        {"date": "2027-11-29", "name": "Liberation Day"},
+        {"date": "2027-11-30", "name": "Flag and Independence Day (in lieu)"},
+        {"date": "2027-12-08", "name": "National Youth Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-27", "name": "Christmas Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha (in lieu)"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://festazyrtare.al/dite-pushimi-2028.html",
+        "https://festazyrtare.al/dite-pushimi-2029.html"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-02", "name": "New Year Holiday"},
+        {"date": "2028-01-03", "name": "New Year's Day (in lieu)"},
+        {"date": "2028-01-04", "name": "New Year Holiday (in lieu)"},
+        {"date": "2028-03-14", "name": "Summer Day"},
+        {"date": "2028-03-22", "name": "Nevruz"},
+        {"date": "2028-04-16", "name": "Catholic Easter Sunday; Orthodox Easter Sunday"},
+        {"date": "2028-04-17", "name": "Catholic Easter Sunday and Orthodox Easter Sunday (in lieu)"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-09-05", "name": "Saint Teresa Day"},
+        {"date": "2028-11-22", "name": "Alphabet Day"},
+        {"date": "2028-11-28", "name": "Flag and Independence Day"},
+        {"date": "2028-11-29", "name": "Liberation Day"},
+        {"date": "2028-12-08", "name": "National Youth Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Fitr (in lieu)", "expected": "2028-02-28"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://festazyrtare.al/dite-pushimi-2028.html",
+        "https://festazyrtare.al/dite-pushimi-2029.html"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "New Year Holiday"},
+        {"date": "2029-03-14", "name": "Summer Day"},
+        {"date": "2029-03-22", "name": "Nevruz"},
+        {"date": "2029-04-01", "name": "Catholic Easter Sunday"},
+        {"date": "2029-04-02", "name": "Catholic Easter Sunday (in lieu)"},
+        {"date": "2029-04-08", "name": "Orthodox Easter Sunday"},
+        {"date": "2029-04-09", "name": "Orthodox Easter Sunday (in lieu)"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-09-05", "name": "Saint Teresa Day"},
+        {"date": "2029-11-22", "name": "Alphabet Day"},
+        {"date": "2029-11-28", "name": "Flag and Independence Day"},
+        {"date": "2029-11-29", "name": "Liberation Day"},
+        {"date": "2029-12-08", "name": "National Youth Day"},
+        {"date": "2029-12-10", "name": "National Youth Day (in lieu)"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"}
+      ]
+    }
+  }
+}
