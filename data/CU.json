@@ -56,7 +56,7 @@
     },
     "2027": {
       "status": "computed",
-      "state": "provisional",
+      "state": "partial",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.radioprogreso.icrt.cu/ministerio-de-trabajo-y-seguridad-social-informa-tratamiento-laboral-y-salarial-para-dias-feriados/",
@@ -65,7 +65,6 @@
       "holidays": [
         {"date": "2027-01-01", "name": "Triumph of the Revolution"},
         {"date": "2027-01-02", "name": "New Year Holiday"},
-        {"date": "2027-03-26", "name": "Good Friday"},
         {"date": "2027-05-01", "name": "Labour Day"},
         {"date": "2027-07-25", "name": "Commemoration of the Assault on Moncada"},
         {"date": "2027-07-26", "name": "Day of National Rebellion"},
@@ -76,14 +75,14 @@
         {"date": "2027-12-31", "name": "New Year's Eve"}
       ],
       "working_days": [],
-      "may_move": [
-        {"date": "2027-03-26", "name": "Good Friday"}
-      ],
-      "pending": []
+      "may_move": [],
+      "pending": [
+        {"name": "Good Friday", "expected": "2027-03-26"}
+      ]
     },
     "2028": {
       "status": "computed",
-      "state": "provisional",
+      "state": "partial",
       "checked_on": null,
       "sources": [
         "https://www.radioprogreso.icrt.cu/ministerio-de-trabajo-y-seguridad-social-informa-tratamiento-laboral-y-salarial-para-dias-feriados/",
@@ -92,7 +91,6 @@
       "holidays": [
         {"date": "2028-01-01", "name": "Triumph of the Revolution"},
         {"date": "2028-01-02", "name": "New Year Holiday"},
-        {"date": "2028-04-14", "name": "Good Friday"},
         {"date": "2028-05-01", "name": "Labour Day"},
         {"date": "2028-07-25", "name": "Commemoration of the Assault on Moncada"},
         {"date": "2028-07-26", "name": "Day of National Rebellion"},
@@ -102,14 +100,14 @@
         {"date": "2028-12-31", "name": "New Year's Eve"}
       ],
       "working_days": [],
-      "may_move": [
-        {"date": "2028-04-14", "name": "Good Friday"}
-      ],
-      "pending": []
+      "may_move": [],
+      "pending": [
+        {"name": "Good Friday", "expected": "2028-04-14"}
+      ]
     },
     "2029": {
       "status": "computed",
-      "state": "provisional",
+      "state": "partial",
       "checked_on": null,
       "sources": [
         "https://www.radioprogreso.icrt.cu/ministerio-de-trabajo-y-seguridad-social-informa-tratamiento-laboral-y-salarial-para-dias-feriados/",
@@ -118,7 +116,6 @@
       "holidays": [
         {"date": "2029-01-01", "name": "Triumph of the Revolution"},
         {"date": "2029-01-02", "name": "New Year Holiday"},
-        {"date": "2029-03-30", "name": "Good Friday"},
         {"date": "2029-05-01", "name": "Labour Day"},
         {"date": "2029-07-25", "name": "Commemoration of the Assault on Moncada"},
         {"date": "2029-07-26", "name": "Day of National Rebellion"},
@@ -128,10 +125,10 @@
         {"date": "2029-12-31", "name": "New Year's Eve"}
       ],
       "working_days": [],
-      "may_move": [
-        {"date": "2029-03-30", "name": "Good Friday"}
-      ],
-      "pending": []
+      "may_move": [],
+      "pending": [
+        {"name": "Good Friday", "expected": "2029-03-30"}
+      ]
     }
   }
 }

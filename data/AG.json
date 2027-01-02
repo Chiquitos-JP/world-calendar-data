@@ -61,7 +61,7 @@
     },
     "2027": {
       "status": "computed",
-      "state": "provisional",
+      "state": "partial",
       "checked_on": "2027-01-02",
       "sources": [
         "https://laws.gov.ag/wp-content/uploads/2020/02/No.-23-of-2019-Public-Holidays-Amendment-Act-2019.pdf",
@@ -77,7 +77,6 @@
         {"date": "2027-05-17", "name": "Whit Monday"},
         {"date": "2027-08-02", "name": "Carnival Monday"},
         {"date": "2027-08-03", "name": "Carnival Tuesday"},
-        {"date": "2027-09-09", "name": "National Day of Prayer"},
         {"date": "2027-11-01", "name": "Independence Day"},
         {"date": "2027-12-09", "name": "V.C. Bird Day"},
         {"date": "2027-12-25", "name": "Christmas Day"},
@@ -86,14 +85,14 @@
         {"date": "2027-12-28", "name": "Boxing Day (in lieu)"}
       ],
       "working_days": [],
-      "may_move": [
-        {"date": "2027-09-09", "name": "National Day of Prayer"}
-      ],
-      "pending": []
+      "may_move": [],
+      "pending": [
+        {"name": "National Day of Prayer", "expected": "2027-09-09"}
+      ]
     },
     "2028": {
       "status": "computed",
-      "state": "provisional",
+      "state": "partial",
       "checked_on": null,
       "sources": [
         "https://laws.gov.ag/wp-content/uploads/2020/02/No.-23-of-2019-Public-Holidays-Amendment-Act-2019.pdf",
@@ -108,7 +107,6 @@
         {"date": "2028-06-05", "name": "Whit Monday"},
         {"date": "2028-08-07", "name": "Carnival Monday"},
         {"date": "2028-08-08", "name": "Carnival Tuesday"},
-        {"date": "2028-09-14", "name": "National Day of Prayer"},
         {"date": "2028-11-01", "name": "Independence Day"},
         {"date": "2028-12-09", "name": "V.C. Bird Day"},
         {"date": "2028-12-11", "name": "V.C. Bird Day (in lieu)"},
@@ -116,14 +114,14 @@
         {"date": "2028-12-26", "name": "Boxing Day"}
       ],
       "working_days": [],
-      "may_move": [
-        {"date": "2028-09-14", "name": "National Day of Prayer"}
-      ],
-      "pending": []
+      "may_move": [],
+      "pending": [
+        {"name": "National Day of Prayer", "expected": "2028-09-14"}
+      ]
     },
     "2029": {
       "status": "computed",
-      "state": "provisional",
+      "state": "partial",
       "checked_on": null,
       "sources": [
         "https://laws.gov.ag/wp-content/uploads/2020/02/No.-23-of-2019-Public-Holidays-Amendment-Act-2019.pdf",
@@ -138,7 +136,6 @@
         {"date": "2029-05-21", "name": "Whit Monday"},
         {"date": "2029-08-06", "name": "Carnival Monday"},
         {"date": "2029-08-07", "name": "Carnival Tuesday"},
-        {"date": "2029-09-13", "name": "National Day of Prayer"},
         {"date": "2029-11-01", "name": "Independence Day"},
         {"date": "2029-12-09", "name": "V.C. Bird Day"},
         {"date": "2029-12-10", "name": "V.C. Bird Day (in lieu)"},
@@ -146,10 +143,10 @@
         {"date": "2029-12-26", "name": "Boxing Day"}
       ],
       "working_days": [],
-      "may_move": [
-        {"date": "2029-09-13", "name": "National Day of Prayer"}
-      ],
-      "pending": []
+      "may_move": [],
+      "pending": [
+        {"name": "National Day of Prayer", "expected": "2029-09-13"}
+      ]
     }
   }
 }

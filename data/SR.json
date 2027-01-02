@@ -67,7 +67,7 @@
     },
     "2027": {
       "status": "computed",
-      "state": "provisional",
+      "state": "partial",
       "checked_on": "2027-01-02",
       "sources": [
         "https://sris.sr/wp-content/uploads/2025/01/S.B.-2024-no.-167-Algemene-termijnenwet.pdf",
@@ -76,7 +76,6 @@
       ],
       "holidays": [
         {"date": "2027-01-01", "name": "New Year's Day"},
-        {"date": "2027-02-06", "name": "Chinese New Year"},
         {"date": "2027-03-09", "name": "Eid al-Fitr"},
         {"date": "2027-03-22", "name": "Holi Phagwa"},
         {"date": "2027-03-26", "name": "Good Friday"},
@@ -93,13 +92,14 @@
       ],
       "working_days": [],
       "may_move": [
-        {"date": "2027-02-06", "name": "Chinese New Year"},
         {"date": "2027-03-09", "name": "Eid al-Fitr"},
         {"date": "2027-03-22", "name": "Holi Phagwa"},
         {"date": "2027-05-16", "name": "Eid al-Adha"},
         {"date": "2027-10-28", "name": "Divali"}
       ],
-      "pending": []
+      "pending": [
+        {"name": "Chinese New Year", "expected": "2027-02-06"}
+      ]
     },
     "2028": {
       "status": "computed",

@@ -10,7 +10,8 @@
     {"when": "yearly", "months": [11, 12], "where": "https://dominica.gov.dm/about-dominica/public-holidays", "what": "The list for the next years; the page is filled by a script from a JSON file for each year"}
   ],
   "pages": [
-    {"url": "https://dominica.gov.dm/images/json/2027_public_holidays.json", "find": "(?i)20(27|28)", "may_be_empty": false}
+    {"url": "https://dominica.gov.dm/images/json/{year}_public_holidays.json", "find": "\"date_observed\"|\"holiday\"", "may_be_empty": false},
+    {"url": "https://dominica.gov.dm/images/json/{next_year}_public_holidays.json", "find": "\"date_observed\"|\"holiday\"", "may_be_empty": true}
   ],
   "publishers": {
     "www.dominica.gov.dm": {"name": "Laws of Dominica (Government of Dominica)", "type": "law"},
