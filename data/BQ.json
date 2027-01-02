@@ -1,0 +1,133 @@
+{
+  "country": "BQ",
+  "name": "Bonaire, Sint Eustatius and Saba",
+  "authority": "Arbeidsregeling 2000, artikel 23; Rijksdienst Caribisch Nederland (yearly list)",
+  "note": "The three islands are special municipalities of the Netherlands. Only the days that all three share are listed; each island has more of its own. Holidays stay on their date. Only Labour Day moves to the next working day when May 1 is a Sunday. An employee is paid for a holiday on a normal working day, and the employer decides whether to open.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [12, 1], "where": "https://www.rijksdienstcn.com/sociale-zaken-werk/arbeid/officiele-feestdagen", "what": "The list of the next year"}
+  ],
+  "pages": [
+    {"url": "https://www.rijksdienstcn.com/sociale-zaken-werk/arbeid/officiele-feestdagen", "find": "(?i)20\\d\\d", "may_be_empty": false}
+  ],
+  "publishers": {
+    "english.rijksdienstcn.com": {"name": "Rijksdienst Caribisch Nederland", "type": "government"},
+    "www.rijksdienstcn.com": {"name": "Rijksdienst Caribisch Nederland", "type": "government"},
+    "lokaleregelgeving.overheid.nl": {"name": "Overheid.nl, local regulations", "type": "law"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "The regulation also names December 15 (Kingdom Day), but the official list for 2027 leaves it out. It was read in the version of the former Netherlands Antilles; the present text of the labour act for the islands was not opened.", "look_again": null},
+    {"kind": "weak_source", "text": "For Carnival Monday on Saba in 2027 the English list says July 28 and the Dutch list August 2.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Bonaire: the day after the carnival parade, Dia di Rincon (April 30) and Bonaire Day (September 6)"},
+    {"kind": "regional", "text": "Sint Eustatius: the day after the carnival parade, Emancipation Day (July 1) and Statia Day (November 16)"},
+    {"kind": "regional", "text": "Saba: the day after the carnival parade and Saba Day (first Friday in December)"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "easter-2", "name": "Good Friday"}, {"day": "easter", "name": "Easter Sunday"}, {"day": "easter+1", "name": "Easter Monday"}, {"day": "04-27", "name": "King's Day"}, {"day": "05-01", "name": "Labour Day"}, {"day": "easter+39", "name": "Ascension Day"}, {"day": "easter+49", "name": "Whit Sunday"}, {"day": "12-25", "name": "Christmas Day"}, {"day": "12-26", "name": "Boxing Day"}],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://lokaleregelgeving.overheid.nl/CVDR10375/1",
+        "https://english.rijksdienstcn.com/social-affairs-work/employment/official-holidays",
+        "https://www.rijksdienstcn.com/sociale-zaken-werk/arbeid/officiele-feestdagen"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-05", "name": "Easter Sunday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-27", "name": "King's Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-24", "name": "Whit Sunday"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://english.rijksdienstcn.com/social-affairs-work/employment/official-holidays",
+        "https://www.rijksdienstcn.com/sociale-zaken-werk/arbeid/officiele-feestdagen",
+        "https://lokaleregelgeving.overheid.nl/CVDR10375/1"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-28", "name": "Easter Sunday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-27", "name": "King's Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-16", "name": "Whit Sunday"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://lokaleregelgeving.overheid.nl/CVDR10375/1",
+        "https://english.rijksdienstcn.com/social-affairs-work/employment/official-holidays",
+        "https://www.rijksdienstcn.com/sociale-zaken-werk/arbeid/officiele-feestdagen"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-04-27", "name": "King's Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-04", "name": "Whit Sunday"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://lokaleregelgeving.overheid.nl/CVDR10375/1",
+        "https://english.rijksdienstcn.com/social-affairs-work/employment/official-holidays",
+        "https://www.rijksdienstcn.com/sociale-zaken-werk/arbeid/officiele-feestdagen"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-01", "name": "Easter Sunday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-27", "name": "King's Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-20", "name": "Whit Sunday"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "country": "AI",
+  "name": "Anguilla",
+  "authority": "Public Holidays Act (R.S.A. c. P130) and Public Holidays Regulations; yearly circular of the Ministry of Home Affairs",
+  "note": "British Overseas Territory. When a fixed holiday falls on a Saturday or Sunday, the next Monday is a holiday too (the Tuesday if that Monday is taken). For National Heroes and Heroines Day (December 19) it is the Friday before. The day of the King's Birthday is set each year.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [10, 11, 12, 1], "where": "https://anguillafocus.com/?s=public+holidays", "what": "The list of the next year, with the day of the King's Birthday and any one-off day. The government page (gov.ai, public holidays for the year) has to be opened by hand"}
+  ],
+  "pages": [
+    {"url": "https://anguillafocus.com/?s=public+holidays", "find": "(?i)public holiday", "may_be_empty": false}
+  ],
+  "publishers": {
+    "laws.gov.ai": {"name": "Government of Anguilla, Laws of Anguilla", "type": "law"},
+    "anguillafocus.com": {"name": "Anguilla Focus", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The yearly list on gov.ai refuses programs. The lists of 2026 and 2027 were read in Anguilla Focus.", "look_again": null},
+    {"kind": "may_change", "text": "The regulations were read as of December 2010. They still call December 19 Separation Day.", "look_again": null},
+    {"kind": "may_change", "text": "The King's Birthday follows no fixed rule: June 22 in 2026 and June 14 in 2027. The days expected for 2028 and 2029 are a guess from the usual date in the United Kingdom.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Easter Sunday, which the regulations also name"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly circular, for the King's Birthday"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://laws.gov.ai/storage/pdfs/2010%20AXA%20Revised%20Statutes%20and%20Regulations/PDF%20(Regulations)/P-R.R.A.s/P130-Public%20Holidays%20Regulations.pdf",
+        "https://anguillafocus.com/mark-your-calendar-anguillas-2026-public-holiday-dates-announced/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-02", "name": "James Ronald Webster Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-05-30", "name": "Anguilla Day"},
+        {"date": "2026-06-01", "name": "Anguilla Day (in lieu)"},
+        {"date": "2026-06-22", "name": "King's Birthday"},
+        {"date": "2026-08-03", "name": "August Monday"},
+        {"date": "2026-08-06", "name": "August Thursday"},
+        {"date": "2026-08-07", "name": "Constitution Day"},
+        {"date": "2026-12-18", "name": "National Heroes and Heroines Day (in lieu)"},
+        {"date": "2026-12-19", "name": "National Heroes and Heroines Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"},
+        {"date": "2026-12-28", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://laws.gov.ai/storage/pdfs/2010%20AXA%20Revised%20Statutes%20and%20Regulations/PDF%20(Regulations)/P-R.R.A.s/P130-Public%20Holidays%20Regulations.pdf",
+        "https://anguillafocus.com/mark-your-calendar-the-full-list-of-anguillas-15-public-holidays-in-2027/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-02", "name": "James Ronald Webster Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-03", "name": "Labour Day (in lieu)"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-05-30", "name": "Anguilla Day"},
+        {"date": "2027-05-31", "name": "Anguilla Day (in lieu)"},
+        {"date": "2027-06-01", "name": "60th Anniversary of the Anguilla Revolution (one time only)"},
+        {"date": "2027-06-14", "name": "King's Birthday"},
+        {"date": "2027-08-02", "name": "August Monday"},
+        {"date": "2027-08-05", "name": "August Thursday"},
+        {"date": "2027-08-06", "name": "Constitution Day"},
+        {"date": "2027-12-17", "name": "National Heroes and Heroines Day (in lieu)"},
+        {"date": "2027-12-19", "name": "National Heroes and Heroines Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"},
+        {"date": "2027-12-27", "name": "Christmas Day (in lieu)"},
+        {"date": "2027-12-28", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://laws.gov.ai/storage/pdfs/2010%20AXA%20Revised%20Statutes%20and%20Regulations/PDF%20(Regulations)/P-R.R.A.s/P130-Public%20Holidays%20Regulations.pdf",
+        "https://anguillafocus.com/mark-your-calendar-the-full-list-of-anguillas-15-public-holidays-in-2027/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-03", "name": "New Year's Day (in lieu)"},
+        {"date": "2028-03-02", "name": "James Ronald Webster Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-30", "name": "Anguilla Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-08-07", "name": "August Monday"},
+        {"date": "2028-08-10", "name": "August Thursday"},
+        {"date": "2028-08-11", "name": "Constitution Day"},
+        {"date": "2028-12-19", "name": "National Heroes and Heroines Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "King's Birthday", "expected": "2028-06-12"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://laws.gov.ai/storage/pdfs/2010%20AXA%20Revised%20Statutes%20and%20Regulations/PDF%20(Regulations)/P-R.R.A.s/P130-Public%20Holidays%20Regulations.pdf",
+        "https://anguillafocus.com/mark-your-calendar-the-full-list-of-anguillas-15-public-holidays-in-2027/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-02", "name": "James Ronald Webster Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-05-30", "name": "Anguilla Day"},
+        {"date": "2029-08-06", "name": "August Monday"},
+        {"date": "2029-08-09", "name": "August Thursday"},
+        {"date": "2029-08-10", "name": "Constitution Day"},
+        {"date": "2029-12-19", "name": "National Heroes and Heroines Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "King's Birthday", "expected": "2029-06-11"}
+      ]
+    }
+  }
+}

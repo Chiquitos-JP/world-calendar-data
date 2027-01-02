@@ -1,0 +1,140 @@
+{
+  "country": "SH",
+  "name": "Saint Helena",
+  "authority": "Public Holidays Ordinance, 1945; St Helena Government (yearly notice)",
+  "note": "This file is for the island of Saint Helena, part of the British Overseas Territory of Saint Helena, Ascension and Tristan da Cunha. Ascension has the same ordinance with Ascension Day in place of Saint Helena Day. Tristan da Cunha also keeps Anniversary Day (August 14) and Ratting Day, named each year (June 12 in 2026). When Christmas falls on a weekend, the next Tuesday is a holiday. For the others the Governor picks the Friday before or the Monday after.",
+  "next_year_by": 9,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [8, 9, 10, 11], "where": "https://www.sainthelena.gov.sh/", "what": "The public notice \"Public and Government Holidays\" of the next year, and proclamations in the gazette"}
+  ],
+  "pages": [
+    {"url": "https://www.sainthelena.gov.sh/?s=public+holidays", "find": "(?i)public.*holidays? *20\\d\\d|holidays 20\\d\\d", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.sainthelena.gov.sh": {"name": "St Helena Government", "type": "government"},
+    "web.archive.org": {"name": "Internet Archive (copies of the ordinances from sainthelena.gov.sh)", "type": "law_copy"},
+    "sainthelenaisland.info": {"name": "Saint Helena Island Info", "type": "other"},
+    "www.tristandc.com": {"name": "Tristan da Cunha website", "type": "other"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "The King's Birthday was November 13 in 2026 and is November 12 in 2027, the Friday nearest to November 14. The days expected for 2028 and 2029 follow that pattern.", "look_again": null},
+    {"kind": "may_change", "text": "In 2028 Saint Helena Day is a Sunday. Monday, May 22 follows the choice made in 2023; the Governor could pick the Friday. In 2029 Saint Helena Day and Whit Monday are the same day, and no extra day is known.", "look_again": null},
+    {"kind": "weak_source", "text": "New Year's Day, Whit Monday and the August Bank Holiday are called government holidays and are not in the ordinance. A local site says that businesses close on them too.", "look_again": null},
+    {"kind": "source_not_opened", "text": "No yearly list for Ascension or Tristan da Cunha was found.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Ascension Day on Ascension and Tristan da Cunha; Anniversary Day and Ratting Day on Tristan da Cunha"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly notice, for the King's Birthday and days in lieu"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.sainthelena.gov.sh/app/uploads/2025/08/Public-Notice-Public-Holidays-2026.pdf",
+        "https://www.sainthelena.gov.sh/app/uploads/2025/08/EX-GAZ-97-Proclamation-Boxing-Day-2026.pdf",
+        "https://web.archive.org/web/20231129081100/https://www.sainthelena.gov.sh/wp-content/uploads/2013/01/Public-Holidays-Ordinance.pdf",
+        "https://web.archive.org/web/20240610184146/https://www.sainthelena.gov.sh/wp-content/uploads/2017/12/Public-Holidays-Asc-Ordinance.pdf",
+        "https://www.tristandc.com/newsratting.php"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-21", "name": "Saint Helena Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-08-31", "name": "August Bank Holiday"},
+        {"date": "2026-11-13", "name": "King's Birthday"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"},
+        {"date": "2026-12-28", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.sainthelena.gov.sh/app/uploads/2026/08/PN-Public-Holidays-2027.pdf",
+        "https://www.sainthelena.gov.sh/app/uploads/2026/08/EX-GAZ-83-Proclamation_Boxing-Day-2027.pdf",
+        "https://web.archive.org/web/20231129081100/https://www.sainthelena.gov.sh/wp-content/uploads/2013/01/Public-Holidays-Ordinance.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-05-21", "name": "Saint Helena Day"},
+        {"date": "2027-08-30", "name": "August Bank Holiday"},
+        {"date": "2027-11-12", "name": "King's Birthday"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"},
+        {"date": "2027-12-27", "name": "Boxing Day (in lieu)"},
+        {"date": "2027-12-28", "name": "Christmas Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://web.archive.org/web/20231129081100/https://www.sainthelena.gov.sh/wp-content/uploads/2013/01/Public-Holidays-Ordinance.pdf",
+        "https://www.sainthelena.gov.sh/app/uploads/2026/08/PN-Public-Holidays-2027.pdf",
+        "https://sainthelenaisland.info/holidays.htm"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-03", "name": "New Year's Day (in lieu)"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-21", "name": "Saint Helena Day"},
+        {"date": "2028-05-22", "name": "Saint Helena Day (in lieu)"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-08-28", "name": "August Bank Holiday"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-05-22", "name": "Saint Helena Day (in lieu)"}
+      ],
+      "pending": [
+        {"name": "King's Birthday", "expected": "2028-11-17"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://web.archive.org/web/20231129081100/https://www.sainthelena.gov.sh/wp-content/uploads/2013/01/Public-Holidays-Ordinance.pdf",
+        "https://www.sainthelena.gov.sh/app/uploads/2026/08/PN-Public-Holidays-2027.pdf",
+        "https://sainthelenaisland.info/holidays.htm"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-21", "name": "Whit Monday; Saint Helena Day"},
+        {"date": "2029-08-27", "name": "August Bank Holiday"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "King's Birthday", "expected": "2029-11-16"}
+      ]
+    }
+  }
+}

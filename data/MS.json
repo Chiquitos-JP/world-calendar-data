@@ -1,0 +1,141 @@
+{
+  "country": "MS",
+  "name": "Montserrat",
+  "authority": "Public Holidays Act (Cap. 6.09, Act 13 of 2024) and proclamations of the Governor",
+  "note": "British Overseas Territory. When a holiday falls on a Saturday or Sunday, the next Monday is a holiday too; if that Monday is taken, the Tuesday. The Governor sets the day of the King's Birthday by proclamation, sometimes only days before. Shops may open on most holidays, but not on Good Friday, the Day of Prayer and Thanksgiving and Christmas Day.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6], "where": "https://www.gov.ms/government/legal-department/attorney-generals-chambers/sros/", "what": "The proclamation for the King's Birthday, and one-off days"}
+  ],
+  "pages": [
+    {"url": "https://www.gov.ms/government/legal-department/attorney-generals-chambers/sros/", "find": "(?i)public.holiday", "may_be_empty": false}
+  ],
+  "publishers": {
+    "parliament.ms": {"name": "Parliament of Montserrat (revised edition of the laws)", "type": "law"},
+    "www.gov.ms": {"name": "Government of Montserrat", "type": "government"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "No official list for 2026 or 2027 was found. The act and three proclamations of 2026 were read.", "look_again": null},
+    {"kind": "may_change", "text": "The King's Birthday has no date in the act: Saturday, June 13 in 2026, so Monday, June 15 was free as well. The days expected for 2027 to 2029 are a guess from the usual date in the United Kingdom.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The proclamation for the King's Birthday"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://parliament.ms/wp-content/uploads/2026/05/6.09-Public-Holidays-Act.pdf",
+        "https://www.gov.ms/wp-content/uploads/2026/04/SRO-No.-11-of-2026-Proclamation-Appointing-Friday-3-April-2026-a-Public-Holiday.pdf",
+        "https://www.gov.ms/wp-content/uploads/2026/04/SRO-No.-13-of-2026-Proclamation-Appointing-Monday-25-May-2026-a-Public-Holiday.pdf",
+        "https://www.gov.ms/wp-content/uploads/2026/06/SRO-No.-22-of-2026-Proclamation-Appointing-Saturday-13-June-2026-a-Public-Holiday.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-17", "name": "St. Patrick's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-04", "name": "Labour Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-06-13", "name": "King's Birthday"},
+        {"date": "2026-06-15", "name": "King's Birthday (in lieu)"},
+        {"date": "2026-07-08", "name": "Day of Prayer and Thanksgiving"},
+        {"date": "2026-08-03", "name": "Emancipation Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"},
+        {"date": "2026-12-28", "name": "Boxing Day (in lieu)"},
+        {"date": "2026-12-31", "name": "Festival Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://parliament.ms/wp-content/uploads/2026/05/6.09-Public-Holidays-Act.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-17", "name": "St. Patrick's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-03", "name": "Labour Day"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-07-14", "name": "Day of Prayer and Thanksgiving"},
+        {"date": "2027-08-02", "name": "Emancipation Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"},
+        {"date": "2027-12-27", "name": "Christmas Day (in lieu)"},
+        {"date": "2027-12-28", "name": "Boxing Day (in lieu)"},
+        {"date": "2027-12-31", "name": "Festival Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "King's Birthday", "expected": "2027-06-14"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://parliament.ms/wp-content/uploads/2026/05/6.09-Public-Holidays-Act.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-03", "name": "New Year's Day (in lieu)"},
+        {"date": "2028-03-17", "name": "St. Patrick's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-07-12", "name": "Day of Prayer and Thanksgiving"},
+        {"date": "2028-08-07", "name": "Emancipation Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"},
+        {"date": "2028-12-31", "name": "Festival Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "King's Birthday", "expected": "2028-06-12"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://parliament.ms/wp-content/uploads/2026/05/6.09-Public-Holidays-Act.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "Festival Day (in lieu of December 31, 2028)"},
+        {"date": "2029-03-17", "name": "St. Patrick's Day"},
+        {"date": "2029-03-19", "name": "St. Patrick's Day (in lieu)"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-07", "name": "Labour Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-07-11", "name": "Day of Prayer and Thanksgiving"},
+        {"date": "2029-08-06", "name": "Emancipation Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"},
+        {"date": "2029-12-31", "name": "Festival Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "King's Birthday", "expected": "2029-06-11"}
+      ]
+    }
+  }
+}
