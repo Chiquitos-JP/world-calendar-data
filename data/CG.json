@@ -24,11 +24,11 @@
   "not_included": [
     {"kind": "observed", "text": "Republic Day on November 28"}
   ],
-  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "outlook": {"announced_through": 2026, "by_rule": "all", "waits_for": ""},
   "rules": [],
   "years": {
     "2026": {
-      "status": "computed",
+      "status": "official",
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [

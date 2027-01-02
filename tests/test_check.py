@@ -229,6 +229,14 @@ class Rules(unittest.TestCase):
         c['years']['2027']['status'], c['outlook']['announced_through'] = 'official', 2027
         self.assertEqual(check.problems('AA', c), [])
 
+    def test_a_year_with_a_one_off_day_is_official(self):
+        c = self.by_rule()
+        for x in (c['rules'][1], c['years']['2027']['holidays'][1]):
+            x['name'] = 'Election (one time only)'
+        self.assertIn('2027 must be official', check.problems('AA', c)[0])
+        c['years']['2027']['status'], c['outlook']['announced_through'] = 'official', 2027
+        self.assertEqual(check.problems('AA', c), [])
+
     def test_outlook_must_be_clear(self):
         for change in ({'by_rule': 'maybe'}, {'waits_for': ''}, {'announced_through': 2026}):
             c = country()

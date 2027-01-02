@@ -117,6 +117,8 @@ def rule_problems(c):
         # A one-off day comes from an announcement, so a year that has one is `official`, not `computed`.
         if given and y['status'] == 'computed':
             out += [f'{year}: no rule gives {d} {listed[d]}' for d in sorted(listed.keys() - given.keys())]
+        if y['status'] != 'official':
+            out += [f'{year} must be official: {d} {listed[d]}' for d in sorted(listed) if '(one time' in listed[d]]
     return out
 
 

@@ -23,11 +23,11 @@
     {"kind": "may_change", "text": "October 18 was a holiday from 2015 to 2025. It was ended on October 9, 2026, nine days before the date, and replaced by December 29.", "look_again": null}
   ],
   "not_included": [],
-  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "outlook": {"announced_through": 2026, "by_rule": "all", "waits_for": ""},
   "rules": [],
   "years": {
     "2026": {
-      "status": "computed",
+      "status": "official",
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
