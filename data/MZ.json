@@ -1,0 +1,133 @@
+{
+  "country": "MZ",
+  "name": "Mozambique",
+  "authority": "Lei do Trabalho (Lei n.º 13/2023), artigos 105 e 106; ministry of labour for the days off it grants",
+  "note": "When a holiday falls on a Sunday, the next day is off. One on a Saturday is not replaced. The minister of labour may grant a paid day off (tolerância de ponto), announced at least two days before, often around Christmas and New Year.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [3, 4, 5, 12], "where": "https://mznews.co.mz/", "what": "A day off granted by the ministry of labour (tolerância de ponto)"}
+  ],
+  "pages": [
+    {"url": "https://mznews.co.mz/", "find": "(?i)toler[âa]ncia de ponto|feriado", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.inss.gov.mz": {"name": "Instituto Nacional de Segurança Social (text of the law)", "type": "government"},
+    "www.qppstudio.net": {"name": "QPP Studio", "type": "other"},
+    "integritymagazine.co.mz": {"name": "Integrity Magazine", "type": "news"},
+    "miramar.co.mz": {"name": "Miramar", "type": "news"},
+    "cartamz.com": {"name": "Carta de Moçambique", "type": "news"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "January 2, December 24 and December 31, 2026 were days off granted by the ministry to public and private workers, known from the press. They are not holidays in the law, and trade, transport and other essential work went on. For January 2 the press speaks of \"workers and public servants\".", "look_again": null},
+    {"kind": "may_change", "text": "Such days off may come again at the end of 2027; they are announced only days before.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "optional", "text": "Days off for believers only: Eid al-Fitr and Eid al-Adha for Muslims, Good Friday for Christians"},
+    {"kind": "regional", "text": "City days, such as November 10 in Maputo"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.inss.gov.mz/wp-content/uploads/2025/09/NOVA-LEI-DO-TRABALHO-DE-25-DE-AGOSTO-DE-2023.pdf",
+        "https://integritymagazine.co.mz/arquivos/54913",
+        "https://miramar.co.mz/miramar-news/mocambique/natal-governo-concede-tolerancia-de-ponto-no-dia-24-de-dezembro-a-publico-e-privado-22-12-2026-102918",
+        "https://cartamz.com/sociedade/56049/governo-concede-tolerancia-de-ponto-para-esta-quinta-feira/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "Day off after New Year (one time only)"},
+        {"date": "2026-02-03", "name": "Mozambican Heroes' Day"},
+        {"date": "2026-04-07", "name": "Mozambican Women's Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-06-25", "name": "Independence Day"},
+        {"date": "2026-09-07", "name": "Lusaka Agreement Day"},
+        {"date": "2026-09-25", "name": "Armed Forces Day"},
+        {"date": "2026-10-04", "name": "Peace and National Reconciliation Day"},
+        {"date": "2026-10-05", "name": "Peace and National Reconciliation Day (in lieu)"},
+        {"date": "2026-12-24", "name": "Christmas Eve (one time only)"},
+        {"date": "2026-12-25", "name": "Family Day"},
+        {"date": "2026-12-31", "name": "New Year's Eve (one time only)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.inss.gov.mz/wp-content/uploads/2025/09/NOVA-LEI-DO-TRABALHO-DE-25-DE-AGOSTO-DE-2023.pdf",
+        "https://www.qppstudio.net/public-holidays/mozambique.htm"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-03", "name": "Mozambican Heroes' Day"},
+        {"date": "2027-04-07", "name": "Mozambican Women's Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-06-25", "name": "Independence Day"},
+        {"date": "2027-09-07", "name": "Lusaka Agreement Day"},
+        {"date": "2027-09-25", "name": "Armed Forces Day"},
+        {"date": "2027-10-04", "name": "Peace and National Reconciliation Day"},
+        {"date": "2027-12-25", "name": "Family Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.inss.gov.mz/wp-content/uploads/2025/09/NOVA-LEI-DO-TRABALHO-DE-25-DE-AGOSTO-DE-2023.pdf",
+        "https://www.qppstudio.net/public-holidays/mozambique.htm"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-03", "name": "Mozambican Heroes' Day"},
+        {"date": "2028-04-07", "name": "Mozambican Women's Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-25", "name": "Independence Day"},
+        {"date": "2028-06-26", "name": "Independence Day (in lieu)"},
+        {"date": "2028-09-07", "name": "Lusaka Agreement Day"},
+        {"date": "2028-09-25", "name": "Armed Forces Day"},
+        {"date": "2028-10-04", "name": "Peace and National Reconciliation Day"},
+        {"date": "2028-12-25", "name": "Family Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.inss.gov.mz/wp-content/uploads/2025/09/NOVA-LEI-DO-TRABALHO-DE-25-DE-AGOSTO-DE-2023.pdf",
+        "https://www.qppstudio.net/public-holidays/mozambique.htm"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-03", "name": "Mozambican Heroes' Day"},
+        {"date": "2029-04-07", "name": "Mozambican Women's Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-06-25", "name": "Independence Day"},
+        {"date": "2029-09-07", "name": "Lusaka Agreement Day"},
+        {"date": "2029-09-25", "name": "Armed Forces Day"},
+        {"date": "2029-10-04", "name": "Peace and National Reconciliation Day"},
+        {"date": "2029-12-25", "name": "Family Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "country": "BW",
+  "name": "Botswana",
+  "authority": "Public Holidays Act (Cap. 03:07), section 2 and schedule; the president for declared days",
+  "note": "When a holiday falls on a Sunday, the next Monday is a holiday. When January 2, October 1 or Boxing Day falls on a Monday, the Tuesday is a holiday too. When Botswana Day falls on a Saturday, the next Monday is a holiday. Other holidays on a Saturday are not replaced.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "where": "https://www.bse.co.bw/", "what": "A notice of a declared public holiday; the president may declare one a few days before"}
+  ],
+  "pages": [
+    {"url": "https://www.bse.co.bw/", "find": "(?i)public holiday|non-trading", "may_be_empty": true}
+  ],
+  "publishers": {
+    "botswanalaws.com": {"name": "Blackhall Publishing, Laws of Botswana", "type": "law_copy"},
+    "afriref.dev": {"name": "afriref (quotes the act)", "type": "other"},
+    "www.bse.co.bw": {"name": "Botswana Stock Exchange", "type": "public_body"},
+    "www.namibian.com.na": {"name": "The Namibian", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The government's own page of holidays (gov.bw) did not answer. The act was read on the site of a law publisher.", "look_again": null},
+    {"kind": "may_change", "text": "In 2028 Botswana Day is a Saturday and October 1 a Sunday. The act sends both to Monday, October 2; the government may add the Tuesday.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "In mining only Christmas Day, Good Friday and Botswana Day are public holidays"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://botswanalaws.com/alphabetical-list-of-statutes/public-holidays",
+        "https://afriref.dev/bw/",
+        "https://www.bse.co.bw/wp-content/uploads/2026/05/120526-PUBLIC-NOTICE_FRIDAY-15-MAY-2026-DECLARED-PUBLIC-HOLIDAY-AND-NON-TRADING-DAY-ON-THE-BSE.pdf",
+        "https://www.namibian.com.na/botswana-declares-unpaid-public-holiday-in-honour-of-mogae/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year's Holiday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-04", "name": "Holy Saturday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-15", "name": "Day of mourning for former president Festus Mogae (one time only, unpaid)"},
+        {"date": "2026-07-01", "name": "Sir Seretse Khama Day"},
+        {"date": "2026-07-20", "name": "President's Day"},
+        {"date": "2026-07-21", "name": "President's Day Holiday"},
+        {"date": "2026-09-30", "name": "Botswana Day"},
+        {"date": "2026-10-01", "name": "Botswana Day Holiday"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://botswanalaws.com/alphabetical-list-of-statutes/public-holidays",
+        "https://afriref.dev/bw/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "New Year's Holiday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-27", "name": "Holy Saturday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-07-01", "name": "Sir Seretse Khama Day"},
+        {"date": "2027-07-19", "name": "President's Day"},
+        {"date": "2027-07-20", "name": "President's Day Holiday"},
+        {"date": "2027-09-30", "name": "Botswana Day"},
+        {"date": "2027-10-01", "name": "Botswana Day Holiday"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"},
+        {"date": "2027-12-27", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://botswanalaws.com/alphabetical-list-of-statutes/public-holidays",
+        "https://afriref.dev/bw/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-02", "name": "New Year's Holiday"},
+        {"date": "2028-01-03", "name": "New Year's Holiday (in lieu)"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-15", "name": "Holy Saturday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-07-01", "name": "Sir Seretse Khama Day"},
+        {"date": "2028-07-17", "name": "President's Day"},
+        {"date": "2028-07-18", "name": "President's Day Holiday"},
+        {"date": "2028-09-30", "name": "Botswana Day"},
+        {"date": "2028-10-01", "name": "Botswana Day Holiday"},
+        {"date": "2028-10-02", "name": "Botswana Day (in lieu); Botswana Day Holiday (in lieu)"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://botswanalaws.com/alphabetical-list-of-statutes/public-holidays",
+        "https://afriref.dev/bw/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "New Year's Holiday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-03-31", "name": "Holy Saturday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-07-01", "name": "Sir Seretse Khama Day"},
+        {"date": "2029-07-02", "name": "Sir Seretse Khama Day (in lieu)"},
+        {"date": "2029-07-16", "name": "President's Day"},
+        {"date": "2029-07-17", "name": "President's Day Holiday"},
+        {"date": "2029-09-30", "name": "Botswana Day"},
+        {"date": "2029-10-01", "name": "Botswana Day Holiday"},
+        {"date": "2029-10-02", "name": "Botswana Day Holiday (following Tuesday)"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

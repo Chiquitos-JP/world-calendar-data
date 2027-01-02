@@ -1,0 +1,130 @@
+{
+  "country": "LS",
+  "name": "Lesotho",
+  "authority": "Public Holidays Act 1995 (Act No. 7 of 1995) as amended in 2003; Ministry of Home Affairs for appointed days",
+  "note": "The act has no rule for a holiday on a weekend, so the day is not replaced unless the government appoints another one.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "where": "https://www.gov.ls/?s=public+holiday", "what": "A Public Holiday (Appointment) Notice, for instance when a holiday falls on a Sunday"},
+    {"when": "before_event", "months": [8, 9, 10], "where": "https://www.lena.gov.ls/?s=public+holiday", "what": "A day off for the general election, due in late 2027; election days were holidays in 2022 and 2023"}
+  ],
+  "pages": [
+    {"url": "https://www.lena.gov.ls/?s=public+holiday", "find": "(?i)public holiday", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.lesothoemb-usa.gov.ls": {"name": "Embassy of Lesotho in the United States", "type": "government"},
+    "afriref.dev": {"name": "afriref (quotes the act)", "type": "other"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The act was read only as quoted by another site; the law site refuses programs.", "look_again": null},
+    {"kind": "missing_day", "text": "Monday, October 5, 2026, the day after Independence Day, may have been given off. No notice of the government and no press report was found, so it is not listed.", "look_again": null},
+    {"kind": "weak_source", "text": "The embassy list for 2026 gives a wrong date for Ascension Day (May 29); it was May 14.", "look_again": null},
+    {"kind": "may_change", "text": "Boxing Day 2027 is a Sunday. The government may appoint the Monday.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "03-11", "name": "Moshoeshoe's Day"}, {"day": "easter-2", "name": "Good Friday"}, {"day": "easter+1", "name": "Easter Monday"}, {"day": "05-01", "name": "Workers' Day"}, {"day": "easter+39", "name": "Ascension Day"}, {"day": "05-25", "name": "Africa Day and Heroes' Day"}, {"day": "07-17", "name": "King's Birthday"}, {"day": "10-04", "name": "Independence Day"}, {"day": "12-25", "name": "Christmas Day"}, {"day": "12-26", "name": "Boxing Day"}],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.lesothoemb-usa.gov.ls/public-holidays/",
+        "https://afriref.dev/ls/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-11", "name": "Moshoeshoe's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Workers' Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-25", "name": "Africa Day and Heroes' Day"},
+        {"date": "2026-07-17", "name": "King's Birthday"},
+        {"date": "2026-10-04", "name": "Independence Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.lesothoemb-usa.gov.ls/public-holidays/",
+        "https://afriref.dev/ls/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-11", "name": "Moshoeshoe's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Workers' Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-25", "name": "Africa Day and Heroes' Day"},
+        {"date": "2027-07-17", "name": "King's Birthday"},
+        {"date": "2027-10-04", "name": "Independence Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.lesothoemb-usa.gov.ls/public-holidays/",
+        "https://afriref.dev/ls/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-11", "name": "Moshoeshoe's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Workers' Day"},
+        {"date": "2028-05-25", "name": "Ascension Day; Africa Day and Heroes' Day"},
+        {"date": "2028-07-17", "name": "King's Birthday"},
+        {"date": "2028-10-04", "name": "Independence Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.lesothoemb-usa.gov.ls/public-holidays/",
+        "https://afriref.dev/ls/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-11", "name": "Moshoeshoe's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Workers' Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-25", "name": "Africa Day and Heroes' Day"},
+        {"date": "2029-07-17", "name": "King's Birthday"},
+        {"date": "2029-10-04", "name": "Independence Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "country": "MU",
+  "name": "Mauritius",
+  "authority": "Public Holidays Act, amended by Act No. 13 of 2026; Prime Minister's Office (yearly general notice)",
+  "note": "Since August 13, 2026, when a holiday falls on a Sunday the next day is a holiday too. One on a Saturday is not replaced. The Assumption (August 15) is a holiday in even years and All Saints' Day (November 1) in odd years.",
+  "next_year_by": 9,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [8, 9], "where": "https://pmo.govmu.org/", "what": "The general notice with the list of the next year; that for 2027 is dated August 31, 2026"},
+    {"when": "before_event", "months": [3], "where": "https://defimedia.info/", "what": "The day of Eid al-Fitr after the moon is seen"},
+    {"when": "before_event", "months": [5], "where": "https://pmo.govmu.org/", "what": "An amended notice; in May 2026 Ganesh Chaturthi was moved by a day"}
+  ],
+  "pages": [
+    {"url": "https://mauritiusholiday.net/public-holidays/", "find": "(?i)20(27|28|29)", "may_be_empty": false}
+  ],
+  "publishers": {
+    "pmo.govmu.org": {"name": "Prime Minister's Office", "type": "government"},
+    "mof.govmu.org": {"name": "Ministry of Finance (text of the act)", "type": "government"},
+    "mauritiusholiday.net": {"name": "Mauritius Holiday", "type": "other"},
+    "defimedia.info": {"name": "Le Défi Media", "type": "news"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "2028 and 2029 hold only the fixed days and their Mondays. The dates of the Hindu, Tamil, Telugu and Chinese festivals and of Eid wait for the official notice.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "Monday, October 5, 2026, a holiday for schools only"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly notice of the Prime Minister's Office"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://pmo.govmu.org/Communique/GN_No._611-Amendment_to_Public_Holidays_2026.pdf",
+        "https://pmo.govmu.org/Communique/Communiqu%C3%A9_PMO_Public%20Holiday.pdf",
+        "https://defimedia.info/eid-ul-fitr-celebree-ce-samedi-21-mars-maurice"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year's Holiday"},
+        {"date": "2026-02-01", "name": "Abolition of Slavery; Thaipoosam Cavadee"},
+        {"date": "2026-02-15", "name": "Maha Shivaratree"},
+        {"date": "2026-02-17", "name": "Chinese Spring Festival"},
+        {"date": "2026-03-12", "name": "Independence and Republic Day"},
+        {"date": "2026-03-19", "name": "Ougadi"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-08-15", "name": "Assumption of the Blessed Virgin Mary"},
+        {"date": "2026-09-15", "name": "Ganesh Chaturthi"},
+        {"date": "2026-11-02", "name": "Arrival of Indentured Labourers"},
+        {"date": "2026-11-08", "name": "Divali"},
+        {"date": "2026-11-09", "name": "Divali (in lieu)"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://pmo.govmu.org/Communique/Public_Holidays_2027.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "New Year's Holiday"},
+        {"date": "2027-01-22", "name": "Thaipoosam Cavadee"},
+        {"date": "2027-02-01", "name": "Abolition of Slavery"},
+        {"date": "2027-02-06", "name": "Chinese Spring Festival"},
+        {"date": "2027-03-06", "name": "Maha Shivaratree"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr"},
+        {"date": "2027-03-12", "name": "Independence and Republic Day"},
+        {"date": "2027-04-07", "name": "Ougadi"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-09-05", "name": "Ganesh Chaturthi"},
+        {"date": "2027-09-06", "name": "Ganesh Chaturthi (in lieu)"},
+        {"date": "2027-10-29", "name": "Divali"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-11-02", "name": "Arrival of Indentured Labourers"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-10", "name": "Eid al-Fitr"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://mof.govmu.org/Documents/2026/Legislations/Economic%20and%20Financial%20Measures%20%28Miscellaneous%20Provisions%29%20Act%202026.pdf",
+        "https://mauritiusholiday.net/public-holidays/2028/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-02", "name": "New Year's Holiday"},
+        {"date": "2028-01-03", "name": "New Year's Holiday (in lieu)"},
+        {"date": "2028-02-01", "name": "Abolition of Slavery"},
+        {"date": "2028-03-12", "name": "Independence and Republic Day"},
+        {"date": "2028-03-13", "name": "Independence and Republic Day (in lieu)"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-08-15", "name": "Assumption of the Blessed Virgin Mary"},
+        {"date": "2028-11-02", "name": "Arrival of Indentured Labourers"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Thaipoosam Cavadee", "expected": null},
+        {"name": "Chinese Spring Festival", "expected": "2028-01-26"},
+        {"name": "Maha Shivaratree", "expected": null},
+        {"name": "Eid al-Fitr", "expected": "2028-02-27"},
+        {"name": "Ougadi", "expected": null},
+        {"name": "Ganesh Chaturthi", "expected": null},
+        {"name": "Divali", "expected": null},
+        {"name": "Monday after a festival that falls on a Sunday", "expected": null}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://mof.govmu.org/Documents/2026/Legislations/Economic%20and%20Financial%20Measures%20%28Miscellaneous%20Provisions%29%20Act%202026.pdf",
+        "https://mauritiusholiday.net/public-holidays/2028/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "New Year's Holiday"},
+        {"date": "2029-02-01", "name": "Abolition of Slavery"},
+        {"date": "2029-03-12", "name": "Independence and Republic Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-11-02", "name": "Arrival of Indentured Labourers"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Thaipoosam Cavadee", "expected": null},
+        {"name": "Chinese Spring Festival", "expected": "2029-02-13"},
+        {"name": "Maha Shivaratree", "expected": null},
+        {"name": "Eid al-Fitr", "expected": "2029-02-15"},
+        {"name": "Ougadi", "expected": null},
+        {"name": "Ganesh Chaturthi", "expected": null},
+        {"name": "Divali", "expected": null},
+        {"name": "Monday after a festival that falls on a Sunday", "expected": null}
+      ]
+    }
+  }
+}

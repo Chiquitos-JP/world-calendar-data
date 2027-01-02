@@ -1,0 +1,149 @@
+{
+  "country": "MG",
+  "name": "Madagascar",
+  "authority": "Code du travail (loi n° 2024-014), article 115, et le décret annuel fixant la liste des jours fériés, chômés et payés",
+  "note": "Holidays on a weekend are not replaced. A decree of early January lists the holidays of the year. The two Eids are holidays for everyone, on the day set by the Muslim community and announced by the ministry of labour. Further days need a decree.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [1], "where": "https://cnlegis.gov.mg/", "what": "The decree with the list of the year, usually signed in the first ten days of January"},
+    {"when": "before_event", "months": [3, 5, 9, 10, 12], "where": "https://newsmada.com/", "what": "The day of each Eid, and decrees for further days off"}
+  ],
+  "pages": [
+    {"url": "https://newsmada.com/", "find": "(?i)f[ée]ri[ée]|ch[ôo]m[ée]", "may_be_empty": true}
+  ],
+  "publishers": {
+    "cnlegis.gov.mg": {"name": "Centre National LEGIS (official texts)", "type": "government"},
+    "newsmada.com": {"name": "Newsmada", "type": "news"},
+    "www.lexpress.mg": {"name": "L'Express de Madagascar", "type": "news"},
+    "fr.allafrica.com": {"name": "allAfrica", "type": "news"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "The decree for 2027 was not out on January 2, 2027. 2027 to 2029 follow the list of 2026.", "look_again": null},
+    {"kind": "missing_day", "text": "The decree of 2026 also names the Malagasy New Year (Taombaovao) and a national day of culture, with dates to be set. No date was found for 2026, so they are left out of all years.", "look_again": null},
+    {"kind": "may_change", "text": "September 25 was a day off in 2026 for the first anniversary of the events of 2025. Nothing says whether it comes back. October 14 was proposed and refused.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "March 8, International Women's Day, for women only"},
+    {"kind": "observed", "text": "Easter Sunday and Whit Sunday, which the decree also lists"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The yearly decree, and the moon for the two Eids"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://cnlegis.gov.mg/uploads/D2026-006-VF.pdf",
+        "https://newsmada.com/2025/12/24/jour-chome-et-paye-un-long-week-end-pour-le-nouvel-an/",
+        "https://www.lexpress.mg/2026/03/ramadan-leid-al-fitr-fetee-et-chomee-le.html",
+        "https://newsmada.com/2026/05/21/eid-al-adha-le-27-mai-declare-ferie-des-voix-reclament-un-pont-le-mardi/",
+        "https://fr.allafrica.com/stories/202609230408.html",
+        "https://newsmada.com/2026/10/10/fete-de-la-liberte-le-14-octobre-ne-sera-pas-chome/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year's bridge day (one time only)"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-29", "name": "Martyrs' Day (commemoration of 1947)"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-06-26", "name": "Independence Day"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-09-25", "name": "Commemoration of the events of September 2025 (one time only)"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://cnlegis.gov.mg/uploads/D2026-006-VF.pdf",
+        "https://cnlegis.gov.mg/uploads/D2025-005-VF.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-29", "name": "Martyrs' Day (commemoration of 1947); Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-06-26", "name": "Independence Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://cnlegis.gov.mg/uploads/D2026-006-VF.pdf",
+        "https://cnlegis.gov.mg/uploads/D2025-005-VF.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-29", "name": "Martyrs' Day (commemoration of 1947)"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-06-26", "name": "Independence Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://cnlegis.gov.mg/uploads/D2026-006-VF.pdf",
+        "https://cnlegis.gov.mg/uploads/D2025-005-VF.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-29", "name": "Martyrs' Day (commemoration of 1947)"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-06-26", "name": "Independence Day"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"}
+      ]
+    }
+  }
+}
