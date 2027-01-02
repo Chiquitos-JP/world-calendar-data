@@ -1,0 +1,149 @@
+{
+  "country": "LR",
+  "name": "Liberia",
+  "authority": "Patriotic and Cultural Observances Law; proclamations of the President, published by the Ministry of Foreign Affairs",
+  "note": "When a holiday falls on a Sunday, the proclamation has it observed on Monday. A holiday on a Saturday stays there. Decoration Day is the second Wednesday in March, Fast and Prayer Day the second Friday in April, Thanksgiving the first Thursday in November. The president proclaims each holiday a few days before.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [1, 2, 3, 4, 5, 7, 8, 11, 12], "where": "https://www.mofa.gov.lr/", "what": "The proclamation for each holiday, and for special days"},
+    {"when": "yearly", "months": [1], "where": "https://embassyofliberia.be/public-holidays/", "what": "The list for the year"}
+  ],
+  "pages": [
+    {"url": "https://www.mofa.gov.lr/", "find": "(?i)declares", "may_be_empty": false}
+  ],
+  "publishers": {
+    "embassyofliberia.be": {"name": "Embassy of Liberia in Brussels", "type": "government"},
+    "www.mofa.gov.lr": {"name": "Ministry of Foreign Affairs of Liberia", "type": "government"},
+    "micat.gov.lr": {"name": "Ministry of Information of Liberia", "type": "government"},
+    "www.officeholidays.com": {"name": "Office Holidays", "type": "other"},
+    "www.africa-newsroom.com": {"name": "APO Group (releases of the ministry)", "type": "other"},
+    "frontpageafricaonline.com": {"name": "FrontPageAfrica", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The text of the law was not found; the proclamations quote it. For 2026 no proclamation was found for Decoration Day, Unification Day, Thanksgiving and Christmas.", "look_again": null},
+    {"kind": "may_change", "text": "The embassy in Brussels also lists Pioneer Day on January 7 as a national holiday. The embassy in London and other lists leave it out, and no proclamation was found.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Pioneer Day on January 7, National Redemption Day on April 12"},
+    {"kind": "observed", "text": "Working holidays: Africa Day on May 25, Anti-Corruption Day on December 9, Human Rights Day on December 10"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://embassyofliberia.be/public-holidays/",
+        "https://www.mofa.gov.lr/index.php/media/press-releases/president-boakai-declares-jj-roberts-217th-birth-anniversary-national-holiday",
+        "https://micat.gov.lr/office/news/newsroom/press-releases/president-boakai-declares-sunday-july-26-2026-179-independence",
+        "https://www.mofa.gov.lr/media/press-releases/president-boakai-declares-november-29-2026-former-president-tubman-131st-birth",
+        "https://www.africa-newsroom.com/press/president-boakai-declares-wednesday-february-11-as-armed-forces-day?lang=en",
+        "https://frontpageafricaonline.com/liberia-president-boakai-declares-friday-national-fast-and-prayer-day/",
+        "https://www.officeholidays.com/countries/liberia/2026"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-11", "name": "Armed Forces Day"},
+        {"date": "2026-03-11", "name": "Decoration Day"},
+        {"date": "2026-03-15", "name": "J. J. Roberts' Birthday"},
+        {"date": "2026-03-16", "name": "J. J. Roberts' Birthday (in lieu)"},
+        {"date": "2026-04-10", "name": "Fast and Prayer Day"},
+        {"date": "2026-05-14", "name": "National Unification Day"},
+        {"date": "2026-07-26", "name": "Independence Day"},
+        {"date": "2026-07-27", "name": "Independence Day (in lieu)"},
+        {"date": "2026-08-24", "name": "Flag Day"},
+        {"date": "2026-11-05", "name": "Thanksgiving Day"},
+        {"date": "2026-11-29", "name": "William V. S. Tubman's Birthday"},
+        {"date": "2026-11-30", "name": "William V. S. Tubman's Birthday (in lieu)"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://embassyofliberia.be/public-holidays/",
+        "https://www.mofa.gov.lr/media/press-releases/president-boakai-declares-november-29-2026-former-president-tubman-131st-birth",
+        "https://www.officeholidays.com/countries/liberia/2027"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-11", "name": "Armed Forces Day"},
+        {"date": "2027-03-10", "name": "Decoration Day"},
+        {"date": "2027-03-15", "name": "J. J. Roberts' Birthday"},
+        {"date": "2027-04-09", "name": "Fast and Prayer Day"},
+        {"date": "2027-05-14", "name": "National Unification Day"},
+        {"date": "2027-07-26", "name": "Independence Day"},
+        {"date": "2027-08-24", "name": "Flag Day"},
+        {"date": "2027-11-04", "name": "Thanksgiving Day"},
+        {"date": "2027-11-29", "name": "William V. S. Tubman's Birthday"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://embassyofliberia.be/public-holidays/",
+        "https://www.mofa.gov.lr/media/press-releases/president-boakai-declares-november-29-2026-former-president-tubman-131st-birth",
+        "https://www.officeholidays.com/countries/liberia/2027"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-11", "name": "Armed Forces Day"},
+        {"date": "2028-03-08", "name": "Decoration Day"},
+        {"date": "2028-03-15", "name": "J. J. Roberts' Birthday"},
+        {"date": "2028-04-14", "name": "Fast and Prayer Day"},
+        {"date": "2028-05-14", "name": "National Unification Day"},
+        {"date": "2028-05-15", "name": "National Unification Day (in lieu)"},
+        {"date": "2028-07-26", "name": "Independence Day"},
+        {"date": "2028-08-24", "name": "Flag Day"},
+        {"date": "2028-11-02", "name": "Thanksgiving Day"},
+        {"date": "2028-11-29", "name": "William V. S. Tubman's Birthday"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://embassyofliberia.be/public-holidays/",
+        "https://www.mofa.gov.lr/media/press-releases/president-boakai-declares-november-29-2026-former-president-tubman-131st-birth",
+        "https://www.officeholidays.com/countries/liberia/2027"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-11", "name": "Armed Forces Day"},
+        {"date": "2029-02-12", "name": "Armed Forces Day (in lieu)"},
+        {"date": "2029-03-14", "name": "Decoration Day"},
+        {"date": "2029-03-15", "name": "J. J. Roberts' Birthday"},
+        {"date": "2029-04-13", "name": "Fast and Prayer Day"},
+        {"date": "2029-05-14", "name": "National Unification Day"},
+        {"date": "2029-07-26", "name": "Independence Day"},
+        {"date": "2029-08-24", "name": "Flag Day"},
+        {"date": "2029-11-01", "name": "Thanksgiving Day"},
+        {"date": "2029-11-29", "name": "William V. S. Tubman's Birthday"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

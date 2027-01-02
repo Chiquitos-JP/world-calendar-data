@@ -1,0 +1,131 @@
+{
+  "country": "CV",
+  "name": "Cabo Verde",
+  "authority": "Law on national holidays; Council of Ministers (resolutions on tolerância de ponto)",
+  "note": "Holidays stay on their date, also on a weekend, and are not replaced. On other days the government often lets its staff go home (tolerância de ponto); those days are not holidays.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [1, 12], "where": "https://www.caboverdeexpert.com/pt/cabo-verde-feriados-publicos/", "what": "A new holiday, and the days off for public staff"}
+  ],
+  "pages": [
+    {"url": "https://www.caboverdeexpert.com/pt/cabo-verde-feriados-publicos/", "find": "(?i)feriado nacional", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.embassy-capeverde.de": {"name": "Embassy of Cabo Verde in Berlin", "type": "government"},
+    "www.balai.cv": {"name": "Balai", "type": "news"},
+    "www.caboverdeexpert.com": {"name": "Cabo Verde Expert", "type": "other"},
+    "expressodasilhas.cv": {"name": "Expresso das Ilhas", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The law was not found, and the sites of the government and of the central bank did not answer. The list comes from an embassy, the press and a travel guide.", "look_again": null},
+    {"kind": "weak_source", "text": "The embassy leaves out Good Friday and May 1, which all other lists have. The consulate in the Netherlands leaves out June 1.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "In 2026: Carnival Tuesday from noon, Ash Wednesday, the afternoons of April 2, June 15 (World Cup) and November 13, December 24 and 31"},
+    {"kind": "regional", "text": "The day of each municipality, such as January 22 in São Vicente and May 19 in Praia"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "01-13", "name": "Democracy and Freedom Day"}, {"day": "01-20", "name": "National Heroes' Day"}, {"day": "easter-2", "name": "Good Friday"}, {"day": "05-01", "name": "Labour Day"}, {"day": "06-01", "name": "Children's Day"}, {"day": "07-05", "name": "Independence Day"}, {"day": "08-15", "name": "Assumption Day"}, {"day": "11-01", "name": "All Saints' Day"}, {"day": "12-25", "name": "Christmas Day"}],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "http://www.embassy-capeverde.de/holidays.html",
+        "https://www.balai.cv/noticias/em-2026-ha-8-feriados-nacionais-que-calham-em-dias-de-semana/",
+        "https://www.caboverdeexpert.com/pt/cabo-verde-feriados-publicos/",
+        "https://expressodasilhas.cv/pais/2026/12/17/governo-decreta-tolerancia-de-ponto-para-24-e-31-de-dezembro/106002"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-13", "name": "Democracy and Freedom Day"},
+        {"date": "2026-01-20", "name": "National Heroes' Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-06-01", "name": "Children's Day"},
+        {"date": "2026-07-05", "name": "Independence Day"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "http://www.embassy-capeverde.de/holidays.html",
+        "https://www.caboverdeexpert.com/pt/cabo-verde-feriados-publicos/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-13", "name": "Democracy and Freedom Day"},
+        {"date": "2027-01-20", "name": "National Heroes' Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-06-01", "name": "Children's Day"},
+        {"date": "2027-07-05", "name": "Independence Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "http://www.embassy-capeverde.de/holidays.html",
+        "https://www.caboverdeexpert.com/pt/cabo-verde-feriados-publicos/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-13", "name": "Democracy and Freedom Day"},
+        {"date": "2028-01-20", "name": "National Heroes' Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-01", "name": "Children's Day"},
+        {"date": "2028-07-05", "name": "Independence Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "http://www.embassy-capeverde.de/holidays.html",
+        "https://www.caboverdeexpert.com/pt/cabo-verde-feriados-publicos/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-13", "name": "Democracy and Freedom Day"},
+        {"date": "2029-01-20", "name": "National Heroes' Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-06-01", "name": "Children's Day"},
+        {"date": "2029-07-05", "name": "Independence Day"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

@@ -182,6 +182,10 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
   every notice and AMI (Mauritania) reports the decrees.
 - For an election, check whether earlier election days were made a holiday. If they were and no notice is found for this one,
   write a `missing_day` issue and do not list the day.
+- When a holiday on a Saturday moves to the Friday before, New Year's Day can put a day off in the file of the year before (São
+  Tomé and Príncipe: December 31, 2027 for January 1, 2028).
+- A government can decide to bring holidays back weeks before the decree is out (Guinea-Bissau, December 2026). Apply it from the
+  next year, keep the old list for the past year, and say that the decree is missing.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).
