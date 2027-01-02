@@ -1,0 +1,133 @@
+{
+  "country": "NC",
+  "name": "New Caledonia",
+  "authority": "Code du travail de Nouvelle-Calédonie, article Lp. 232-1",
+  "note": "New Caledonia has its own labour code: the 11 French days and September 24. Holidays stay on their date, also on a weekend. Only May 1 is a day off by law; each branch agrees every year which other holidays are days off.",
+  "next_year_by": null,
+  "recheck_days": 180,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12], "where": "https://data.gouv.nc/api/records/1.0/search/?dataset=jours-feries-en-nc&rows=200", "what": "The list for the coming years, and the bridge days of the public service"}
+  ],
+  "pages": [
+    {"url": "https://data.gouv.nc/api/records/1.0/search/?dataset=jours-feries-en-nc&rows=200", "find": "\"jour_ferie\": \"20", "may_be_empty": false}
+  ],
+  "publishers": {
+    "dtenc.gouv.nc": {"name": "Labour office of New Caledonia (DTENC)", "type": "government"},
+    "data.gouv.nc": {"name": "Open data of the government of New Caledonia", "type": "government"},
+    "la1ere.franceinfo.fr": {"name": "Nouvelle-Calédonie La 1ère", "type": "news"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "public_employees", "text": "Bridge days when public offices close: January 2, 2026; May 7 and November 12, 2027"}
+  ],
+  "outlook": {"announced_through": 2030, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "easter+1", "name": "Easter Monday"}, {"day": "05-01", "name": "Labour Day"}, {"day": "05-08", "name": "Victory Day"}, {"day": "easter+39", "name": "Ascension Day"}, {"day": "easter+50", "name": "Whit Monday"}, {"day": "07-14", "name": "Bastille Day"}, {"day": "08-15", "name": "Assumption Day"}, {"day": "11-01", "name": "All Saints' Day"}, {"day": "11-11", "name": "Armistice Day"}, {"day": "12-25", "name": "Christmas Day"}, {"day": "09-24", "name": "Citizenship Day"}],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://dtenc.gouv.nc/sites/default/files/atoms/files/combine_e-ctnc_livre_2_mise_a_jour_du_2026-06-12.pdf",
+        "https://data.gouv.nc/api/records/1.0/search/?dataset=jours-feries-en-nc&rows=200"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-08", "name": "Victory Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-07-14", "name": "Bastille Day"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-09-24", "name": "Citizenship Day"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-11-11", "name": "Armistice Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://dtenc.gouv.nc/sites/default/files/atoms/files/combine_e-ctnc_livre_2_mise_a_jour_du_2026-06-12.pdf",
+        "https://data.gouv.nc/api/records/1.0/search/?dataset=jours-feries-en-nc&rows=200",
+        "https://la1ere.franceinfo.fr/nouvellecaledonie/jours-feries-et-ponts-quels-seront-les-week-ends-prolonges-en-nouvelle-caledonie-en-2027-1772333.html"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-08", "name": "Victory Day"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-07-14", "name": "Bastille Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-09-24", "name": "Citizenship Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-11-11", "name": "Armistice Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://dtenc.gouv.nc/sites/default/files/atoms/files/combine_e-ctnc_livre_2_mise_a_jour_du_2026-06-12.pdf",
+        "https://data.gouv.nc/api/records/1.0/search/?dataset=jours-feries-en-nc&rows=200"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-08", "name": "Victory Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-07-14", "name": "Bastille Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-09-24", "name": "Citizenship Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-11-11", "name": "Armistice Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://dtenc.gouv.nc/sites/default/files/atoms/files/combine_e-ctnc_livre_2_mise_a_jour_du_2026-06-12.pdf",
+        "https://data.gouv.nc/api/records/1.0/search/?dataset=jours-feries-en-nc&rows=200"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-08", "name": "Victory Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-07-14", "name": "Bastille Day"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-09-24", "name": "Citizenship Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-11-11", "name": "Armistice Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

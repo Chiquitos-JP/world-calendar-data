@@ -1,0 +1,136 @@
+{
+  "country": "GF",
+  "name": "French Guiana",
+  "authority": "Code du travail, articles L3133-1 and L3422-2",
+  "note": "Holidays stay on their date, also on a weekend. The law makes only May 1 a compulsory day off; for the other days the collective agreement or the employer decides.",
+  "next_year_by": null,
+  "recheck_days": 180,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://calendrier.api.gouv.fr/jours-feries/guyane.json", "what": "The list of the government for this territory"}
+  ],
+  "pages": [
+    {"url": "https://calendrier.api.gouv.fr/jours-feries/guyane/{next_year}.json", "find": "20\\d\\d-\\d\\d-\\d\\d", "may_be_empty": false}
+  ],
+  "publishers": {
+    "calendrier.api.gouv.fr": {"name": "French government API", "type": "government"},
+    "www.service-public.gouv.fr": {"name": "Service-Public, French government", "type": "government"},
+    "french-business-law.com": {"name": "French Business Law (English text of the labour code)", "type": "law_copy"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "Légifrance refuses programs. The article of the labour code was read in an English copy; the dates come from the government API and Service-Public.", "look_again": null},
+    {"kind": "weak_source", "text": "Which customary days are given in French Guiana was not confirmed by an official page.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "optional", "text": "Good Friday and the days of Carnival, where an employer gives them: they are not in the law"}
+  ],
+  "outlook": {"announced_through": 2031, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "easter+1", "name": "Easter Monday"}, {"day": "05-01", "name": "Labour Day"}, {"day": "05-08", "name": "Victory Day"}, {"day": "easter+39", "name": "Ascension Day"}, {"day": "easter+50", "name": "Whit Monday"}, {"day": "07-14", "name": "Bastille Day"}, {"day": "08-15", "name": "Assumption Day"}, {"day": "11-01", "name": "All Saints' Day"}, {"day": "11-11", "name": "Armistice Day"}, {"day": "12-25", "name": "Christmas Day"}, {"day": "06-10", "name": "Abolition of Slavery Day"}],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://calendrier.api.gouv.fr/jours-feries/guyane.json",
+        "https://french-business-law.com/rench-legislation-art/article-l3422-2-of-the-french-labour-code"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-08", "name": "Victory Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-06-10", "name": "Abolition of Slavery Day"},
+        {"date": "2026-07-14", "name": "Bastille Day"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-11-11", "name": "Armistice Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://calendrier.api.gouv.fr/jours-feries/guyane.json",
+        "https://french-business-law.com/rench-legislation-art/article-l3422-2-of-the-french-labour-code",
+        "https://www.service-public.gouv.fr/particuliers/actualites/A19019"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-08", "name": "Victory Day"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-06-10", "name": "Abolition of Slavery Day"},
+        {"date": "2027-07-14", "name": "Bastille Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-11-11", "name": "Armistice Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://calendrier.api.gouv.fr/jours-feries/guyane.json",
+        "https://french-business-law.com/rench-legislation-art/article-l3422-2-of-the-french-labour-code"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-08", "name": "Victory Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-06-10", "name": "Abolition of Slavery Day"},
+        {"date": "2028-07-14", "name": "Bastille Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-11-11", "name": "Armistice Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://calendrier.api.gouv.fr/jours-feries/guyane.json",
+        "https://french-business-law.com/rench-legislation-art/article-l3422-2-of-the-french-labour-code"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-08", "name": "Victory Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-06-10", "name": "Abolition of Slavery Day"},
+        {"date": "2029-07-14", "name": "Bastille Day"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-11-11", "name": "Armistice Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

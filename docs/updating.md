@@ -208,6 +208,9 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
 - A yearly order can leave one day "to be confirmed" and fill it in months later by an amending order, while the press release keeps
   the old text. Read the list of legal notices too (Gibraltar: King's Birthday 2027, set on December 10, 2026).
 - Test a watched page once or twice, not on every run: gov.im answered at first and then showed a browser check.
+- A national service can be wrong for a territory. The French API gives New Caledonia, French Polynesia and Wallis and Futuna only
+  the 11 days of metropolitan France. Where a territory has its own labour code or order, use that.
+- The Islamic year is shorter than ours, so a feast can fall twice in a year: Miradji in January and December 2027 (Mayotte).
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).

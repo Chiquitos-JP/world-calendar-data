@@ -1,0 +1,174 @@
+{
+  "country": "YT",
+  "name": "Mayotte",
+  "authority": "Code du travail, articles L3133-1, L3422-2 and L3422-3; interprofessional agreement of 1998; the Grand Cadi for the Islamic days",
+  "note": "The law lists 12 days and leaves room for four Islamic holidays given by agreement and custom. An agreement of 1998, extended to all employers, makes January 1, Easter Monday and Ide el-Kébir compulsory days off. The Grand Cadi names the Islamic days after the moon is seen, in 2026 always a day after Saudi Arabia. Holidays stay on their date, also on a weekend. For the other days the collective agreement or the employer decides.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://calendrier.api.gouv.fr/jours-feries/mayotte.json", "what": "The list of the government for this territory"},
+    {"when": "before_event", "months": [1, 2, 3, 5, 8, 12], "where": "https://la1ere.franceinfo.fr/mayotte/", "what": "The date that the Grand Cadi announces for each Islamic holiday"}
+  ],
+  "pages": [
+    {"url": "https://calendrier.api.gouv.fr/jours-feries/mayotte/{next_year}.json", "find": "20\\d\\d-\\d\\d-\\d\\d", "may_be_empty": false},
+    {"url": "https://la1ere.franceinfo.fr/mayotte/", "find": "(?i)a[iï]d el|maouli|miradj|grand cadi", "may_be_empty": true}
+  ],
+  "publishers": {
+    "calendrier.api.gouv.fr": {"name": "French government API", "type": "government"},
+    "www.service-public.gouv.fr": {"name": "Service-Public, French government", "type": "government"},
+    "french-business-law.com": {"name": "French Business Law (English text of the labour code)", "type": "law_copy"},
+    "mayotte.deets.gouv.fr": {"name": "Labour office of Mayotte (DEETS)", "type": "government"},
+    "mayotte.snes.edu": {"name": "SNES Mayotte, teachers' union (school calendar)", "type": "other"},
+    "la1ere.franceinfo.fr": {"name": "Mayotte La 1ère", "type": "news"},
+    "www.linfokwezi.fr": {"name": "L'info Kwezi", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "Légifrance refuses programs. The article of the labour code was read in an English copy; the dates come from the government API and Service-Public.", "look_again": null},
+    {"kind": "may_change", "text": "The API and Service-Public list only the 12 days of the law. The four Islamic days are here because the labour office lists them as holidays of Mayotte and the school calendar calls them holidays. Whether the agreement of 1998 is still in force in every branch was not confirmed.", "look_again": null},
+    {"kind": "weak_source", "text": "The dates of the Islamic days of 2026 come from the press, which quotes the Grand Cadi.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://calendrier.api.gouv.fr/jours-feries/mayotte.json",
+        "https://french-business-law.com/rench-legislation-art/article-l3422-2-of-the-french-labour-code",
+        "https://french-business-law.com/french-legislation-art/article-l3422-3-of-the-french-labour-code/",
+        "https://mayotte.deets.gouv.fr/sites/mayotte.deets.gouv.fr/IMG/pdf/jours_feries1.pdf",
+        "https://www.linfokwezi.fr/miradj-2026-fixe-au-17-janvier-a-mayotte/",
+        "https://la1ere.franceinfo.fr/mayotte/l-aid-el-fitr-sera-celebre-ce-samedi-21-mars-a-mayotte-1683321.html",
+        "https://la1ere.franceinfo.fr/mayotte/l-aid-el-kabir-sera-celebree-le-28-mai-a-mayotte-1701577.html",
+        "https://la1ere.franceinfo.fr/mayotte/fete-religieuse-la-fete-du-maoulide-celebre-le-26-aout-a-mayotte-1729081.html"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-17", "name": "Miradji"},
+        {"date": "2026-03-21", "name": "Ide el-Fitr (Eid al-Fitr)"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-27", "name": "Abolition of Slavery Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-08", "name": "Victory Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-05-28", "name": "Ide el-Kébir (Eid al-Adha)"},
+        {"date": "2026-07-14", "name": "Bastille Day"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-08-26", "name": "Maoulida (Prophet's Birthday)"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-11-11", "name": "Armistice Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://calendrier.api.gouv.fr/jours-feries/mayotte.json",
+        "https://french-business-law.com/rench-legislation-art/article-l3422-2-of-the-french-labour-code",
+        "https://french-business-law.com/french-legislation-art/article-l3422-3-of-the-french-labour-code/",
+        "https://mayotte.deets.gouv.fr/sites/mayotte.deets.gouv.fr/IMG/pdf/jours_feries1.pdf",
+        "https://www.service-public.gouv.fr/particuliers/actualites/A19019",
+        "https://mayotte.snes.edu/IMG/pdf/calendrier-scolaire-2026-2027---mayotte-24459.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-27", "name": "Abolition of Slavery Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-08", "name": "Victory Day"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-07-14", "name": "Bastille Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-11-11", "name": "Armistice Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Miradji", "expected": "2027-01-06"},
+        {"name": "Ide el-Fitr (Eid al-Fitr)", "expected": "2027-03-10"},
+        {"name": "Ide el-Kébir (Eid al-Adha)", "expected": "2027-05-17"},
+        {"name": "Maoulida (Prophet's Birthday)", "expected": "2027-08-15"},
+        {"name": "Miradji (second time in the year)", "expected": "2027-12-26"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://calendrier.api.gouv.fr/jours-feries/mayotte.json",
+        "https://french-business-law.com/rench-legislation-art/article-l3422-2-of-the-french-labour-code",
+        "https://french-business-law.com/french-legislation-art/article-l3422-3-of-the-french-labour-code/",
+        "https://mayotte.deets.gouv.fr/sites/mayotte.deets.gouv.fr/IMG/pdf/jours_feries1.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-04-27", "name": "Abolition of Slavery Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-08", "name": "Victory Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-07-14", "name": "Bastille Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-11-11", "name": "Armistice Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Miradji", "expected": "2028-12-15"},
+        {"name": "Ide el-Fitr (Eid al-Fitr)", "expected": "2028-02-27"},
+        {"name": "Ide el-Kébir (Eid al-Adha)", "expected": "2028-05-06"},
+        {"name": "Maoulida (Prophet's Birthday)", "expected": "2028-08-04"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://calendrier.api.gouv.fr/jours-feries/mayotte.json",
+        "https://french-business-law.com/rench-legislation-art/article-l3422-2-of-the-french-labour-code",
+        "https://french-business-law.com/french-legislation-art/article-l3422-3-of-the-french-labour-code/",
+        "https://mayotte.deets.gouv.fr/sites/mayotte.deets.gouv.fr/IMG/pdf/jours_feries1.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-27", "name": "Abolition of Slavery Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-08", "name": "Victory Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-07-14", "name": "Bastille Day"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-11-11", "name": "Armistice Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Miradji", "expected": "2029-12-04"},
+        {"name": "Ide el-Fitr (Eid al-Fitr)", "expected": "2029-02-15"},
+        {"name": "Ide el-Kébir (Eid al-Adha)", "expected": "2029-04-25"},
+        {"name": "Maoulida (Prophet's Birthday)", "expected": "2029-07-25"}
+      ]
+    }
+  }
+}
