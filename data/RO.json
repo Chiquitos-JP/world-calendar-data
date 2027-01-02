@@ -1,0 +1,170 @@
+{
+  "country": "RO",
+  "name": "Romania",
+  "authority": "Codul muncii (Legea nr. 53/2003), art. 139",
+  "note": "Public holidays under the Labour Code, with Orthodox dates for Easter and Pentecost. A holiday on a weekend is not moved.",
+  "next_year_by": 11,
+  "recheck_days": 180,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://www.rubinian.com/codul-muncii-titlul-3-capitolul-2-sectiunea-3-articolul-139", "what": "Changes to article 139 of the Labour Code"},
+    {"when": "yearly", "months": [12, 1], "where": "https://www.gov.ro/", "what": "Days off between holidays for public employees"}
+  ],
+  "pages": [
+    {"url": "https://www.rubinian.com/codul-muncii-titlul-3-capitolul-2-sectiunea-3-articolul-139", "find": "^- .*(ianuarie|mai|iunie|noiembrie|decembrie|august|Paști|Rusalii|Crăciun|Domnului)|^Legea \\d+/\\d+ pentru .*139", "may_be_empty": false}
+  ],
+  "publishers": {
+    "eur-lex.europa.eu": {"name": "EUR-Lex, Official Journal of the European Union", "type": "law"},
+    "www.rubinian.com": {"name": "Rubinian (copy of the law)", "type": "law_copy"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "The official law site (legislatie.just.ro) refuses automated reading. The law was read on a copy, which equals the lists of two EU bodies for 2027.", "look_again": null},
+    {"kind": "may_change", "text": "Two bills in parliament would add May 10 and December 24. If one passes, 2027 may already change.", "look_again": "2027-04-15"}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "Days between holidays that the government gives to public employees: three in 2027"},
+    {"kind": "optional", "text": "Easter and Pentecost on the Western dates, for employees of churches that keep them, in place of the Orthodox dates"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "01-02", "name": "Second Day of New Year"},
+    {"day": "01-06", "name": "Epiphany"},
+    {"day": "01-07", "name": "St. John the Baptist"},
+    {"day": "01-24", "name": "Union of the Romanian Principalities Day"},
+    {"day": "orthodox-2", "name": "Good Friday"},
+    {"day": "orthodox", "name": "Easter Sunday"},
+    {"day": "orthodox+1", "name": "Easter Monday"},
+    {"day": "05-01", "name": "Labour Day"},
+    {"day": "06-01", "name": "Children's Day"},
+    {"day": "orthodox+49", "name": "Pentecost Sunday"},
+    {"day": "orthodox+50", "name": "Pentecost Monday"},
+    {"day": "08-15", "name": "Assumption Day"},
+    {"day": "11-30", "name": "St. Andrew's Day"},
+    {"day": "12-01", "name": "National Day"},
+    {"day": "12-25", "name": "Christmas Day"},
+    {"day": "12-26", "name": "Second Day of Christmas"}
+  ],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.rubinian.com/codul-muncii-titlul-3-capitolul-2-sectiunea-3-articolul-139"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "Second Day of New Year"},
+        {"date": "2026-01-06", "name": "Epiphany"},
+        {"date": "2026-01-07", "name": "St. John the Baptist"},
+        {"date": "2026-01-24", "name": "Union of the Romanian Principalities Day"},
+        {"date": "2026-04-10", "name": "Good Friday"},
+        {"date": "2026-04-12", "name": "Easter Sunday"},
+        {"date": "2026-04-13", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-31", "name": "Pentecost Sunday"},
+        {"date": "2026-06-01", "name": "Children's Day; Pentecost Monday"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-11-30", "name": "St. Andrew's Day"},
+        {"date": "2026-12-01", "name": "National Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.rubinian.com/codul-muncii-titlul-3-capitolul-2-sectiunea-3-articolul-139",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606571"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "Second Day of New Year"},
+        {"date": "2027-01-06", "name": "Epiphany"},
+        {"date": "2027-01-07", "name": "St. John the Baptist"},
+        {"date": "2027-01-24", "name": "Union of the Romanian Principalities Day"},
+        {"date": "2027-04-30", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-02", "name": "Easter Sunday"},
+        {"date": "2027-05-03", "name": "Easter Monday"},
+        {"date": "2027-06-01", "name": "Children's Day"},
+        {"date": "2027-06-20", "name": "Pentecost Sunday"},
+        {"date": "2027-06-21", "name": "Pentecost Monday"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-11-30", "name": "St. Andrew's Day"},
+        {"date": "2027-12-01", "name": "National Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.rubinian.com/codul-muncii-titlul-3-capitolul-2-sectiunea-3-articolul-139"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-02", "name": "Second Day of New Year"},
+        {"date": "2028-01-06", "name": "Epiphany"},
+        {"date": "2028-01-07", "name": "St. John the Baptist"},
+        {"date": "2028-01-24", "name": "Union of the Romanian Principalities Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-01", "name": "Children's Day"},
+        {"date": "2028-06-04", "name": "Pentecost Sunday"},
+        {"date": "2028-06-05", "name": "Pentecost Monday"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-11-30", "name": "St. Andrew's Day"},
+        {"date": "2028-12-01", "name": "National Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.rubinian.com/codul-muncii-titlul-3-capitolul-2-sectiunea-3-articolul-139"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "Second Day of New Year"},
+        {"date": "2029-01-06", "name": "Epiphany"},
+        {"date": "2029-01-07", "name": "St. John the Baptist"},
+        {"date": "2029-01-24", "name": "Union of the Romanian Principalities Day"},
+        {"date": "2029-04-06", "name": "Good Friday"},
+        {"date": "2029-04-08", "name": "Easter Sunday"},
+        {"date": "2029-04-09", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-27", "name": "Pentecost Sunday"},
+        {"date": "2029-05-28", "name": "Pentecost Monday"},
+        {"date": "2029-06-01", "name": "Children's Day"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-11-30", "name": "St. Andrew's Day"},
+        {"date": "2029-12-01", "name": "National Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

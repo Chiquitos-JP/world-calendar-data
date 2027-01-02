@@ -70,6 +70,10 @@ Each rule has a number, the reason, and how it is kept.
 17. **Never trust the order of a list you did not sort.** Pick the newest by its date.
     *Why:* GitHub returned the saved states of `watch.yml` by number. The newest one, by five minutes, came third of four.
     *Kept by:* `max_by(.created_at)` in `watch.yml`; a person, when a program takes the first of a list.
+18. **A holiday in name is not always a day off.** Read whether the law makes it a day of rest in that year.
+    *Why:* in 2026 May 8 and September 15 stay holidays in Slovakia, with extra pay, but are working days. The list of the
+    European Medicines Agency shows them, and still shows November 17, which stopped being a day of rest in 2025.
+    *Kept by:* a person, who reads the law and not only a list; `, except in 2026` in a rule keeps the reason visible.
 
 ## For readers of the data
 

@@ -1,0 +1,149 @@
+{
+  "country": "MT",
+  "name": "Malta",
+  "authority": "National Holidays and Other Public Holidays Act (Cap. 252)",
+  "note": "National holidays and the public holidays in the schedule of the act. One that falls on a weekend is not moved: it adds a day of leave, so no fixed date is listed.",
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://legislation.mt/eli/cap/252/eng", "what": "A new version of the act (its point in time)"}
+  ],
+  "pages": [
+    {"url": "https://legislation.mt/eli/cap/252/eng", "find": "Point in Time|\\d\\d/\\d\\d/\\d{4}$|^Short Title", "may_be_empty": false}
+  ],
+  "publishers": {
+    "eur-lex.europa.eu": {"name": "EUR-Lex, Official Journal of the European Union", "type": "law"},
+    "legislation.mt": {"name": "Legislation Malta", "type": "law"}
+  },
+  "issues": [],
+  "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "02-10", "name": "Feast of St. Paul's Shipwreck"},
+    {"day": "03-19", "name": "Feast of St. Joseph"},
+    {"day": "03-31", "name": "Freedom Day"},
+    {"day": "easter-2", "name": "Good Friday"},
+    {"day": "05-01", "name": "Workers' Day"},
+    {"day": "06-07", "name": "Sette Giugno"},
+    {"day": "06-29", "name": "Feast of St. Peter and St. Paul"},
+    {"day": "08-15", "name": "Feast of the Assumption"},
+    {"day": "09-08", "name": "Victory Day"},
+    {"day": "09-21", "name": "Independence Day"},
+    {"day": "12-08", "name": "Feast of the Immaculate Conception"},
+    {"day": "12-13", "name": "Republic Day"},
+    {"day": "12-25", "name": "Christmas Day"}
+  ],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://legislation.mt/eli/cap/252/eng"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-10", "name": "Feast of St. Paul's Shipwreck"},
+        {"date": "2026-03-19", "name": "Feast of St. Joseph"},
+        {"date": "2026-03-31", "name": "Freedom Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-01", "name": "Workers' Day"},
+        {"date": "2026-06-07", "name": "Sette Giugno"},
+        {"date": "2026-06-29", "name": "Feast of St. Peter and St. Paul"},
+        {"date": "2026-08-15", "name": "Feast of the Assumption"},
+        {"date": "2026-09-08", "name": "Victory Day"},
+        {"date": "2026-09-21", "name": "Independence Day"},
+        {"date": "2026-12-08", "name": "Feast of the Immaculate Conception"},
+        {"date": "2026-12-13", "name": "Republic Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://legislation.mt/eli/cap/252/eng",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606571"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-10", "name": "Feast of St. Paul's Shipwreck"},
+        {"date": "2027-03-19", "name": "Feast of St. Joseph"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-31", "name": "Freedom Day"},
+        {"date": "2027-05-01", "name": "Workers' Day"},
+        {"date": "2027-06-07", "name": "Sette Giugno"},
+        {"date": "2027-06-29", "name": "Feast of St. Peter and St. Paul"},
+        {"date": "2027-08-15", "name": "Feast of the Assumption"},
+        {"date": "2027-09-08", "name": "Victory Day"},
+        {"date": "2027-09-21", "name": "Independence Day"},
+        {"date": "2027-12-08", "name": "Feast of the Immaculate Conception"},
+        {"date": "2027-12-13", "name": "Republic Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://legislation.mt/eli/cap/252/eng"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-10", "name": "Feast of St. Paul's Shipwreck"},
+        {"date": "2028-03-19", "name": "Feast of St. Joseph"},
+        {"date": "2028-03-31", "name": "Freedom Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Workers' Day"},
+        {"date": "2028-06-07", "name": "Sette Giugno"},
+        {"date": "2028-06-29", "name": "Feast of St. Peter and St. Paul"},
+        {"date": "2028-08-15", "name": "Feast of the Assumption"},
+        {"date": "2028-09-08", "name": "Victory Day"},
+        {"date": "2028-09-21", "name": "Independence Day"},
+        {"date": "2028-12-08", "name": "Feast of the Immaculate Conception"},
+        {"date": "2028-12-13", "name": "Republic Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://legislation.mt/eli/cap/252/eng"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-10", "name": "Feast of St. Paul's Shipwreck"},
+        {"date": "2029-03-19", "name": "Feast of St. Joseph"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-03-31", "name": "Freedom Day"},
+        {"date": "2029-05-01", "name": "Workers' Day"},
+        {"date": "2029-06-07", "name": "Sette Giugno"},
+        {"date": "2029-06-29", "name": "Feast of St. Peter and St. Paul"},
+        {"date": "2029-08-15", "name": "Feast of the Assumption"},
+        {"date": "2029-09-08", "name": "Victory Day"},
+        {"date": "2029-09-21", "name": "Independence Day"},
+        {"date": "2029-12-08", "name": "Feast of the Immaculate Conception"},
+        {"date": "2029-12-13", "name": "Republic Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

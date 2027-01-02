@@ -1,0 +1,156 @@
+{
+  "country": "CY",
+  "name": "Cyprus",
+  "authority": "Central Bank of Cyprus",
+  "note": "Holidays in the list of the central bank, with those that it notes on a weekend, which are not moved. Easter Sunday is added. Easter and the days counted from it are Orthodox.",
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [4, 8], "where": "https://www.centralbank.cy/en/the-bank/working-hours-bank-holidays", "what": "The list of a new year, or a new edition of a list"}
+  ],
+  "pages": [
+    {"url": "https://www.centralbank.cy/en/the-bank/working-hours-bank-holidays", "find": "Bank Holidays 20\\d\\d|Date Published", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.centralbank.cy": {"name": "Central Bank of Cyprus", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "No list of public holidays by the government was opened (gov.cy and cylaw.org refuse automated reading). The list of the central bank is used in its place.", "look_again": null},
+    {"kind": "no_shared_date", "text": "December 24: the lists of two EU bodies have it, the central bank does not. It is left out.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "Easter Tuesday (banks; the EU Official Journal lists it for 2027)"},
+    {"kind": "public_employees", "text": "December 24, and December 31 in some bodies"}
+  ],
+  "outlook": {"announced_through": 2028, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "01-06", "name": "Epiphany"},
+    {"day": "orthodox-48", "name": "Green Monday"},
+    {"day": "03-25", "name": "Greek Independence Day"},
+    {"day": "04-01", "name": "Cyprus National Day"},
+    {"day": "orthodox-2", "name": "Good Friday"},
+    {"day": "orthodox", "name": "Easter Sunday"},
+    {"day": "orthodox+1", "name": "Easter Monday"},
+    {"day": "05-01", "name": "Labour Day"},
+    {"day": "orthodox+50", "name": "Pentecost Monday"},
+    {"day": "08-15", "name": "Assumption Day"},
+    {"day": "10-01", "name": "Cyprus Independence Day"},
+    {"day": "10-28", "name": "Greek National Day"},
+    {"day": "12-25", "name": "Christmas Day"},
+    {"day": "12-26", "name": "Boxing Day"}
+  ],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.centralbank.cy/images/media/pdf/Bank-Holidays-%202026-ENG.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-06", "name": "Epiphany"},
+        {"date": "2026-02-23", "name": "Green Monday"},
+        {"date": "2026-03-25", "name": "Greek Independence Day"},
+        {"date": "2026-04-01", "name": "Cyprus National Day"},
+        {"date": "2026-04-10", "name": "Good Friday"},
+        {"date": "2026-04-12", "name": "Easter Sunday"},
+        {"date": "2026-04-13", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-06-01", "name": "Pentecost Monday"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-10-01", "name": "Cyprus Independence Day"},
+        {"date": "2026-10-28", "name": "Greek National Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.centralbank.cy/images/media/pdf/Bank-Holidays-2027-English.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-06", "name": "Epiphany"},
+        {"date": "2027-03-15", "name": "Green Monday"},
+        {"date": "2027-03-25", "name": "Greek Independence Day"},
+        {"date": "2027-04-01", "name": "Cyprus National Day"},
+        {"date": "2027-04-30", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-02", "name": "Easter Sunday"},
+        {"date": "2027-05-03", "name": "Easter Monday"},
+        {"date": "2027-06-21", "name": "Pentecost Monday"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-10-01", "name": "Cyprus Independence Day"},
+        {"date": "2027-10-28", "name": "Greek National Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.centralbank.cy/images/media/pdf/Bank-Holidays-2028-English.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-06", "name": "Epiphany"},
+        {"date": "2028-02-28", "name": "Green Monday"},
+        {"date": "2028-03-25", "name": "Greek Independence Day"},
+        {"date": "2028-04-01", "name": "Cyprus National Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-05", "name": "Pentecost Monday"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-10-01", "name": "Cyprus Independence Day"},
+        {"date": "2028-10-28", "name": "Greek National Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-06", "name": "Epiphany"},
+        {"date": "2029-02-19", "name": "Green Monday"},
+        {"date": "2029-03-25", "name": "Greek Independence Day"},
+        {"date": "2029-04-01", "name": "Cyprus National Day"},
+        {"date": "2029-04-06", "name": "Good Friday"},
+        {"date": "2029-04-08", "name": "Easter Sunday"},
+        {"date": "2029-04-09", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-28", "name": "Pentecost Monday"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-10-01", "name": "Cyprus Independence Day"},
+        {"date": "2029-10-28", "name": "Greek National Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
