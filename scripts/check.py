@@ -126,6 +126,12 @@ def ahead(c, year):
             and int(year) > (c['outlook']['announced_through'] or 0))
 
 
+def unfounded(c, year):
+    """True for a year that rests only on the press and private lists: no government page, law or copy of a law."""
+    kinds = {c['publishers'].get(urlsplit(url).netloc, {}).get('type') for url in c['years'][year]['sources']}
+    return not kinds & {'government', 'law', 'law_copy', 'public_body'}
+
+
 def state(y, early=False):
     """How settled a year is. Stored in the file for readers, and worked out again here so that it cannot go wrong."""
     if y['pending']:
@@ -136,7 +142,7 @@ def state(y, early=False):
 
 
 def state_problems(c, year, y):
-    out, want = [], state(y, ahead(c, year))
+    out, want = [], state(y, ahead(c, year) or unfounded(c, year))
     names = {h['date']: h['name'] for h in y['holidays']}
     for m in y['may_move']:
         if m.keys() != {'date', 'name'} or m['name'] not in names.get(m['date'], '').split('; '):

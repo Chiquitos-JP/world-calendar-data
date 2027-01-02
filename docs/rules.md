@@ -93,6 +93,10 @@ Each rule has a number, the reason, and how it is kept.
     stayed open all year, over the reminders that matter.
     *Kept by:* `next_year_by: null` with `recheck_days`, and dates in `may_move`, `pending` and `look_again`; a test.
 
+22. **A private list or the press alone does not settle a year.** Cite the law, a copy of it, or a page of a public body, or the
+    year stays `provisional`. `scripts/check.py` works this out from the types in `publishers`. (Found in review, 2027-01-02:
+    Senegal 2026 was `confirmed` on payroll sites and news.)
+
 ## For readers of the data
 
 Fetch only the countries you need, one file each. If a file cannot be fetched or parsed, keep your last good copy of

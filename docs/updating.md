@@ -72,6 +72,8 @@ next two years fall in (rule 12); look up later years only when you need them.
 - the official list came out for a year that was worked out before it: compare every day, set `status` to `official`, name
   the list in `sources` and raise `outlook.announced_through`
 
+A year without a law, a copy of a law or a page of a public body in `sources` cannot be `confirmed` (rule 22).
+
 `confirmed` does not rule out one-off days that a government adds later; `upkeep.late_changes` says where that happens.
 
 ## Drafting a year from the law
@@ -148,6 +150,8 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
 - A law may print dates of the Western calendar that hold only in an ordinary year. In Ethiopia the New Year and Meskel come a day
   later in the year before a leap year (2027), and Epiphany a day later in the leap year.
 - A holiday may be added the evening before (Paraguay, June 30, 2026, after a football match). A weekly look comes too late for that.
+- A yearly holiday may be ended days before it (Zambia ended October 18 on October 9, 2026). Calendar sites keep the old day for
+  months: look for the newest notice, not for the longest list.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).
