@@ -26,6 +26,8 @@
   "not_included": [
     {"kind": "regional", "text": "State holidays and state replacement days"}
   ],
+  "outlook": {"announced_through": 2027, "by_rule": "some", "waits_for": "Islamic dates, Deepavali, and days declared during the year"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",

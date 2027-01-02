@@ -23,6 +23,8 @@
     {"kind": "regional", "text": "Local holidays"},
     {"kind": "sector", "text": "Special working days"}
   ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The two Eid days, and special days in the yearly proclamation"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",

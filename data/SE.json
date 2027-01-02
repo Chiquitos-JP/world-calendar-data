@@ -16,6 +16,22 @@
   "not_included": [
     {"kind": "optional", "text": "Midsummer Eve, Christmas Eve and New Year's Eve"}
   ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "01-06", "name": "Epiphany"},
+    {"day": "easter-2", "name": "Good Friday"},
+    {"day": "easter", "name": "Easter Sunday"},
+    {"day": "easter+1", "name": "Easter Monday"},
+    {"day": "05-01", "name": "May 1"},
+    {"day": "easter+39", "name": "Ascension Day"},
+    {"day": "easter+49", "name": "Whit Sunday"},
+    {"day": "06-06", "name": "National Day"},
+    {"day": "first sat from 06-20", "name": "Midsummer Day"},
+    {"day": "first sat from 10-31", "name": "All Saints' Day"},
+    {"day": "12-25", "name": "Christmas Day"},
+    {"day": "12-26", "name": "Second Day of Christmas"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

@@ -21,6 +21,22 @@
   "not_included": [
     {"kind": "optional", "text": "December 24 and 31"}
   ],
+  "outlook": {"announced_through": 2029, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "01-06", "name": "Epiphany"},
+    {"day": "easter+1", "name": "Easter Monday"},
+    {"day": "05-01", "name": "National Holiday (May 1)"},
+    {"day": "easter+39", "name": "Ascension Day"},
+    {"day": "easter+50", "name": "Whit Monday"},
+    {"day": "easter+60", "name": "Corpus Christi"},
+    {"day": "08-15", "name": "Assumption Day"},
+    {"day": "10-26", "name": "National Day"},
+    {"day": "11-01", "name": "All Saints' Day"},
+    {"day": "12-08", "name": "Immaculate Conception"},
+    {"day": "12-25", "name": "Christmas Day"},
+    {"day": "12-26", "name": "St. Stephen's Day"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

@@ -18,6 +18,23 @@
     {"kind": "weekend_only", "text": "Ordinary Sundays"},
     {"kind": "observed", "text": "A day off owed for a holiday on a Saturday"}
   ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "01-06", "name": "Epiphany"},
+    {"day": "easter", "name": "Easter Sunday"},
+    {"day": "easter+1", "name": "Easter Monday"},
+    {"day": "05-01", "name": "State Holiday (May 1)"},
+    {"day": "05-03", "name": "Constitution Day"},
+    {"day": "easter+49", "name": "Whit Sunday"},
+    {"day": "easter+60", "name": "Corpus Christi"},
+    {"day": "08-15", "name": "Assumption Day"},
+    {"day": "11-01", "name": "All Saints' Day"},
+    {"day": "11-11", "name": "Independence Day"},
+    {"day": "12-24", "name": "Christmas Eve"},
+    {"day": "12-25", "name": "Christmas Day"},
+    {"day": "12-26", "name": "Second Day of Christmas"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

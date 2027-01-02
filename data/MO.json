@@ -17,6 +17,8 @@
     {"kind": "public_employees", "text": "Compensatory rest days"},
     {"kind": "half_day", "text": "Afternoons of Lunar New Year's Eve and December 31"}
   ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly list confirms lunar dates, which can be calculated"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",

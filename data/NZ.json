@@ -18,6 +18,8 @@
     {"kind": "regional", "text": "Provincial anniversary days"},
     {"kind": "observed", "text": "2026: the Saturday itself for people who normally work on it (Anzac Day, Boxing Day)"}
   ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "One-off days. Matariki is set by law up to 2052"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "computed",

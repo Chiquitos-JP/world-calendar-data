@@ -21,6 +21,8 @@
   "not_included": [
     {"kind": "sector", "text": "Other days that companies choose for the Lunar New Year break"}
   ],
+  "outlook": {"announced_through": 2027, "by_rule": "some", "waits_for": "The length of the Lunar New Year and National Day breaks, and swapped days"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",

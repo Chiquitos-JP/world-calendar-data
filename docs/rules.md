@@ -36,6 +36,10 @@ Each rule has a number, the reason, and how it is kept.
     *Why:* knowledge that only the last checker has is lost, and no program can act on it. In 2026, two closures in India
     were missed because nobody had written down where such notices appear.
     *Kept by:* `scripts/check.py` refuses a file without them; `--agenda` and `--fresh` read them. Words: `updating.md`.
+11. **A rule is proved by the years we already have.** Dates worked out from the law must equal every year in the file,
+    and an official list for a later year where there is one.
+    *Why:* rules have exceptions. In Ireland, February 1 itself is the holiday when it is a Friday.
+    *Kept by:* `scripts/check.py` (`rules` against `years`).
 
 ## For readers of the data
 

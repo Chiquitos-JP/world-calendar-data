@@ -18,6 +18,19 @@
     {"kind": "regional", "text": "Days of the communities and regions"},
     {"kind": "observed", "text": "Replacement days chosen by each company"}
   ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "easter+1", "name": "Easter Monday"},
+    {"day": "05-01", "name": "Labour Day"},
+    {"day": "easter+39", "name": "Ascension Day"},
+    {"day": "easter+50", "name": "Whit Monday"},
+    {"day": "07-21", "name": "National Day"},
+    {"day": "08-15", "name": "Assumption Day"},
+    {"day": "11-01", "name": "All Saints' Day"},
+    {"day": "11-11", "name": "Armistice Day"},
+    {"day": "12-25", "name": "Christmas Day"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

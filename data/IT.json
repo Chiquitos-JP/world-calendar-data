@@ -20,6 +20,21 @@
     {"kind": "regional", "text": "Patron saint days and South Tyrol"},
     {"kind": "weekend_only", "text": "Easter Sunday"}
   ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "01-06", "name": "Epiphany"},
+    {"day": "easter+1", "name": "Easter Monday"},
+    {"day": "04-25", "name": "Liberation Day"},
+    {"day": "05-01", "name": "Labour Day"},
+    {"day": "06-02", "name": "Republic Day"},
+    {"day": "08-15", "name": "Assumption Day"},
+    {"day": "10-04", "name": "Saint Francis of Assisi"},
+    {"day": "11-01", "name": "All Saints' Day"},
+    {"day": "12-08", "name": "Immaculate Conception"},
+    {"day": "12-25", "name": "Christmas Day"},
+    {"day": "12-26", "name": "St. Stephen's Day"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

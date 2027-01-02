@@ -17,6 +17,8 @@
   "not_included": [
     {"kind": "regional", "text": "State holidays"}
   ],
+  "outlook": {"announced_through": 2030, "by_rule": "most", "waits_for": "One-off days, such as a day of mourning"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",

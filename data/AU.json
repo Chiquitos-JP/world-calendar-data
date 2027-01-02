@@ -21,12 +21,15 @@
     "www2.education.vic.gov.au": {"name": "Victorian Department of Education", "type": "government"}
   },
   "issues": [
+    {"kind": "may_change", "text": "Western Australia changes its holidays from 2028 (Public and Bank Holiday Amendment Act 2026): work out the shared days anew.", "look_again": "2027-11-01"},
     {"kind": "source_not_opened", "text": "The ACT lists refuse automated reading. They were read through search results.", "look_again": null},
     {"kind": "no_shared_date", "text": "Anzac Day 2027 has no date shared by all states.", "look_again": null}
   ],
   "not_included": [
     {"kind": "regional", "text": "State holidays, such as Labour Day and the King's Birthday"}
   ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "How each state moves days that fall on a weekend, and new days in state laws. Some states list dates up to 2029"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "computed",

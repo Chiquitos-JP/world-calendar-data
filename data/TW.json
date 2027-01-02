@@ -5,21 +5,23 @@
   "note": "",
   "next_year_by": 7,
   "recheck_days": 180,
-  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["declared_days"]},
+  "upkeep": {"basis": "yearly_list", "machine_source": "https://data.gov.tw/api/v2/rest/dataset/14718", "late_changes": ["declared_days"]},
   "watch": [
     {"when": "yearly", "months": [6, 7], "where": "https://data.gov.tw/dataset/14718", "what": "Office calendar of the next year (CSV)"},
-    {"when": "always", "months": [], "where": "https://data.gov.tw/dataset/14718", "what": "Corrected versions of the CSV"}
+    {"when": "always", "months": [], "where": "https://data.gov.tw/dataset/14718", "what": "Corrected versions of the CSV. Compared by machine every week"}
   ],
   "publishers": {
     "data.gov.tw": {"name": "Government open data platform", "type": "government"},
     "www.dgpa.gov.tw": {"name": "Directorate-General of Personnel Administration", "type": "government"}
   },
   "issues": [
-    {"kind": "address_changes", "text": "The address of the CSV file changes every year; find it on the data.gov.tw page.", "look_again": null}
+    {"kind": "address_changes", "text": "The address of the CSV file changes every year; the catalogue in machine_source always has the newest one.", "look_again": null}
   ],
   "not_included": [
     {"kind": "regional", "text": "Typhoon days"}
   ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The length of the Lunar New Year break and days moved for it. Lunar dates can be calculated"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",

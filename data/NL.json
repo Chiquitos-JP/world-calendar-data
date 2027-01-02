@@ -15,6 +15,8 @@
   },
   "issues": [],
   "not_included": [],
+  "outlook": {"announced_through": 2028, "by_rule": "all", "waits_for": ""},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",

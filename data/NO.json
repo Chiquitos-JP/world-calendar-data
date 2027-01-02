@@ -17,6 +17,21 @@
   "not_included": [
     {"kind": "half_day", "text": "Afternoons before Easter, Whitsun and Christmas"}
   ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "easter-3", "name": "Maundy Thursday"},
+    {"day": "easter-2", "name": "Good Friday"},
+    {"day": "easter", "name": "Easter Sunday"},
+    {"day": "easter+1", "name": "Easter Monday"},
+    {"day": "05-01", "name": "Labour Day"},
+    {"day": "easter+39", "name": "Ascension Day"},
+    {"day": "05-17", "name": "Constitution Day"},
+    {"day": "easter+49", "name": "Whit Sunday"},
+    {"day": "easter+50", "name": "Whit Monday"},
+    {"day": "12-25", "name": "Christmas Day"},
+    {"day": "12-26", "name": "Second Day of Christmas"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

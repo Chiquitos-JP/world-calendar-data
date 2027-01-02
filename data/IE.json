@@ -16,6 +16,19 @@
   "not_included": [
     {"kind": "optional", "text": "Good Friday"}
   ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "first mon from 02-01, but 02-01 on fri", "name": "St Brigid's Day"},
+    {"day": "03-17", "name": "St Patrick's Day"},
+    {"day": "easter+1", "name": "Easter Monday"},
+    {"day": "first mon from 05-01", "name": "May Day"},
+    {"day": "first mon from 06-01", "name": "June Bank Holiday"},
+    {"day": "first mon from 08-01", "name": "August Bank Holiday"},
+    {"day": "first mon from 10-25", "name": "October Bank Holiday"},
+    {"day": "12-25", "name": "Christmas Day"},
+    {"day": "12-26", "name": "St Stephen's Day"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

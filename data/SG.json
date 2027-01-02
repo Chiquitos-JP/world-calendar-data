@@ -18,6 +18,8 @@
     {"kind": "may_change", "text": "2027: Hari Raya Haji may have moved; look again.", "look_again": "2027-05-20"}
   ],
   "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "Hari Raya Puasa, Hari Raya Haji, Vesak Day, Deepavali, and polling days"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",

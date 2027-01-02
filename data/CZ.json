@@ -17,6 +17,22 @@
     {"kind": "weak_source", "text": "The law was read on a copy.", "look_again": null}
   ],
   "not_included": [],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "easter-2", "name": "Good Friday"},
+    {"day": "easter+1", "name": "Easter Monday"},
+    {"day": "05-01", "name": "Labour Day"},
+    {"day": "05-08", "name": "Victory Day"},
+    {"day": "07-05", "name": "Saints Cyril and Methodius Day"},
+    {"day": "07-06", "name": "Jan Hus Day"},
+    {"day": "09-28", "name": "Czech Statehood Day"},
+    {"day": "10-28", "name": "Independent Czechoslovak State Day"},
+    {"day": "11-17", "name": "Struggle for Freedom and Democracy Day"},
+    {"day": "12-24", "name": "Christmas Eve"},
+    {"day": "12-25", "name": "Christmas Day"},
+    {"day": "12-26", "name": "Second Day of Christmas"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

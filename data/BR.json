@@ -23,6 +23,8 @@
     {"kind": "half_day", "text": "Ash Wednesday morning, December 24 and 31"},
     {"kind": "regional", "text": "State and city holidays"}
   ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "Optional days, such as Carnival: the yearly ordinance"},
+  "rules": [],
   "years": {
     "2026": {
       "status": "official",
