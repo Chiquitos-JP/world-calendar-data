@@ -1,0 +1,122 @@
+{
+  "country": "GG",
+  "name": "Guernsey",
+  "authority": "Public Holidays Ordinance, 1994, changed in 2009; Good Friday and Christmas Day by custom",
+  "note": "Crown Dependency with its own holidays. New Year, Christmas and Boxing Day on a weekend are given on the next free weekday. Liberation Day stays on May 9, also on a weekend, and is not replaced.",
+  "next_year_by": null,
+  "recheck_days": 90,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12, 1], "where": "https://www.tisegroup.com/business-days", "what": "The closing days of the next year; compare by hand with the list of the States (gov.gg/holidaydates)"}
+  ],
+  "pages": [
+    {"url": "https://www.tisegroup.com/business-days", "find": "^\\d\\d \\w+ 20\\d\\d", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.tisegroup.com": {"name": "The International Stock Exchange, Guernsey", "type": "other"},
+    "github.com": {"name": "Nager.Date, open-source holiday library (quotes the ordinance and the list of the States)", "type": "other"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The sites of the States of Guernsey and of its laws refuse programs. The ordinance was read as quoted in an open-source project. The weekdays from December 25, 2026 to January 3, 2028 match the closing days of the stock exchange in Guernsey.", "look_again": null},
+    {"kind": "weak_source", "text": "No page of a public body could be read, so the years stay provisional. Open the list of the States by hand.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Alderney: the first Monday of August in place of the last, and December 15 (Homecoming Day). Sark: May 10 (Liberation Day)"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://github.com/nager/Nager.Date/pull/1167",
+        "https://www.tisegroup.com/business-days"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-04", "name": "Early May Bank Holiday"},
+        {"date": "2026-05-09", "name": "Liberation Day"},
+        {"date": "2026-05-25", "name": "Spring Bank Holiday"},
+        {"date": "2026-08-31", "name": "Summer Bank Holiday"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-28", "name": "Boxing Day (substitute day)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://github.com/nager/Nager.Date/pull/1167",
+        "https://www.tisegroup.com/business-days"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-03", "name": "Early May Bank Holiday"},
+        {"date": "2027-05-09", "name": "Liberation Day"},
+        {"date": "2027-05-31", "name": "Spring Bank Holiday"},
+        {"date": "2027-08-30", "name": "Summer Bank Holiday"},
+        {"date": "2027-12-27", "name": "Christmas Day (substitute day)"},
+        {"date": "2027-12-28", "name": "Boxing Day (substitute day)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://github.com/nager/Nager.Date/pull/1167",
+        "https://www.tisegroup.com/business-days"
+      ],
+      "holidays": [
+        {"date": "2028-01-03", "name": "New Year's Day (substitute day)"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Early May Bank Holiday"},
+        {"date": "2028-05-09", "name": "Liberation Day"},
+        {"date": "2028-05-29", "name": "Spring Bank Holiday"},
+        {"date": "2028-08-28", "name": "Summer Bank Holiday"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://github.com/nager/Nager.Date/pull/1167",
+        "https://www.tisegroup.com/business-days"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-07", "name": "Early May Bank Holiday"},
+        {"date": "2029-05-09", "name": "Liberation Day"},
+        {"date": "2029-05-28", "name": "Spring Bank Holiday"},
+        {"date": "2029-08-27", "name": "Summer Bank Holiday"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

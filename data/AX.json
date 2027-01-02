@@ -1,0 +1,134 @@
+{
+  "country": "AX",
+  "name": "Åland Islands",
+  "authority": "Finnish law on church holidays, Independence Day and May Day; Landskapslag (1976:26) om Ålands självstyrelsedag",
+  "note": "Autonomous region of Finland with the same holidays. Self-Government Day (June 9) is a day off by law only for the region and the municipalities; private companies work. Midsummer Eve and Christmas Eve are days off in most collective agreements, not by law. Holidays are not replaced on a weekend.",
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12], "where": "https://www.sttinfo.fi/", "what": "Release of the University of Helsinki on the weekday holidays of the next year"},
+    {"when": "yearly", "months": [5, 6], "where": "https://www.lagtinget.ax/", "what": "A decision to make June 9 a day off for everyone; motions asked for it in 2004 and 2022"}
+  ],
+  "pages": [
+    {"url": "https://www.regeringen.ax/alandsk-lagstiftning/alex/197626", "find": "(?i)Infaller självstyrelsedagen|den nionde juni|upphävt \\(\\d{4}", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.regeringen.ax": {"name": "Government of Åland (collection of laws)", "type": "law"},
+    "www.helsinki.fi": {"name": "University of Helsinki", "type": "public_body"},
+    "www.sttinfo.fi": {"name": "University of Helsinki (press release)", "type": "public_body"},
+    "www.alandstidningen.ax": {"name": "Ålandstidningen", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The Finnish laws were not opened; the dates rest on the almanac office of the University of Helsinki. That private companies work on June 9 was read in a letter in the press of June 9, 2026, and fits the text of the law.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "June 9, Self-Government Day: offices, schools and workplaces of the region and the municipalities"},
+    {"kind": "weekend_only", "text": "Midsummer Day, All Saints Day, Easter Sunday and Whit Sunday"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "01-06", "name": "Epiphany"}, {"day": "easter-2", "name": "Good Friday"}, {"day": "easter+1", "name": "Easter Monday"}, {"day": "05-01", "name": "May Day"}, {"day": "easter+39", "name": "Ascension Day"}, {"day": "first fri from 06-19", "name": "Midsummer Eve"}, {"day": "12-06", "name": "Independence Day"}, {"day": "12-24", "name": "Christmas Eve"}, {"day": "12-25", "name": "Christmas Day"}, {"day": "12-26", "name": "Second Day of Christmas"}],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.helsinki.fi/fi/uutiset/kulttuuri/vuoteen-2026-mahtuu-yhdeksan-arkivapaapaivaa-maksimimaara-kymmenen",
+        "https://www.regeringen.ax/alandsk-lagstiftning/alex/197626",
+        "https://www.alandstidningen.ax/opinion/ledig-sjaelvstyrelsedag-borde-gaella-foer-alla/1284358"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-06", "name": "Epiphany"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "May Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-06-19", "name": "Midsummer Eve"},
+        {"date": "2026-12-06", "name": "Independence Day"},
+        {"date": "2026-12-24", "name": "Christmas Eve"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.sttinfo.fi/tiedote/72486654/vuonna-2027-saadaan-kahdeksan-arkivapaapaivaa",
+        "https://www.regeringen.ax/alandsk-lagstiftning/alex/197626"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-06", "name": "Epiphany"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "May Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-06-25", "name": "Midsummer Eve"},
+        {"date": "2027-12-06", "name": "Independence Day"},
+        {"date": "2027-12-24", "name": "Christmas Eve"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.sttinfo.fi/tiedote/72486654/vuonna-2027-saadaan-kahdeksan-arkivapaapaivaa",
+        "https://www.regeringen.ax/alandsk-lagstiftning/alex/197626"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-06", "name": "Epiphany"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "May Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-23", "name": "Midsummer Eve"},
+        {"date": "2028-12-06", "name": "Independence Day"},
+        {"date": "2028-12-24", "name": "Christmas Eve"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.sttinfo.fi/tiedote/72486654/vuonna-2027-saadaan-kahdeksan-arkivapaapaivaa",
+        "https://www.regeringen.ax/alandsk-lagstiftning/alex/197626"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-06", "name": "Epiphany"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "May Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-06-22", "name": "Midsummer Eve"},
+        {"date": "2029-12-06", "name": "Independence Day"},
+        {"date": "2029-12-24", "name": "Christmas Eve"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

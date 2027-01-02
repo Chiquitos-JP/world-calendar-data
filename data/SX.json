@@ -1,0 +1,149 @@
+{
+  "country": "SX",
+  "name": "Sint Maarten (Dutch part)",
+  "authority": "Arbeidsregeling, artikel 23",
+  "note": "Country in the Kingdom of the Netherlands. Labour Day and Emancipation Day move to the next working day when they fall on a Sunday; Labour Day also when it is the day of the King. Constitution Day is the second Monday of October. Other holidays stay on their date. The minister may set another date for Carnival Day and for November 11.",
+  "next_year_by": null,
+  "recheck_days": 90,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12, 1, 2, 3], "where": "https://www.visitstmaarten.com/events-calendar/", "what": "The date of the Grand Carnival Parade (April 30 in 2026 and 2027)"},
+    {"when": "before_event", "months": [4, 10, 11], "where": "https://www.sintmaartengov.org/news/", "what": "A decision of the minister to move Carnival Day or November 11"}
+  ],
+  "pages": [
+    {"url": "https://www.sintmaartengov.org/", "find": "(?i)holiday|offices? closed|closure", "may_be_empty": true}
+  ],
+  "publishers": {
+    "lokaleregelgeving.overheid.nl": {"name": "Overheid.nl (laws of Sint Maarten)", "type": "law"},
+    "www.sintmaartengov.org": {"name": "Government of Sint Maarten", "type": "government"},
+    "www.visitstmaarten.com": {"name": "Visit St. Maarten", "type": "other"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The newest text of the law that could be read is marked as valid until September 30, 2022. A later change could not be ruled out. The second law, on time limits, is marked as valid now and has the same special days.", "look_again": null},
+    {"kind": "weak_source", "text": "The law ties Carnival Day to the parade and does not name April 30, which comes from the carnival programmes of 2026 and 2027. In 2028 it is a Sunday, and the day may move.", "look_again": "2028-01-15"}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://lokaleregelgeving.overheid.nl/CVDR142704",
+        "https://lokaleregelgeving.overheid.nl/CVDR142304",
+        "https://www.sintmaartengov.org/news/Pages/CPS-Offices-Closed-in-the-Week-of-April-27.aspx",
+        "https://www.visitstmaarten.com/st-maarten-carnival-2026-schedule/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-05", "name": "Easter Sunday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-27", "name": "King's Day"},
+        {"date": "2026-04-30", "name": "Carnival Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-24", "name": "Whit Sunday"},
+        {"date": "2026-07-01", "name": "Emancipation Day"},
+        {"date": "2026-10-12", "name": "Constitution Day"},
+        {"date": "2026-11-11", "name": "Sint Maarten's Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://lokaleregelgeving.overheid.nl/CVDR142704",
+        "https://lokaleregelgeving.overheid.nl/CVDR142304",
+        "https://www.visitstmaarten.com/events-calendar/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-28", "name": "Easter Sunday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-27", "name": "King's Day"},
+        {"date": "2027-04-30", "name": "Carnival Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-16", "name": "Whit Sunday"},
+        {"date": "2027-07-01", "name": "Emancipation Day"},
+        {"date": "2027-10-11", "name": "Constitution Day"},
+        {"date": "2027-11-11", "name": "Sint Maarten's Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://lokaleregelgeving.overheid.nl/CVDR142704",
+        "https://lokaleregelgeving.overheid.nl/CVDR142304"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-04-27", "name": "King's Day"},
+        {"date": "2028-04-30", "name": "Carnival Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-04", "name": "Whit Sunday"},
+        {"date": "2028-07-01", "name": "Emancipation Day"},
+        {"date": "2028-10-09", "name": "Constitution Day"},
+        {"date": "2028-11-11", "name": "Sint Maarten's Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-04-30", "name": "Carnival Day"}
+      ],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://lokaleregelgeving.overheid.nl/CVDR142704",
+        "https://lokaleregelgeving.overheid.nl/CVDR142304"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-01", "name": "Easter Sunday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-27", "name": "King's Day"},
+        {"date": "2029-04-30", "name": "Carnival Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-20", "name": "Whit Sunday"},
+        {"date": "2029-07-02", "name": "Emancipation Day"},
+        {"date": "2029-10-08", "name": "Constitution Day"},
+        {"date": "2029-11-11", "name": "Sint Maarten's Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-04-30", "name": "Carnival Day"}
+      ],
+      "pending": []
+    }
+  }
+}

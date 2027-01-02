@@ -1,0 +1,159 @@
+{
+  "country": "RU",
+  "name": "Russia",
+  "authority": "Трудовой кодекс Российской Федерации, статья 112; постановления Правительства РФ о переносе выходных дней",
+  "note": "Holidays stay on their date. When one falls on a weekend, the next working day is off. This does not apply to January 1 to 8: a yearly government decree moves two of those weekend days to other dates, and it may also swap a Saturday with a working day.",
+  "next_year_by": 10,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["working_day_swaps", "declared_days", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [5, 6, 7, 8, 9, 10], "where": "https://www.consultant.ru/law/ref/calendar/proizvodstvennye/", "what": "The decree \"О переносе выходных дней\" for the next year, signed in September; a draft comes in spring"}
+  ],
+  "pages": [
+    {"url": "https://www.consultant.ru/law/ref/calendar/proizvodstvennye/{next_year}/", "find": "(?i)о переносе выходных дней в 20\\d\\d|рабочих дней, в том числе", "may_be_empty": true}
+  ],
+  "publishers": {
+    "legalacts.ru": {"name": "Законодательство РФ (copy of the laws)", "type": "law_copy"},
+    "publication.pravo.gov.ru": {"name": "Official publication of legal acts, Russia", "type": "law"},
+    "static.government.ru": {"name": "Government of Russia", "type": "government"},
+    "www.consultant.ru": {"name": "КонсультантПлюс (production calendar)", "type": "other"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "On the official publication site only the title, number and date of the decree for 2027 were read; its text was read on a copy. The decree for 2026 was read on the site of the government. Both years match the production calendar (247 working days each).", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Islamic holidays, Radonitsa, Buddhist New Year and days of the republics, which some regions make days off by their own law"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly decree that moves the two weekend days of January 1 to 8"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "http://static.government.ru/media/files/4jeB8hNKm69ggOa9yDiYOli6YoAyM21i.pdf",
+        "http://publication.pravo.gov.ru/document/0001202509240023",
+        "https://legalacts.ru/kodeks/TK-RF/chast-iii/razdel-v/glava-18/statja-112/",
+        "https://www.consultant.ru/law/ref/calendar/proizvodstvennye/2026/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday"},
+        {"date": "2026-01-03", "name": "New Year Holiday"},
+        {"date": "2026-01-04", "name": "New Year Holiday"},
+        {"date": "2026-01-05", "name": "New Year Holiday"},
+        {"date": "2026-01-06", "name": "New Year Holiday"},
+        {"date": "2026-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2026-01-08", "name": "New Year Holiday"},
+        {"date": "2026-01-09", "name": "Day off (moved from January 3)"},
+        {"date": "2026-02-23", "name": "Defender of the Fatherland Day"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-03-09", "name": "Day off for International Women's Day"},
+        {"date": "2026-05-01", "name": "Spring and Labour Day"},
+        {"date": "2026-05-09", "name": "Victory Day"},
+        {"date": "2026-05-11", "name": "Day off for Victory Day"},
+        {"date": "2026-06-12", "name": "Russia Day"},
+        {"date": "2026-11-04", "name": "Unity Day"},
+        {"date": "2026-12-31", "name": "Day off (moved from January 4)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "http://publication.pravo.gov.ru/document/0001202609180037",
+        "https://legalacts.ru/doc/postanovlenie-pravitelstva-rf-ot-17092026-n-1187-o-perenose/",
+        "https://legalacts.ru/kodeks/TK-RF/chast-iii/razdel-v/glava-18/statja-112/",
+        "https://www.consultant.ru/law/ref/calendar/proizvodstvennye/2027/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "New Year Holiday"},
+        {"date": "2027-01-03", "name": "New Year Holiday"},
+        {"date": "2027-01-04", "name": "New Year Holiday"},
+        {"date": "2027-01-05", "name": "New Year Holiday"},
+        {"date": "2027-01-06", "name": "New Year Holiday"},
+        {"date": "2027-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2027-01-08", "name": "New Year Holiday"},
+        {"date": "2027-02-22", "name": "Day off (work moved to February 20)"},
+        {"date": "2027-02-23", "name": "Defender of the Fatherland Day"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-05-01", "name": "Spring and Labour Day"},
+        {"date": "2027-05-03", "name": "Day off for Spring and Labour Day"},
+        {"date": "2027-05-09", "name": "Victory Day"},
+        {"date": "2027-05-10", "name": "Day off for Victory Day"},
+        {"date": "2027-06-12", "name": "Russia Day"},
+        {"date": "2027-06-14", "name": "Day off for Russia Day"},
+        {"date": "2027-11-04", "name": "Unity Day"},
+        {"date": "2027-11-05", "name": "Day off (moved from January 2)"},
+        {"date": "2027-12-31", "name": "Day off (moved from January 3)"}
+      ],
+      "working_days": [
+        "2027-02-20"
+      ],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://legalacts.ru/kodeks/TK-RF/chast-iii/razdel-v/glava-18/statja-112/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-02", "name": "New Year Holiday"},
+        {"date": "2028-01-03", "name": "New Year Holiday"},
+        {"date": "2028-01-04", "name": "New Year Holiday"},
+        {"date": "2028-01-05", "name": "New Year Holiday"},
+        {"date": "2028-01-06", "name": "New Year Holiday"},
+        {"date": "2028-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2028-01-08", "name": "New Year Holiday"},
+        {"date": "2028-02-23", "name": "Defender of the Fatherland Day"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-05-01", "name": "Spring and Labour Day"},
+        {"date": "2028-05-09", "name": "Victory Day"},
+        {"date": "2028-06-12", "name": "Russia Day"},
+        {"date": "2028-11-04", "name": "Unity Day"},
+        {"date": "2028-11-06", "name": "Day off for Unity Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://legalacts.ru/kodeks/TK-RF/chast-iii/razdel-v/glava-18/statja-112/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "New Year Holiday"},
+        {"date": "2029-01-03", "name": "New Year Holiday"},
+        {"date": "2029-01-04", "name": "New Year Holiday"},
+        {"date": "2029-01-05", "name": "New Year Holiday"},
+        {"date": "2029-01-06", "name": "New Year Holiday"},
+        {"date": "2029-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2029-01-08", "name": "New Year Holiday"},
+        {"date": "2029-02-23", "name": "Defender of the Fatherland Day"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-05-01", "name": "Spring and Labour Day"},
+        {"date": "2029-05-09", "name": "Victory Day"},
+        {"date": "2029-06-12", "name": "Russia Day"},
+        {"date": "2029-11-04", "name": "Unity Day"},
+        {"date": "2029-11-05", "name": "Day off for Unity Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

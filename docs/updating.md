@@ -205,6 +205,9 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
 - Two language versions of one official page can differ (Saba's Carnival Monday 2027: July 28 in English, August 2 in Dutch). Open both.
 - Never copy the King's Birthday from a neighbouring territory. In 2026 it was June 12, 13, 15 or 22, or in November.
 - A holiday at the end of a year can give a day off in the next: in Montserrat, Sunday, December 31, 2028 gives January 2, 2029.
+- A yearly order can leave one day "to be confirmed" and fill it in months later by an amending order, while the press release keeps
+  the old text. Read the list of legal notices too (Gibraltar: King's Birthday 2027, set on December 10, 2026).
+- Test a watched page once or twice, not on every run: gov.im answered at first and then showed a browser check.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).

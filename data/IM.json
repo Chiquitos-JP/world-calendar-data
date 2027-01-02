@@ -1,0 +1,119 @@
+{
+  "country": "IM",
+  "name": "Isle of Man",
+  "authority": "Isle of Man Treasury (bank holidays)",
+  "note": "Crown Dependency with its own holidays. A holiday on a weekend is given on the next free weekday. The TT Bank Holiday is the Friday eleven days after the Spring Bank Holiday.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [9, 10, 11, 12, 1], "where": "https://www.gov.im/categories/home-and-neighbourhood/bank-holidays/", "what": "The list for one more year (2029), and a change of the TT Bank Holiday"}
+  ],
+  "pages": [],
+  "publishers": {
+    "www.gov.im": {"name": "Isle of Man Government", "type": "government"},
+    "www.manxradio.com": {"name": "Manx Radio", "type": "news"}
+  },
+  "issues": [
+    {"kind": "watch_by_hand", "text": "The page of the government was read on January 3, 2027, but after a few visits it shows programs a browser check. Look by hand.", "look_again": null},
+    {"kind": "weak_source", "text": "2029 is not on the official list yet and follows the pattern of 2026 to 2028.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2028, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.im/categories/home-and-neighbourhood/bank-holidays/",
+        "https://www.manxradio.com/news/isle-of-man-news/full-list-of-bank-holidays-confirmed-for-2026/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-04", "name": "Early May Bank Holiday"},
+        {"date": "2026-05-25", "name": "Spring Bank Holiday"},
+        {"date": "2026-06-05", "name": "TT Bank Holiday (Senior Race Day)"},
+        {"date": "2026-07-06", "name": "Tynwald Day (substitute day)"},
+        {"date": "2026-08-31", "name": "Summer Bank Holiday"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-28", "name": "Boxing Day (substitute day)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.im/categories/home-and-neighbourhood/bank-holidays/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-03", "name": "Early May Bank Holiday"},
+        {"date": "2027-05-31", "name": "Spring Bank Holiday"},
+        {"date": "2027-06-11", "name": "TT Bank Holiday (Senior Race Day)"},
+        {"date": "2027-07-05", "name": "Tynwald Day"},
+        {"date": "2027-08-30", "name": "Summer Bank Holiday"},
+        {"date": "2027-12-27", "name": "Christmas Day (substitute day)"},
+        {"date": "2027-12-28", "name": "Boxing Day (substitute day)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.im/categories/home-and-neighbourhood/bank-holidays/"
+      ],
+      "holidays": [
+        {"date": "2028-01-03", "name": "New Year's Day (substitute day)"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Early May Bank Holiday"},
+        {"date": "2028-05-29", "name": "Spring Bank Holiday"},
+        {"date": "2028-06-09", "name": "TT Bank Holiday (Senior Race Day)"},
+        {"date": "2028-07-05", "name": "Tynwald Day"},
+        {"date": "2028-08-28", "name": "Summer Bank Holiday"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.gov.im/categories/home-and-neighbourhood/bank-holidays/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-07", "name": "Early May Bank Holiday"},
+        {"date": "2029-05-28", "name": "Spring Bank Holiday"},
+        {"date": "2029-06-08", "name": "TT Bank Holiday (Senior Race Day)"},
+        {"date": "2029-07-05", "name": "Tynwald Day"},
+        {"date": "2029-08-27", "name": "Summer Bank Holiday"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
