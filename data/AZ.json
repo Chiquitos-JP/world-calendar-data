@@ -1,0 +1,173 @@
+{
+  "country": "AZ",
+  "name": "Azerbaijan",
+  "authority": "Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi; Nazirlər Kabineti",
+  "note": "For a five-day week. A day off that falls on a holiday moves to the next working day; so does the day when Ramazan or Gurban Bayram falls on another holiday. January 20 is a day of mourning and is not replaced. A six-day week has fewer of these days.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["working_day_swaps", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [12], "where": "https://sosial.gov.az/az/faydali/istehsalat-teqvimi", "what": "The production calendar (istehsalat təqvimi) for the next year, and the days off it lists for a five-day week"}
+  ],
+  "pages": [
+    {"url": "https://sosial.gov.az/az/faydali/istehsalat-teqvimi", "find": "20\\d\\d-c\\S+ ilin istehsalat", "may_be_empty": false}
+  ],
+  "publishers": {
+    "sosial.gov.az": {"name": "Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi", "type": "government"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "Some years the government also swaps a working day with a Saturday, as in January 2024. None is in the calendars for 2026 and 2027.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The cabinet decision on the dates of Ramazan and Gurban Bayram, in December"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://sosial.gov.az/az/faydali/istehsalat-teqvimi/2026-ci-ilin-istehsalat-teqvimi"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday"},
+        {"date": "2026-01-20", "name": "National Day of Mourning"},
+        {"date": "2026-03-08", "name": "Women's Day"},
+        {"date": "2026-03-09", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2026-03-20", "name": "Novruz; Ramazan Bayram"},
+        {"date": "2026-03-21", "name": "Novruz; Ramazan Bayram"},
+        {"date": "2026-03-22", "name": "Novruz"},
+        {"date": "2026-03-23", "name": "Novruz"},
+        {"date": "2026-03-24", "name": "Novruz"},
+        {"date": "2026-03-25", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2026-03-26", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2026-03-27", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2026-03-30", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2026-05-09", "name": "Victory Day over Fascism"},
+        {"date": "2026-05-11", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2026-05-27", "name": "Gurban Bayram"},
+        {"date": "2026-05-28", "name": "Independence Day; Gurban Bayram"},
+        {"date": "2026-05-29", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2026-06-15", "name": "National Salvation Day"},
+        {"date": "2026-06-26", "name": "Armed Forces Day"},
+        {"date": "2026-11-08", "name": "Victory Day"},
+        {"date": "2026-11-09", "name": "State Flag Day"},
+        {"date": "2026-11-10", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2026-12-31", "name": "Solidarity Day of World Azerbaijanis"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://sosial.gov.az/az/faydali/istehsalat-teqvimi/2027-ci-ilin-istehsalat-teqvimi",
+        "https://sosial.gov.az/az/media/xeberler/2027-ci-il-ucun-is-vaxti-normasi-ve-istehsalat-teqvimi-tesdiq-edilib-10233"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "New Year Holiday"},
+        {"date": "2027-01-04", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2027-01-20", "name": "National Day of Mourning"},
+        {"date": "2027-03-08", "name": "Women's Day"},
+        {"date": "2027-03-09", "name": "Ramazan Bayram"},
+        {"date": "2027-03-10", "name": "Ramazan Bayram"},
+        {"date": "2027-03-20", "name": "Novruz"},
+        {"date": "2027-03-21", "name": "Novruz"},
+        {"date": "2027-03-22", "name": "Novruz"},
+        {"date": "2027-03-23", "name": "Novruz"},
+        {"date": "2027-03-24", "name": "Novruz"},
+        {"date": "2027-03-25", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2027-03-26", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2027-05-09", "name": "Victory Day over Fascism"},
+        {"date": "2027-05-10", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2027-05-16", "name": "Gurban Bayram"},
+        {"date": "2027-05-17", "name": "Gurban Bayram"},
+        {"date": "2027-05-18", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2027-05-28", "name": "Independence Day"},
+        {"date": "2027-06-15", "name": "National Salvation Day"},
+        {"date": "2027-06-26", "name": "Armed Forces Day"},
+        {"date": "2027-06-28", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2027-11-08", "name": "Victory Day"},
+        {"date": "2027-11-09", "name": "State Flag Day"},
+        {"date": "2027-12-31", "name": "Solidarity Day of World Azerbaijanis"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://sosial.gov.az/az/faydali/istehsalat-teqvimi/2027-ci-ilin-istehsalat-teqvimi"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-02", "name": "New Year Holiday"},
+        {"date": "2028-01-03", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2028-01-04", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2028-01-20", "name": "National Day of Mourning"},
+        {"date": "2028-03-08", "name": "Women's Day"},
+        {"date": "2028-03-20", "name": "Novruz"},
+        {"date": "2028-03-21", "name": "Novruz"},
+        {"date": "2028-03-22", "name": "Novruz"},
+        {"date": "2028-03-23", "name": "Novruz"},
+        {"date": "2028-03-24", "name": "Novruz"},
+        {"date": "2028-05-09", "name": "Victory Day over Fascism"},
+        {"date": "2028-05-28", "name": "Independence Day"},
+        {"date": "2028-05-29", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2028-06-15", "name": "National Salvation Day"},
+        {"date": "2028-06-26", "name": "Armed Forces Day"},
+        {"date": "2028-11-08", "name": "Victory Day"},
+        {"date": "2028-11-09", "name": "State Flag Day"},
+        {"date": "2028-12-31", "name": "Solidarity Day of World Azerbaijanis"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Ramazan Bayram (two days)", "expected": "2028-02-26"},
+        {"name": "Gurban Bayram (two days)", "expected": "2028-05-05"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://sosial.gov.az/az/faydali/istehsalat-teqvimi/2027-ci-ilin-istehsalat-teqvimi"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "New Year Holiday"},
+        {"date": "2029-01-03", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2029-01-20", "name": "National Day of Mourning"},
+        {"date": "2029-03-08", "name": "Women's Day"},
+        {"date": "2029-03-20", "name": "Novruz"},
+        {"date": "2029-03-21", "name": "Novruz"},
+        {"date": "2029-03-22", "name": "Novruz"},
+        {"date": "2029-03-23", "name": "Novruz"},
+        {"date": "2029-03-24", "name": "Novruz"},
+        {"date": "2029-03-26", "name": "Day off (for a holiday on a day off)"},
+        {"date": "2029-05-09", "name": "Victory Day over Fascism"},
+        {"date": "2029-05-28", "name": "Independence Day"},
+        {"date": "2029-06-15", "name": "National Salvation Day"},
+        {"date": "2029-06-26", "name": "Armed Forces Day"},
+        {"date": "2029-11-08", "name": "Victory Day"},
+        {"date": "2029-11-09", "name": "State Flag Day"},
+        {"date": "2029-12-31", "name": "Solidarity Day of World Azerbaijanis"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Ramazan Bayram (two days)", "expected": "2029-02-14"},
+        {"name": "Gurban Bayram (two days)", "expected": "2029-04-24"}
+      ]
+    }
+  }
+}

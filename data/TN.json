@@ -1,0 +1,157 @@
+{
+  "country": "TN",
+  "name": "Tunisia",
+  "authority": "Décret présidentiel n° 2021-223 du 7 décembre 2021; Présidence du gouvernement",
+  "note": "Days off for the State, local authorities and public offices. Nothing is moved from a weekend. The Islamic holidays follow the moon; the mufti names the day the evening before.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 7, 8], "where": "https://directinfo.webmanagercenter.com/Mots-Clefs/presidence-du-gouvernement", "what": "The notice of the presidency of the government for each Islamic holiday, a few days before it"},
+    {"when": "yearly", "months": [12], "where": "https://www.jurisitetunisie.com/tunisie/codes/jf/jf1005.htm", "what": "Whether the decree has been changed: the page lists every text since 1959"}
+  ],
+  "pages": [
+    {"url": "https://www.jurisitetunisie.com/tunisie/codes/jf/jf1005.htm", "find": "^\\d\\d-\\d\\d-20\\d\\d$", "may_be_empty": false},
+    {"url": "https://directinfo.webmanagercenter.com/Mots-Clefs/presidence-du-gouvernement", "find": "(?i)jours? (de cong|f.ri)", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.jurisitetunisie.com": {"name": "Jurisite Tunisie", "type": "law_copy"},
+    "www.tuniscope.com": {"name": "Tuniscope", "type": "news"},
+    "www.rtci.tn": {"name": "RTCI, national radio", "type": "public_body"},
+    "www.lapresse.tn": {"name": "La Presse de Tunisie", "type": "news"},
+    "news.gnet.tn": {"name": "Gnet news", "type": "news"},
+    "www.webdo.tn": {"name": "Webdo", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The sites of the government did not answer. The decree was read in two copies, and the notices of 2026 in the press and on national radio.", "look_again": null},
+    {"kind": "no_shared_date", "text": "Private companies follow the labour code and the agreement of their sector, which pay for fewer days.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.jurisitetunisie.com/tunisie/codes/jf/jf1005.htm",
+        "https://www.tuniscope.com/article/319796/actualites/politique/tunisie-4216105",
+        "https://www.rtci.tn/article/69b7d225fbc382381be05ef2/a%C3%AFd-el-fitr--cong%C3%A9-de-trois-jours-pour-les-agents-de-l%C3%A9tat",
+        "https://news.gnet.tn/aid-al-adha-deux-jours-de-conge-accordes-aux-agents-de-la-fonction-publique/",
+        "https://www.webdo.tn/fr/actualite/national/tunisie-le-mufti-annonce-la-date-du-nouvel-an-de-lhegire-2/399732/",
+        "https://www.lapresse.tn/2026/08/20/tunisie-un-jour-ferie-a-loccasion-du-mouled/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-20", "name": "Independence Day; Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-04-09", "name": "Martyrs' Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-06-16", "name": "Islamic New Year"},
+        {"date": "2026-07-25", "name": "Republic Day"},
+        {"date": "2026-08-13", "name": "Women's Day"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"},
+        {"date": "2026-10-15", "name": "Evacuation Day"},
+        {"date": "2026-12-17", "name": "Revolution Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.jurisitetunisie.com/tunisie/codes/jf/jf1005.htm",
+        "https://www.tuniscope.com/article/319796/actualites/politique/tunisie-4216105"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-03-20", "name": "Independence Day"},
+        {"date": "2027-04-09", "name": "Martyrs' Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-07-25", "name": "Republic Day"},
+        {"date": "2027-08-13", "name": "Women's Day"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"},
+        {"date": "2027-10-15", "name": "Evacuation Day"},
+        {"date": "2027-12-17", "name": "Revolution Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.jurisitetunisie.com/tunisie/codes/jf/jf1005.htm",
+        "https://www.tuniscope.com/article/319796/actualites/politique/tunisie-4216105"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-20", "name": "Independence Day"},
+        {"date": "2028-04-09", "name": "Martyrs' Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-07-25", "name": "Republic Day"},
+        {"date": "2028-08-13", "name": "Women's Day"},
+        {"date": "2028-10-15", "name": "Evacuation Day"},
+        {"date": "2028-12-17", "name": "Revolution Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr (three days)", "expected": "2028-02-26"},
+        {"name": "Eid al-Adha (two days)", "expected": "2028-05-05"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.jurisitetunisie.com/tunisie/codes/jf/jf1005.htm",
+        "https://www.tuniscope.com/article/319796/actualites/politique/tunisie-4216105"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-20", "name": "Independence Day"},
+        {"date": "2029-04-09", "name": "Martyrs' Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-07-25", "name": "Republic Day"},
+        {"date": "2029-08-13", "name": "Women's Day"},
+        {"date": "2029-10-15", "name": "Evacuation Day"},
+        {"date": "2029-12-17", "name": "Revolution Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr (three days)", "expected": "2029-02-14"},
+        {"name": "Eid al-Adha (two days)", "expected": "2029-04-24"},
+        {"name": "Islamic New Year", "expected": "2029-05-15"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}

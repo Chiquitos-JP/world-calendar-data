@@ -1,0 +1,155 @@
+{
+  "country": "UZ",
+  "name": "Uzbekistan",
+  "authority": "Oʻzbekiston Respublikasi Prezidentining farmoni; Mehnat kodeksi, 208-modda",
+  "note": "For a five-day week. A holiday on a day off is given back on the next working day. A decree at the end of December adds days off for the next year and makes some Saturdays working days. A six-day week has other days.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "proclamation", "machine_source": null, "late_changes": ["islamic_dates", "declared_days", "working_day_swaps"]},
+  "watch": [
+    {"when": "yearly", "months": [12], "where": "https://lex.uz/uz/search/nat?searchtitle=qo%CA%BBshimcha+ishlanmaydigan+kunlarni", "what": "The decree for the next year, in the last week of December: added days, moved days and working Saturdays"},
+    {"when": "before_event", "months": [2, 3, 4, 5], "where": "https://kun.uz/", "what": "The resolution that names the first day of each Eid, about a week before or less"}
+  ],
+  "pages": [
+    {"url": "https://lex.uz/uz/search/nat?searchtitle=qo%CA%BBshimcha+ishlanmaydigan+kunlarni", "find": "^20\\d\\d-yilda rasmiy sanalarni", "may_be_empty": false}
+  ],
+  "publishers": {
+    "lex.uz": {"name": "Oʻzbekiston Respublikasi qonunchilik maʼlumotlari milliy bazasi", "type": "law"},
+    "www.spot.uz": {"name": "Spot", "type": "news"},
+    "kun.uz": {"name": "Kun.uz", "type": "news"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "2027: the decree adds days around both Eids but does not name their first day. They are expected on March 9 and May 16 (a Sunday, so Monday is off too) or a day later.", "look_again": "2027-03-01"}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The decree at the end of December, and the first day of each Eid"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://lex.uz/uz/docs/-7938920",
+        "https://lex.uz/uz/docs/-6257288",
+        "https://www.spot.uz/oz/2026/03/18/ramadan",
+        "https://kun.uz/news/2026/05/21/ozbekistonda-27-may-qurbon-hayiti-bayrami-sifatida-nishonlanadi"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "Additional day off"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-03-09", "name": "Day off (for a holiday on a weekend)"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Navruz"},
+        {"date": "2026-03-23", "name": "Day off (for a holiday on a weekend)"},
+        {"date": "2026-05-09", "name": "Day of Remembrance and Honour"},
+        {"date": "2026-05-11", "name": "Day off (for a holiday on a weekend)"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Additional day off"},
+        {"date": "2026-05-29", "name": "Additional day off"},
+        {"date": "2026-08-31", "name": "Additional day off"},
+        {"date": "2026-09-01", "name": "Independence Day"},
+        {"date": "2026-10-01", "name": "Teachers' Day"},
+        {"date": "2026-12-08", "name": "Constitution Day"},
+        {"date": "2026-12-31", "name": "Day off (in place of a working Saturday)"}
+      ],
+      "working_days": [
+        "2026-12-12"
+      ],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://lex.uz/uz/docs/-8705373",
+        "https://lex.uz/uz/docs/-6257288"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Additional day off"},
+        {"date": "2027-03-21", "name": "Navruz"},
+        {"date": "2027-03-22", "name": "Day off (for a holiday on a weekend)"},
+        {"date": "2027-05-09", "name": "Day of Remembrance and Honour"},
+        {"date": "2027-05-10", "name": "Day off (for a holiday on a weekend)"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Day off for Eid al-Adha"},
+        {"date": "2027-05-18", "name": "Additional day off"},
+        {"date": "2027-05-19", "name": "Day off (in place of a working Saturday)"},
+        {"date": "2027-09-01", "name": "Independence Day"},
+        {"date": "2027-09-02", "name": "Day off (in place of a working Saturday)"},
+        {"date": "2027-09-03", "name": "Additional day off"},
+        {"date": "2027-10-01", "name": "Teachers' Day"},
+        {"date": "2027-12-08", "name": "Constitution Day"},
+        {"date": "2027-12-31", "name": "Additional day off"}
+      ],
+      "working_days": [
+        "2027-05-22",
+        "2027-08-28"
+      ],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Day off for Eid al-Adha"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://lex.uz/uz/docs/-6257288"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-03", "name": "Day off (for a holiday on a weekend)"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-03-21", "name": "Navruz"},
+        {"date": "2028-05-09", "name": "Day of Remembrance and Honour"},
+        {"date": "2028-09-01", "name": "Independence Day"},
+        {"date": "2028-10-01", "name": "Teachers' Day"},
+        {"date": "2028-10-02", "name": "Day off (for a holiday on a weekend)"},
+        {"date": "2028-12-08", "name": "Constitution Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Additional days off by decree", "expected": null}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://lex.uz/uz/docs/-6257288"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-03-21", "name": "Navruz"},
+        {"date": "2029-05-09", "name": "Day of Remembrance and Honour"},
+        {"date": "2029-09-01", "name": "Independence Day"},
+        {"date": "2029-09-03", "name": "Day off (for a holiday on a weekend)"},
+        {"date": "2029-10-01", "name": "Teachers' Day"},
+        {"date": "2029-12-08", "name": "Constitution Day"},
+        {"date": "2029-12-10", "name": "Day off (for a holiday on a weekend)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Additional days off by decree", "expected": null}
+      ]
+    }
+  }
+}
