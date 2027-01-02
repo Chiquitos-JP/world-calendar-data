@@ -8,11 +8,10 @@
   "upkeep": {"basis": "proclamation", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
   "watch": [
     {"when": "before_event", "months": [2, 3, 4, 5, 6, 8, 12], "where": "https://www.crownprince.bh/en/?s=holiday", "what": "The circular for each holiday: its days, and the day given back when it falls on Friday or Saturday"},
-    {"when": "yearly", "months": [12], "where": "https://www.cbb.gov.bh/official-bank-holidays/", "what": "The holidays of banks for the next year; expected dates for the Islamic ones"}
+    {"when": "yearly", "months": [12], "where": "https://www.cbb.gov.bh/official-bank-holidays/", "what": "The holidays of banks for the next year; expected dates for the Islamic ones. Look by hand: the site refuses the weekly program"}
   ],
   "pages": [
-    {"url": "https://www.crownprince.bh/en/?s=holiday", "find": "(?i)holiday.* circular|circular .*(holiday|Labour Day|birth)", "may_be_empty": false},
-    {"url": "https://www.cbb.gov.bh/official-bank-holidays/", "find": "(?i)^\\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December) 20\\d\\d|Holidays During", "may_be_empty": false}
+    {"url": "https://www.crownprince.bh/en/?s=holiday", "find": "(?i)holiday.* circular|circular .*(holiday|Labour Day|birth)", "may_be_empty": false}
   ],
   "publishers": {
     "www.crownprince.bh": {"name": "HRH the Crown Prince and Prime Minister", "type": "government"},
