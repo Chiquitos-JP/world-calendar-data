@@ -26,6 +26,7 @@ Public holidays and working-day swaps, one file per country, each with its sourc
 - `publishers`: who stands behind each address in `sources`, and what kind of source it is
 - `issues`: what is still open or weak, and the day to look again
 - `not_included`: what the file leaves out, and could hold later
+- A year that is not in `years` is not known yet. It does not mean "no holidays": `outlook.waits_for` says what it waits for
 - `outlook`: the last year an official body has published, and how far later years can be known
 - `rules`: the rule behind each day, where every day follows from the law
 - `watch`, `upkeep`: where to look, for what, and when. See [docs/updating.md](docs/updating.md)

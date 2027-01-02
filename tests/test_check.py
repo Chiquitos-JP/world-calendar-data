@@ -141,6 +141,12 @@ class Rules(unittest.TestCase):
             c['outlook'].update(change)
             self.assertTrue(check.problems('AA', c), change)
 
+    def test_outlook_says_which_years_are_not_out_yet(self):
+        got = check.outlook('AA', country(), DAY(2027, 1, 4))
+        self.assertIn('2027 official\t2028 not yet\t2029 not yet', got[0])
+        self.assertIn('the list (look in month 11)', got[1])
+        self.assertIn('2027 official, unchecked', check.outlook('AA', country(checked=None), DAY(2027, 1, 4))[0])
+
     def test_draft_adds_one_year_and_keeps_the_rest(self):
         text = json.dumps(self.by_rule(), indent=2) + '\n'
         new = draft.add_year(text, 2028)

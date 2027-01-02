@@ -179,8 +179,19 @@ def agenda(code, c, today):
 
 
 def outlook(code, c, today):
+    """What the file holds for each year of the window, what a missing year waits for, and when it may come out."""
     o = c['outlook']
-    return [f"{code}\t{o['announced_through'] or '-'}\t{o['by_rule']}\t{o['waits_for'] or '-'}"]
+    held, missing = [], False
+    for year in range(today.year, today.year + YEARS_AHEAD + 1):
+        y = c['years'].get(str(year))
+        missing = missing or y is None
+        held.append(f"{year} {'not yet' if y is None else y['status'] if y['checked_on'] else y['status'] + ', unchecked'}")
+    months = sorted({m for w in c['watch'] if w['when'] == 'yearly' for m in w['months']})
+    out = ['\t'.join([code, *held, f"known through {o['announced_through'] or 'the law'}", f"by rule: {o['by_rule']}"])]
+    if missing:
+        when = f" (look in month {', '.join(map(str, months))})" if months else ''
+        out.append(f"\twaits for: {o['waits_for'] or 'the yearly list'}{when}")
+    return out
 
 
 def parse_gb(text):

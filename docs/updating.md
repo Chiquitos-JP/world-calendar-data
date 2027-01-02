@@ -29,7 +29,8 @@ Every Monday `watch.yml` runs `--fresh` and keeps one issue per country that nee
 
 ## How many years ahead
 
-`python3 scripts/check.py --outlook` lists it for every country.
+`python3 scripts/check.py --outlook` lists it for every country: which years of the window the file holds, which are not
+out yet, what they wait for and when to look. A year that is not out stays out of the file; it is never guessed.
 
 - `outlook.announced_through`: the last year for which an official body has published dates (null: no such list found,
   the law is enough)
