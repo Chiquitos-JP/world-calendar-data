@@ -191,6 +191,8 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
   of 2026 gave the next Monday. List the legal date and leave the replacement in `pending` until a notice is found.
 - When a weekend rule covers Islamic holidays, the day in lieu moves with the moon too: put it in `may_move` or `pending` as well.
 - A government page of holidays can be wrong: Rwanda's shows Good Friday 2027 on April 3. Check Easter before trusting a list.
+- When a list leaves out a day that other sites have, search the official gazette itself before leaving it out. An old decree may
+  still be the law (Djibouti: Christmas, added in 1977), and the gazette's own search finds later one-off days too.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).
