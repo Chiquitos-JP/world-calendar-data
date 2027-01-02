@@ -324,6 +324,19 @@ class Fresh(unittest.TestCase):
         self.assertEqual([x for x in check.stale('AA', country(), DAY(2025, 1, 4)) if 'too far' in x], [])
         self.assertIn('too far ahead', check.stale('AA', country(), DAY(2024, 12, 31))[0])
 
+    def test_a_country_without_a_yearly_list_is_asked_about_day_by_day(self):
+        c = country(status='computed', recheck=60)
+        c['next_year_by'], c['outlook']['announced_through'] = None, 2026
+        y = c['years']['2027']
+        y['may_move'] = [dict(y['holidays'][1])]
+        y['pending'] = [{'name': 'Moon day', 'expected': '2027-03-01'}]
+        self.assertEqual(check.stale('AA', c, DAY(2027, 2, 5)), [])
+        self.assertIn('confirm whether they moved: Spring', check.stale('AA', c, DAY(2027, 2, 6))[0])
+        self.assertIn('without a date: Moon day', check.stale('AA', c, DAY(2027, 3, 2))[1])
+        self.assertIn('check again', check.stale('AA', c, DAY(2027, 3, 4))[0])
+        c['recheck_days'] = None
+        self.assertIn('nothing says when to look', ' '.join(check.problems('AA', c)))
+
     def test_estimate_and_recheck(self):
         self.assertIn('estimate', check.stale('AA', country(status='estimated'), DAY(2027, 1, 4))[0])
         self.assertEqual(check.stale('AA', country(recheck=120), DAY(2027, 4, 1)), [])

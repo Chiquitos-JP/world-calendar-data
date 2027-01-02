@@ -101,6 +101,8 @@ def rule_problems(c):
         return ['outlook is unclear']
     if (o['by_rule'] != 'all') != bool(o['waits_for'].strip()):
         out.append('outlook.waits_for must say what is not known from a rule, and only that')
+    if o['by_rule'] != 'all' and not c['next_year_by'] and not c['recheck_days']:
+        out.append('nothing says when to look: set next_year_by, or recheck_days where no yearly list exists')
     last = max((int(y) for y, v in c['years'].items() if v['status'] == 'official'), default=0)
     if last > (o['announced_through'] or 0):
         out.append(f'outlook.announced_through is before {last}, which is official')
@@ -206,7 +208,8 @@ def stale(code, c, today):
             out.append(where + f"missing. See {c['authority']}{draft}")
         elif y['status'] == 'estimated':
             out.append(where + f"still an estimate. See {c['authority']}")
-        elif ahead(c, str(year)):
+        # Without a yearly list (next_year_by is null) there is nothing to compare: the days below and the issues ask.
+        elif ahead(c, str(year)) and c['next_year_by']:
             out.append(where + f"worked out before the official list. Compare it with {c['authority']}")
         elif not y['checked_on'] or (c['recheck_days'] and (
                 today - dt.date.fromisoformat(y['checked_on'])).days > c['recheck_days']):

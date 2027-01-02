@@ -85,6 +85,11 @@ Each rule has a number, the reason, and how it is kept.
     *Why:* GitHub tells an owner who does not watch the repository only about what they take part in. An issue opened by
     the weekly run would have waited unseen.
     *Kept by:* `--assignee` in `scripts/report.sh` and `scripts/pages.py`; a test for the second.
+21. **A reminder that nobody can settle hides the real ones.** Ask only for what a person can do: where a country has no
+    yearly list, remind of each day, not of a list that will never come.
+    *Why:* the United Arab Emirates and Egypt announce each holiday on its own. "Compare it with the official list" would have
+    stayed open all year, over the reminders that matter.
+    *Kept by:* `next_year_by: null` with `recheck_days`, and dates in `may_move`, `pending` and `look_again`; a test.
 
 ## For readers of the data
 
