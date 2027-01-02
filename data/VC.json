@@ -1,0 +1,152 @@
+{
+  "country": "VC",
+  "name": "Saint Vincent and the Grenadines",
+  "authority": "Public Holidays Act (Cap. 274); Office of the Prime Minister (yearly list)",
+  "note": "When a holiday falls on a Sunday, it is observed on the next Monday too. Holidays on a Saturday are not moved. Carnival is on the first Monday in July from July 4 on, and the Tuesday after it.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [10, 11, 12, 1], "where": "https://pmoffice.gov.vc/pmoffice/index.php/public-holidays", "what": "The list for the next year"},
+    {"when": "before_event", "months": [11, 12], "where": "https://legal.gov.vc/legal/index.php/gazettes", "what": "Proclamations under section 4 of the act (the last one: November 28, 2025, after the election)"}
+  ],
+  "pages": [],
+  "publishers": {
+    "pmoffice.gov.vc": {"name": "Office of the Prime Minister", "type": "government"},
+    "www.gov.vc": {"name": "Agency for Public Information", "type": "government"},
+    "legal.gov.vc": {"name": "Gazettes of Saint Vincent and the Grenadines", "type": "law"},
+    "www.officeholidays.com": {"name": "Office Holidays", "type": "other"}
+  },
+  "issues": [
+    {"kind": "watch_by_hand", "text": "Programs cannot read the page with the official list (its certificate chain is incomplete), so look at it by hand.", "look_again": "2027-12-01"},
+    {"kind": "source_not_opened", "text": "The text of the act was not found; the Sunday rule comes from the official list.", "look_again": null},
+    {"kind": "weak_source", "text": "The official list for 2027 prints Easter Monday as April 29. This is a typing error for March 29.", "look_again": null},
+    {"kind": "may_change", "text": "The Carnival days of 2028 and 2029 follow the pattern of 2018 to 2027 and are not announced.", "look_again": "2027-12-01"}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The Carnival days in July"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://pmoffice.gov.vc/pmoffice/index.php/public-holidays",
+        "https://www.gov.vc/images/pdf_documents/May_21_Public_Holiday.pdf",
+        "https://legal.gov.vc/legal/images/PDF/2025Gazettes/No_28_Proclamation_Public_Holiday_2025.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-14", "name": "National Heroes' Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "National Workers' Day"},
+        {"date": "2026-05-21", "name": "Spiritual Baptist Liberation Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-07-06", "name": "Carnival Monday"},
+        {"date": "2026-07-07", "name": "Carnival Tuesday"},
+        {"date": "2026-08-01", "name": "Emancipation Day"},
+        {"date": "2026-10-27", "name": "Independence Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://pmoffice.gov.vc/pmoffice/index.php/public-holidays",
+        "https://www.gov.vc/images/pdf_documents/May_21_Public_Holiday.pdf",
+        "https://www.officeholidays.com/countries/saint-vincent-and-the-grenadines/2027"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-14", "name": "National Heroes' Day"},
+        {"date": "2027-03-15", "name": "National Heroes' Day (in lieu)"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "National Workers' Day"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-05-21", "name": "Spiritual Baptist Liberation Day"},
+        {"date": "2027-07-05", "name": "Carnival Monday"},
+        {"date": "2027-07-06", "name": "Carnival Tuesday"},
+        {"date": "2027-08-01", "name": "Emancipation Day"},
+        {"date": "2027-08-02", "name": "Emancipation Day (in lieu)"},
+        {"date": "2027-10-27", "name": "Independence Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"},
+        {"date": "2027-12-27", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://pmoffice.gov.vc/pmoffice/index.php/public-holidays",
+        "https://www.gov.vc/images/pdf_documents/May_21_Public_Holiday.pdf",
+        "https://legal.gov.vc/legal/images/PDF/2025Gazettes/No_28_Proclamation_Public_Holiday_2025.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-14", "name": "National Heroes' Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "National Workers' Day"},
+        {"date": "2028-05-21", "name": "Spiritual Baptist Liberation Day"},
+        {"date": "2028-05-22", "name": "Spiritual Baptist Liberation Day (in lieu)"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-07-10", "name": "Carnival Monday"},
+        {"date": "2028-07-11", "name": "Carnival Tuesday"},
+        {"date": "2028-08-01", "name": "Emancipation Day"},
+        {"date": "2028-10-27", "name": "Independence Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-07-10", "name": "Carnival Monday"},
+        {"date": "2028-07-11", "name": "Carnival Tuesday"}
+      ],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://pmoffice.gov.vc/pmoffice/index.php/public-holidays",
+        "https://www.gov.vc/images/pdf_documents/May_21_Public_Holiday.pdf",
+        "https://legal.gov.vc/legal/images/PDF/2025Gazettes/No_28_Proclamation_Public_Holiday_2025.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-14", "name": "National Heroes' Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "National Workers' Day"},
+        {"date": "2029-05-21", "name": "Spiritual Baptist Liberation Day; Whit Monday"},
+        {"date": "2029-07-09", "name": "Carnival Monday"},
+        {"date": "2029-07-10", "name": "Carnival Tuesday"},
+        {"date": "2029-08-01", "name": "Emancipation Day"},
+        {"date": "2029-10-27", "name": "Independence Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-07-09", "name": "Carnival Monday"},
+        {"date": "2029-07-10", "name": "Carnival Tuesday"}
+      ],
+      "pending": []
+    }
+  }
+}

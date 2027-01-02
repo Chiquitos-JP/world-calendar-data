@@ -1,0 +1,163 @@
+{
+  "country": "GD",
+  "name": "Grenada",
+  "authority": "Bank Holidays Act (Cap. 25), Schedule, amended by Act 2 of 2017 and Act 11 of 2025; proclamations of the Governor-General",
+  "note": "When a holiday falls on a Sunday, the next Monday is a holiday too. Holidays on a Saturday are not moved. Since 2025 Emancipation Day is August 1, no longer the first Monday in August; many calendars still show the Monday.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [1, 2, 7, 8, 10, 11], "where": "https://grenadaparliament.gd/?s=bank+holiday", "what": "New proclamations (S.R.&O., Bank Holiday Proclamation): National Heroes Day, Carnival Tuesday, one-off days"},
+    {"when": "yearly", "months": [6, 7, 8], "where": "https://grenadaparliament.gd/?s=bank+holiday", "what": "Bills that amend the Bank Holidays Act"}
+  ],
+  "pages": [
+    {"url": "https://grenadaparliament.gd/?s=bank+holiday", "find": "(?i)bank holiday", "may_be_empty": false}
+  ],
+  "publishers": {
+    "grenadaparliament.gd": {"name": "Parliament of Grenada", "type": "law"},
+    "nowgrenada.com": {"name": "NOW Grenada (copy of the proclamation)", "type": "news"},
+    "www.officeholidays.com": {"name": "Office Holidays", "type": "other"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "National Heroes Day is not in the act; it is proclaimed. The proclamation for 2024 was read, the one for 2026 was not found, and October 19, 2026 comes from calendars.", "look_again": null},
+    {"kind": "may_change", "text": "By the act Carnival Tuesday is a holiday only from noon; proclamations gave the morning too. A bill of 2023 makes the whole day a holiday, but the act itself was not found.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Carriacou and Petite Martinique: Carnival, February 16 and the afternoon of February 17, 2026"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The proclamations for National Heroes Day and Carnival Tuesday"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap25-BANK-HOLIDAYS-ACT.pdf",
+        "https://grenadaparliament.gd/wp-content/uploads/2025/07/Act-No.-11-of-2025-Bank-Holidays-Amendment-Act-2025.pdf",
+        "https://grenadaparliament.gd/wp-content/uploads/2026/11/S.R.O.-27-of-2026-Bank-Holiday-Proclamation-2026.pdf",
+        "https://www.officeholidays.com/countries/grenada/2026"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-07", "name": "Independence Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day and Indian Arrival Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-06-04", "name": "Corpus Christi"},
+        {"date": "2026-08-01", "name": "Emancipation Day"},
+        {"date": "2026-08-10", "name": "Carnival Monday"},
+        {"date": "2026-08-11", "name": "Carnival Tuesday"},
+        {"date": "2026-10-19", "name": "National Heroes Day"},
+        {"date": "2026-10-25", "name": "Thanksgiving Day"},
+        {"date": "2026-10-26", "name": "Thanksgiving Day (in lieu)"},
+        {"date": "2026-11-06", "name": "Holiday after the general election (one time only)"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap25-BANK-HOLIDAYS-ACT.pdf",
+        "https://grenadaparliament.gd/wp-content/uploads/2025/07/Act-No.-11-of-2025-Bank-Holidays-Amendment-Act-2025.pdf",
+        "https://nowgrenada.com/wp-content/uploads/2024/10/S.R.O.-29-of-2024-Bank-Holiday-Proclamation-2024.pdf",
+        "https://www.officeholidays.com/countries/grenada/2027"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-07", "name": "Independence Day"},
+        {"date": "2027-02-08", "name": "Independence Day (in lieu)"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day and Indian Arrival Day"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-05-27", "name": "Corpus Christi"},
+        {"date": "2027-08-01", "name": "Emancipation Day"},
+        {"date": "2027-08-02", "name": "Emancipation Day (in lieu)"},
+        {"date": "2027-08-09", "name": "Carnival Monday"},
+        {"date": "2027-08-10", "name": "Carnival Tuesday"},
+        {"date": "2027-10-19", "name": "National Heroes Day"},
+        {"date": "2027-10-25", "name": "Thanksgiving Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"},
+        {"date": "2027-12-27", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-10-19", "name": "National Heroes Day"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap25-BANK-HOLIDAYS-ACT.pdf",
+        "https://grenadaparliament.gd/wp-content/uploads/2025/07/Act-No.-11-of-2025-Bank-Holidays-Amendment-Act-2025.pdf",
+        "https://grenadaparliament.gd/wp-content/uploads/2021/08/Act-2-of-2017-Bank-Holidays-Amendment.pdf",
+        "https://nowgrenada.com/wp-content/uploads/2024/10/S.R.O.-29-of-2024-Bank-Holiday-Proclamation-2024.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-07", "name": "Independence Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day and Indian Arrival Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-06-15", "name": "Corpus Christi"},
+        {"date": "2028-08-01", "name": "Emancipation Day"},
+        {"date": "2028-08-14", "name": "Carnival Monday"},
+        {"date": "2028-08-15", "name": "Carnival Tuesday"},
+        {"date": "2028-10-19", "name": "National Heroes Day"},
+        {"date": "2028-10-25", "name": "Thanksgiving Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-10-19", "name": "National Heroes Day"}
+      ],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap25-BANK-HOLIDAYS-ACT.pdf",
+        "https://grenadaparliament.gd/wp-content/uploads/2025/07/Act-No.-11-of-2025-Bank-Holidays-Amendment-Act-2025.pdf",
+        "https://grenadaparliament.gd/wp-content/uploads/2021/08/Act-2-of-2017-Bank-Holidays-Amendment.pdf",
+        "https://nowgrenada.com/wp-content/uploads/2024/10/S.R.O.-29-of-2024-Bank-Holiday-Proclamation-2024.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-07", "name": "Independence Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day and Indian Arrival Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-05-31", "name": "Corpus Christi"},
+        {"date": "2029-08-01", "name": "Emancipation Day"},
+        {"date": "2029-08-13", "name": "Carnival Monday"},
+        {"date": "2029-08-14", "name": "Carnival Tuesday"},
+        {"date": "2029-10-19", "name": "National Heroes Day"},
+        {"date": "2029-10-25", "name": "Thanksgiving Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-10-19", "name": "National Heroes Day"}
+      ],
+      "pending": []
+    }
+  }
+}

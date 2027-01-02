@@ -157,6 +157,10 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
 - Two holidays can share one day off. In Kosovo in 2027, May 1 is a Saturday and Orthodox Easter the Sunday after it: both Monday
   and Tuesday are free.
 - A ministry may publish its list as a picture that no search finds. Bug reports of open-source holiday libraries often link to it.
+- An official list for an earlier year with the same weekdays tests a weekend rule (2021 for 2027). It also shows a day that was
+  given only by order: Jamaica, December 27, 2021.
+- After an election, search the site of parliament or the gazette for "holiday proclamation". Grenada's November 6, 2026 was in no
+  calendar.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).
