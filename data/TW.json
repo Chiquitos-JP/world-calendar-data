@@ -8,19 +8,19 @@
   "years": {
     "2026": {
       "status": "official",
-      "checked_on": null,
-      "sources": [],
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://data.gov.tw/dataset/14718",
+        "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202506/a52331bd-a189-466b-b0f0-cae3062bbf74.csv&nfix=&name=115.csv"
+      ],
       "holidays": [
         {"date": "2026-01-01", "name": "Founding Day of the ROC"},
-        {"date": "2026-02-14", "name": "Lunar New Year Holiday"},
         {"date": "2026-02-15", "name": "Lunar New Year Holiday"},
         {"date": "2026-02-16", "name": "Lunar New Year's Eve"},
         {"date": "2026-02-17", "name": "Chinese New Year"},
         {"date": "2026-02-18", "name": "Lunar New Year Holiday"},
         {"date": "2026-02-19", "name": "Lunar New Year Holiday"},
         {"date": "2026-02-20", "name": "Lunar New Year Holiday"},
-        {"date": "2026-02-21", "name": "Lunar New Year Holiday"},
-        {"date": "2026-02-22", "name": "Lunar New Year Holiday"},
         {"date": "2026-02-27", "name": "Peace Memorial Day Holiday"},
         {"date": "2026-02-28", "name": "Peace Memorial Day"},
         {"date": "2026-04-03", "name": "Children's Day Holiday"},
@@ -43,7 +43,8 @@
       "status": "official",
       "checked_on": "2027-01-02",
       "sources": [
-        "https://www.bnext.com.tw/article/91006"
+        "https://data.gov.tw/dataset/14718",
+        "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202607/f538b1ff-ba60-4c63-9477-10db8e6612d1.csv&nfix=&name=116.csv"
       ],
       "holidays": [
         {"date": "2027-01-01", "name": "Founding Day of the ROC"},
