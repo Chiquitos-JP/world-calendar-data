@@ -1,0 +1,137 @@
+{
+  "country": "GI",
+  "name": "Gibraltar",
+  "authority": "Banking and Financial Dealings Act; Bank and Public Holidays Order of each year",
+  "note": "Territory of the United Kingdom with its own holidays. A holiday on a weekend is given on the next Monday. The government sets every day by a yearly order; the birthday of the King follows the date of the parade in London.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [10, 11, 12], "where": "https://www.gibraltar.gov.gi/press-releases", "what": "The order with the holidays of the next year (October 2, 2026 for 2027)"},
+    {"when": "before_event", "months": [11, 12, 1, 2], "where": "https://gibraltarlaws.gov.gi/", "what": "An amendment that sets or moves the birthday of the King"}
+  ],
+  "pages": [
+    {"url": "https://www.gibraltar.gov.gi/press-releases", "find": "(?i)(bank|public) holiday", "may_be_empty": true}
+  ],
+  "publishers": {
+    "gibraltarlaws.gov.gi": {"name": "Laws of Gibraltar", "type": "law"},
+    "www.gibraltar.gov.gi": {"name": "Government of Gibraltar", "type": "government"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "2028 and 2029 follow the pattern of the earlier orders. The Winter Midterm Bank Holiday is usually the third Monday of February, but it was the second in 2024.", "look_again": null},
+    {"kind": "weak_source", "text": "King's Birthday 2026: the order marks June 15 as subject to change. No amendment and no later notice was found.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly order, above all for the King's Birthday and the Winter Midterm Bank Holiday"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2025-7796/download"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-16", "name": "Winter Midterm Bank Holiday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-28", "name": "Workers' Memorial Day"},
+        {"date": "2026-05-01", "name": "May Day"},
+        {"date": "2026-05-25", "name": "Spring Bank Holiday"},
+        {"date": "2026-06-15", "name": "King's Birthday"},
+        {"date": "2026-08-31", "name": "Late Summer Bank Holiday"},
+        {"date": "2026-09-10", "name": "Gibraltar National Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-28", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2026-9073/download",
+        "https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-amendment-order-2026-9285/download",
+        "https://www.gibraltar.gov.gi/press-releases/bank-and-public-holidays-2027-12410"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-15", "name": "Winter Midterm Bank Holiday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-28", "name": "Workers' Memorial Day"},
+        {"date": "2027-05-03", "name": "May Day (in lieu)"},
+        {"date": "2027-05-31", "name": "Spring Bank Holiday"},
+        {"date": "2027-06-14", "name": "King's Birthday"},
+        {"date": "2027-08-30", "name": "Late Summer Bank Holiday"},
+        {"date": "2027-09-10", "name": "Gibraltar National Day"},
+        {"date": "2027-12-27", "name": "Christmas Day (in lieu)"},
+        {"date": "2027-12-28", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2022-6735/download",
+        "https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2017-4231/download",
+        "https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2026-9073/download"
+      ],
+      "holidays": [
+        {"date": "2028-01-03", "name": "New Year's Day (in lieu)"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-04-28", "name": "Workers' Memorial Day"},
+        {"date": "2028-05-01", "name": "May Day"},
+        {"date": "2028-05-29", "name": "Spring Bank Holiday"},
+        {"date": "2028-08-28", "name": "Late Summer Bank Holiday"},
+        {"date": "2028-09-11", "name": "Gibraltar National Day (in lieu)"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Winter Midterm Bank Holiday", "expected": "2028-02-21"},
+        {"name": "King's Birthday", "expected": "2028-06-12"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2022-6735/download",
+        "https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2017-4231/download",
+        "https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2026-9073/download"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-30", "name": "Workers' Memorial Day (in lieu)"},
+        {"date": "2029-05-01", "name": "May Day"},
+        {"date": "2029-05-28", "name": "Spring Bank Holiday"},
+        {"date": "2029-08-27", "name": "Late Summer Bank Holiday"},
+        {"date": "2029-09-10", "name": "Gibraltar National Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Winter Midterm Bank Holiday", "expected": "2029-02-19"},
+        {"name": "King's Birthday", "expected": "2029-06-11"}
+      ]
+    }
+  }
+}

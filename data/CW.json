@@ -1,0 +1,149 @@
+{
+  "country": "CW",
+  "name": "Curaçao",
+  "authority": "Arbeidsregeling 2000, artikel 23",
+  "note": "Country in the Kingdom of the Netherlands. Holidays stay on their date, also on a weekend. Only Labour Day moves to the next working day when it falls on a Sunday or on the day of the King. The minister may set another date for Carnival Monday and for July 2.",
+  "next_year_by": null,
+  "recheck_days": 90,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12, 1], "where": "https://loketdigital.gobiernu.cw/Loket/product/571960bbe1e5fe8712b10a1323630e70", "what": "The official days off, and the date of the Carnival parade"},
+    {"when": "before_event", "months": [1, 2, 6], "where": "https://nu.cw/", "what": "A decision of the minister to move Carnival Monday or July 2"}
+  ],
+  "pages": [
+    {"url": "https://loketdigital.gobiernu.cw/Loket/product/571960bbe1e5fe8712b10a1323630e70", "find": "(?i)^\\d* ?(en \\d+ )?(januari|april|mei|juli|oktober|december)|maandag na|eerst", "may_be_empty": false}
+  ],
+  "publishers": {
+    "gobiernu.cw": {"name": "Government of Curaçao (Publicatieblad)", "type": "law"},
+    "loketdigital.gobiernu.cw": {"name": "Government of Curaçao, digital desk", "type": "government"},
+    "dushipapiamentu.nl": {"name": "Dushi Papiamentu", "type": "other"},
+    "nu.cw": {"name": "nu.cw", "type": "news"},
+    "www.puna.nl": {"name": "Puna", "type": "news"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "The text of the law of 2022 does not name October 10 (Curaçao Day). It comes from the page of the government with the official days off. The dated table on that page is still the one of 2023.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "half_day", "text": "New Year's Eve, from some hours before the end of the day"},
+    {"kind": "public_employees", "text": "2026: the day after Ascension Day, and from noon on June 5 and on June 25 (World Cup match); companies were only asked to follow on June 25"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "easter-48", "name": "Carnival Monday"}, {"day": "easter-2", "name": "Good Friday"}, {"day": "easter", "name": "Easter Sunday"}, {"day": "easter+1", "name": "Easter Monday"}, {"day": "04-27", "name": "King's Day"}, {"day": "05-01", "name": "Labour Day"}, {"day": "easter+39", "name": "Ascension Day"}, {"day": "easter+49", "name": "Whit Sunday"}, {"day": "07-02", "name": "National Anthem and Flag Day"}, {"day": "10-10", "name": "Curaçao Day"}, {"day": "12-15", "name": "Kingdom Day"}, {"day": "12-25", "name": "Christmas Day"}, {"day": "12-26", "name": "Second Day of Christmas"}],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://gobiernu.cw/wp-content/uploads/2022/12/123.-GT-Lb.Arebeidsregeling-2000-4.pdf",
+        "https://loketdigital.gobiernu.cw/Loket/product/571960bbe1e5fe8712b10a1323630e70",
+        "https://nu.cw/2026/05/22/ambtenaren-krijgen-halve-vrije-dag-op-5-juni/",
+        "https://www.puna.nl/sports/curacao-geeft-eiland-vrij-en-rekent-op-historisch-wk-duel-tegen-ivoorkust-voor-plaatsing-knock-outfase"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-16", "name": "Carnival Monday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-05", "name": "Easter Sunday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-27", "name": "King's Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-24", "name": "Whit Sunday"},
+        {"date": "2026-07-02", "name": "National Anthem and Flag Day"},
+        {"date": "2026-10-10", "name": "Curaçao Day"},
+        {"date": "2026-12-15", "name": "Kingdom Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://gobiernu.cw/wp-content/uploads/2022/12/123.-GT-Lb.Arebeidsregeling-2000-4.pdf",
+        "https://loketdigital.gobiernu.cw/Loket/product/571960bbe1e5fe8712b10a1323630e70",
+        "https://dushipapiamentu.nl/blog/feestdagen-curacao"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-08", "name": "Carnival Monday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-28", "name": "Easter Sunday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-27", "name": "King's Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-16", "name": "Whit Sunday"},
+        {"date": "2027-07-02", "name": "National Anthem and Flag Day"},
+        {"date": "2027-10-10", "name": "Curaçao Day"},
+        {"date": "2027-12-15", "name": "Kingdom Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://gobiernu.cw/wp-content/uploads/2022/12/123.-GT-Lb.Arebeidsregeling-2000-4.pdf",
+        "https://loketdigital.gobiernu.cw/Loket/product/571960bbe1e5fe8712b10a1323630e70"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-28", "name": "Carnival Monday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-04-27", "name": "King's Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-04", "name": "Whit Sunday"},
+        {"date": "2028-07-02", "name": "National Anthem and Flag Day"},
+        {"date": "2028-10-10", "name": "Curaçao Day"},
+        {"date": "2028-12-15", "name": "Kingdom Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://gobiernu.cw/wp-content/uploads/2022/12/123.-GT-Lb.Arebeidsregeling-2000-4.pdf",
+        "https://loketdigital.gobiernu.cw/Loket/product/571960bbe1e5fe8712b10a1323630e70"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-12", "name": "Carnival Monday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-01", "name": "Easter Sunday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-27", "name": "King's Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-20", "name": "Whit Sunday"},
+        {"date": "2029-07-02", "name": "National Anthem and Flag Day"},
+        {"date": "2029-10-10", "name": "Curaçao Day"},
+        {"date": "2029-12-15", "name": "Kingdom Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
