@@ -1,0 +1,152 @@
+{
+  "country": "VE",
+  "name": "Venezuela",
+  "authority": "Ley Orgánica del Trabajo (LOTTT), art. 184; Ley de Fiestas Nacionales",
+  "note": "Holidays stay on their date and are not replaced on a weekend. The president may declare further days off by decree, sometimes the day before. Banks have more closing days, set each year by Sudeban.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 12], "where": "https://eldiario.com/?s=no+laborable", "what": "Decrees for a day off, or for the days before Maundy Thursday"},
+    {"when": "yearly", "months": [11, 12], "where": "https://eldiario.com/?s=feriado", "what": "The list for the next year, and a law that moves holidays to a Friday"}
+  ],
+  "pages": [
+    {"url": "https://eldiario.com/?s=feriado", "find": "(?i)feriad|no laborable", "may_be_empty": false}
+  ],
+  "publishers": {
+    "accesoalajusticia.org": {"name": "Acceso a la Justicia (quotes article 184)", "type": "law_copy"},
+    "lapatilla.com": {"name": "La Patilla", "type": "news"},
+    "eldiario.com": {"name": "El Diario", "type": "news"},
+    "www.bloomberglinea.com": {"name": "Bloomberg Línea", "type": "news"},
+    "www.ntn24.com": {"name": "NTN24", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The labour law was read as quoted. The official journal did not answer.", "look_again": null},
+    {"kind": "may_change", "text": "On December 4, 2026 the government said it was studying a plan to move holidays to a Friday for tourism. No law was found yet.", "look_again": "2027-02-01"}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "Bank holidays set by Sudeban, such as January 6, March 19, June 29 and November 1 or the Mondays near them"},
+    {"kind": "public_employees", "text": "March 30 to April 1, 2026, the first days of Holy Week"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://accesoalajusticia.org/glossary/dias-festivos/",
+        "https://eldiario.com/2025/12/02/dias-feriados-bancarios-2026-en-venezuela/",
+        "https://eldiario.com/2026/03/17/decretaron-dia-no-laborable-el-18-de-marzo-venezuela/",
+        "https://eldiario.com/2026/03/26/semana-santa-no-laborable-sector-publico-venezuela-2026/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-16", "name": "Carnival Monday"},
+        {"date": "2026-02-17", "name": "Carnival Tuesday"},
+        {"date": "2026-03-18", "name": "Day of National Jubilation for the baseball title (one time only)"},
+        {"date": "2026-04-02", "name": "Maundy Thursday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-19", "name": "Declaration of Independence Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-06-24", "name": "Battle of Carabobo Day"},
+        {"date": "2026-07-05", "name": "Independence Day"},
+        {"date": "2026-07-24", "name": "Simón Bolívar's Birthday"},
+        {"date": "2026-10-12", "name": "Day of Indigenous Resistance"},
+        {"date": "2026-12-24", "name": "Christmas Eve"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://accesoalajusticia.org/glossary/dias-festivos/",
+        "https://www.bloomberglinea.com/actualidad/calendario-de-feriados-2027-en-america-latina-las-fechas-de-descanso-obligatorio-en-18-paises/",
+        "https://www.ntn24.com/noticias-actualidad/bancos-en-venezuela-tendran-21-dias-sin-atencion-presencial-en-2027-estas-son-las-fechas-672069",
+        "https://lapatilla.com/2026/12/04/delcy-rodriguez-feriados-viernes-puentes-turisticos/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-08", "name": "Carnival Monday"},
+        {"date": "2027-02-09", "name": "Carnival Tuesday"},
+        {"date": "2027-03-25", "name": "Maundy Thursday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-04-19", "name": "Declaration of Independence Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-06-24", "name": "Battle of Carabobo Day"},
+        {"date": "2027-07-05", "name": "Independence Day"},
+        {"date": "2027-07-24", "name": "Simón Bolívar's Birthday"},
+        {"date": "2027-10-12", "name": "Day of Indigenous Resistance"},
+        {"date": "2027-12-24", "name": "Christmas Eve"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://accesoalajusticia.org/glossary/dias-festivos/",
+        "https://lapatilla.com/2026/12/04/delcy-rodriguez-feriados-viernes-puentes-turisticos/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-28", "name": "Carnival Monday"},
+        {"date": "2028-02-29", "name": "Carnival Tuesday"},
+        {"date": "2028-04-13", "name": "Maundy Thursday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-19", "name": "Declaration of Independence Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-24", "name": "Battle of Carabobo Day"},
+        {"date": "2028-07-05", "name": "Independence Day"},
+        {"date": "2028-07-24", "name": "Simón Bolívar's Birthday"},
+        {"date": "2028-10-12", "name": "Day of Indigenous Resistance"},
+        {"date": "2028-12-24", "name": "Christmas Eve"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://accesoalajusticia.org/glossary/dias-festivos/",
+        "https://lapatilla.com/2026/12/04/delcy-rodriguez-feriados-viernes-puentes-turisticos/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-12", "name": "Carnival Monday"},
+        {"date": "2029-02-13", "name": "Carnival Tuesday"},
+        {"date": "2029-03-29", "name": "Maundy Thursday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-19", "name": "Declaration of Independence Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-06-24", "name": "Battle of Carabobo Day"},
+        {"date": "2029-07-05", "name": "Independence Day"},
+        {"date": "2029-07-24", "name": "Simón Bolívar's Birthday"},
+        {"date": "2029-10-12", "name": "Day of Indigenous Resistance"},
+        {"date": "2029-12-24", "name": "Christmas Eve"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

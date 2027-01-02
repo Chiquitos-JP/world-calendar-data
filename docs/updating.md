@@ -167,6 +167,13 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
   (Montenegro, Njegoš Day).
 - A calendar printed as a picture in a news article can have moved days that the article leaves out. Check the picture against the
   yearly total (Tajikistan).
+- Read the register of decrees or executive orders itself. Puerto Rico's showed two days off (July 3 and 24, 2026) that the yearly
+  lists and the press did not mention.
+- Check every date of an official list against the calendar. Dominica's list for 2027 kept the Easter Monday of 2026.
+- Read the act before using a general "Sunday gives Monday" rule. In Antigua, Christmas on a Saturday gives Monday and Tuesday.
+- A day that needs a new proclamation each year goes to `pending` with its usual date in `expected`, also when the pattern looks
+  stable (Antigua's day of prayer, Good Friday in Cuba). `may_move` is for days that are certain to come.
+- Do not write a year into an address in `pages`: use `{year}` and `{next_year}`, or the watch stays on an old list for ever.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).

@@ -1,0 +1,165 @@
+{
+  "country": "SR",
+  "name": "Suriname",
+  "authority": "Besluit Vrije Dagen 1971; Algemene termijnenwet (S.B. 2024 no. 167); Ministerie van Binnenlandse Zaken",
+  "note": "Holidays stay on their date, also on a weekend. The minister of home affairs names the days of Chinese New Year, Holi, the two Eids and Divali a few days or weeks before.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [1, 2, 3, 5, 6, 10], "where": "https://www.dbsuriname.com/?s=nationale+vrije+dag", "what": "What the minister announces for Chinese New Year, Holi, the two Eids, Javanese New Year and Divali"}
+  ],
+  "pages": [
+    {"url": "https://www.dbsuriname.com/?s=nationale+vrije+dag", "find": "(?i)vrije dag", "may_be_empty": false}
+  ],
+  "publishers": {
+    "sris.sr": {"name": "Surinaams Rechtsinstituut (scans of the Staatsblad)", "type": "law"},
+    "www.sris.sr": {"name": "Surinaams Rechtsinstituut (scans of the Staatsblad)", "type": "law"},
+    "www.dbsuriname.com": {"name": "Dagblad Suriname", "type": "news"},
+    "www.netherlandsandyou.nl": {"name": "Embassy of the Netherlands in Suriname", "type": "government"},
+    "www.officeholidays.com": {"name": "Office Holidays", "type": "other"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "Divali 2026, a Sunday: the press reports the celebration, but no notice of the ministry was found.", "look_again": null},
+    {"kind": "may_change", "text": "Chinese New Year is not in the law that lists the holidays; the minister gave the day off in 2026. Javanese New Year was a day off in 2022 to 2024 but not in 2026.", "look_again": null},
+    {"kind": "no_shared_date", "text": "2027: for Divali some calendars have October 29. The Dutch embassy expects the two Eids on March 10 and May 17.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Javanese New Year (June 18, 2026), a memorial day without a day off"},
+    {"kind": "observed", "text": "February 25, Day of Liberation and Renewal"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The announcements of the minister for the Hindu, Islamic and Chinese holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://sris.sr/wp-content/uploads/2025/01/S.B.-2024-no.-167-Algemene-termijnenwet.pdf",
+        "https://www.dbsuriname.com/2026/02/06/chinees-nieuwjaar-dinsdag-17-februari/",
+        "https://www.dbsuriname.com/2026/02/18/dinsdag-3-maart-holi-phagwa-nationale-vrije-dag/",
+        "https://www.dbsuriname.com/2026/03/06/ied-ul-fitre-dit-jaar-vrijdag-20-maart-nationale-vrije-dag/",
+        "https://www.dbsuriname.com/2026/05/19/biza-woensdag-27-mei-nationale-vrije-dag-ied-ul-adha/",
+        "https://www.dbsuriname.com/2026/06/12/javaans-nieuwjaar-18-juni-geen-nationale-vrije-dag/",
+        "https://www.dbsuriname.com/2026/11/09/divali-brengt-suriname-samen-simons-roept-op-tot-eenheid-en-verdraagzaamheid/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-17", "name": "Chinese New Year"},
+        {"date": "2026-03-03", "name": "Holi Phagwa"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-07-01", "name": "Keti Koti (Emancipation Day)"},
+        {"date": "2026-08-09", "name": "Indigenous People's Day"},
+        {"date": "2026-10-10", "name": "Day of the Maroons"},
+        {"date": "2026-11-08", "name": "Divali"},
+        {"date": "2026-11-25", "name": "Independence Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://sris.sr/wp-content/uploads/2025/01/S.B.-2024-no.-167-Algemene-termijnenwet.pdf",
+        "https://www.netherlandsandyou.nl/web/suriname-en/about-us/closing-days",
+        "https://www.officeholidays.com/countries/suriname/2027"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-22", "name": "Holi Phagwa"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-07-01", "name": "Keti Koti (Emancipation Day)"},
+        {"date": "2027-08-09", "name": "Indigenous People's Day"},
+        {"date": "2027-10-10", "name": "Day of the Maroons"},
+        {"date": "2027-10-28", "name": "Divali"},
+        {"date": "2027-11-25", "name": "Independence Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-22", "name": "Holi Phagwa"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-10-28", "name": "Divali"}
+      ],
+      "pending": [
+        {"name": "Chinese New Year", "expected": "2027-02-06"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://sris.sr/wp-content/uploads/2025/01/S.B.-2024-no.-167-Algemene-termijnenwet.pdf",
+        "https://www.sris.sr/wp-content/uploads/2021/10/SB-2012-no-21-besluit-vrije-dagen.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-07-01", "name": "Keti Koti (Emancipation Day)"},
+        {"date": "2028-08-09", "name": "Indigenous People's Day"},
+        {"date": "2028-10-10", "name": "Day of the Maroons"},
+        {"date": "2028-11-25", "name": "Independence Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Chinese New Year", "expected": "2028-01-26"},
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Holi Phagwa", "expected": "2028-03-11"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Divali", "expected": "2028-10-17"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://sris.sr/wp-content/uploads/2025/01/S.B.-2024-no.-167-Algemene-termijnenwet.pdf",
+        "https://www.sris.sr/wp-content/uploads/2021/10/SB-2012-no-21-besluit-vrije-dagen.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-07-01", "name": "Keti Koti (Emancipation Day)"},
+        {"date": "2029-08-09", "name": "Indigenous People's Day"},
+        {"date": "2029-10-10", "name": "Day of the Maroons"},
+        {"date": "2029-11-25", "name": "Independence Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Chinese New Year", "expected": "2029-02-13"},
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Holi Phagwa", "expected": "2029-03-01"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Divali", "expected": "2029-11-05"}
+      ]
+    }
+  }
+}

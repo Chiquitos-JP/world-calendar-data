@@ -1,0 +1,144 @@
+{
+  "country": "BZ",
+  "name": "Belize",
+  "authority": "Holidays Act (Cap. 289); yearly notice of the Government of Belize",
+  "note": "Holidays are moved, not added. One on a Sunday is kept on the Monday after. March 9 and October 12 go to the Monday before when they fall on Tuesday to Thursday, and to the Monday after when they fall on a Friday or a weekend. Labour Day may be moved by the yearly notice. Others on a Saturday stay.",
+  "next_year_by": 11,
+  "recheck_days": 60,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [10, 11], "where": "https://www.pressoffice.gov.bz/?s=public+and+bank+holidays", "what": "The notice \"Public and Bank Holidays\" for the next year"}
+  ],
+  "pages": [
+    {"url": "https://www.pressoffice.gov.bz/?s=public+and+bank+holidays", "find": "(?i)holidays?,? 20\\d\\d|notice public", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.pressoffice.gov.bz": {"name": "Government of Belize Press Office", "type": "government"},
+    "policytracker.bz": {"name": "Policy Tracker (paper that quotes the act)", "type": "law_copy"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The act was read as quoted in a paper of the chamber of commerce. The address of the law site did not answer.", "look_again": null},
+    {"kind": "may_change", "text": "The notice decides each year what happens to Labour Day, and in 2023 it moved August 1 from a Tuesday to a Monday. Labour Day 2029 and Emancipation Day 2028 both fall on a Tuesday and may be moved.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly notice of the government"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.pressoffice.gov.bz/wp-content/uploads/2025/11/Nov-6-PR218-25-Public-and-Bank-Holidays-2026.pdf",
+        "https://policytracker.bz/wp-content/uploads/2022/09/Jan-2021-BCCI-Holiday-Act-proposals.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-15", "name": "George Price Day"},
+        {"date": "2026-03-09", "name": "National Heroes and Benefactors Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-04", "name": "Holy Saturday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-08-01", "name": "Emancipation Day"},
+        {"date": "2026-09-10", "name": "St. George's Caye Day"},
+        {"date": "2026-09-21", "name": "Independence Day"},
+        {"date": "2026-10-12", "name": "Indigenous People's Resistance Day"},
+        {"date": "2026-11-19", "name": "Garifuna Settlement Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.pressoffice.gov.bz/public-and-bank-holidays-2027/",
+        "https://policytracker.bz/wp-content/uploads/2022/09/Jan-2021-BCCI-Holiday-Act-proposals.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-15", "name": "George Price Day"},
+        {"date": "2027-03-08", "name": "National Heroes and Benefactors Day (observed)"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-27", "name": "Holy Saturday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-03", "name": "Labour Day (observed)"},
+        {"date": "2027-08-02", "name": "Emancipation Day (observed)"},
+        {"date": "2027-09-10", "name": "St. George's Caye Day"},
+        {"date": "2027-09-21", "name": "Independence Day"},
+        {"date": "2027-10-11", "name": "Indigenous People's Resistance Day (observed)"},
+        {"date": "2027-11-19", "name": "Garifuna Settlement Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-27", "name": "Boxing Day (observed)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.pressoffice.gov.bz/public-and-bank-holidays-2027/",
+        "https://policytracker.bz/wp-content/uploads/2022/09/Jan-2021-BCCI-Holiday-Act-proposals.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-15", "name": "George Price Day"},
+        {"date": "2028-03-06", "name": "National Heroes and Benefactors Day (observed)"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-15", "name": "Holy Saturday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-08-01", "name": "Emancipation Day"},
+        {"date": "2028-09-11", "name": "St. George's Caye Day (observed)"},
+        {"date": "2028-09-21", "name": "Independence Day"},
+        {"date": "2028-10-09", "name": "Indigenous People's Resistance Day (observed)"},
+        {"date": "2028-11-20", "name": "Garifuna Settlement Day (observed)"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-08-01", "name": "Emancipation Day"}
+      ],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.pressoffice.gov.bz/public-and-bank-holidays-2027/",
+        "https://policytracker.bz/wp-content/uploads/2022/09/Jan-2021-BCCI-Holiday-Act-proposals.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-15", "name": "George Price Day"},
+        {"date": "2029-03-12", "name": "National Heroes and Benefactors Day (observed)"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-03-31", "name": "Holy Saturday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-08-01", "name": "Emancipation Day"},
+        {"date": "2029-09-10", "name": "St. George's Caye Day"},
+        {"date": "2029-09-21", "name": "Independence Day"},
+        {"date": "2029-10-15", "name": "Indigenous People's Resistance Day (observed)"},
+        {"date": "2029-11-19", "name": "Garifuna Settlement Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-05-01", "name": "Labour Day"}
+      ],
+      "pending": []
+    }
+  }
+}

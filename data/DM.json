@@ -1,0 +1,138 @@
+{
+  "country": "DM",
+  "name": "Dominica",
+  "authority": "Bank Holidays Act (Chap. 19:10); list of the Government of Dominica",
+  "note": "A holiday on a Sunday is kept on the next day that is free. One on a Saturday is not moved.",
+  "next_year_by": 12,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12], "where": "https://dominica.gov.dm/about-dominica/public-holidays", "what": "The list for the next years; the page is filled by a script from a JSON file for each year"}
+  ],
+  "pages": [
+    {"url": "https://dominica.gov.dm/images/json/{year}_public_holidays.json", "find": "\"date_observed\"|\"holiday\"", "may_be_empty": false},
+    {"url": "https://dominica.gov.dm/images/json/{next_year}_public_holidays.json", "find": "\"date_observed\"|\"holiday\"", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.dominica.gov.dm": {"name": "Laws of Dominica (Government of Dominica)", "type": "law"},
+    "dominica.gov.dm": {"name": "Government of Dominica", "type": "government"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "The list for 2027 prints Easter Monday as April 6. That was the date in 2026; Easter Monday 2027 is March 29, and that day is used here.", "look_again": null},
+    {"kind": "missing_day", "text": "A general election was held on December 16, 2026. No day off for it was found in the press.", "look_again": null},
+    {"kind": "source_not_opened", "text": "The act on the site is an old text with May 1 as Labour Day. The change to the first Monday in May was not opened; the lists use it.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Sundays, which the act also counts as holidays"}
+  ],
+  "outlook": {"announced_through": 2028, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://dominica.gov.dm/images/json/2026_public_holidays.json",
+        "https://www.dominica.gov.dm/laws/chapters/chap19-10.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-16", "name": "Carnival Monday"},
+        {"date": "2026-02-17", "name": "Carnival Tuesday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-04", "name": "Labour Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-08-03", "name": "Emancipation Day (August Monday)"},
+        {"date": "2026-11-03", "name": "Independence Day"},
+        {"date": "2026-11-04", "name": "National Day of Community Service"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://dominica.gov.dm/images/json/2027_public_holidays.json",
+        "https://www.dominica.gov.dm/laws/chapters/chap19-10.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-08", "name": "Carnival Monday"},
+        {"date": "2027-02-09", "name": "Carnival Tuesday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-03", "name": "Labour Day"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-08-02", "name": "Emancipation Day (August Monday)"},
+        {"date": "2027-11-03", "name": "Independence Day"},
+        {"date": "2027-11-04", "name": "National Day of Community Service"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"},
+        {"date": "2027-12-27", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://dominica.gov.dm/images/json/2028_public_holidays.json",
+        "https://www.dominica.gov.dm/laws/chapters/chap19-10.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-28", "name": "Carnival Monday"},
+        {"date": "2028-02-29", "name": "Carnival Tuesday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-08-07", "name": "Emancipation Day (August Monday)"},
+        {"date": "2028-11-03", "name": "Independence Day"},
+        {"date": "2028-11-04", "name": "National Day of Community Service"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.dominica.gov.dm/laws/chapters/chap19-10.pdf",
+        "https://dominica.gov.dm/images/json/2028_public_holidays.json"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-12", "name": "Carnival Monday"},
+        {"date": "2029-02-13", "name": "Carnival Tuesday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-07", "name": "Labour Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-08-06", "name": "Emancipation Day (August Monday)"},
+        {"date": "2029-11-03", "name": "Independence Day"},
+        {"date": "2029-11-04", "name": "National Day of Community Service"},
+        {"date": "2029-11-05", "name": "National Day of Community Service (in lieu)"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

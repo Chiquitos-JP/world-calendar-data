@@ -1,0 +1,177 @@
+{
+  "country": "PR",
+  "name": "Puerto Rico",
+  "authority": "Ley 26-2017, art. 2.05; yearly memo of OATRH; executive orders of the governor",
+  "note": "These are the days that close the offices of the government of Puerto Rico. Federal offices and private businesses keep fewer of them. A holiday on a Sunday gives the Monday off; one on a Saturday is not moved. The governor may move a holiday to the nearest Monday or Friday, or give further days, by executive order.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12], "where": "https://noticel.com/", "what": "The memo of OATRH with the holidays of the next year"},
+    {"when": "before_event", "months": [3, 10, 11, 12], "where": "https://www.estado.pr.gov/ordenes-ejecutivas", "what": "Executive orders that give a day off without charge to leave"}
+  ],
+  "pages": [
+    {"url": "https://www.estado.pr.gov/ordenes-ejecutivas", "find": "(?i)d[ií]as? (feriado|libre)|sin cargo a licencia", "may_be_empty": false}
+  ],
+  "publishers": {
+    "ww2.ceepur.org": {"name": "Comisión Estatal de Elecciones (electoral code)", "type": "government"},
+    "docs.pr.gov": {"name": "Gobierno de Puerto Rico (executive orders)", "type": "government"},
+    "noticel.com": {"name": "NotiCel", "type": "news"},
+    "www.metro.pr": {"name": "Metro Puerto Rico", "type": "news"},
+    "www.elnuevodia.com": {"name": "El Nuevo Día", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The memos of OATRH and Ley 26-2017 did not answer at their addresses; the lists were read in the press.", "look_again": null},
+    {"kind": "may_change", "text": "Election day 2028 is a holiday by the electoral code. Its date, the first Tuesday after the first Monday of November, was worked out from that code.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "collective_leave", "text": "Days that offices close but that are charged to leave: January 2 and 5, Monday to Thursday of Holy Week, November 20 and 25, 2026"},
+    {"kind": "half_day", "text": "December 31, 2026, from noon"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The yearly memo of OATRH and executive orders"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.metro.pr/noticias/2026/01/01/llego-el-2026-cuales-son-los-dias-feriados-de-este-nuevo-ano/",
+        "https://www.metro.pr/noticias/2026/10/21/gobernadora-concede-dias-libres-a-empleados-publicos-para-accion-de-gracias-y-navidad.md",
+        "https://docs.pr.gov/files/Estado/OrdenesEjecutivas/2026/OE-2026-031.pdf",
+        "https://docs.pr.gov/files/Estado/OrdenesEjecutivas/2026/OE-2026-062.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-06", "name": "Three Kings Day"},
+        {"date": "2026-01-19", "name": "Martin Luther King Jr. Day"},
+        {"date": "2026-02-16", "name": "Presidents' Day"},
+        {"date": "2026-03-02", "name": "American Citizenship Day"},
+        {"date": "2026-03-22", "name": "Abolition of Slavery Day"},
+        {"date": "2026-03-23", "name": "Abolition of Slavery Day (in lieu)"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-25", "name": "Memorial Day"},
+        {"date": "2026-06-19", "name": "Juneteenth"},
+        {"date": "2026-07-03", "name": "250th anniversary of the United States (one time only)"},
+        {"date": "2026-07-04", "name": "Independence Day (United States)"},
+        {"date": "2026-07-24", "name": "Day before Constitution Day (one time only)"},
+        {"date": "2026-07-25", "name": "Constitution Day"},
+        {"date": "2026-07-27", "name": "José Celso Barbosa Day"},
+        {"date": "2026-09-07", "name": "Labor Day"},
+        {"date": "2026-10-12", "name": "Columbus Day"},
+        {"date": "2026-11-11", "name": "Veterans Day"},
+        {"date": "2026-11-19", "name": "Discovery of Puerto Rico Day"},
+        {"date": "2026-11-26", "name": "Thanksgiving Day"},
+        {"date": "2026-11-27", "name": "Day after Thanksgiving (one time only)"},
+        {"date": "2026-12-24", "name": "Christmas Eve (one time only)"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://noticel.com/noticias/20261230/dias-feriados-2027-puerto-rico-lista-completa/",
+        "https://www.elnuevodia.com/noticias/gobierno/notas/ya-haces-planes-para-2027-estos-son-los-feriados-y-los-fines-de-semana-largos-en-puerto-rico/",
+        "https://docs.pr.gov/files/Estado/OrdenesEjecutivas/2026/OE-2026-060.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-05", "name": "Eve of Three Kings Day (one time only)"},
+        {"date": "2027-01-06", "name": "Three Kings Day"},
+        {"date": "2027-01-18", "name": "Martin Luther King Jr. Day"},
+        {"date": "2027-02-15", "name": "Presidents' Day"},
+        {"date": "2027-03-02", "name": "American Citizenship Day"},
+        {"date": "2027-03-22", "name": "Abolition of Slavery Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-05-31", "name": "Memorial Day"},
+        {"date": "2027-06-19", "name": "Juneteenth"},
+        {"date": "2027-07-04", "name": "Independence Day (United States)"},
+        {"date": "2027-07-05", "name": "Independence Day (United States) (in lieu)"},
+        {"date": "2027-07-25", "name": "Constitution Day"},
+        {"date": "2027-07-26", "name": "Constitution Day (in lieu)"},
+        {"date": "2027-07-27", "name": "José Celso Barbosa Day"},
+        {"date": "2027-09-06", "name": "Labor Day"},
+        {"date": "2027-10-11", "name": "Columbus Day"},
+        {"date": "2027-11-11", "name": "Veterans Day"},
+        {"date": "2027-11-19", "name": "Discovery of Puerto Rico Day"},
+        {"date": "2027-11-25", "name": "Thanksgiving Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://noticel.com/noticias/20261230/dias-feriados-2027-puerto-rico-lista-completa/",
+        "https://ww2.ceepur.org/sites/ComisionEE/es-pr/Presidencia/DocumentosPresidencia/Ley%2058-2020%20-%20C%C3%B3digo%20Electoral.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-06", "name": "Three Kings Day"},
+        {"date": "2028-01-17", "name": "Martin Luther King Jr. Day"},
+        {"date": "2028-02-21", "name": "Presidents' Day"},
+        {"date": "2028-03-02", "name": "American Citizenship Day"},
+        {"date": "2028-03-22", "name": "Abolition of Slavery Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-29", "name": "Memorial Day"},
+        {"date": "2028-06-19", "name": "Juneteenth"},
+        {"date": "2028-07-04", "name": "Independence Day (United States)"},
+        {"date": "2028-07-25", "name": "Constitution Day"},
+        {"date": "2028-07-27", "name": "José Celso Barbosa Day"},
+        {"date": "2028-09-04", "name": "Labor Day"},
+        {"date": "2028-10-09", "name": "Columbus Day"},
+        {"date": "2028-11-07", "name": "General Election Day"},
+        {"date": "2028-11-11", "name": "Veterans Day"},
+        {"date": "2028-11-19", "name": "Discovery of Puerto Rico Day"},
+        {"date": "2028-11-20", "name": "Discovery of Puerto Rico Day (in lieu)"},
+        {"date": "2028-11-23", "name": "Thanksgiving Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://noticel.com/noticias/20261230/dias-feriados-2027-puerto-rico-lista-completa/",
+        "https://ww2.ceepur.org/sites/ComisionEE/es-pr/Presidencia/DocumentosPresidencia/Ley%2058-2020%20-%20C%C3%B3digo%20Electoral.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-06", "name": "Three Kings Day"},
+        {"date": "2029-01-15", "name": "Martin Luther King Jr. Day"},
+        {"date": "2029-02-19", "name": "Presidents' Day"},
+        {"date": "2029-03-02", "name": "American Citizenship Day"},
+        {"date": "2029-03-22", "name": "Abolition of Slavery Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-05-28", "name": "Memorial Day"},
+        {"date": "2029-06-19", "name": "Juneteenth"},
+        {"date": "2029-07-04", "name": "Independence Day (United States)"},
+        {"date": "2029-07-25", "name": "Constitution Day"},
+        {"date": "2029-07-27", "name": "José Celso Barbosa Day"},
+        {"date": "2029-09-03", "name": "Labor Day"},
+        {"date": "2029-10-08", "name": "Columbus Day"},
+        {"date": "2029-11-11", "name": "Veterans Day"},
+        {"date": "2029-11-12", "name": "Veterans Day (in lieu)"},
+        {"date": "2029-11-19", "name": "Discovery of Puerto Rico Day"},
+        {"date": "2029-11-22", "name": "Thanksgiving Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
