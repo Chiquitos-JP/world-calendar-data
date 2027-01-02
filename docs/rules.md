@@ -40,6 +40,12 @@ Each rule has a number, the reason, and how it is kept.
     and an official list for a later year where there is one.
     *Why:* rules have exceptions. In Ireland, February 1 itself is the holiday when it is a Friday.
     *Kept by:* `scripts/check.py` (`rules` against `years`).
+12. **Hold the years that the next two years fall in, no further.** In 2027 these are 2027, 2028 and 2029. Later years
+    stay out, even where they are published. `outlook` says how far they are known, and
+    `scripts/draft.py --show` prints them where they follow from the law. A year in the window that is not out yet is
+    left out, never guessed.
+    *Why:* the further ahead, the more changes (laws, one-off days), and every extra year has to be looked after.
+    *Kept by:* `scripts/draft.py` refuses to write them, `--fresh` reports them.
 
 ## For readers of the data
 

@@ -8,10 +8,11 @@
 A draft is `computed` with `checked_on` null: nobody has looked yet whether the law changed. A person looks, adds the
 source and sets the date (docs/rules.md, rules 2 and 3).
 """
+import datetime as dt
 import json
 import sys
 
-from check import DATA, read
+from check import DATA, YEARS_AHEAD, read
 from rules import holidays
 
 
@@ -42,6 +43,9 @@ def main(args):
     show = '--show' in args
     year, *codes = [a for a in args if a != '--show']
     year, failed = int(year), 0
+    if not show and year > dt.date.today().year + YEARS_AHEAD:
+        print('Too far ahead for the files (docs/rules.md, rule 12). Use --show to print it.')
+        return 1
     for code in codes or sorted(p.stem for p in DATA.glob('*.json')):
         try:
             c = read(code)

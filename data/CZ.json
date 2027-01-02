@@ -104,6 +104,29 @@
         {"date": "2028-12-26", "name": "Second Day of Christmas"}
       ],
       "working_days": []
+    },
+    "2029": {
+      "status": "computed",
+      "checked_on": null,
+      "sources": [
+        "https://www.zakonyprolidi.cz/cs/2000-245"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-08", "name": "Victory Day"},
+        {"date": "2029-07-05", "name": "Saints Cyril and Methodius Day"},
+        {"date": "2029-07-06", "name": "Jan Hus Day"},
+        {"date": "2029-09-28", "name": "Czech Statehood Day"},
+        {"date": "2029-10-28", "name": "Independent Czechoslovak State Day"},
+        {"date": "2029-11-17", "name": "Struggle for Freedom and Democracy Day"},
+        {"date": "2029-12-24", "name": "Christmas Eve"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": []
     }
   }
 }

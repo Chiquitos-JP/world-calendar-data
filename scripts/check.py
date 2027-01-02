@@ -40,6 +40,7 @@ ISSUE = {'weak_source', 'source_not_opened', 'missing_day', 'may_change', 'no_sh
          'address_changes'}
 LEFT_OUT = {'regional', 'half_day', 'public_employees', 'optional', 'collective_leave', 'weekend_only', 'observed',
             'sector'}
+YEARS_AHEAD = 2  # the files hold the years that the next two years fall in (docs/rules.md, rule 12)
 YEAR_KEYS = {'status', 'checked_on', 'sources', 'holidays', 'working_days'}
 
 
@@ -149,7 +150,8 @@ def stale(code, c, today):
     due = [today.year]
     if c['next_year_by'] and today.month > c['next_year_by']:
         due.append(today.year + 1)
-    out = []
+    out = [f'{code} {year}: too far ahead, take it out (docs/rules.md, rule 12)' for year in c['years']
+           if int(year) > today.year + YEARS_AHEAD]
     for year in due:
         y = c['years'].get(str(year))
         where = f"{code} {year}: "
@@ -177,8 +179,19 @@ def agenda(code, c, today):
 
 
 def outlook(code, c, today):
+    """What the file holds for each year of the window, what a missing year waits for, and when it may come out."""
     o = c['outlook']
-    return [f"{code}\t{o['announced_through'] or '-'}\t{o['by_rule']}\t{o['waits_for'] or '-'}"]
+    held, missing = [], False
+    for year in range(today.year, today.year + YEARS_AHEAD + 1):
+        y = c['years'].get(str(year))
+        missing = missing or y is None
+        held.append(f"{year} {'not yet' if y is None else y['status'] if y['checked_on'] else y['status'] + ', unchecked'}")
+    months = sorted({m for w in c['watch'] if w['when'] == 'yearly' for m in w['months']})
+    out = ['\t'.join([code, *held, f"known through {o['announced_through'] or 'the law'}", f"by rule: {o['by_rule']}"])]
+    if missing:
+        when = f" (look in month {', '.join(map(str, months))})" if months else ''
+        out.append(f"\twaits for: {o['waits_for'] or 'the yearly list'}{when}")
+    return out
 
 
 def parse_gb(text):
