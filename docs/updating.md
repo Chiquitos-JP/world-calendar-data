@@ -211,6 +211,9 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
 - A national service can be wrong for a territory. The French API gives New Caledonia, French Polynesia and Wallis and Futuna only
   the 11 days of metropolitan France. Where a territory has its own labour code or order, use that.
 - The Islamic year is shorter than ours, so a feast can fall twice in a year: Miradji in January and December 2027 (Mayotte).
+- A yearly official list can carry a typing error in the year (Bhutan and Timor-Leste for 2027 print 2026 in places). Compare the
+  weekday, or the calendar pages behind the list, before trusting or rejecting a date.
+- "Government holiday" and "public holiday" can be two things in one country (Maldives). Read which offices the notice names.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).

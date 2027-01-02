@@ -1,0 +1,133 @@
+{
+  "country": "LA",
+  "name": "Laos",
+  "authority": "Decree No. 386 of December 15, 2017 on holidays; Prime Minister's Office (yearly notice)",
+  "note": "Weekends are Saturday and Sunday. When a holiday falls on a weekend, another day is free in its place. The decree says so, and the notice that the Prime Minister's Office sends out in late December names the day, as a rule the next working day.",
+  "next_year_by": 12,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "working_day_swaps"]},
+  "watch": [
+    {"when": "yearly", "months": [12], "where": "https://kpl.gov.la/En/", "what": "The notice of the Prime Minister's Office on the holidays of the next year and the days in lieu (1782 of December 23, 2026 for 2027)"}
+  ],
+  "pages": [
+    {"url": "https://kpl.gov.la/En/", "find": "(?i)public holiday|substitute holiday|day off", "may_be_empty": true}
+  ],
+  "publishers": {
+    "web.archive.org": {"name": "Internet Archive (scan of the decree)", "type": "law_copy"},
+    "www.vientianetimes.org.la": {"name": "Vientiane Times", "type": "news"},
+    "kpl.gov.la": {"name": "Lao News Agency (KPL)", "type": "government"},
+    "www.jica.go.jp": {"name": "JICA Laos Office (Japan)", "type": "public_body"},
+    "mahaxan.com": {"name": "Mahaxan", "type": "news"},
+    "www.bcel.com.la": {"name": "BCEL, a bank (calendar)", "type": "other"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The notices of the Prime Minister's Office (2118 for 2026 and 1782 for 2027) were read as reported by the press, not in the original.", "look_again": null},
+    {"kind": "may_change", "text": "In 2016, 2020 and 2024 Lao New Year began on April 13 and had four days. 2028 is a leap year too, so its days are open until the notice.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "Lao Women's Union Day, July 20: free for women who work, in public offices and firms"},
+    {"kind": "sector", "text": "Banks: October 7 and the last three working days of the year"},
+    {"kind": "regional", "text": "Vientiane: the boat race after the end of Buddhist Lent, and the That Luang festival. Schools and many offices close, but the notice does not name them."},
+    {"kind": "observed", "text": "March 8, 2026 and May 1, 2027, which fall on a weekend, stay in the list beside the day in lieu"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The notice of the Prime Minister's Office with the days in lieu"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://web.archive.org/web/20250427180756/https://juristact.weebly.com/uploads/1/0/9/9/109947087/d17_386.pdf",
+        "https://www.vientianetimes.org.la/freefreenews/freecontent_251_Dates_y25.php",
+        "https://kpl.gov.la/detail.aspx?id=97192",
+        "https://www.jica.go.jp/overseas/laos/office/__icsFiles/afieldfile/2026/05/05/LaosOfficeHolidays2026_4.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-03-09", "name": "International Women's Day (in lieu)"},
+        {"date": "2026-04-14", "name": "Lao New Year"},
+        {"date": "2026-04-15", "name": "Lao New Year Holiday (2nd day)"},
+        {"date": "2026-04-16", "name": "Lao New Year Holiday (3rd day)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-12-02", "name": "National Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://web.archive.org/web/20250427180756/https://juristact.weebly.com/uploads/1/0/9/9/109947087/d17_386.pdf",
+        "https://mahaxan.com/33269/",
+        "https://www.bcel.com.la/bcel/bcel-calendar.html?y=2027"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-04-14", "name": "Lao New Year"},
+        {"date": "2027-04-15", "name": "Lao New Year Holiday (2nd day)"},
+        {"date": "2027-04-16", "name": "Lao New Year Holiday (3rd day)"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-03", "name": "Labour Day (in lieu)"},
+        {"date": "2027-12-02", "name": "National Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://web.archive.org/web/20250427180756/https://juristact.weebly.com/uploads/1/0/9/9/109947087/d17_386.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-03", "name": "New Year's Day (in lieu)"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-12-02", "name": "National Day"},
+        {"date": "2028-12-04", "name": "National Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-01-03", "name": "New Year's Day (in lieu)"},
+        {"date": "2028-12-04", "name": "National Day (in lieu)"}
+      ],
+      "pending": [
+        {"name": "Lao New Year (three or four days, with days in lieu)", "expected": "2028-04-14"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://web.archive.org/web/20250427180756/https://juristact.weebly.com/uploads/1/0/9/9/109947087/d17_386.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-04-14", "name": "Lao New Year"},
+        {"date": "2029-04-15", "name": "Lao New Year Holiday (2nd day)"},
+        {"date": "2029-04-16", "name": "Lao New Year Holiday (3rd day)"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-12-02", "name": "National Day"},
+        {"date": "2029-12-03", "name": "National Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-12-03", "name": "National Day (in lieu)"}
+      ],
+      "pending": [
+        {"name": "Lao New Year (two days in lieu of April 14 and 15)", "expected": "2029-04-17"}
+      ]
+    }
+  }
+}

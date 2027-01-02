@@ -1,0 +1,162 @@
+{
+  "country": "KP",
+  "name": "North Korea",
+  "authority": "No list that can be read from outside; calendars of the Foreign Languages Publishing House, as reported by the press in South Korea",
+  "note": "Only Sunday is a day of rest; Saturday is a working day. A holiday on a Sunday is not replaced. In round years (every fifth and tenth) the state may add a second day of rest. The list rests on printed calendars that reached the press in South Korea.",
+  "next_year_by": null,
+  "recheck_days": 180,
+  "upkeep": {"basis": "proclamation", "machine_source": null, "late_changes": ["declared_days", "working_day_swaps"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12], "where": "https://www.economicpost.co.kr/", "what": "Reports on the printed North Korean calendar for the next year (북한 달력 공휴일)"}
+  ],
+  "pages": [],
+  "publishers": {
+    "www.sisaweekly.com": {"name": "Sisa Weekly", "type": "news"},
+    "www.economicpost.co.kr": {"name": "Economic Post", "type": "news"},
+    "www.jnilbo.com": {"name": "Jeonnam Ilbo, with Yonhap", "type": "news"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "No official list was found that a person or a program can open from outside the country. All days come from press reports about printed calendars.", "look_again": null},
+    {"kind": "weak_source", "text": "The report for 2026 counts 17 days and says that Cheongmyeong (April 5) and Constitution Day (December 27) are no longer days off. The report for 2027 counts 19 days and has both again; another report says that nothing was added or dropped. Both are kept as reported.", "look_again": null},
+    {"kind": "may_change", "text": "A second day of rest after February 16 and April 15, given in older descriptions, is in neither report and was left out. Youth Day (August 28) was dropped.", "look_again": null},
+    {"kind": "watch_by_hand", "text": "No page shows the holidays in a form that a program can follow.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Dates in the life of Kim Jong Un that the calendar prints without a day off, such as January 10 and June 29; his birthday on January 8 is an ordinary working day"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "most", "waits_for": "The printed calendar for the year"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.sisaweekly.com/news/articleView.html?idxno=46371"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-08", "name": "Army Founding Day"},
+        {"date": "2026-02-16", "name": "Day of the Shining Star"},
+        {"date": "2026-02-17", "name": "Lunar New Year"},
+        {"date": "2026-03-03", "name": "Daeboreum (first full moon)"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-04-15", "name": "Day of the Sun"},
+        {"date": "2026-04-25", "name": "Founding Day of the People's Revolutionary Army"},
+        {"date": "2026-05-01", "name": "International Workers' Day"},
+        {"date": "2026-06-06", "name": "Children's Union Foundation Day"},
+        {"date": "2026-07-27", "name": "Victory Day"},
+        {"date": "2026-08-15", "name": "Liberation Day"},
+        {"date": "2026-08-25", "name": "Day of Songun"},
+        {"date": "2026-09-09", "name": "Foundation Day of the Republic"},
+        {"date": "2026-09-25", "name": "Chuseok"},
+        {"date": "2026-10-10", "name": "Party Foundation Day"},
+        {"date": "2026-11-16", "name": "Mother's Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.economicpost.co.kr/187759",
+        "https://www.jnilbo.com/news/articleView.html?idxno=90000095446"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-07", "name": "Lunar New Year"},
+        {"date": "2027-02-08", "name": "Army Founding Day"},
+        {"date": "2027-02-16", "name": "Day of the Shining Star"},
+        {"date": "2027-02-21", "name": "Daeboreum (first full moon)"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-04-05", "name": "Cheongmyeong"},
+        {"date": "2027-04-15", "name": "Day of the Sun"},
+        {"date": "2027-04-25", "name": "Founding Day of the People's Revolutionary Army"},
+        {"date": "2027-05-01", "name": "International Workers' Day"},
+        {"date": "2027-06-06", "name": "Children's Union Foundation Day"},
+        {"date": "2027-07-27", "name": "Victory Day"},
+        {"date": "2027-08-15", "name": "Liberation Day"},
+        {"date": "2027-08-25", "name": "Day of Songun"},
+        {"date": "2027-09-09", "name": "Foundation Day of the Republic"},
+        {"date": "2027-09-15", "name": "Chuseok"},
+        {"date": "2027-10-10", "name": "Party Foundation Day"},
+        {"date": "2027-11-16", "name": "Mother's Day"},
+        {"date": "2027-12-27", "name": "Constitution Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.economicpost.co.kr/187759",
+        "https://www.jnilbo.com/news/articleView.html?idxno=90000095446"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-08", "name": "Army Founding Day"},
+        {"date": "2028-02-16", "name": "Day of the Shining Star"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-04-15", "name": "Day of the Sun"},
+        {"date": "2028-04-25", "name": "Founding Day of the People's Revolutionary Army"},
+        {"date": "2028-05-01", "name": "International Workers' Day"},
+        {"date": "2028-06-06", "name": "Children's Union Foundation Day"},
+        {"date": "2028-07-27", "name": "Victory Day"},
+        {"date": "2028-08-15", "name": "Liberation Day"},
+        {"date": "2028-08-25", "name": "Day of Songun"},
+        {"date": "2028-09-09", "name": "Foundation Day of the Republic"},
+        {"date": "2028-10-10", "name": "Party Foundation Day"},
+        {"date": "2028-11-16", "name": "Mother's Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Lunar New Year", "expected": "2028-01-27"},
+        {"name": "Daeboreum (first full moon)", "expected": "2028-02-10"},
+        {"name": "Cheongmyeong", "expected": "2028-04-04"},
+        {"name": "Chuseok", "expected": "2028-10-03"},
+        {"name": "Constitution Day", "expected": "2028-12-27"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.economicpost.co.kr/187759",
+        "https://www.jnilbo.com/news/articleView.html?idxno=90000095446"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-08", "name": "Army Founding Day"},
+        {"date": "2029-02-16", "name": "Day of the Shining Star"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-04-15", "name": "Day of the Sun"},
+        {"date": "2029-04-25", "name": "Founding Day of the People's Revolutionary Army"},
+        {"date": "2029-05-01", "name": "International Workers' Day"},
+        {"date": "2029-06-06", "name": "Children's Union Foundation Day"},
+        {"date": "2029-07-27", "name": "Victory Day"},
+        {"date": "2029-08-15", "name": "Liberation Day"},
+        {"date": "2029-08-25", "name": "Day of Songun"},
+        {"date": "2029-09-09", "name": "Foundation Day of the Republic"},
+        {"date": "2029-10-10", "name": "Party Foundation Day"},
+        {"date": "2029-11-16", "name": "Mother's Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Lunar New Year", "expected": "2029-02-13"},
+        {"name": "Daeboreum (first full moon)", "expected": "2029-02-27"},
+        {"name": "Cheongmyeong", "expected": "2029-04-04"},
+        {"name": "Chuseok", "expected": "2029-09-22"},
+        {"name": "Constitution Day", "expected": "2029-12-27"}
+      ]
+    }
+  }
+}
