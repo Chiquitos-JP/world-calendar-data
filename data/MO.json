@@ -9,6 +9,10 @@
   "watch": [
     {"when": "yearly", "months": [5, 6, 7], "where": "https://www.gov.mo/en/public-holidays/year-2027/", "what": "The page of the next year; the year is in the address"}
   ],
+  "pages": [
+    {"url": "https://www.gov.mo/en/public-holidays/year-{year}/", "find": "january|february|march|april|may|june|july|august|september|october|november|december", "may_be_empty": false},
+    {"url": "https://www.gov.mo/en/public-holidays/year-{next_year}/", "find": "january|february|march|april|may|june|july|august|september|october|november|december", "may_be_empty": true}
+  ],
   "publishers": {
     "www.hko.gov.hk": {"name": "Hong Kong Observatory", "type": "government"},
     "www.gov.mo": {"name": "Macao SAR Government Portal", "type": "government"}

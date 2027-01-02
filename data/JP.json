@@ -10,6 +10,7 @@
     {"when": "yearly", "months": [2], "where": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv", "what": "Dates of the next year"},
     {"when": "always", "months": [], "where": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv", "what": "Compared by machine every week"}
   ],
+  "pages": [],
   "publishers": {
     "www.nao.ac.jp": {"name": "National Astronomical Observatory of Japan", "type": "public_body"},
     "www8.cao.go.jp": {"name": "Cabinet Office", "type": "government"}

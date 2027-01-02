@@ -9,12 +9,14 @@
   "watch": [
     {"when": "yearly", "months": [11], "where": "https://www.sttinfo.fi/", "what": "University of Helsinki release on weekday holidays of the next year"}
   ],
+  "pages": [],
   "publishers": {
     "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"},
     "www.helsinki.fi": {"name": "University of Helsinki", "type": "public_body"},
     "www.sttinfo.fi": {"name": "University of Helsinki (press release)", "type": "public_body"}
   },
   "issues": [
+    {"kind": "watch_by_hand", "text": "No page with the holidays in one place was found that a machine can read: the yearly release has a new address each time, and the law was not found at its old address.", "look_again": null},
     {"kind": "source_not_opened", "text": "The laws were not opened; dates rest on the university almanac.", "look_again": null}
   ],
   "not_included": [

@@ -10,6 +10,9 @@
     {"when": "yearly", "months": [12], "where": "https://innen.hessen.de/buerger-staat/feiertage", "what": "Dates of the next year"},
     {"when": "always", "months": [], "where": "https://innen.hessen.de/buerger-staat/feiertage", "what": "Days that all states add, such as one-off holidays"}
   ],
+  "pages": [
+    {"url": "https://innen.hessen.de/buerger-staat/feiertage", "find": "feiertag|20\\d\\d", "may_be_empty": false}
+  ],
   "publishers": {
     "innen.hessen.de": {"name": "Hesse Ministry of the Interior", "type": "government"},
     "www.bundestag.de": {"name": "Bundestag research service", "type": "public_body"}

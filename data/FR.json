@@ -9,6 +9,7 @@
   "watch": [
     {"when": "always", "months": [], "where": "https://calendrier.api.gouv.fr/jours-feries/metropole.json", "what": "Compared by machine every week"}
   ],
+  "pages": [],
   "publishers": {
     "calendrier.api.gouv.fr": {"name": "French government API", "type": "government"}
   },

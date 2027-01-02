@@ -9,6 +9,9 @@
   "watch": [
     {"when": "always", "months": [], "where": "https://api.sejm.gov.pl/eli/acts/DU/2025/296/text.pdf", "what": "Changes to the law on days off; December 24 was added this way"}
   ],
+  "pages": [
+    {"url": "https://api.sejm.gov.pl/eli/acts/DU/2025/296", "find": "DU/\\d|\"(in)?force|\"status", "may_be_empty": false}
+  ],
   "publishers": {
     "api.sejm.gov.pl": {"name": "Sejm (official journal)", "type": "law"},
     "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"}

@@ -10,6 +10,9 @@
     {"when": "yearly", "months": [12], "where": "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates", "what": "Dates of the next year; Matariki is set by law year by year"},
     {"when": "always", "months": [], "where": "https://www.employment.govt.nz/", "what": "One-off days of mourning"}
   ],
+  "pages": [
+    {"url": "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates", "find": "20\\d\\d", "may_be_empty": false}
+  ],
   "publishers": {
     "www.tepapa.govt.nz": {"name": "Museum of New Zealand Te Papa Tongarewa", "type": "public_body"},
     "www.employment.govt.nz": {"name": "Employment New Zealand", "type": "government"}

@@ -10,6 +10,9 @@
     {"when": "before_event", "months": [3, 4, 5, 6], "where": "https://www.folkekirken.dk/aktuelt/nyheder", "what": "The bill on Store Bededag"},
     {"when": "yearly", "months": [12], "where": "https://eur-lex.europa.eu/", "what": "Public holidays of the next year, Official Journal C series"}
   ],
+  "pages": [
+    {"url": "https://www.folkekirken.dk/aktuelt/nyheder", "find": "bededag", "may_be_empty": true}
+  ],
   "publishers": {
     "eur-lex.europa.eu": {"name": "Official Journal of the European Union", "type": "law"},
     "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"},

@@ -10,6 +10,10 @@
     {"when": "yearly", "months": [10, 11, 12], "where": "https://xaydungchinhsach.chinhphu.vn/", "what": "Lunar New Year and National Day breaks, with working weekend days"},
     {"when": "before_event", "months": [4, 8], "where": "https://xaydungchinhsach.chinhphu.vn/", "what": "Swaps around April 30 and September 2"}
   ],
+  "pages": [
+    {"url": "https://xaydungchinhsach.chinhphu.vn/nghi-le.html", "find": "nghỉ (lễ|tết)", "may_be_empty": false},
+    {"url": "https://xaydungchinhsach.chinhphu.vn/nghi-tet.html", "find": "nghỉ (lễ|tết)", "may_be_empty": false}
+  ],
   "publishers": {
     "hatinh.gov.vn": {"name": "Ha Tinh province", "type": "government"},
     "vov.gov.vn": {"name": "Voice of Vietnam (state broadcaster)", "type": "news"},

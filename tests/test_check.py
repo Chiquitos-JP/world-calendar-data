@@ -20,6 +20,7 @@ def country(code='AA', status='official', checked='2027-01-02', recheck=None):
             'upkeep': {'basis': 'law', 'machine_source': None, 'late_changes': ['law_change']},
             'watch': [{'when': 'yearly', 'months': [11], 'where': 'https://example.org/next', 'what': 'the list'},
                       {'when': 'always', 'months': [], 'where': 'https://example.org', 'what': 'changes'}],
+            'pages': [{'url': 'https://example.org/next', 'find': 'holiday', 'may_be_empty': False}],
             'publishers': {'example.org': {'name': 'Somewhere', 'type': 'government'}},
             'issues': [{'kind': 'may_change', 'text': 'a day may move', 'look_again': '2027-06-01'}],
             'outlook': {'announced_through': 2027, 'by_rule': 'some', 'waits_for': 'the list'}, 'rules': [],
@@ -69,6 +70,19 @@ class Upkeep(unittest.TestCase):
         self.assertTrue(broken(lambda c: c['issues'][0].update(kind='hmm')))
         self.assertTrue(broken(lambda c: c['upkeep'].update(basis='guess')))
         self.assertTrue(broken(lambda c: c['not_included'][0].update(text=' ')))
+
+    def test_pages_must_be_clear(self):
+        def broken(change):
+            c = country()
+            change(c)
+            return check.problems('AA', c)
+        self.assertTrue(broken(lambda c: c['pages'][0].update(find='(')))
+        self.assertTrue(broken(lambda c: c['pages'][0].update(find='a|')))
+        self.assertTrue(broken(lambda c: c['pages'][0].update(url='http://example.org')))
+        self.assertTrue(broken(lambda c: c['pages'][0].update(may_be_empty='no')))
+        self.assertTrue(broken(lambda c: c['pages'].clear()))
+        by_hand = {'kind': 'watch_by_hand', 'text': 'x', 'look_again': None}
+        self.assertEqual(broken(lambda c: (c['pages'].clear(), c['issues'].append(by_hand))), [])
 
     def test_an_issue_is_reported_when_its_day_comes(self):
         self.assertEqual(check.due_issues('AA', country(), DAY(2027, 5, 31)), [])

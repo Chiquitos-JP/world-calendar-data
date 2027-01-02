@@ -9,6 +9,10 @@
   "watch": [
     {"when": "always", "months": [], "where": "https://www.normattiva.it/", "what": "Changes to law 260/1949; October 4 was added this way"}
   ],
+  "pages": [
+    {"url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1949-05-27;260!vig=", "find": "festiv|legge|aggiornament", "may_be_empty": false},
+    {"url": "https://presidenza.governo.it/ufficio_cerimoniale/cerimoniale/giornate.html", "find": "festiv|festa|20\\d\\d", "may_be_empty": false}
+  ],
   "publishers": {
     "presidenza.governo.it": {"name": "Presidency of the Council of Ministers", "type": "government"},
     "www.normattiva.it": {"name": "Normattiva", "type": "law"}

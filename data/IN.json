@@ -11,6 +11,7 @@
     {"when": "before_event", "months": [3, 4, 5, 6, 8], "where": "https://dopt.gov.in/", "what": "Notices that move Id-ul-Fitr, Bakrid, Muharram or Id-e-Milad, and the April 14 holiday"},
     {"when": "always", "months": [], "where": "https://dopt.gov.in/", "what": "Closures of Delhi offices, such as for a summit"}
   ],
+  "pages": [],
   "publishers": {
     "dfe.gov.in": {"name": "Directorate of Forest Education (copy for Uttarakhand offices)", "type": "government"},
     "dopt.gov.in": {"name": "Department of Personnel and Training", "type": "government"},
@@ -18,6 +19,7 @@
     "www.icmr.gov.in": {"name": "Indian Council of Medical Research (circular on the change)", "type": "public_body"}
   },
   "issues": [
+    {"kind": "watch_by_hand", "text": "The site of the Department of Personnel and Training shows nothing to a machine.", "look_again": null},
     {"kind": "may_change", "text": "2028: lists only the days with a fixed or Easter date, as they stand in the 2027 list.", "look_again": null},
     {"kind": "may_change", "text": "2027: Id-ul-Fitr may have moved; look again.", "look_again": "2027-03-15"},
     {"kind": "may_change", "text": "2027: Bakrid may have moved; look again.", "look_again": "2027-05-20"},

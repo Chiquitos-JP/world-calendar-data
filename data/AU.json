@@ -10,6 +10,10 @@
     {"when": "yearly", "months": [10, 11], "where": "https://www.nsw.gov.au/about-nsw/public-holidays", "what": "Lists of each state; above all Anzac Day and Christmas on weekends"},
     {"when": "always", "months": [], "where": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2000-096", "what": "State law changes, and one-off days of mourning"}
   ],
+  "pages": [
+    {"url": "https://www.nsw.gov.au/about-nsw/public-holidays", "find": "20\\d\\d", "may_be_empty": false},
+    {"url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2000-096", "find": "amended by|holiday", "may_be_empty": false}
+  ],
   "publishers": {
     "legislation.nt.gov.au": {"name": "Northern Territory legislation", "type": "law"},
     "www.act.gov.au": {"name": "ACT Government", "type": "government"},

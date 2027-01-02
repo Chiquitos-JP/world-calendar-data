@@ -10,6 +10,11 @@
     {"when": "yearly", "months": [7, 8], "where": "https://www.kln.gov.my/web/jpn_tokyo/holidays", "what": "Federal holidays of the next year"},
     {"when": "before_event", "months": [3, 5, 10, 11], "where": "https://www.bernama.com/", "what": "Aidilfitri, Aidiladha and Deepavali dates, and extra days announced by the Prime Minister"}
   ],
+  "pages": [
+    {"url": "https://www.kln.gov.my/web/jpn_tokyo/holidays", "find": "january|february|march|april|may|june|july|august|september|october|november|december|20\\d\\d", "may_be_empty": false},
+    {"url": "https://www.johor.gov.my/rakyat/cuti-umum-2-2", "find": "20\\d\\d|cuti", "may_be_empty": false},
+    {"url": "https://www.bernama.com/en/", "find": "public holiday|aidil|deepavali", "may_be_empty": true}
+  ],
   "publishers": {
     "lawplayer.com": {"name": "LawPlayer (copy of the Laws of Malaysia)", "type": "law_copy"},
     "bernama.com": {"name": "Bernama (national news agency)", "type": "news"},

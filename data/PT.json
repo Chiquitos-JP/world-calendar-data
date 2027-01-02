@@ -9,6 +9,9 @@
   "watch": [
     {"when": "always", "months": [], "where": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=1047A0234&nid=1047&tabela=leis", "what": "Changes to article 234"}
   ],
+  "pages": [
+    {"url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=1047A0234&nid=1047&tabela=leis", "find": "feriado|lei n", "may_be_empty": false}
+  ],
   "publishers": {
     "www.pgdlisboa.pt": {"name": "Public Prosecutor, Lisbon district (copy of the law)", "type": "law_copy"}
   },

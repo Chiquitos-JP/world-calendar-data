@@ -9,11 +9,17 @@
   "watch": [
     {"when": "yearly", "months": [10, 11], "where": "https://www.gov.cn/zhengce/", "what": "State Council notice on the holiday arrangement, with the working weekend days"}
   ],
+  "pages": [
+    {"url": "https://www.gov.cn/zhengce/", "find": "节假日|放假", "may_be_empty": true},
+    {"url": "https://www.gov.cn/zhengce/zuixin/", "find": "节假日|放假", "may_be_empty": true}
+  ],
   "publishers": {
     "www.hko.gov.hk": {"name": "Hong Kong Observatory", "type": "government"},
     "www.gov.cn": {"name": "State Council of China", "type": "government"}
   },
-  "issues": [],
+  "issues": [
+    {"kind": "watch_by_hand", "text": "No page that lists only the holiday notices was found. The weekly look reads two pages of news, which may have moved on by then: look by hand in November.", "look_again": null}
+  ],
   "not_included": [
     {"kind": "half_day", "text": "Half days for groups such as women and youth"},
     {"kind": "regional", "text": "Days of autonomous regions"}

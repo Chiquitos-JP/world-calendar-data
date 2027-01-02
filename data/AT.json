@@ -10,6 +10,10 @@
     {"when": "yearly", "months": [12], "where": "https://www.wien.gv.at/amtshelfer/feiertage/", "what": "Dates of the next year"},
     {"when": "always", "months": [], "where": "https://www.jusline.at/gesetz/arg/paragraf/7", "what": "Changes to section 7 of the law on rest periods"}
   ],
+  "pages": [
+    {"url": "https://www.wien.gv.at/amtshelfer/feiertage/", "find": "feiertag|20\\d\\d", "may_be_empty": false},
+    {"url": "https://www.jusline.at/gesetz/arg/paragraf/7", "find": "feiertag|BGBl|in kraft", "may_be_empty": false}
+  ],
   "publishers": {
     "www.jusline.at": {"name": "Jusline (copy of the law)", "type": "law_copy"},
     "www.wien.gv.at": {"name": "City of Vienna", "type": "government"},

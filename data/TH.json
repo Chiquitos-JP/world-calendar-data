@@ -10,6 +10,10 @@
     {"when": "yearly", "months": [7, 8], "where": "https://www.bot.or.th/th/financial-institutions-holiday.html", "what": "Bank holidays of the next year"},
     {"when": "always", "months": [], "where": "https://www.bot.or.th/th/news-and-media/news.html", "what": "Cabinet decisions on special holidays"}
   ],
+  "pages": [
+    {"url": "https://www.bot.or.th/th/financial-institutions-holiday.html", "find": "25[67]\\d|วันหยุด", "may_be_empty": false},
+    {"url": "https://www.bot.or.th/th/news-and-media/news.html", "find": "วันหยุด.*(พิเศษ|เพิ่ม)", "may_be_empty": true}
+  ],
   "publishers": {
     "www.bot.or.th": {"name": "Bank of Thailand", "type": "public_body"}
   },

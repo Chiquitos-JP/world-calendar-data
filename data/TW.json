@@ -10,6 +10,7 @@
     {"when": "yearly", "months": [6, 7], "where": "https://data.gov.tw/dataset/14718", "what": "Office calendar of the next year (CSV)"},
     {"when": "always", "months": [], "where": "https://data.gov.tw/dataset/14718", "what": "Corrected versions of the CSV. Compared by machine every week"}
   ],
+  "pages": [],
   "publishers": {
     "www.hko.gov.hk": {"name": "Hong Kong Observatory", "type": "government"},
     "law.moj.gov.tw": {"name": "Laws and Regulations Database, Ministry of Justice", "type": "law"},

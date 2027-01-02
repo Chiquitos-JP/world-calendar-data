@@ -9,6 +9,7 @@
   "watch": [
     {"when": "always", "months": [], "where": "https://www.gov.uk/bank-holidays.json", "what": "Compared by machine every week; royal events may add a day"}
   ],
+  "pages": [],
   "publishers": {
     "www.gov.uk": {"name": "GOV.UK", "type": "government"}
   },

@@ -9,6 +9,9 @@
   "watch": [
     {"when": "always", "months": [], "where": "https://werk.belgie.be/nl/themas/feestdagen-en-verloven/feestdagen", "what": "Changes to the ten legal holidays"}
   ],
+  "pages": [
+    {"url": "https://werk.belgie.be/nl/themas/feestdagen-en-verloven/feestdagen", "find": "feestdag", "may_be_empty": false}
+  ],
   "publishers": {
     "werk.belgie.be": {"name": "Federal Public Service Employment", "type": "government"},
     "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"}
