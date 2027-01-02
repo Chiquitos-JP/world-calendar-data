@@ -1,0 +1,129 @@
+{
+  "country": "CG",
+  "name": "Republic of the Congo",
+  "authority": "Loi n° 2-94 of March 1, 1994 on the public holidays; Ministry of Labour (arrêtés)",
+  "note": "Holidays stay on their date, also on a weekend, and are not replaced. The minister of labour may declare further days off by arrêté, often only one or two days before.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [1, 4, 5, 8, 12], "where": "https://www.sgg.cg/fr/journal-officiel/le-journal-officiel.html", "what": "Arrêtés that declare a day \"chômée et payée\""}
+  ],
+  "pages": [
+    {"url": "https://www.aci.cg/", "find": "(?i)chômée|férié", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.sgg.cg": {"name": "Secrétariat général du Gouvernement (law)", "type": "government"},
+    "sgg.cg": {"name": "Journal officiel de la République du Congo", "type": "government"},
+    "congopaie.com": {"name": "Congo Paie, payroll software", "type": "other"},
+    "www.aci.cg": {"name": "Agence Congolaise d'Information", "type": "news"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "Some calendars also show November 28 (Republic Day). It is not in the law and no act for it was found, so it is left out.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Republic Day on November 28"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.sgg.cg/textes-officiels/lois/1994/congo-loi-1994-02.pdf",
+        "https://congopaie.com/blog/jours-feries-2026-calendrier-congo",
+        "https://sgg.cg/JO/2026/congo-jo-2026-2.pdf",
+        "https://www.aci.cg/congo-societe-le-16-avril-declare-journee-chomee-et-payee-sur-lensemble-du-territoire-national/",
+        "https://sgg.cg/JO/2026/conjo-jo-2026-51.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "Day off after New Year (one time only)"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-16", "name": "Swearing-in of the president (one time only)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-06-10", "name": "National Sovereign Conference Day"},
+        {"date": "2026-08-15", "name": "National Day"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-12-14", "name": "Handball victory (one time only)"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.sgg.cg/textes-officiels/lois/1994/congo-loi-1994-02.pdf",
+        "https://congopaie.com/blog/jours-feries-2026-calendrier-congo"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-06-10", "name": "National Sovereign Conference Day"},
+        {"date": "2027-08-15", "name": "National Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.sgg.cg/textes-officiels/lois/1994/congo-loi-1994-02.pdf",
+        "https://congopaie.com/blog/jours-feries-2026-calendrier-congo"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-06-10", "name": "National Sovereign Conference Day"},
+        {"date": "2028-08-15", "name": "National Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.sgg.cg/textes-officiels/lois/1994/congo-loi-1994-02.pdf",
+        "https://congopaie.com/blog/jours-feries-2026-calendrier-congo"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-06-10", "name": "National Sovereign Conference Day"},
+        {"date": "2029-08-15", "name": "National Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

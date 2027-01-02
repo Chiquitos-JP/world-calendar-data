@@ -87,7 +87,8 @@ python3 scripts/draft.py --show 2035 AT   # only print
 
 A rule is `12-25`, `easter-2`, `orthodox-2` (from Orthodox Easter), `first sat from 06-20`, or `first mon from 02-01, but 02-01 on fri`.
 Any rule may end in `, except in 2026`, for a year in which the law suspends the day. `check.py` refuses a
-file whose rules and dates differ. A year with a one-off day is `official`, with the announcement in `sources`. A draft has `checked_on: null` until a person has looked whether the
+file whose rules and dates differ. A year with a one-off day is `official`, with the announcement in `sources`. Write
+`(one time only)` after the name of such a day, so that `check.py` can see it. A draft has `checked_on: null` until a person has looked whether the
 law changed; `--fresh` asks for that look.
 
 ## How far a machine can go
@@ -182,6 +183,10 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
   every notice and AMI (Mauritania) reports the decrees.
 - For an election, check whether earlier election days were made a holiday. If they were and no notice is found for this one,
   write a `missing_day` issue and do not list the day.
+- When a holiday on a Saturday moves to the Friday before, New Year's Day can put a day off in the file of the year before (São
+  Tomé and Príncipe: December 31, 2027 for January 1, 2028).
+- A government can decide to bring holidays back weeks before the decree is out (Guinea-Bissau, December 2026). Apply it from the
+  next year, keep the old list for the past year, and say that the decree is missing.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).

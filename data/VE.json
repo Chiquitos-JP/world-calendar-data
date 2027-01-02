@@ -28,11 +28,11 @@
     {"kind": "sector", "text": "Bank holidays set by Sudeban, such as January 6, March 19, June 29 and November 1 or the Mondays near them"},
     {"kind": "public_employees", "text": "March 30 to April 1, 2026, the first days of Holy Week"}
   ],
-  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "outlook": {"announced_through": 2026, "by_rule": "all", "waits_for": ""},
   "rules": [],
   "years": {
     "2026": {
-      "status": "computed",
+      "status": "official",
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [

@@ -1,0 +1,148 @@
+{
+  "country": "GW",
+  "name": "Guinea-Bissau",
+  "authority": "Código do Trabalho (Lei n.º 7/2022, art. 141) and decrees of the government; Ministério da Administração Pública, Trabalho e Segurança Social",
+  "note": "Holidays stay on their date, also on a weekend. The ministry of labour announces each holiday a few days before. From 2023 to 2026 a decree left out January 23, March 8 and August 3; on December 1, 2026 the government decided to bring them back, with Carnival Tuesday and Good Friday.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [1], "where": "https://ang.gw/?s=feriado", "what": "The decree that ends Decreto n.º 1/2023 in the official bulletin, and the list of days it names"},
+    {"when": "before_event", "months": [1, 3, 5, 8], "where": "https://ang.gw/?s=feriado", "what": "The notice of the ministry of labour for each holiday"}
+  ],
+  "pages": [
+    {"url": "https://ang.gw/?s=feriado", "find": "(?i)feriado", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.odemocratagb.com": {"name": "O Democrata", "type": "news"},
+    "www.tagumjoel.com": {"name": "Copy of the official bulletin (Código do Trabalho)", "type": "law_copy"},
+    "ang.gw": {"name": "Agência de Notícias da Guiné", "type": "news"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "The return of January 23, March 8, August 3, Carnival Tuesday and Good Friday was approved by the council of ministers on December 1, 2026. The published decree was not found.", "look_again": "2027-01-15"},
+    {"kind": "may_change", "text": "Two reports of the decision count Carnival Tuesday and Good Friday among the holidays, but the labour code has them only as optional days.", "look_again": null},
+    {"kind": "weak_source", "text": "The decree of 2023, which was in force in 2026, was read as quoted in the press. No notice was found for Tabaski 2026; the press reports that it was kept on May 27.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "optional", "text": "The day of the town (labour code, art. 143), and in 2026 Carnival Tuesday"},
+    {"kind": "public_employees", "text": "In 2026 under the decree of 2023: March 8, Good Friday, November 2, December 24 and 31"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.tagumjoel.com/wp-content/uploads/2026/10/Guinee-Bissau-Code-du-travail-de-2022.pdf",
+        "https://www.odemocratagb.com/?p=42600",
+        "https://ang.gw/religiao-governo-decreta-feriado-nacional-a-20-de-marco-por-ocasiao-do-fim-de-ramadao/",
+        "https://ang.gw/hospital-militar-principal-regista-dois-casos-que-necessitaram-de-assistencia-medica-durante-festejos-de-tabaski/",
+        "https://ang.gw/ministerio-da-administracao-publica-trabalho-e-seguranca-social-decreta-feriados-obrigatorio-nos-dias-25-de-dezembro-e-01-janeiro-de-2027/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-20", "name": "National Heroes' Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr (Ramadan)"},
+        {"date": "2026-04-05", "name": "Easter Sunday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha (Tabaski)"},
+        {"date": "2026-09-24", "name": "Independence Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.tagumjoel.com/wp-content/uploads/2026/10/Guinee-Bissau-Code-du-travail-de-2022.pdf",
+        "https://ang.gw/governo-aprova-reposicao-de-feriados-nacionais-e-nomeia-novos-dirigentes-para-alfandegas-e-seguranca-social/",
+        "https://www.odemocratagb.com/?p=60237"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-20", "name": "National Heroes' Day"},
+        {"date": "2027-01-23", "name": "Start of the Liberation War"},
+        {"date": "2027-02-09", "name": "Carnival Tuesday"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr (Ramadan)"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-28", "name": "Easter Sunday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha (Tabaski)"},
+        {"date": "2027-08-03", "name": "Pidjiguiti Martyrs Day"},
+        {"date": "2027-09-24", "name": "Independence Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr (Ramadan)"},
+        {"date": "2027-05-16", "name": "Eid al-Adha (Tabaski)"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.tagumjoel.com/wp-content/uploads/2026/10/Guinee-Bissau-Code-du-travail-de-2022.pdf",
+        "https://ang.gw/governo-aprova-reposicao-de-feriados-nacionais-e-nomeia-novos-dirigentes-para-alfandegas-e-seguranca-social/",
+        "https://www.odemocratagb.com/?p=60237"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-20", "name": "National Heroes' Day"},
+        {"date": "2028-01-23", "name": "Start of the Liberation War"},
+        {"date": "2028-02-29", "name": "Carnival Tuesday"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-08-03", "name": "Pidjiguiti Martyrs Day"},
+        {"date": "2028-09-24", "name": "Independence Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr (Ramadan)", "expected": "2028-02-26"},
+        {"name": "Eid al-Adha (Tabaski)", "expected": "2028-05-05"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.tagumjoel.com/wp-content/uploads/2026/10/Guinee-Bissau-Code-du-travail-de-2022.pdf",
+        "https://ang.gw/governo-aprova-reposicao-de-feriados-nacionais-e-nomeia-novos-dirigentes-para-alfandegas-e-seguranca-social/",
+        "https://www.odemocratagb.com/?p=60237"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-20", "name": "National Heroes' Day"},
+        {"date": "2029-01-23", "name": "Start of the Liberation War"},
+        {"date": "2029-02-13", "name": "Carnival Tuesday"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-01", "name": "Easter Sunday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-08-03", "name": "Pidjiguiti Martyrs Day"},
+        {"date": "2029-09-24", "name": "Independence Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr (Ramadan)", "expected": "2029-02-14"},
+        {"name": "Eid al-Adha (Tabaski)", "expected": "2029-04-24"}
+      ]
+    }
+  }
+}

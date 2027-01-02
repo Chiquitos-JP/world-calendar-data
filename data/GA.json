@@ -1,0 +1,172 @@
+{
+  "country": "GA",
+  "name": "Gabon",
+  "authority": "Décret n° 00727/PR/MTEFP of June 29, 1998, changed in 2004; Décret n° 0096 of February 15, 2024 (August 30); Ministry of Labour (communiqués)",
+  "note": "Holidays stay on their date, also on a weekend, and are not replaced. The ministry of labour announces each holiday a few days before and sometimes adds a day. April 17 is a day off that is made up later.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [3, 4, 5, 8, 10, 12], "where": "https://agpgabon.ga/", "what": "The communiqué of the ministry of labour for each holiday"}
+  ],
+  "pages": [
+    {"url": "https://agpgabon.ga/", "find": "(?i)féri[ée]|chôm[ée]", "may_be_empty": true}
+  ],
+  "publishers": {
+    "agpgabon.ga": {"name": "Agence Gabonaise de Presse", "type": "news"},
+    "afriref.dev": {"name": "afriref (quotes the decrees)", "type": "other"},
+    "gabonmediatime.com": {"name": "Gabon Media Time", "type": "news"},
+    "votresalaire.org": {"name": "WageIndicator (quotes the decree)", "type": "other"},
+    "depeches241.com": {"name": "Dépêches 241", "type": "news"},
+    "gabonclic.info": {"name": "Gabonclic", "type": "news"},
+    "news-lives.com": {"name": "News Lives", "type": "news"},
+    "tvplusafrique.com": {"name": "TV+ Afrique", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The decrees were not found in full, and the sites of the official journal and of the ministry of labour did not answer. No official page could be opened, so the years stay provisional.", "look_again": null},
+    {"kind": "weak_source", "text": "No communiqué was found for May 1 and November 1, 2026; they come from a list that quotes the decree.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "March 12 and May 6, which some calendars still show"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://afriref.dev/ga/public-holidays",
+        "https://depeches241.com/?p=28121",
+        "https://news-lives.com/gabon-les-journees-du-5-et-6-avril-2026-declarees-feriees-et-chomees/",
+        "https://news-lives.com/gabon-la-journee-nationale-de-la-femme-declaree-feriee-le-17-avril-2026/",
+        "https://tvplusafrique.com/index.php?article=15776&page=detail-article",
+        "https://gabonclic.info/gabon-trois-jours-feries-decretes-pour-la-pentecote-et-laid-el-kebir/",
+        "https://agpgabon.ga/gabon-trois-jours-feries-pour-celebrer-lassomption-et-les-66-ans-de-lindependance/",
+        "https://agpgabon.ga/gabon-dimanche-30-aout-journee-nationale-de-la-liberation-declaree-feriee-chomee-et-payee/",
+        "https://gabonmediatime.com/gabon-le-25-decembre-declare-ferie-chome-et-paye/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-04-05", "name": "Easter Sunday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-17", "name": "National Women's Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-24", "name": "Whit Sunday"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-08-16", "name": "Independence Day"},
+        {"date": "2026-08-17", "name": "Independence Day (2nd day)"},
+        {"date": "2026-08-30", "name": "National Liberation Day"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://afriref.dev/ga/public-holidays",
+        "https://agpgabon.ga/gabon-trois-jours-feries-pour-celebrer-lassomption-et-les-66-ans-de-lindependance/",
+        "https://agpgabon.ga/gabon-dimanche-30-aout-journee-nationale-de-la-liberation-declaree-feriee-chomee-et-payee/",
+        "https://votresalaire.org/gabon/droit-du-travail/indemnites"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-28", "name": "Easter Sunday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-17", "name": "National Women's Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha; Whit Sunday"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-08-16", "name": "Independence Day"},
+        {"date": "2027-08-17", "name": "Independence Day (2nd day)"},
+        {"date": "2027-08-30", "name": "National Liberation Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://afriref.dev/ga/public-holidays",
+        "https://agpgabon.ga/gabon-trois-jours-feries-pour-celebrer-lassomption-et-les-66-ans-de-lindependance/",
+        "https://agpgabon.ga/gabon-dimanche-30-aout-journee-nationale-de-la-liberation-declaree-feriee-chomee-et-payee/",
+        "https://votresalaire.org/gabon/droit-du-travail/indemnites"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-04-17", "name": "Easter Monday; National Women's Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-04", "name": "Whit Sunday"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-08-16", "name": "Independence Day"},
+        {"date": "2028-08-17", "name": "Independence Day (2nd day)"},
+        {"date": "2028-08-30", "name": "National Liberation Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://afriref.dev/ga/public-holidays",
+        "https://agpgabon.ga/gabon-trois-jours-feries-pour-celebrer-lassomption-et-les-66-ans-de-lindependance/",
+        "https://agpgabon.ga/gabon-dimanche-30-aout-journee-nationale-de-la-liberation-declaree-feriee-chomee-et-payee/",
+        "https://votresalaire.org/gabon/droit-du-travail/indemnites"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-04-01", "name": "Easter Sunday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-17", "name": "National Women's Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-20", "name": "Whit Sunday"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-08-16", "name": "Independence Day"},
+        {"date": "2029-08-17", "name": "Independence Day (2nd day)"},
+        {"date": "2029-08-30", "name": "National Liberation Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"}
+      ]
+    }
+  }
+}

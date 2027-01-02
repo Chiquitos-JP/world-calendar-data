@@ -28,11 +28,11 @@
     {"kind": "collective_leave", "text": "Days that offices close but that are charged to leave: January 2 and 5, Monday to Thursday of Holy Week, November 20 and 25, 2026"},
     {"kind": "half_day", "text": "December 31, 2026, from noon"}
   ],
-  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The yearly memo of OATRH and executive orders"},
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly memo of OATRH and executive orders"},
   "rules": [],
   "years": {
     "2026": {
-      "status": "computed",
+      "status": "official",
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
@@ -71,8 +71,8 @@
       "pending": []
     },
     "2027": {
-      "status": "computed",
-      "state": "provisional",
+      "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://noticel.com/noticias/20261230/dias-feriados-2027-puerto-rico-lista-completa/",

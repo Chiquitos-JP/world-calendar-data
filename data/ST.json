@@ -1,0 +1,158 @@
+{
+  "country": "ST",
+  "name": "São Tomé and Príncipe",
+  "authority": "Lei n.º 8 of December 29, 2025 (Diário da República n.º 56); Código do Trabalho (Lei n.º 6/2019, art. 185)",
+  "note": "A holiday on a Saturday is kept on the Friday before, one on a Sunday on the Monday after. Both the day itself and the day off are listed. A new law has been in force since 2026; it added Ash Wednesday and other days.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [1, 12], "where": "https://www.stp-press.st/", "what": "Notices on holidays and days off, and the text of the law of December 2025"}
+  ],
+  "pages": [
+    {"url": "https://turismo.gov.st/en/guide-pratique/informations-utiles/holidays", "find": "(?i)(january|february|april|may|june|july|august|september|november|december) \\d+", "may_be_empty": false}
+  ],
+  "publishers": {
+    "turismo.gov.st": {"name": "Tourism office of São Tomé and Príncipe", "type": "government"},
+    "bwcimplementation.org": {"name": "Copy of the official gazette (labour code)", "type": "law_copy"},
+    "www.stp-press.st": {"name": "STP-Press", "type": "news"},
+    "feriados.com.pt": {"name": "feriados.com.pt", "type": "other"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The law of December 2025 was not found. The list comes from the tourism office, which cites it, and from a news agency that quotes its article 2.", "look_again": null},
+    {"kind": "weak_source", "text": "The tourism office counts sixteen national holidays. Three of them, January 17, April 29 and August 15, concern Príncipe, and other lists call them regional, so they are left out here.", "look_again": null},
+    {"kind": "weak_source", "text": "The rule for weekends is that of the labour code of 2019. No notice was found that applied it in 2026.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Príncipe: January 17 (discovery of the island), April 29 (autonomy), August 15 (Saint Lawrence)"},
+    {"kind": "public_employees", "text": "Afternoons of December 24 and 31"},
+    {"kind": "observed", "text": "National mourning from May 16 to 18, 2026; no day off was found"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://turismo.gov.st/en/guide-pratique/informations-utiles/holidays",
+        "https://bwcimplementation.org/sites/default/files/resource/ST_Labour%20Code_PT.pdf",
+        "https://www.stp-press.st/2026/02/17/sao-tome-e-principe-vive-o-1o-feriado-nacional-da-quarta-feira-de-cinzas-o-dia-de-bocado/",
+        "https://feriados.com.pt/feriados/sao-tome-e-principe/2026/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-04", "name": "King Amador Day"},
+        {"date": "2026-01-05", "name": "King Amador Day (observed)"},
+        {"date": "2026-02-03", "name": "Martyrs' Day"},
+        {"date": "2026-02-18", "name": "Ash Wednesday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-06-01", "name": "Children's Day"},
+        {"date": "2026-07-12", "name": "Independence Day"},
+        {"date": "2026-07-13", "name": "Independence Day (observed)"},
+        {"date": "2026-09-06", "name": "Armed Forces Day"},
+        {"date": "2026-09-07", "name": "Armed Forces Day (observed)"},
+        {"date": "2026-09-30", "name": "Agricultural Reform Day"},
+        {"date": "2026-11-02", "name": "All Souls' Day"},
+        {"date": "2026-11-26", "name": "Algiers Agreement Day"},
+        {"date": "2026-12-21", "name": "São Tomé Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://turismo.gov.st/en/guide-pratique/informations-utiles/holidays",
+        "https://bwcimplementation.org/sites/default/files/resource/ST_Labour%20Code_PT.pdf",
+        "https://feriados.com.pt/feriados/sao-tome-e-principe/2027/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-04", "name": "King Amador Day"},
+        {"date": "2027-02-03", "name": "Martyrs' Day"},
+        {"date": "2027-02-10", "name": "Ash Wednesday"},
+        {"date": "2027-04-30", "name": "Labour Day (observed)"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-06-01", "name": "Children's Day"},
+        {"date": "2027-07-12", "name": "Independence Day"},
+        {"date": "2027-09-06", "name": "Armed Forces Day"},
+        {"date": "2027-09-30", "name": "Agricultural Reform Day"},
+        {"date": "2027-11-02", "name": "All Souls' Day"},
+        {"date": "2027-11-26", "name": "Algiers Agreement Day"},
+        {"date": "2027-12-21", "name": "São Tomé Day"},
+        {"date": "2027-12-24", "name": "Christmas Day (observed)"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-31", "name": "New Year's Day (observed)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://turismo.gov.st/en/guide-pratique/informations-utiles/holidays",
+        "https://bwcimplementation.org/sites/default/files/resource/ST_Labour%20Code_PT.pdf",
+        "https://feriados.com.pt/feriados/sao-tome-e-principe/2027/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-04", "name": "King Amador Day"},
+        {"date": "2028-02-03", "name": "Martyrs' Day"},
+        {"date": "2028-03-01", "name": "Ash Wednesday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-01", "name": "Children's Day"},
+        {"date": "2028-07-12", "name": "Independence Day"},
+        {"date": "2028-09-06", "name": "Armed Forces Day"},
+        {"date": "2028-09-29", "name": "Agricultural Reform Day (observed)"},
+        {"date": "2028-09-30", "name": "Agricultural Reform Day"},
+        {"date": "2028-11-02", "name": "All Souls' Day"},
+        {"date": "2028-11-26", "name": "Algiers Agreement Day"},
+        {"date": "2028-11-27", "name": "Algiers Agreement Day (observed)"},
+        {"date": "2028-12-21", "name": "São Tomé Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://turismo.gov.st/en/guide-pratique/informations-utiles/holidays",
+        "https://bwcimplementation.org/sites/default/files/resource/ST_Labour%20Code_PT.pdf",
+        "https://feriados.com.pt/feriados/sao-tome-e-principe/2027/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-04", "name": "King Amador Day"},
+        {"date": "2029-02-02", "name": "Martyrs' Day (observed)"},
+        {"date": "2029-02-03", "name": "Martyrs' Day"},
+        {"date": "2029-02-14", "name": "Ash Wednesday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-06-01", "name": "Children's Day"},
+        {"date": "2029-07-12", "name": "Independence Day"},
+        {"date": "2029-09-06", "name": "Armed Forces Day"},
+        {"date": "2029-09-30", "name": "Agricultural Reform Day"},
+        {"date": "2029-10-01", "name": "Agricultural Reform Day (observed)"},
+        {"date": "2029-11-02", "name": "All Souls' Day"},
+        {"date": "2029-11-26", "name": "Algiers Agreement Day"},
+        {"date": "2029-12-21", "name": "São Tomé Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

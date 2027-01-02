@@ -1,0 +1,152 @@
+{
+  "country": "SL",
+  "name": "Sierra Leone",
+  "authority": "Public Holidays Ordinance (Cap. 58); State House (public notices)",
+  "note": "When a holiday falls on a Sunday, the next day that is not a holiday is kept instead. The law does not move a holiday that falls on a Saturday. State House announces the Islamic holidays and the days in lieu, often only the day before.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 5, 8, 12], "where": "https://sierraloaded.sl/?s=public+holiday", "what": "The notice of State House for the Islamic holidays and for days in lieu"}
+  ],
+  "pages": [],
+  "publishers": {
+    "www.sierra-leone.org": {"name": "Sierra Leone Web (Laws of Sierra Leone)", "type": "law_copy"},
+    "www.trade.gov": {"name": "U.S. International Trade Administration", "type": "government"},
+    "sierraloaded.sl": {"name": "Sierraloaded", "type": "news"}
+  },
+  "issues": [
+    {"kind": "watch_by_hand", "text": "No page was found that lists the notices of State House in a form a program can follow.", "look_again": null},
+    {"kind": "source_not_opened", "text": "The law was read in its edition of 1960. The changes that added Independence Day, Labour Day, Armed Forces Day and Women's Day, and ended Whit Monday and the August holiday, were not found.", "look_again": null},
+    {"kind": "weak_source", "text": "A guide of the United States government says that holidays on a Saturday are kept on Monday too. The law says so only for Sundays, and no notice for Monday, December 28, 2026 was found.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "National Remembrance Day on January 18"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.sierra-leone.org/Laws/Cap%2058.pdf",
+        "https://www.trade.gov/country-commercial-guides/sierra-leone-business-travel",
+        "https://sierraloaded.sl/news/public-holiday-international-womens-day/",
+        "https://sierraloaded.sl/news/sierra-leone-public-holiday-eid-al-fitr-2026/",
+        "https://sierraloaded.sl/news/government-wednesday-public-holiday-eid/",
+        "https://sierraloaded.sl/news/government-declares-public-holiday-2/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-18", "name": "Armed Forces Day"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-03-09", "name": "International Women's Day (in lieu)"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-27", "name": "Independence Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-08-25", "name": "Birthday of the Prophet"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.sierra-leone.org/Laws/Cap%2058.pdf",
+        "https://www.trade.gov/country-commercial-guides/sierra-leone-business-travel",
+        "https://sierraloaded.sl/feature/list-public-holidays-in-sierra-leone-in-2026/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-18", "name": "Armed Forces Day"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-27", "name": "Independence Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha (in lieu)"},
+        {"date": "2027-08-14", "name": "Birthday of the Prophet"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"},
+        {"date": "2027-12-27", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha (in lieu)"},
+        {"date": "2027-08-14", "name": "Birthday of the Prophet"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.sierra-leone.org/Laws/Cap%2058.pdf",
+        "https://www.trade.gov/country-commercial-guides/sierra-leone-business-travel",
+        "https://sierraloaded.sl/feature/list-public-holidays-in-sierra-leone-in-2026/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-18", "name": "Armed Forces Day"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-04-27", "name": "Independence Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Birthday of the Prophet", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.sierra-leone.org/Laws/Cap%2058.pdf",
+        "https://www.trade.gov/country-commercial-guides/sierra-leone-business-travel",
+        "https://sierraloaded.sl/feature/list-public-holidays-in-sierra-leone-in-2026/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-18", "name": "Armed Forces Day"},
+        {"date": "2029-02-19", "name": "Armed Forces Day (in lieu)"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-27", "name": "Independence Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Birthday of the Prophet", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}

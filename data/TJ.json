@@ -31,7 +31,7 @@
   "rules": [],
   "years": {
     "2026": {
-      "status": "computed",
+      "status": "official",
       "state": "provisional",
       "checked_on": "2027-01-02",
       "sources": [
@@ -69,7 +69,7 @@
       "pending": []
     },
     "2027": {
-      "status": "computed",
+      "status": "official",
       "state": "provisional",
       "checked_on": "2027-01-02",
       "sources": [

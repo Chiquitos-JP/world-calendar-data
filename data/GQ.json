@@ -1,0 +1,141 @@
+{
+  "country": "GQ",
+  "name": "Equatorial Guinea",
+  "authority": "Decreto n.º 9/2007 on the public holidays; Ministry of Labour",
+  "note": "When a holiday falls on a day that is not worked, the next working day is a holiday too. The ministry has applied this to Saturdays and Sundays.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [3, 4, 5, 6, 8, 12], "where": "https://www.guineaecuatorialpress.com/", "what": "Notices of the ministry of labour on days in lieu and extra days"}
+  ],
+  "pages": [
+    {"url": "https://www.guineaecuatorialpress.com/", "find": "(?i)festivo|feriado|no laborable", "may_be_empty": true}
+  ],
+  "publishers": {
+    "boe.gob.gq": {"name": "Boletín Oficial del Estado of Equatorial Guinea", "type": "government"},
+    "realequatorialguinea.com": {"name": "Real Equatorial Guinea", "type": "news"},
+    "www.officeholidays.com": {"name": "Office Holidays", "type": "other"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "No list or notice of the ministry for 2026 or 2027 was found. Days follow from the decree.", "look_again": null},
+    {"kind": "may_change", "text": "Other lists add March 8 (with Monday, March 9 in 2026), May 25 and Holy Thursday. They are not in the decree. The ministry may add days by order, but no order was found.", "look_again": null},
+    {"kind": "source_not_opened", "text": "The days off for the visit of the Pope in April 2026 are known only from the summary of press reports; the pages could not be opened.", "look_again": null},
+    {"kind": "weak_source", "text": "Monday, August 17, 2026 follows from the decree; no notice for it was found.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "April 21 to 23, 2026 (visit of the Pope): days off for state bodies and state companies"},
+    {"kind": "regional", "text": "Patron saint days, such as November 17 in Malabo"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://boe.gob.gq/files/Decreto%20de%20Fijaci%C3%B3n%20de%20los%20D%C3%ADas%20Feriados%20en%20Guinea%20Ecuatorial.pdf",
+        "https://realequatorialguinea.com/destacado/declarados-festivos-los-dias-27-de-diciembre-2021-y-3-de-enero-2022-en-guinea-ecuatorial/",
+        "https://www.officeholidays.com/countries/equatorial-guinea/2026"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-06-04", "name": "Corpus Christi"},
+        {"date": "2026-06-05", "name": "President's Birthday"},
+        {"date": "2026-08-03", "name": "Freedom Coup Day"},
+        {"date": "2026-08-15", "name": "Constitution Day"},
+        {"date": "2026-08-17", "name": "Constitution Day (in lieu)"},
+        {"date": "2026-10-12", "name": "Independence Day"},
+        {"date": "2026-12-08", "name": "Immaculate Conception"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://boe.gob.gq/files/Decreto%20de%20Fijaci%C3%B3n%20de%20los%20D%C3%ADas%20Feriados%20en%20Guinea%20Ecuatorial.pdf",
+        "https://realequatorialguinea.com/destacado/declarados-festivos-los-dias-27-de-diciembre-2021-y-3-de-enero-2022-en-guinea-ecuatorial/",
+        "https://realequatorialguinea.com/destacado/este-lunes-16-de-agosto-no-se-trabaja-por-puente-del-dia-de-la-constitucion-de-guinea-ecuatorial/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-03", "name": "Labour Day (in lieu)"},
+        {"date": "2027-05-27", "name": "Corpus Christi"},
+        {"date": "2027-06-05", "name": "President's Birthday"},
+        {"date": "2027-06-07", "name": "President's Birthday (in lieu)"},
+        {"date": "2027-08-03", "name": "Freedom Coup Day"},
+        {"date": "2027-08-15", "name": "Constitution Day"},
+        {"date": "2027-08-16", "name": "Constitution Day (in lieu)"},
+        {"date": "2027-10-12", "name": "Independence Day"},
+        {"date": "2027-12-08", "name": "Immaculate Conception"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-27", "name": "Christmas Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://boe.gob.gq/files/Decreto%20de%20Fijaci%C3%B3n%20de%20los%20D%C3%ADas%20Feriados%20en%20Guinea%20Ecuatorial.pdf",
+        "https://realequatorialguinea.com/destacado/declarados-festivos-los-dias-27-de-diciembre-2021-y-3-de-enero-2022-en-guinea-ecuatorial/",
+        "https://realequatorialguinea.com/destacado/este-lunes-16-de-agosto-no-se-trabaja-por-puente-del-dia-de-la-constitucion-de-guinea-ecuatorial/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-03", "name": "New Year's Day (in lieu)"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-05", "name": "President's Birthday"},
+        {"date": "2028-06-15", "name": "Corpus Christi"},
+        {"date": "2028-08-03", "name": "Freedom Coup Day"},
+        {"date": "2028-08-15", "name": "Constitution Day"},
+        {"date": "2028-10-12", "name": "Independence Day"},
+        {"date": "2028-12-08", "name": "Immaculate Conception"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://boe.gob.gq/files/Decreto%20de%20Fijaci%C3%B3n%20de%20los%20D%C3%ADas%20Feriados%20en%20Guinea%20Ecuatorial.pdf",
+        "https://realequatorialguinea.com/destacado/declarados-festivos-los-dias-27-de-diciembre-2021-y-3-de-enero-2022-en-guinea-ecuatorial/",
+        "https://realequatorialguinea.com/destacado/este-lunes-16-de-agosto-no-se-trabaja-por-puente-del-dia-de-la-constitucion-de-guinea-ecuatorial/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-31", "name": "Corpus Christi"},
+        {"date": "2029-06-05", "name": "President's Birthday"},
+        {"date": "2029-08-03", "name": "Freedom Coup Day"},
+        {"date": "2029-08-15", "name": "Constitution Day"},
+        {"date": "2029-10-12", "name": "Independence Day"},
+        {"date": "2029-12-08", "name": "Immaculate Conception"},
+        {"date": "2029-12-10", "name": "Immaculate Conception (in lieu)"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
