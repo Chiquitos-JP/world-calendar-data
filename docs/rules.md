@@ -74,7 +74,9 @@ Each rule has a number, the reason, and how it is kept.
 18. **A holiday in name is not always a day off.** Read whether the law makes it a day of rest in that year.
     *Why:* in 2026 May 8 and September 15 stay holidays in Slovakia, with extra pay, but are working days. The list of the
     European Medicines Agency shows them, and still shows November 17, which stopped being a day of rest in 2025.
-    *Kept by:* a person, who reads the law and not only a list; `, except in 2026` in a rule keeps the reason visible.
+    In Ukraine no holiday is a day off while martial law lasts, though most calendars list them.
+    *Kept by:* `scripts/check.py`, which accepts a year without holidays only with an issue of kind `suspended`; a person,
+    who reads the law and not only a list; `, except in 2026` in a rule keeps the reason visible.
 
 19. **Years that fit do not prove a case they never had.** Before adding a year, list the holidays that fall on a weekend
     in it, and read the source for each weekday that no earlier year had.

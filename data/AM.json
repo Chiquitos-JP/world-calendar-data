@@ -1,0 +1,142 @@
+{
+  "country": "AM",
+  "name": "Armenia",
+  "authority": "«Հայաստանի Հանրապետության տոների և հիշատակի օրերի մասին» օրենք; Կառավարություն",
+  "note": "Holidays stay on their date, also on a weekend. For events of exceptional importance, or around a holiday, the government may add a day off or swap it with a Saturday.",
+  "next_year_by": 12,
+  "recheck_days": 90,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "working_day_swaps", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [12], "where": "https://hartak.am/holidays/", "what": "The days marked ոչ աշխատանքային for the next year, on the services platform of the government"},
+    {"when": "yearly", "months": [1, 7, 12], "where": "https://www.arlis.am/hy/acts/233309", "what": "Changes of the law: a new version gets a new address, listed on this page under ինկորպորացիա"}
+  ],
+  "pages": [
+    {"url": "https://hartak.am/holidays/", "find": "Ոչ աշխատանքային|^20\\d\\d$|(Հունվարի|Մարտի|Ապրիլի|Մայիսի|Հուլիսի|Սեպտեմբերի|Դեկտեմբերի) \\d", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.arlis.am": {"name": "Armenian Legal Information System", "type": "law"},
+    "hartak.am": {"name": "Ծառայությունների միասնական հարթակ (services platform of the government)", "type": "government"},
+    "arminfo.info": {"name": "ArmInfo", "type": "news"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "The law was rewritten in July 2026 and changed again in November. Some news reports said that the days of remembrance after church feasts (January 7 among them) become days off; the National Assembly denied it, and the text does not say so.", "look_again": null},
+    {"kind": "address_changes", "text": "Each new version of the law has its own address on arlis.am. The one cited holds from November 11, 2026.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "optional", "text": "Holidays on which work goes on, such as January 7 and the other days of remembrance after church feasts, April 7 and the Feast of Holy Etchmiadzin"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "01-02", "name": "New Year Holiday"}, {"day": "01-06", "name": "Christmas and Epiphany"}, {"day": "01-27", "name": "Remembrance Day for the Fallen Defenders of the Homeland"}, {"day": "01-28", "name": "Army Day"}, {"day": "03-08", "name": "International Women's Day"}, {"day": "04-24", "name": "Genocide Remembrance Day"}, {"day": "05-01", "name": "Labour Day"}, {"day": "05-09", "name": "Victory and Peace Day"}, {"day": "05-28", "name": "Republic Day"}, {"day": "07-05", "name": "Constitution Day"}, {"day": "09-21", "name": "Independence Day"}, {"day": "12-31", "name": "New Year's Eve"}],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.arlis.am/hy/acts/233309",
+        "https://hartak.am/holidays/",
+        "https://arminfo.info/full_news.php?id=98017&lang=3"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday"},
+        {"date": "2026-01-06", "name": "Christmas and Epiphany"},
+        {"date": "2026-01-27", "name": "Remembrance Day for the Fallen Defenders of the Homeland"},
+        {"date": "2026-01-28", "name": "Army Day"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-04-24", "name": "Genocide Remembrance Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-04", "name": "European Political Community summit (in place of April 18)"},
+        {"date": "2026-05-09", "name": "Victory and Peace Day"},
+        {"date": "2026-05-28", "name": "Republic Day"},
+        {"date": "2026-07-05", "name": "Constitution Day"},
+        {"date": "2026-09-21", "name": "Independence Day"},
+        {"date": "2026-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [
+        "2026-04-18"
+      ],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.arlis.am/hy/acts/233309",
+        "https://hartak.am/holidays/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "New Year Holiday"},
+        {"date": "2027-01-06", "name": "Christmas and Epiphany"},
+        {"date": "2027-01-27", "name": "Remembrance Day for the Fallen Defenders of the Homeland"},
+        {"date": "2027-01-28", "name": "Army Day"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-04-24", "name": "Genocide Remembrance Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-09", "name": "Victory and Peace Day"},
+        {"date": "2027-05-28", "name": "Republic Day"},
+        {"date": "2027-07-05", "name": "Constitution Day"},
+        {"date": "2027-09-21", "name": "Independence Day"},
+        {"date": "2027-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.arlis.am/hy/acts/233309"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-02", "name": "New Year Holiday"},
+        {"date": "2028-01-06", "name": "Christmas and Epiphany"},
+        {"date": "2028-01-27", "name": "Remembrance Day for the Fallen Defenders of the Homeland"},
+        {"date": "2028-01-28", "name": "Army Day"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-04-24", "name": "Genocide Remembrance Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-09", "name": "Victory and Peace Day"},
+        {"date": "2028-05-28", "name": "Republic Day"},
+        {"date": "2028-07-05", "name": "Constitution Day"},
+        {"date": "2028-09-21", "name": "Independence Day"},
+        {"date": "2028-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.arlis.am/hy/acts/233309"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "New Year Holiday"},
+        {"date": "2029-01-06", "name": "Christmas and Epiphany"},
+        {"date": "2029-01-27", "name": "Remembrance Day for the Fallen Defenders of the Homeland"},
+        {"date": "2029-01-28", "name": "Army Day"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-04-24", "name": "Genocide Remembrance Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-09", "name": "Victory and Peace Day"},
+        {"date": "2029-05-28", "name": "Republic Day"},
+        {"date": "2029-07-05", "name": "Constitution Day"},
+        {"date": "2029-09-21", "name": "Independence Day"},
+        {"date": "2029-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

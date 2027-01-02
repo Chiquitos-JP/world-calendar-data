@@ -53,6 +53,15 @@ class Format(unittest.TestCase):
         self.assertTrue(check.problems('BB', country('AA')))
 
 
+class Suspended(unittest.TestCase):
+    def test_a_year_without_holidays_needs_a_reason(self):
+        c = country()
+        c['years']['2027']['holidays'] = []
+        self.assertEqual(check.problems('AA', c), ['AA: 2027 has no holidays'])
+        c['issues'][0]['kind'] = 'suspended'
+        self.assertEqual(check.problems('AA', c), [])
+
+
 class Upkeep(unittest.TestCase):
     """Rule 10: where, what and when to look is part of the data."""
 
