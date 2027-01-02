@@ -152,6 +152,11 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
 - A holiday may be added the evening before (Paraguay, June 30, 2026, after a football match). A weekly look comes too late for that.
 - A yearly holiday may be ended days before it (Zambia ended October 18 on October 9, 2026). Calendar sites keep the old day for
   months: look for the newest notice, not for the longest list.
+- Where no law gives days off (Greenland, and July 29 in the Faroe Islands), compare several collective agreements and list only
+  the days they share.
+- Two holidays can share one day off. In Kosovo in 2027, May 1 is a Saturday and Orthodox Easter the Sunday after it: both Monday
+  and Tuesday are free.
+- A ministry may publish its list as a picture that no search finds. Bug reports of open-source holiday libraries often link to it.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).

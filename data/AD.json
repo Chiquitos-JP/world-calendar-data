@@ -1,0 +1,139 @@
+{
+  "country": "AD",
+  "name": "Andorra",
+  "authority": "Llei 31/2018 de relacions laborals, art. 62; Decret 414/2026 (calendari laboral 2027)",
+  "note": "A decree each October names the 14 holidays of the next year. Holidays stay on their date, also on a weekend. In tourism most of them may be moved to another day by agreement, but not January 1, March 14, September 8 and December 25. Each parish adds up to four days of its own.",
+  "next_year_by": 11,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [10], "where": "https://www.govern.ad/", "what": "The decree with the calendari laboral of the next year"}
+  ],
+  "pages": [
+    {"url": "https://www.govern.ad/ca/w/s-aprova-el-calendari-laboral-per-al-{next_year}", "find": "(?i)dies festius|festius marcats", "may_be_empty": true}
+  ],
+  "publishers": {
+    "uha.ad": {"name": "Unió Hotelera d'Andorra (copy of the gazette)", "type": "law_copy"},
+    "www.govern.ad": {"name": "Govern d'Andorra", "type": "government"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "regional", "text": "Up to four days a year of each parish, such as its main feast"},
+    {"kind": "public_employees", "text": "December 21 and some afternoons for the staff of the parliament"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "01-06", "name": "Epiphany"}, {"day": "easter-48", "name": "Carnival Monday"}, {"day": "03-14", "name": "Constitution Day"}, {"day": "easter-2", "name": "Good Friday"}, {"day": "easter+1", "name": "Easter Monday"}, {"day": "05-01", "name": "Labour Day"}, {"day": "easter+50", "name": "Whit Monday"}, {"day": "08-15", "name": "Assumption Day"}, {"day": "09-08", "name": "Our Lady of Meritxell"}, {"day": "11-01", "name": "All Saints' Day"}, {"day": "12-08", "name": "Immaculate Conception"}, {"day": "12-25", "name": "Christmas Day"}, {"day": "12-26", "name": "Saint Stephen's Day"}],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.govern.ad/ca/w/s-aprova-el-calendari-laboral-per-al-2026"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-06", "name": "Epiphany"},
+        {"date": "2026-02-16", "name": "Carnival Monday"},
+        {"date": "2026-03-14", "name": "Constitution Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-09-08", "name": "Our Lady of Meritxell"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-12-08", "name": "Immaculate Conception"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Saint Stephen's Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://uha.ad/continguts/Decret_414_2026_del_21_10_2026_c.pdf",
+        "https://www.govern.ad/ca/w/s-aprova-el-calendari-laboral-per-al-2027"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-06", "name": "Epiphany"},
+        {"date": "2027-02-08", "name": "Carnival Monday"},
+        {"date": "2027-03-14", "name": "Constitution Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-09-08", "name": "Our Lady of Meritxell"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-08", "name": "Immaculate Conception"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Saint Stephen's Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.govern.ad/ca/w/s-aprova-el-calendari-laboral-per-al-2027",
+        "https://uha.ad/continguts/Decret_414_2026_del_21_10_2026_c.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-06", "name": "Epiphany"},
+        {"date": "2028-02-28", "name": "Carnival Monday"},
+        {"date": "2028-03-14", "name": "Constitution Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-09-08", "name": "Our Lady of Meritxell"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-12-08", "name": "Immaculate Conception"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Saint Stephen's Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.govern.ad/ca/w/s-aprova-el-calendari-laboral-per-al-2027",
+        "https://uha.ad/continguts/Decret_414_2026_del_21_10_2026_c.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-06", "name": "Epiphany"},
+        {"date": "2029-02-12", "name": "Carnival Monday"},
+        {"date": "2029-03-14", "name": "Constitution Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-09-08", "name": "Our Lady of Meritxell"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-12-08", "name": "Immaculate Conception"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Saint Stephen's Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
