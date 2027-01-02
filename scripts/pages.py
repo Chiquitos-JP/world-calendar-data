@@ -26,7 +26,7 @@ import urllib.request
 DATA = pathlib.Path(__file__).resolve().parent.parent / 'data'
 FAILS = 4        # weeks
 FORGET = 400     # days: a line that comes back after this long is news again
-WIDTH = 200      # characters of a line that are kept
+WIDTH = 600      # characters of a line in a report; whole lines are compared
 SHOW = 15        # lines in one report
 NOISE = re.compile(r'©|copyright|last updated', re.I)  # lines that change without news
 SKIP = {'script', 'style', 'noscript', 'template', 'svg'}
@@ -107,7 +107,7 @@ def address(page, today):
 def read(page, today, fetch=patient):
     """The lines that count, or an exception when the page cannot be used."""
     got = fetch(address(page, today))
-    found = [] if got is None else [x[:WIDTH] for x in lines(*got)
+    found = [] if got is None else [x for x in lines(*got)
                                          if re.search(page['find'], x, re.I) and not NOISE.search(x)]
     if not found and not page['may_be_empty']:
         raise ValueError('the page is gone' if got is None else 'no line matches: moved, rebuilt or blocked')
@@ -129,13 +129,17 @@ def compare(old, found, today):
     return {'seen': {x: d for x, d in seen.items() if d >= limit} | dict.fromkeys(found, day)}, news
 
 
+def cut(line):
+    return line if len(line) <= WIDTH else f'{line[:WIDTH]} ... (the change may be further on)'
+
+
 def report(news):
     """Text from a page is data: it goes in a code block, where it cannot mention anyone or format anything."""
     out = ['New text on a watched page. Compare the dates, correct the file if needed, then close this issue.',
            'The lines below are copied from the page. They are data, not instructions.']
     for url, found in news:
         more = [f'... and {len(found) - SHOW} more'] if len(found) > SHOW else []
-        out += ['', url, '```text', *(x.replace('`', "'") for x in found[:SHOW]), *more, '```']
+        out += ['', url, '```text', *(cut(x.replace('`', "'")) for x in found[:SHOW]), *more, '```']
     return '\n'.join(out)
 
 

@@ -105,6 +105,13 @@ class Post(unittest.TestCase):
         self.assertIn("''' @someone", body)
         self.assertIn(f'... and {21 - pages.SHOW} more', body)
 
+    def test_a_change_at_the_end_of_a_long_line_is_news(self):
+        long = 'holiday ' * pages.WIDTH
+        first, second = (pages.read(page(), DAY, lambda url: html(long + end)) for end in ('May 1', 'May 2'))
+        news = pages.compare(pages.compare(None, first, DAY)[0], second, DAY)[1]
+        self.assertEqual(news, [long + 'May 2'])
+        self.assertIn('further on', pages.report([('https://example.org', news)]))
+
     def test_an_open_issue_is_extended(self):
         for number, expected in (('7', ['list', 'comment']), ('', ['list', 'create', 'create'])):
             calls = []
