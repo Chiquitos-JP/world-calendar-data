@@ -1,0 +1,62 @@
+{
+  "country": "IT",
+  "name": "Italy",
+  "authority": "Presidenza del Consiglio dei Ministri",
+  "note": "Dates follow from the law. Easter falls on a Sunday and is not listed. October 4 is a holiday from 2026. Local patron saint days are not included.",
+  "next_year_by": null,
+  "recheck_days": null,
+  "years": {
+    "2026": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.normattiva.it/eli/stato/LEGGE/2025/10/08/151/CONSOLIDATED",
+        "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1977-03-05;54",
+        "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1985-12-28;792",
+        "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000-11-20;336",
+        "https://presidenza.governo.it/ufficio_cerimoniale/cerimoniale/giornate.html"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-06", "name": "Epiphany"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-25", "name": "Liberation Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-06-02", "name": "Republic Day"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-10-04", "name": "Saint Francis of Assisi"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-12-08", "name": "Immaculate Conception"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "St. Stephen's Day"}
+      ],
+      "working_days": []
+    },
+    "2027": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.normattiva.it/eli/stato/LEGGE/2025/10/08/151/CONSOLIDATED",
+        "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1977-03-05;54",
+        "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1985-12-28;792",
+        "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000-11-20;336",
+        "https://presidenza.governo.it/ufficio_cerimoniale/cerimoniale/giornate.html"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-06", "name": "Epiphany"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-25", "name": "Liberation Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-06-02", "name": "Republic Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-10-04", "name": "Saint Francis of Assisi"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-08", "name": "Immaculate Conception"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "St. Stephen's Day"}
+      ],
+      "working_days": []
+    }
+  }
+}

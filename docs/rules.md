@@ -18,6 +18,11 @@ Each rule has a number, the reason, and how it is kept.
    that never move.
    *Why:* Spain leaves some national days out of the shared list when they fall on a Sunday; the fixed dates were wrong.
    *Kept by:* the person who checks; `sources` links the list of that year.
+7. **"Shared by all regions" is worked out, not assumed.** Where a file holds only shared days, take the date each region
+   observes in that year and keep only dates that appear in every one. A holiday with no common date is left out and
+   named in `note`.
+   *Why:* in Australia, Anzac Day 2027 is April 25 in some states and April 26 in others.
+   *Kept by:* the person who checks; `sources` links a page for each region, or one that covers them all.
 
 ## For readers of the data
 
