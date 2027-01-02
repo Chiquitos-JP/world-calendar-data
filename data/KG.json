@@ -70,7 +70,7 @@
     },
     "2027": {
       "status": "official",
-      "state": "provisional",
+      "state": "partial",
       "checked_on": "2027-01-02",
       "sources": [
         "https://drive.google.com/file/d/1yq0-Db9q3cmEf-0TNE9llI0tdQEQ4tX3/view?usp=sharing",
@@ -87,7 +87,6 @@
         {"date": "2027-01-07", "name": "Orthodox Christmas Day"},
         {"date": "2027-01-27", "name": "Presidential election (one time only)"},
         {"date": "2027-03-08", "name": "International Women's Day"},
-        {"date": "2027-03-09", "name": "Orozo Ait (Eid al-Fitr)"},
         {"date": "2027-03-21", "name": "Nooruz"},
         {"date": "2027-05-01", "name": "Labour Day"},
         {"date": "2027-05-02", "name": "May Holiday (2nd day)"},
@@ -98,15 +97,14 @@
         {"date": "2027-05-07", "name": "May Holiday (7th day)"},
         {"date": "2027-05-08", "name": "May Holiday (8th day)"},
         {"date": "2027-05-09", "name": "Victory Day"},
-        {"date": "2027-05-16", "name": "Kurman Ait (Eid al-Adha)"},
         {"date": "2027-08-31", "name": "Independence Day"}
       ],
       "working_days": [],
-      "may_move": [
-        {"date": "2027-03-09", "name": "Orozo Ait (Eid al-Fitr)"},
-        {"date": "2027-05-16", "name": "Kurman Ait (Eid al-Adha)"}
-      ],
-      "pending": []
+      "may_move": [],
+      "pending": [
+        {"name": "Orozo Ait (Eid al-Fitr)", "expected": "2027-03-09"},
+        {"name": "Kurman Ait (Eid al-Adha)", "expected": "2027-05-16"}
+      ]
     },
     "2028": {
       "status": "computed",
