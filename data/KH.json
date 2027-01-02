@@ -1,0 +1,160 @@
+{
+  "country": "KH",
+  "name": "Cambodia",
+  "authority": "រាជរដ្ឋាភិបាលកម្ពុជា (sub-decree of each year)",
+  "note": "One sub-decree a year gives the same days to civil servants, employees and workers. A holiday on a weekend is not moved.",
+  "next_year_by": 10,
+  "recheck_days": 180,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [9, 10], "where": "https://pressocm.gov.kh/", "what": "The sub-decree on the calendar of holidays of the next year"}
+  ],
+  "pages": [
+    {"url": "https://commerce-cambodia.com/?s=public+holiday", "find": "[Pp]ublic [Hh]oliday.*20\\d\\d", "may_be_empty": true}
+  ],
+  "publishers": {
+    "phnompenh.info.gov.kh": {"name": "Phnom Penh Department of Information", "type": "government"},
+    "www.gsmoi.com": {"name": "GSMOI (scan of the signed sub-decree)", "type": "law_copy"},
+    "commerce-cambodia.com": {"name": "Commerce Cambodia", "type": "other"},
+    "tsmlawgroup.com.kh": {"name": "T.S.M Law Group", "type": "other"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "2027: sub-decree No. 198 was read on a scan of the signed text; the government page on it shows only the first lines. 2026: sub-decree No. 167 was read in the summary of a law firm.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "some", "waits_for": "The sub-decree of each year, which sets the days of the lunar calendar"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://tsmlawgroup.com.kh/the-royal-government-of-cambodia-establishes-the-official-2026-public-holidays-calendar/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "International New Year's Day"},
+        {"date": "2026-01-07", "name": "Victory over Genocide Day"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-04-14", "name": "Khmer New Year"},
+        {"date": "2026-04-15", "name": "Khmer New Year"},
+        {"date": "2026-04-16", "name": "Khmer New Year"},
+        {"date": "2026-05-01", "name": "International Labour Day / Visak Bochea Day"},
+        {"date": "2026-05-05", "name": "Royal Ploughing Ceremony"},
+        {"date": "2026-05-14", "name": "King Norodom Sihamoni's Birthday"},
+        {"date": "2026-06-18", "name": "Queen Mother Norodom Monineath Sihanouk's Birthday"},
+        {"date": "2026-09-24", "name": "Constitution Day"},
+        {"date": "2026-10-10", "name": "Pchum Ben"},
+        {"date": "2026-10-11", "name": "Pchum Ben"},
+        {"date": "2026-10-12", "name": "Pchum Ben"},
+        {"date": "2026-10-15", "name": "Commemoration Day of King Father Norodom Sihanouk"},
+        {"date": "2026-10-29", "name": "King Norodom Sihamoni's Coronation Day"},
+        {"date": "2026-11-09", "name": "Independence Day"},
+        {"date": "2026-11-23", "name": "Water Festival"},
+        {"date": "2026-11-24", "name": "Water Festival"},
+        {"date": "2026-11-25", "name": "Water Festival"},
+        {"date": "2026-12-29", "name": "Peace Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gsmoi.com/archives/5698",
+        "https://phnompenh.info.gov.kh/km/article/01a0b263-102d-7067-b5d1-11db84f778ec",
+        "https://commerce-cambodia.com/2026/10/06/sub-decree-on-public-holiday-for-civil-servants-workers-and-employees-for-2027-kh-en/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "International New Year's Day"},
+        {"date": "2027-01-07", "name": "Victory over Genocide Day"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-04-14", "name": "Khmer New Year"},
+        {"date": "2027-04-15", "name": "Khmer New Year"},
+        {"date": "2027-04-16", "name": "Khmer New Year"},
+        {"date": "2027-05-01", "name": "International Labour Day"},
+        {"date": "2027-05-14", "name": "King Norodom Sihamoni's Birthday"},
+        {"date": "2027-05-20", "name": "Visak Bochea Day"},
+        {"date": "2027-05-24", "name": "Royal Ploughing Ceremony"},
+        {"date": "2027-06-18", "name": "Queen Mother Norodom Monineath Sihanouk's Birthday"},
+        {"date": "2027-09-24", "name": "Constitution Day"},
+        {"date": "2027-09-29", "name": "Pchum Ben"},
+        {"date": "2027-09-30", "name": "Pchum Ben"},
+        {"date": "2027-10-01", "name": "Pchum Ben"},
+        {"date": "2027-10-15", "name": "Commemoration Day of King Father Norodom Sihanouk"},
+        {"date": "2027-10-29", "name": "King Norodom Sihamoni's Coronation Day"},
+        {"date": "2027-11-09", "name": "Independence Day"},
+        {"date": "2027-11-12", "name": "Water Festival"},
+        {"date": "2027-11-13", "name": "Water Festival"},
+        {"date": "2027-11-14", "name": "Water Festival"},
+        {"date": "2027-12-29", "name": "Peace Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gsmoi.com/archives/5698"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "International New Year's Day"},
+        {"date": "2028-01-07", "name": "Victory over Genocide Day"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-05-01", "name": "International Labour Day"},
+        {"date": "2028-05-14", "name": "King Norodom Sihamoni's Birthday"},
+        {"date": "2028-06-18", "name": "Queen Mother Norodom Monineath Sihanouk's Birthday"},
+        {"date": "2028-09-24", "name": "Constitution Day"},
+        {"date": "2028-10-15", "name": "Commemoration Day of King Father Norodom Sihanouk"},
+        {"date": "2028-10-29", "name": "King Norodom Sihamoni's Coronation Day"},
+        {"date": "2028-11-09", "name": "Independence Day"},
+        {"date": "2028-12-29", "name": "Peace Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Khmer New Year", "expected": null},
+        {"name": "Visak Bochea Day", "expected": null},
+        {"name": "Royal Ploughing Ceremony", "expected": null},
+        {"name": "Pchum Ben", "expected": null},
+        {"name": "Water Festival", "expected": null}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gsmoi.com/archives/5698"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "International New Year's Day"},
+        {"date": "2029-01-07", "name": "Victory over Genocide Day"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-05-01", "name": "International Labour Day"},
+        {"date": "2029-05-14", "name": "King Norodom Sihamoni's Birthday"},
+        {"date": "2029-06-18", "name": "Queen Mother Norodom Monineath Sihanouk's Birthday"},
+        {"date": "2029-09-24", "name": "Constitution Day"},
+        {"date": "2029-10-15", "name": "Commemoration Day of King Father Norodom Sihanouk"},
+        {"date": "2029-10-29", "name": "King Norodom Sihamoni's Coronation Day"},
+        {"date": "2029-11-09", "name": "Independence Day"},
+        {"date": "2029-12-29", "name": "Peace Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Khmer New Year", "expected": null},
+        {"name": "Visak Bochea Day", "expected": null},
+        {"name": "Royal Ploughing Ceremony", "expected": null},
+        {"name": "Pchum Ben", "expected": null},
+        {"name": "Water Festival", "expected": null}
+      ]
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "country": "QA",
+  "name": "Qatar",
+  "authority": "قرار أميري رقم (57) لسنة 2025 بتحديد أيام العمل والمناسبات والعطلات الرسمية في الدولة",
+  "note": "Official holidays of the state. Private companies follow article 78 of the labour law: three working days for each Eid, one for National Day and three that the employer chooses. Weekends are Friday and Saturday.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 12], "where": "https://qna.org.qa/en", "what": "The notice of the Amiri Diwan on each holiday, and that of the Ministry of Labour for private companies, a few days before"}
+  ],
+  "pages": [
+    {"url": "https://qatarsteps.com/en/guides/public-holidays", "find": "20(27|28|29)", "may_be_empty": true}
+  ],
+  "publishers": {
+    "qna.org.qa": {"name": "Qatar News Agency", "type": "government"},
+    "www.diwan.gov.qa": {"name": "Amiri Diwan", "type": "government"},
+    "www.qatar-tribune.com": {"name": "Qatar Tribune", "type": "news"},
+    "dohalivingguide.com": {"name": "Doha Living Guide (summary of the decision)", "type": "other"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The text of the decision and of the labour law could not be opened on almeezan.qa, whose links lead to its home page. A summary that lists the articles was used; the Eid dates of 2026 from the Diwan agree with it.", "look_again": null},
+    {"kind": "may_change", "text": "A National Day on a Friday or Saturday has been moved to a working day in some years. No notice was found for 2026 (a Friday), so the day is listed as the decision sets it; 2027 is a Saturday.", "look_again": "2027-12-14"},
+    {"kind": "no_shared_date", "text": "Private companies choose which three days of each Eid are off. In February 2026 the Ministry of Labour said that National Sports Day applies to them too.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "Bank holidays: January 1 and the first Sunday of March. The central bank sets its own days around the Eids"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "some", "waits_for": "The sighting of the moon for the two Eids"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://qna.org.qa/en/news/news-details?id=amiri-diwan-announces-national-sports-day-holiday&date=8%2F02%2F2026",
+        "https://qna.org.qa/en/news/news-details?id=amiri-diwan-announces-eid-al-fitr-holiday&date=15%2F03%2F2026",
+        "https://www.diwan.gov.qa/Briefing-Room/News/General/Statements/2026/May/24/Amiri-Diwan-Announces-Eid-Al-Adha-Holiday?sc_lang=en",
+        "https://www.qatar-tribune.com/article/218630/latest-news/labour-ministry-declares-national-sport-day-an-official-holiday",
+        "https://dohalivingguide.com/qatar-national-day-2026-holidays-who-gets-a-day-off/"
+      ],
+      "holidays": [
+        {"date": "2026-02-10", "name": "National Sports Day"},
+        {"date": "2026-03-17", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-18", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-19", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-23", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-05-26", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-05-27", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-05-29", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-05-30", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-12-18", "name": "National Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://dohalivingguide.com/qatar-national-day-2026-holidays-who-gets-a-day-off/"
+      ],
+      "holidays": [
+        {"date": "2027-02-09", "name": "National Sports Day"},
+        {"date": "2027-12-18", "name": "National Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-12-18", "name": "National Day"}
+      ],
+      "pending": [
+        {"name": "Eid al-Fitr Holiday (28 Ramadan to 4 Shawwal)", "expected": "2027-03-07"},
+        {"name": "Eid al-Adha Holiday (9 to 13 Dhu al-Hijjah)", "expected": "2027-05-15"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://dohalivingguide.com/qatar-national-day-2026-holidays-who-gets-a-day-off/"
+      ],
+      "holidays": [
+        {"date": "2028-02-08", "name": "National Sports Day"},
+        {"date": "2028-12-18", "name": "National Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr Holiday (28 Ramadan to 4 Shawwal)", "expected": "2028-02-24"},
+        {"name": "Eid al-Adha Holiday (9 to 13 Dhu al-Hijjah)", "expected": "2028-05-04"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://dohalivingguide.com/qatar-national-day-2026-holidays-who-gets-a-day-off/"
+      ],
+      "holidays": [
+        {"date": "2029-02-13", "name": "National Sports Day"},
+        {"date": "2029-12-18", "name": "National Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr Holiday (28 Ramadan to 4 Shawwal)", "expected": "2029-02-12"},
+        {"name": "Eid al-Adha Holiday (9 to 13 Dhu al-Hijjah)", "expected": "2029-04-23"}
+      ]
+    }
+  }
+}

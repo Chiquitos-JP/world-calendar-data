@@ -1,0 +1,170 @@
+{
+  "country": "MA",
+  "name": "Morocco",
+  "authority": "مرسوم رقم 2.77.169 (1977) بتحديد لائحة أيام الأعياد المسموح فيها بالعطلة",
+  "note": "Holidays of public offices under the decree of 1977, as amended up to January 2026. The two Eids and the birthday of the Prophet have two days each. Islamic dates follow the sighting of the moon in Morocco, often a day after Saudi Arabia. A holiday on a weekend is not moved.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "declared_days", "law_change"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 7, 8], "where": "https://www.habous.gov.ma/", "what": "The first day of each Islamic month with a holiday, announced on the evening before; Eid al-Adha and the birthday of the Prophet are known about ten days ahead"},
+    {"when": "always", "months": [], "where": "https://bdj.mmsp.gov.ma/Front/ar/PrintDocument.aspx?id_doc=9417", "what": "Changes to the decree"}
+  ],
+  "pages": [
+    {"url": "https://bdj.mmsp.gov.ma/Front/ar/PrintDocument.aspx?id_doc=9417", "find": "^- ?(\\| )?(عيد|رأس|ذكرى|يوم)|^عيد|^-عيد|تمم", "may_be_empty": false},
+    {"url": "https://en.hespress.com/?s=public+holiday", "find": "(?i)morocco.*(holiday|eid|mawlid|muharram)", "may_be_empty": true}
+  ],
+  "publishers": {
+    "bdj.mmsp.gov.ma": {"name": "Banque de données juridiques, Ministry of Administration Reform", "type": "law"},
+    "www.mmsp.gov.ma": {"name": "Ministry of Administration Reform", "type": "government"},
+    "en.hespress.com": {"name": "Hespress", "type": "news"},
+    "en.yabiladi.com": {"name": "Yabiladi", "type": "news"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "2026: the notices of the Ministry of Habous on the Islamic dates were read in the press.", "look_again": null},
+    {"kind": "no_shared_date", "text": "The list of private companies is in another decree (2.04.426, changed by 2.26.14), whose text was not opened. By press reports it has the same holidays except January 1, and does not say whether the second day of an Islamic holiday is off.", "look_again": null},
+    {"kind": "may_change", "text": "2027 to 2029: Islamic dates are calculated, and may differ by a day.", "look_again": "2027-03-08"}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "Single days added for public offices: March 23 and May 29, 2026"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The sighting of the moon for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://bdj.mmsp.gov.ma/Front/ar/PrintDocument.aspx?id_doc=9417",
+        "https://www.mmsp.gov.ma/fr/nos-metiers/horaires-de-travail-et-jours-f%C3%A9ri%C3%A9s",
+        "https://en.hespress.com/134063-morocco-confirms-friday-start-of-eid-al-fitr-after-moon-sighting.html",
+        "https://en.hespress.com/138096-morocco-announces-eid-al-adha-will-be-celebrated-on-may-27.html",
+        "https://en.hespress.com/140028-morocco-sets-muharram-1-for-wednesday-after-crescent-not-sighted.html",
+        "https://en.yabiladi.com/articles/details/200675/morocco-mawlid-annabaoui-celebrated-tuesday.html"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-11", "name": "Independence Manifesto Day"},
+        {"date": "2026-01-14", "name": "Amazigh New Year"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr (Second Day)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha (Second Day)"},
+        {"date": "2026-06-17", "name": "Islamic New Year"},
+        {"date": "2026-07-30", "name": "Throne Day"},
+        {"date": "2026-08-14", "name": "Oued Ed-Dahab Day"},
+        {"date": "2026-08-20", "name": "Revolution of the King and the People"},
+        {"date": "2026-08-21", "name": "Youth Day (King's Birthday)"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"},
+        {"date": "2026-08-26", "name": "Prophet's Birthday (Second Day)"},
+        {"date": "2026-10-31", "name": "Unity Day"},
+        {"date": "2026-11-06", "name": "Green March Day"},
+        {"date": "2026-11-18", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://bdj.mmsp.gov.ma/Front/ar/PrintDocument.aspx?id_doc=9417",
+        "https://www.mmsp.gov.ma/fr/nos-metiers/horaires-de-travail-et-jours-f%C3%A9ri%C3%A9s"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-11", "name": "Independence Manifesto Day"},
+        {"date": "2027-01-14", "name": "Amazigh New Year"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-07-30", "name": "Throne Day"},
+        {"date": "2027-08-14", "name": "Oued Ed-Dahab Day"},
+        {"date": "2027-08-20", "name": "Revolution of the King and the People"},
+        {"date": "2027-08-21", "name": "Youth Day (King's Birthday)"},
+        {"date": "2027-10-31", "name": "Unity Day"},
+        {"date": "2027-11-06", "name": "Green March Day"},
+        {"date": "2027-11-18", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2027-03-10"},
+        {"name": "Eid al-Fitr (Second Day)", "expected": "2027-03-11"},
+        {"name": "Eid al-Adha", "expected": "2027-05-17"},
+        {"name": "Eid al-Adha (Second Day)", "expected": "2027-05-18"},
+        {"name": "Islamic New Year", "expected": "2027-06-06"},
+        {"name": "Prophet's Birthday", "expected": "2027-08-15"},
+        {"name": "Prophet's Birthday (Second Day)", "expected": "2027-08-16"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://bdj.mmsp.gov.ma/Front/ar/PrintDocument.aspx?id_doc=9417",
+        "https://www.mmsp.gov.ma/fr/nos-metiers/horaires-de-travail-et-jours-f%C3%A9ri%C3%A9s"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-11", "name": "Independence Manifesto Day"},
+        {"date": "2028-01-14", "name": "Amazigh New Year"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-07-30", "name": "Throne Day"},
+        {"date": "2028-08-14", "name": "Oued Ed-Dahab Day"},
+        {"date": "2028-08-20", "name": "Revolution of the King and the People"},
+        {"date": "2028-08-21", "name": "Youth Day (King's Birthday)"},
+        {"date": "2028-10-31", "name": "Unity Day"},
+        {"date": "2028-11-06", "name": "Green March Day"},
+        {"date": "2028-11-18", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-27"},
+        {"name": "Eid al-Fitr (Second Day)", "expected": "2028-02-28"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Eid al-Adha (Second Day)", "expected": "2028-05-06"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"},
+        {"name": "Prophet's Birthday (Second Day)", "expected": "2028-08-04"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://bdj.mmsp.gov.ma/Front/ar/PrintDocument.aspx?id_doc=9417",
+        "https://www.mmsp.gov.ma/fr/nos-metiers/horaires-de-travail-et-jours-f%C3%A9ri%C3%A9s"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-11", "name": "Independence Manifesto Day"},
+        {"date": "2029-01-14", "name": "Amazigh New Year"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-07-30", "name": "Throne Day"},
+        {"date": "2029-08-14", "name": "Oued Ed-Dahab Day"},
+        {"date": "2029-08-20", "name": "Revolution of the King and the People"},
+        {"date": "2029-08-21", "name": "Youth Day (King's Birthday)"},
+        {"date": "2029-10-31", "name": "Unity Day"},
+        {"date": "2029-11-06", "name": "Green March Day"},
+        {"date": "2029-11-18", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-15"},
+        {"name": "Eid al-Fitr (Second Day)", "expected": "2029-02-16"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Eid al-Adha (Second Day)", "expected": "2029-04-25"},
+        {"name": "Islamic New Year", "expected": "2029-05-15"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"},
+        {"name": "Prophet's Birthday (Second Day)", "expected": "2029-07-25"}
+      ]
+    }
+  }
+}
