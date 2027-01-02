@@ -1,0 +1,153 @@
+{
+  "country": "BG",
+  "name": "Bulgaria",
+  "authority": "Кодекс на труда, чл. 154",
+  "note": "Public holidays under the Labour Code. One that falls on a weekend gives the next working day off, except the Easter days. January 2, 2026 was a single day off for the change to the euro.",
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://trudipravo.bg/znanie-za-vas/kodeks-na-truda", "what": "Changes to article 154 of the Labour Code"},
+    {"when": "yearly", "months": [10, 11, 12], "where": "https://www.government.bg/", "what": "Single days off declared by the Council of Ministers"}
+  ],
+  "pages": [
+    {"url": "https://trudipravo.bg/znanie-za-vas/kodeks-na-truda", "find": "^Чл\\. 154\\.|^\\d+ (януари|март|май|септември|ноември|декември) – |официалните празници по ал\\. 1|еднократно и други дни", "may_be_empty": false}
+  ],
+  "publishers": {
+    "bnrnews.bg": {"name": "Bulgarian National Radio", "type": "news"},
+    "trudipravo.bg": {"name": "Труд и право (copy of the law)", "type": "law_copy"},
+    "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "The Labour Code was read on the copy of a labour law publisher, and January 2, 2026 on the site of the national radio. The decision of the Council of Ministers was not opened.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "November 1 (schools)"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "Single days off that the Council of Ministers declares"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://trudipravo.bg/znanie-za-vas/kodeks-na-truda",
+        "https://bnrnews.bg/en/post/408519/2-january-2026-set-as-non-working-day-in-bulgaria-for-euro-transition"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "Day Off for the Change to the Euro"},
+        {"date": "2026-03-03", "name": "Liberation Day"},
+        {"date": "2026-04-10", "name": "Good Friday"},
+        {"date": "2026-04-11", "name": "Holy Saturday"},
+        {"date": "2026-04-12", "name": "Easter Sunday"},
+        {"date": "2026-04-13", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-06", "name": "St. George's Day"},
+        {"date": "2026-05-24", "name": "Day of Education and Culture"},
+        {"date": "2026-05-25", "name": "Substitute Holiday"},
+        {"date": "2026-09-06", "name": "Unification Day"},
+        {"date": "2026-09-07", "name": "Substitute Holiday"},
+        {"date": "2026-09-22", "name": "Independence Day"},
+        {"date": "2026-12-24", "name": "Christmas Eve"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Second Day of Christmas"},
+        {"date": "2026-12-28", "name": "Substitute Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://trudipravo.bg/znanie-za-vas/kodeks-na-truda",
+        "https://www.ema.europa.eu/system/files/documents/other/european-union-member-state-public-holidays-recorded-ctis-2027_en.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-03", "name": "Liberation Day"},
+        {"date": "2027-04-30", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Holy Saturday; Labour Day"},
+        {"date": "2027-05-02", "name": "Easter Sunday"},
+        {"date": "2027-05-03", "name": "Easter Monday"},
+        {"date": "2027-05-04", "name": "Substitute Holiday"},
+        {"date": "2027-05-06", "name": "St. George's Day"},
+        {"date": "2027-05-24", "name": "Day of Education and Culture"},
+        {"date": "2027-09-06", "name": "Unification Day"},
+        {"date": "2027-09-22", "name": "Independence Day"},
+        {"date": "2027-12-24", "name": "Christmas Eve"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Second Day of Christmas"},
+        {"date": "2027-12-27", "name": "Substitute Holiday"},
+        {"date": "2027-12-28", "name": "Substitute Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://trudipravo.bg/znanie-za-vas/kodeks-na-truda"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-03", "name": "Substitute Holiday"},
+        {"date": "2028-03-03", "name": "Liberation Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-15", "name": "Holy Saturday"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-06", "name": "St. George's Day"},
+        {"date": "2028-05-08", "name": "Substitute Holiday"},
+        {"date": "2028-05-24", "name": "Day of Education and Culture"},
+        {"date": "2028-09-06", "name": "Unification Day"},
+        {"date": "2028-09-22", "name": "Independence Day"},
+        {"date": "2028-12-24", "name": "Christmas Eve"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Second Day of Christmas"},
+        {"date": "2028-12-27", "name": "Substitute Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://trudipravo.bg/znanie-za-vas/kodeks-na-truda"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-03", "name": "Liberation Day"},
+        {"date": "2029-03-05", "name": "Substitute Holiday"},
+        {"date": "2029-04-06", "name": "Good Friday"},
+        {"date": "2029-04-07", "name": "Holy Saturday"},
+        {"date": "2029-04-08", "name": "Easter Sunday"},
+        {"date": "2029-04-09", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-06", "name": "St. George's Day"},
+        {"date": "2029-05-07", "name": "Substitute Holiday"},
+        {"date": "2029-05-24", "name": "Day of Education and Culture"},
+        {"date": "2029-09-06", "name": "Unification Day"},
+        {"date": "2029-09-22", "name": "Independence Day"},
+        {"date": "2029-09-24", "name": "Substitute Holiday"},
+        {"date": "2029-12-24", "name": "Christmas Eve"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

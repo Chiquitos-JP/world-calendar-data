@@ -169,6 +169,19 @@ class Rules(unittest.TestCase):
         for year, day in known.items():
             self.assertEqual(rules.easter(year), DAY(year, *day))
 
+    def test_orthodox_easter(self):
+        known = {2000: (4, 30), 2010: (4, 4), 2016: (5, 1), 2021: (5, 2), 2024: (5, 5), 2025: (4, 20), 2026: (4, 12), 2027: (5, 2)}
+        for year, day in known.items():
+            self.assertEqual(rules.orthodox_easter(year), DAY(year, *day))
+        self.assertEqual(rules.resolve('orthodox-48', 2027), DAY(2027, 3, 15))
+
+    def test_a_year_that_the_law_leaves_out(self):
+        rule = {'day': '05-08, except in 2026', 'name': 'A'}
+        self.assertEqual(rules.holidays([rule], 2026), [])
+        self.assertEqual(rules.holidays([rule], 2027), [{'date': '2027-05-08', 'name': 'A'}])
+        with self.assertRaises(ValueError):
+            rules.resolve('someday, except in 2026', 2026)
+
     def test_every_kind_of_rule(self):
         self.assertEqual(rules.resolve('12-25', 2028), DAY(2028, 12, 25))
         self.assertEqual(rules.resolve('easter', 2027), DAY(2027, 3, 28))
