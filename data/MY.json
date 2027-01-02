@@ -19,15 +19,16 @@
     "lawplayer.com": {"name": "LawPlayer (copy of the Laws of Malaysia)", "type": "law_copy"},
     "bernama.com": {"name": "Bernama (national news agency)", "type": "news"},
     "www.bernama.com": {"name": "Bernama (national news agency)", "type": "news"},
-    "www.humanresourcesonline.net": {"name": "Human Resources Online", "type": "news"},
+    "warta.sabah.gov.my": {"name": "Sabah Government Gazette", "type": "law"},
+    "www.fmm.org.my": {"name": "Federation of Malaysian Manufacturing (copy of the federal list)", "type": "other"},
     "www.johor.gov.my": {"name": "State government of Johor", "type": "government"},
     "www.kln.gov.my": {"name": "Embassy of Malaysia, Tokyo", "type": "government"},
     "www.nottingham.edu.my": {"name": "University of Nottingham Malaysia", "type": "other"}
   },
   "issues": [
-    {"kind": "may_change", "text": "2028: lists only the days with a fixed date. The Holidays Act was read on a copy.", "look_again": null},
+    {"kind": "may_change", "text": "2028: lists only the days with a fixed date. The Holidays Act was read on a copy; the one of the Ministry of Human Resources (jtksm.mohr.gov.my) did not answer.", "look_again": null},
     {"kind": "source_not_opened", "text": "The list of the Prime Minister's Department did not answer. Its 2027 address: https://www.kabinet.gov.my/storage/2026/08/HKA_2027.pdf", "look_again": null},
-    {"kind": "weak_source", "text": "2027: the list of Johor state gives every federal day but New Year's Day, which is no holiday there, and the rule for replacement days. New Year's Day rests on a news report.", "look_again": null},
+    {"kind": "weak_source", "text": "2027: the federal list itself was not opened. The Sabah gazette, drawn up to match it, gives every federal day, and the list of Johor state the rule for replacement days. New Year's Day is a holiday of most states, not a federal one.", "look_again": null},
     {"kind": "may_change", "text": "2027: Aidilfitri may have moved; look again.", "look_again": "2027-03-15"},
     {"kind": "may_change", "text": "2027: Aidiladha may have moved; look again.", "look_again": "2027-05-20"}
   ],
@@ -79,7 +80,9 @@
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.johor.gov.my/rakyat/cuti-umum-2-2",
-        "https://www.humanresourcesonline.net/malaysia-s-2027-public-holidays-full-list-of-federal-and-state-holidays"
+        "https://warta.sabah.gov.my/docs/003229.pdf",
+        "https://warta.sabah.gov.my/docs/003275.pdf",
+        "https://www.fmm.org.my/uploads/files/fmm/20260828_144306_GI15%20-%202027%20Public%20Holiday%20National%20&%20State%20-%2027%20Aug.pdf"
       ],
       "holidays": [
         {"date": "2027-01-01", "name": "New Year's Day"},
@@ -121,7 +124,9 @@
       "sources": [
         "https://lawplayer.com/my/act/act-369",
         "https://www.johor.gov.my/rakyat/cuti-umum-2-2",
-        "https://www.humanresourcesonline.net/malaysia-s-2027-public-holidays-full-list-of-federal-and-state-holidays"
+        "https://warta.sabah.gov.my/docs/003229.pdf",
+        "https://warta.sabah.gov.my/docs/003275.pdf",
+        "https://www.fmm.org.my/uploads/files/fmm/20260828_144306_GI15%20-%202027%20Public%20Holiday%20National%20&%20State%20-%2027%20Aug.pdf"
       ],
       "holidays": [
         {"date": "2028-01-01", "name": "New Year's Day"},
@@ -152,7 +157,9 @@
       "sources": [
         "https://lawplayer.com/my/act/act-369",
         "https://www.johor.gov.my/rakyat/cuti-umum-2-2",
-        "https://www.humanresourcesonline.net/malaysia-s-2027-public-holidays-full-list-of-federal-and-state-holidays"
+        "https://warta.sabah.gov.my/docs/003229.pdf",
+        "https://warta.sabah.gov.my/docs/003275.pdf",
+        "https://www.fmm.org.my/uploads/files/fmm/20260828_144306_GI15%20-%202027%20Public%20Holiday%20National%20&%20State%20-%2027%20Aug.pdf"
       ],
       "holidays": [
         {"date": "2029-01-01", "name": "New Year's Day"},

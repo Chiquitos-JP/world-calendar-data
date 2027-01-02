@@ -109,6 +109,7 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
 ## Pitfalls
 
 - Some sites refuse automated reading. Do not try to get around it: use another official source.
+  A labour inspectorate, a state gazette or the agenda of the cabinet often holds the same text. Say how old that text is.
 - Addresses often carry the year or a file number. Start from the page in `watch.where`, not from last year's file.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
