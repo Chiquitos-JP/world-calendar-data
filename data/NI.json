@@ -1,0 +1,151 @@
+{
+  "country": "NI",
+  "name": "Nicaragua",
+  "authority": "Código del Trabajo (Ley 185), artículo 66; Leyes 1118 y 1272",
+  "note": "Holidays stay on their date. When one falls on the weekly day of rest of a worker, the employer owes that worker another day (Article 68); there is no common day for it.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [1, 12], "where": "https://rulex.org/nicaragua/feriados", "what": "Whether a new law has added a day: four were added on January 20, 2026, two days after the first of them"}
+  ],
+  "pages": [
+    {"url": "https://rulex.org/nicaragua/feriados", "find": "Ley \\d{4}", "may_be_empty": false}
+  ],
+  "publishers": {
+    "legislacion.asamblea.gob.ni": {"name": "Asamblea Nacional de Nicaragua", "type": "law"},
+    "garciabodan.com": {"name": "García & Bodán, law firm", "type": "other"},
+    "latamref.dev": {"name": "latamref (quotes Article 66 as changed in 2026)", "type": "law_copy"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "Law 1272, which added four days in 2026, was read only as quoted by a law firm and a reference site. The code on the site of the National Assembly is the older text, and the site of the ministry of labour has an expired certificate.", "look_again": null},
+    {"kind": "may_change", "text": "The president may give further days off for the whole country or for one town (asuetos). They are not listed here.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "August 1 and 10 in Managua, and the feast day of other towns"},
+    {"kind": "public_employees", "text": "Longer leave of public employees at Holy Week and at the end of the year"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "01-18, except in 2026", "name": "Rubén Darío Day"}, {"day": "02-02", "name": "National Day of Reconciliation and Peace"}, {"day": "02-21", "name": "Augusto C. Sandino Day"}, {"day": "easter-3", "name": "Maundy Thursday"}, {"day": "easter-2", "name": "Good Friday"}, {"day": "05-01", "name": "Labour Day"}, {"day": "05-30", "name": "Mother's Day"}, {"day": "07-19", "name": "Revolution Day"}, {"day": "09-14", "name": "Battle of San Jacinto"}, {"day": "09-15", "name": "Independence Day"}, {"day": "11-08", "name": "Carlos Fonseca Day"}, {"day": "12-08", "name": "Immaculate Conception"}, {"day": "12-25", "name": "Christmas Day"}],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://garciabodan.com/en/nicaragua-introduces-new-mandatory-public-holidays/",
+        "https://latamref.dev/ni/public-holidays",
+        "http://legislacion.asamblea.gob.ni/Normaweb.nsf/(All)/FA251B3C54F5BAEF062571C40055736C?OpenDocument=",
+        "http://legislacion.asamblea.gob.ni/normaweb.nsf/09cf45d6fc893868062572650059911e/3b28ec51abe2787706258848005adbb0?OpenDocument="
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-02", "name": "National Day of Reconciliation and Peace"},
+        {"date": "2026-02-21", "name": "Augusto C. Sandino Day"},
+        {"date": "2026-04-02", "name": "Maundy Thursday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-30", "name": "Mother's Day"},
+        {"date": "2026-07-19", "name": "Revolution Day"},
+        {"date": "2026-09-14", "name": "Battle of San Jacinto"},
+        {"date": "2026-09-15", "name": "Independence Day"},
+        {"date": "2026-11-08", "name": "Carlos Fonseca Day"},
+        {"date": "2026-12-08", "name": "Immaculate Conception"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://garciabodan.com/en/nicaragua-introduces-new-mandatory-public-holidays/",
+        "https://latamref.dev/ni/public-holidays",
+        "http://legislacion.asamblea.gob.ni/Normaweb.nsf/(All)/FA251B3C54F5BAEF062571C40055736C?OpenDocument=",
+        "http://legislacion.asamblea.gob.ni/normaweb.nsf/09cf45d6fc893868062572650059911e/3b28ec51abe2787706258848005adbb0?OpenDocument="
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-18", "name": "Rubén Darío Day"},
+        {"date": "2027-02-02", "name": "National Day of Reconciliation and Peace"},
+        {"date": "2027-02-21", "name": "Augusto C. Sandino Day"},
+        {"date": "2027-03-25", "name": "Maundy Thursday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-30", "name": "Mother's Day"},
+        {"date": "2027-07-19", "name": "Revolution Day"},
+        {"date": "2027-09-14", "name": "Battle of San Jacinto"},
+        {"date": "2027-09-15", "name": "Independence Day"},
+        {"date": "2027-11-08", "name": "Carlos Fonseca Day"},
+        {"date": "2027-12-08", "name": "Immaculate Conception"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://garciabodan.com/en/nicaragua-introduces-new-mandatory-public-holidays/",
+        "https://latamref.dev/ni/public-holidays",
+        "http://legislacion.asamblea.gob.ni/Normaweb.nsf/(All)/FA251B3C54F5BAEF062571C40055736C?OpenDocument=",
+        "http://legislacion.asamblea.gob.ni/normaweb.nsf/09cf45d6fc893868062572650059911e/3b28ec51abe2787706258848005adbb0?OpenDocument="
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-18", "name": "Rubén Darío Day"},
+        {"date": "2028-02-02", "name": "National Day of Reconciliation and Peace"},
+        {"date": "2028-02-21", "name": "Augusto C. Sandino Day"},
+        {"date": "2028-04-13", "name": "Maundy Thursday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-30", "name": "Mother's Day"},
+        {"date": "2028-07-19", "name": "Revolution Day"},
+        {"date": "2028-09-14", "name": "Battle of San Jacinto"},
+        {"date": "2028-09-15", "name": "Independence Day"},
+        {"date": "2028-11-08", "name": "Carlos Fonseca Day"},
+        {"date": "2028-12-08", "name": "Immaculate Conception"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://garciabodan.com/en/nicaragua-introduces-new-mandatory-public-holidays/",
+        "https://latamref.dev/ni/public-holidays",
+        "http://legislacion.asamblea.gob.ni/Normaweb.nsf/(All)/FA251B3C54F5BAEF062571C40055736C?OpenDocument=",
+        "http://legislacion.asamblea.gob.ni/normaweb.nsf/09cf45d6fc893868062572650059911e/3b28ec51abe2787706258848005adbb0?OpenDocument="
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-18", "name": "Rubén Darío Day"},
+        {"date": "2029-02-02", "name": "National Day of Reconciliation and Peace"},
+        {"date": "2029-02-21", "name": "Augusto C. Sandino Day"},
+        {"date": "2029-03-29", "name": "Maundy Thursday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-30", "name": "Mother's Day"},
+        {"date": "2029-07-19", "name": "Revolution Day"},
+        {"date": "2029-09-14", "name": "Battle of San Jacinto"},
+        {"date": "2029-09-15", "name": "Independence Day"},
+        {"date": "2029-11-08", "name": "Carlos Fonseca Day"},
+        {"date": "2029-12-08", "name": "Immaculate Conception"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

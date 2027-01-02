@@ -1,0 +1,146 @@
+{
+  "country": "ET",
+  "name": "Ethiopia",
+  "authority": "Proclamation No. 1334/2024",
+  "note": "Days on which public and private institutions close. They stay on their date, also on a weekend. In the year before a leap year the Ethiopian New Year is on September 12 and Meskel on September 28, and the next Epiphany is on January 20.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 7, 8], "where": "https://www.ena.et/web/eng", "what": "The day of Eid al-Fitr, Eid al-Adha and Mawlid, named after the moon is seen"},
+    {"when": "yearly", "months": [12], "where": "https://justice.gov.et/en/law/proclamation-to-determine-public-holidays-and-celebration-of-public-holidays/", "what": "A change of the proclamation"}
+  ],
+  "pages": [
+    {"url": "https://justice.gov.et/en/law/proclamation-to-determine-public-holidays-and-celebration-of-public-holidays/", "find": "(?i)proclamation.*(holiday|1334)|holiday.*proclamation|celebration ministry", "may_be_empty": false}
+  ],
+  "publishers": {
+    "justice.gov.et": {"name": "Ministry of Justice", "type": "government"},
+    "www.metaappz.com": {"name": "MetaAppz (English text of the proclamation)", "type": "law_copy"},
+    "ethiopiadriver.com": {"name": "Ethiopia Driver, travel firm", "type": "other"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "2026: no notice was found for Mawlid; calendars have August 25 or 26. The two Eids are on the days that most calendars and the press have.", "look_again": null},
+    {"kind": "may_change", "text": "The English text of the proclamation gives the days of the Western calendar for an ordinary year (September 11 and 27, January 19). In 2027 and 2028 they fall a day later, as the Ethiopian calendar sets them.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Martyrs' Day (February 20) and National Unity Day (December 9), on which institutions stay open"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://justice.gov.et/en/law/proclamation-to-determine-public-holidays-and-celebration-of-public-holidays/",
+        "https://www.metaappz.com/References/ethiopian_laws/federal/pr_1334_2024/en/txt",
+        "https://ethiopiadriver.com/ethiopia/what-are-ethiopias-public-holidays"
+      ],
+      "holidays": [
+        {"date": "2026-01-07", "name": "Ethiopian Christmas (Genna)"},
+        {"date": "2026-01-19", "name": "Epiphany (Timkat)"},
+        {"date": "2026-03-02", "name": "Adwa Victory Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-04-10", "name": "Good Friday"},
+        {"date": "2026-04-12", "name": "Easter Sunday"},
+        {"date": "2026-05-01", "name": "International Workers' Day"},
+        {"date": "2026-05-05", "name": "Patriots' Victory Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-08-25", "name": "Mawlid"},
+        {"date": "2026-09-11", "name": "Ethiopian New Year (Enkutatash)"},
+        {"date": "2026-09-27", "name": "Meskel"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2026-08-25", "name": "Mawlid"}
+      ],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://justice.gov.et/en/law/proclamation-to-determine-public-holidays-and-celebration-of-public-holidays/",
+        "https://www.metaappz.com/References/ethiopian_laws/federal/pr_1334_2024/en/txt",
+        "https://ethiopiadriver.com/ethiopia/what-are-ethiopias-public-holidays"
+      ],
+      "holidays": [
+        {"date": "2027-01-07", "name": "Ethiopian Christmas (Genna)"},
+        {"date": "2027-01-19", "name": "Epiphany (Timkat)"},
+        {"date": "2027-03-02", "name": "Adwa Victory Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-04-30", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "International Workers' Day"},
+        {"date": "2027-05-02", "name": "Easter Sunday"},
+        {"date": "2027-05-05", "name": "Patriots' Victory Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-08-15", "name": "Mawlid"},
+        {"date": "2027-09-12", "name": "Ethiopian New Year (Enkutatash)"},
+        {"date": "2027-09-28", "name": "Meskel"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-08-15", "name": "Mawlid"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://justice.gov.et/en/law/proclamation-to-determine-public-holidays-and-celebration-of-public-holidays/",
+        "https://www.metaappz.com/References/ethiopian_laws/federal/pr_1334_2024/en/txt"
+      ],
+      "holidays": [
+        {"date": "2028-01-07", "name": "Ethiopian Christmas (Genna)"},
+        {"date": "2028-01-20", "name": "Epiphany (Timkat)"},
+        {"date": "2028-03-02", "name": "Adwa Victory Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-05-01", "name": "International Workers' Day"},
+        {"date": "2028-05-05", "name": "Patriots' Victory Day"},
+        {"date": "2028-09-11", "name": "Ethiopian New Year (Enkutatash)"},
+        {"date": "2028-09-27", "name": "Meskel"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Mawlid", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://justice.gov.et/en/law/proclamation-to-determine-public-holidays-and-celebration-of-public-holidays/",
+        "https://www.metaappz.com/References/ethiopian_laws/federal/pr_1334_2024/en/txt"
+      ],
+      "holidays": [
+        {"date": "2029-01-07", "name": "Ethiopian Christmas (Genna)"},
+        {"date": "2029-01-19", "name": "Epiphany (Timkat)"},
+        {"date": "2029-03-02", "name": "Adwa Victory Day"},
+        {"date": "2029-04-06", "name": "Good Friday"},
+        {"date": "2029-04-08", "name": "Easter Sunday"},
+        {"date": "2029-05-01", "name": "International Workers' Day"},
+        {"date": "2029-05-05", "name": "Patriots' Victory Day"},
+        {"date": "2029-09-11", "name": "Ethiopian New Year (Enkutatash)"},
+        {"date": "2029-09-27", "name": "Meskel"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Mawlid", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}
