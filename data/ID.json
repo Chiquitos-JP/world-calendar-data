@@ -12,6 +12,7 @@
     {"when": "always", "months": [], "where": "https://setneg.go.id/", "what": "Changes to the decree, and election days"}
   ],
   "publishers": {
+    "setkab.go.id": {"name": "Cabinet Secretariat of Indonesia", "type": "government"},
     "kemenkopmk.go.id": {"name": "Coordinating Ministry for Human Development", "type": "government"},
     "setneg.go.id": {"name": "State Secretariat", "type": "government"},
     "www.setneg.go.id": {"name": "State Secretariat", "type": "government"}
@@ -92,6 +93,36 @@
         {"date": "2027-05-17", "name": "Eid al-Adha"}
       ],
       "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://setkab.go.id/inilah-isi-keppres-nomor-8-tahun-2024-tentang-hari-hari-libur/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-05-01", "name": "Labor Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-01", "name": "Pancasila Day"},
+        {"date": "2028-08-17", "name": "Independence Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Chinese New Year", "expected": "2028-01-26"},
+        {"name": "Ascension of the Prophet Muhammad", "expected": null},
+        {"name": "Nyepi", "expected": null},
+        {"name": "Eid al-Fitr", "expected": null},
+        {"name": "Vesak Day", "expected": null},
+        {"name": "Eid al-Adha", "expected": null},
+        {"name": "Islamic New Year", "expected": null},
+        {"name": "Birthday of the Prophet Muhammad", "expected": null}
+      ]
     }
   }
 }

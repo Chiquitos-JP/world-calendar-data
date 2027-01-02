@@ -13,7 +13,9 @@
   "publishers": {
     "www.bot.or.th": {"name": "Bank of Thailand", "type": "public_body"}
   },
-  "issues": [],
+  "issues": [
+    {"kind": "may_change", "text": "2028: lists only the days with a fixed date, as they stand in the 2027 list of the Bank of Thailand.", "look_again": null}
+  ],
   "not_included": [
     {"kind": "public_employees", "text": "Royal Ploughing Ceremony, Buddhist Lent Day"},
     {"kind": "regional", "text": "Bangkok-only holiday of 2026-10-16"}
@@ -92,6 +94,39 @@
       "working_days": [],
       "may_move": [],
       "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/EngPDF/25690175.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-06", "name": "Chakri Memorial Day"},
+        {"date": "2028-04-13", "name": "Songkran Festival"},
+        {"date": "2028-04-14", "name": "Songkran Festival"},
+        {"date": "2028-04-15", "name": "Songkran Festival"},
+        {"date": "2028-05-01", "name": "National Labour Day"},
+        {"date": "2028-05-04", "name": "Coronation Day"},
+        {"date": "2028-06-03", "name": "Queen Suthida's Birthday"},
+        {"date": "2028-07-28", "name": "King Vajiralongkorn's Birthday"},
+        {"date": "2028-08-12", "name": "Queen Mother's Birthday"},
+        {"date": "2028-10-13", "name": "King Bhumibol Memorial Day"},
+        {"date": "2028-10-23", "name": "Chulalongkorn Day"},
+        {"date": "2028-12-05", "name": "King Bhumibol's Birthday"},
+        {"date": "2028-12-10", "name": "Constitution Day"},
+        {"date": "2028-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Makha Bucha Day", "expected": null},
+        {"name": "Visakha Bucha Day", "expected": null},
+        {"name": "Asarnha Bucha Day", "expected": null},
+        {"name": "Substitute days for holidays on a weekend", "expected": null}
+      ]
     }
   }
 }

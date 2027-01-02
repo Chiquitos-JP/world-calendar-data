@@ -10,6 +10,7 @@
     {"when": "yearly", "months": [10, 11], "where": "https://www.gov.cn/zhengce/", "what": "State Council notice on the holiday arrangement, with the working weekend days"}
   ],
   "publishers": {
+    "www.hko.gov.hk": {"name": "Hong Kong Observatory", "type": "government"},
     "www.gov.cn": {"name": "State Council of China", "type": "government"}
   },
   "issues": [],
@@ -120,6 +121,34 @@
       ],
       "may_move": [],
       "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.cn/zhengce/zhengceku/202411/content_6986381.htm",
+        "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2028e.txt"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-25", "name": "Spring Festival Eve"},
+        {"date": "2028-01-26", "name": "Chinese New Year"},
+        {"date": "2028-01-27", "name": "Spring Festival Holiday"},
+        {"date": "2028-01-28", "name": "Spring Festival Holiday"},
+        {"date": "2028-04-04", "name": "Qingming Festival"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-02", "name": "Labour Day Holiday"},
+        {"date": "2028-05-28", "name": "Dragon Boat Festival"},
+        {"date": "2028-10-01", "name": "National Day"},
+        {"date": "2028-10-02", "name": "National Day Holiday"},
+        {"date": "2028-10-03", "name": "National Day Holiday; Mid-Autumn Festival"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Days that join the breaks, and the weekend days worked in return", "expected": null}
+      ]
     }
   }
 }
