@@ -57,6 +57,10 @@ Each rule has a number, the reason, and how it is kept.
     and January 27 in Korea.
     *Kept by:* the source of the year: HK, MO, SG and TW use the table of the Hong Kong Observatory (same time zone), KR the
     table of its own observatory.
+15. **When a holiday and its replacement day meet another holiday, the replacement moves on.** Work the chain out by hand.
+    *Why:* in 2027 Awal Muharram (Sunday, June 6) is followed by the King's birthday, so Malaysia replaces it on Tuesday,
+    June 8. Our file had left that day out.
+    *Kept by:* a person, when a holiday falls on a Sunday and the next day is a holiday too.
 
 ## For readers of the data
 

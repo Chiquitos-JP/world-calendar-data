@@ -10,12 +10,9 @@
     {"when": "yearly", "months": [10, 11], "where": "https://www.gov.cn/zhengce/", "what": "State Council notice on the holiday arrangement, with the working weekend days"}
   ],
   "publishers": {
-    "www.gov.cn": {"name": "State Council of China", "type": "government"},
-    "www.news.cn": {"name": "Xinhua (state news agency)", "type": "news"}
+    "www.gov.cn": {"name": "State Council of China", "type": "government"}
   },
-  "issues": [
-    {"kind": "weak_source", "text": "2026: a news agency report, not the State Council notice itself.", "look_again": null}
-  ],
+  "issues": [],
   "not_included": [
     {"kind": "half_day", "text": "Half days for groups such as women and youth"},
     {"kind": "regional", "text": "Days of autonomous regions"}
@@ -28,7 +25,7 @@
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
-        "https://www.news.cn/politics/20251104/88bcffd88ae249e58c699b8772548e3d/c.html"
+        "https://www.gov.cn/zhengce/content/202511/content_7047090.htm"
       ],
       "holidays": [
         {"date": "2026-01-01", "name": "New Year's Day"},
