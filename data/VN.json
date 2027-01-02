@@ -12,11 +12,11 @@
   ],
   "publishers": {
     "hatinh.gov.vn": {"name": "Ha Tinh province", "type": "government"},
-    "www.vietnamplus.vn": {"name": "VietnamPlus (state news agency)", "type": "news"},
+    "vov.gov.vn": {"name": "Voice of Vietnam (state broadcaster)", "type": "news"},
     "xaydungchinhsach.chinhphu.vn": {"name": "Government policy portal", "type": "government"}
   },
   "issues": [
-    {"kind": "weak_source", "text": "2027 rests on a state news agency report.", "look_again": null}
+    {"kind": "weak_source", "text": "2027: April 16 and May 3 rest on the state broadcaster, and on the rule that a holiday on a weekend is replaced. That page still calls July 27 a proposal; the National Assembly passed it on 2026-11-21.", "look_again": null}
   ],
   "not_included": [
     {"kind": "sector", "text": "Other days that companies choose for the Lunar New Year break"}
@@ -64,7 +64,9 @@
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
-        "https://www.vietnamplus.vn/chot-lich-nghi-dip-ngay-van-hoa-viet-nam-2026-tet-nguyen-dan-va-quoc-khanh-nam-2027-post1139707.vnp"
+        "https://xaydungchinhsach.chinhphu.vn/de-xuat-2-phuong-an-nghi-tet-nguyen-dan-2027-tet-dinh-mui-11926080513033257.htm",
+        "https://xaydungchinhsach.chinhphu.vn/bo-sung-2-ngay-nghi-le-duoc-huong-nguyen-luong-119261121140345748.htm",
+        "https://vov.gov.vn/lich-chi-tiet-cac-ky-nghi-le-tet-trong-nam-2027-mobiledtnew-1174534"
       ],
       "holidays": [
         {"date": "2027-01-01", "name": "New Year's Day"},

@@ -7,17 +7,13 @@
   "recheck_days": 120,
   "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["declared_days"]},
   "watch": [
-    {"when": "yearly", "months": [7, 8], "where": "https://www.bot.or.th/th/news-and-media/news.html", "what": "Bank holidays of the next year"},
+    {"when": "yearly", "months": [7, 8], "where": "https://www.bot.or.th/th/financial-institutions-holiday.html", "what": "Bank holidays of the next year"},
     {"when": "always", "months": [], "where": "https://www.bot.or.th/th/news-and-media/news.html", "what": "Cabinet decisions on special holidays"}
   ],
   "publishers": {
-    "www.bot.or.th": {"name": "Bank of Thailand", "type": "public_body"},
-    "www.nationthailand.com": {"name": "The Nation", "type": "news"},
-    "www.thaipbs.or.th": {"name": "Thai PBS (public broadcaster)", "type": "news"}
+    "www.bot.or.th": {"name": "Bank of Thailand", "type": "public_body"}
   },
-  "issues": [
-    {"kind": "weak_source", "text": "The yearly lists of 2026 and 2027 rest on news reports; no list of the cabinet or the Bank of Thailand could be read.", "look_again": null}
-  ],
+  "issues": [],
   "not_included": [
     {"kind": "public_employees", "text": "Royal Ploughing Ceremony, Buddhist Lent Day"},
     {"kind": "regional", "text": "Bangkok-only holiday of 2026-10-16"}
@@ -30,7 +26,7 @@
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
-        "https://www.thaipbs.or.th/news/content/500481",
+        "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2568/EngPDF/25680162.pdf",
         "https://www.bot.or.th/th/news-and-media/news/news-20261117.html"
       ],
       "holidays": [
@@ -66,7 +62,7 @@
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
-        "https://www.nationthailand.com/news/general/40070369"
+        "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/EngPDF/25690175.pdf"
       ],
       "holidays": [
         {"date": "2027-01-01", "name": "New Year's Day"},

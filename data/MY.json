@@ -14,12 +14,13 @@
     "bernama.com": {"name": "Bernama (national news agency)", "type": "news"},
     "www.bernama.com": {"name": "Bernama (national news agency)", "type": "news"},
     "www.humanresourcesonline.net": {"name": "Human Resources Online", "type": "news"},
+    "www.johor.gov.my": {"name": "State government of Johor", "type": "government"},
     "www.kln.gov.my": {"name": "Embassy of Malaysia, Tokyo", "type": "government"},
     "www.nottingham.edu.my": {"name": "University of Nottingham Malaysia", "type": "other"}
   },
   "issues": [
-    {"kind": "source_not_opened", "text": "The list of the Prime Minister's Department could not be read.", "look_again": null},
-    {"kind": "weak_source", "text": "2027 rests on one news report.", "look_again": null},
+    {"kind": "source_not_opened", "text": "The list of the Prime Minister's Department did not answer. Its 2027 address: https://www.kabinet.gov.my/storage/2026/08/HKA_2027.pdf", "look_again": null},
+    {"kind": "weak_source", "text": "2027: the list of Johor state gives every federal day but New Year's Day, which is no holiday there, and the rule for replacement days. New Year's Day rests on a news report.", "look_again": null},
     {"kind": "may_change", "text": "2027: Aidilfitri may have moved; look again.", "look_again": "2027-03-15"},
     {"kind": "may_change", "text": "2027: Aidiladha may have moved; look again.", "look_again": "2027-05-20"}
   ],
@@ -70,6 +71,7 @@
       "state": "provisional",
       "checked_on": "2027-01-02",
       "sources": [
+        "https://www.johor.gov.my/rakyat/cuti-umum-2-2",
         "https://www.humanresourcesonline.net/malaysia-s-2027-public-holidays-full-list-of-federal-and-state-holidays"
       ],
       "holidays": [
@@ -84,6 +86,7 @@
         {"date": "2027-05-20", "name": "Wesak Day"},
         {"date": "2027-06-06", "name": "Awal Muharram"},
         {"date": "2027-06-07", "name": "Agong's Birthday"},
+        {"date": "2027-06-08", "name": "Awal Muharram Holiday"},
         {"date": "2027-08-15", "name": "Maulidur Rasul"},
         {"date": "2027-08-16", "name": "Maulidur Rasul Holiday"},
         {"date": "2027-08-31", "name": "National Day (Merdeka)"},
@@ -97,6 +100,7 @@
         {"date": "2027-03-11", "name": "Hari Raya Aidilfitri Holiday"},
         {"date": "2027-05-17", "name": "Hari Raya Haji"},
         {"date": "2027-06-06", "name": "Awal Muharram"},
+        {"date": "2027-06-08", "name": "Awal Muharram Holiday"},
         {"date": "2027-08-15", "name": "Maulidur Rasul"},
         {"date": "2027-08-16", "name": "Maulidur Rasul Holiday"},
         {"date": "2027-10-28", "name": "Deepavali"}
