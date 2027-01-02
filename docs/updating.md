@@ -193,6 +193,12 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
 - A government page of holidays can be wrong: Rwanda's shows Good Friday 2027 on April 3. Check Easter before trusting a list.
 - When a list leaves out a day that other sites have, search the official gazette itself before leaving it out. An old decree may
   still be the law (Djibouti: Christmas, added in 1977), and the gazette's own search finds later one-off days too.
+- Official sites often use a regular file name per year. Madagascar's decree for 2026 was in no search result, but opened at the
+  address of the decree for 2025 with the year and the number changed.
+- Where a law site refuses programs, look for an international body with its seat in the country. It may publish the holidays of
+  its host (COMESA in Lilongwe, for Malawi).
+- A law on bridge days can reach back over New Year: in Angola, December 31, 2029 is off because January 1, 2030 is a Tuesday.
+- A post of a private person on a social network is not a source. Write the day as a `missing_day` issue (Lesotho, October 5, 2026).
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).

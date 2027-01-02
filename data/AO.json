@@ -1,0 +1,157 @@
+{
+  "country": "AO",
+  "name": "Angola",
+  "authority": "Lei n.º 10/11 dos feriados nacionais, alterada pela Lei n.º 11/18; ministry of labour (MAPTSS) for the notices",
+  "note": "A holiday on a Saturday or Sunday is not replaced. When a holiday falls on a Tuesday, the Monday before is off by law, and when it falls on a Thursday, the Friday after is off (a bridge day, \"ponte\"). The hours are made up in the week before.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [1, 3, 9, 10, 11], "where": "https://rna.ao/rna.ao/", "what": "The notice of the ministry of labour on a bridge day or a day off (tolerância de ponto)"},
+    {"when": "before_event", "months": [7, 8], "where": "https://maptss.gov.ao/", "what": "A day off for the general elections, due in August 2027"}
+  ],
+  "pages": [
+    {"url": "https://maptss.gov.ao/", "find": "(?i)feriado|toler[âa]ncia de ponto|\\bponte\\b", "may_be_empty": true}
+  ],
+  "publishers": {
+    "lex.ao": {"name": "Lex.ao (text of the laws)", "type": "law_copy"},
+    "temferiado.com": {"name": "Tem feriado (quotes the official journal)", "type": "other"},
+    "www.angolaemprego.com": {"name": "Angola Emprego", "type": "other"},
+    "rna.ao": {"name": "Rádio Nacional de Angola", "type": "news"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "2026: a notice was found for the bridge day of September 18. January 2 and February 16 follow from the same law and come from a calendar that quotes it.", "look_again": null},
+    {"kind": "may_change", "text": "The law gives bridge days to everyone, but the notices speak of public servants, and shift workers are left out. Private firms may differ.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "half_day", "text": "December 24 and 31, from 12:30"},
+    {"kind": "regional", "text": "City days, such as January 25 in Luanda"},
+    {"kind": "observed", "text": "Days of national celebration on which people work, such as January 4 and May 25"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://lex.ao/docs/assembleia-nacional/2018/lei-n-o-11-18-de-28-de-setembro/",
+        "https://www.angolaemprego.com/noticias/feriados-em-angola-2026-calendario-completo-e-pontes",
+        "https://rna.ao/rna.ao/2026/09/07/funcionarios-publicos-trabalham-mais-uma-hora-e-meia-por-dia-devido-ao-feriado-nacional/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year's Day (bridge day)"},
+        {"date": "2026-02-04", "name": "Start of the Armed Struggle for National Liberation"},
+        {"date": "2026-02-16", "name": "Carnival (bridge day)"},
+        {"date": "2026-02-17", "name": "Carnival"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-03-23", "name": "Day of the Liberation of Southern Africa"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-04", "name": "Peace and National Reconciliation Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-09-17", "name": "Day of the Founder of the Nation and National Hero"},
+        {"date": "2026-09-18", "name": "Day of the Founder of the Nation and National Hero (bridge day)"},
+        {"date": "2026-11-02", "name": "All Souls' Day"},
+        {"date": "2026-11-11", "name": "Independence Day"},
+        {"date": "2026-12-25", "name": "Christmas and Family Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://lex.ao/docs/assembleia-nacional/2018/lei-n-o-11-18-de-28-de-setembro/",
+        "https://temferiado.com/ao/feriados-2027/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-04", "name": "Start of the Armed Struggle for National Liberation"},
+        {"date": "2027-02-05", "name": "Start of the Armed Struggle for National Liberation (bridge day)"},
+        {"date": "2027-02-08", "name": "Carnival (bridge day)"},
+        {"date": "2027-02-09", "name": "Carnival"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-03-22", "name": "Day of the Liberation of Southern Africa (bridge day)"},
+        {"date": "2027-03-23", "name": "Day of the Liberation of Southern Africa"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-04-04", "name": "Peace and National Reconciliation Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-09-17", "name": "Day of the Founder of the Nation and National Hero"},
+        {"date": "2027-11-01", "name": "All Souls' Day (bridge day)"},
+        {"date": "2027-11-02", "name": "All Souls' Day"},
+        {"date": "2027-11-11", "name": "Independence Day"},
+        {"date": "2027-11-12", "name": "Independence Day (bridge day)"},
+        {"date": "2027-12-25", "name": "Christmas and Family Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://lex.ao/docs/assembleia-nacional/2018/lei-n-o-11-18-de-28-de-setembro/",
+        "https://temferiado.com/ao/feriados-2027/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-04", "name": "Start of the Armed Struggle for National Liberation"},
+        {"date": "2028-02-28", "name": "Carnival (bridge day)"},
+        {"date": "2028-02-29", "name": "Carnival"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-03-23", "name": "Day of the Liberation of Southern Africa"},
+        {"date": "2028-03-24", "name": "Day of the Liberation of Southern Africa (bridge day)"},
+        {"date": "2028-04-03", "name": "Peace and National Reconciliation Day (bridge day)"},
+        {"date": "2028-04-04", "name": "Peace and National Reconciliation Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-09-17", "name": "Day of the Founder of the Nation and National Hero"},
+        {"date": "2028-11-02", "name": "All Souls' Day"},
+        {"date": "2028-11-03", "name": "All Souls' Day (bridge day)"},
+        {"date": "2028-11-11", "name": "Independence Day"},
+        {"date": "2028-12-25", "name": "Christmas and Family Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://lex.ao/docs/assembleia-nacional/2018/lei-n-o-11-18-de-28-de-setembro/",
+        "https://temferiado.com/ao/feriados-2027/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-04", "name": "Start of the Armed Struggle for National Liberation"},
+        {"date": "2029-02-12", "name": "Carnival (bridge day)"},
+        {"date": "2029-02-13", "name": "Carnival"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-03-09", "name": "International Women's Day (bridge day)"},
+        {"date": "2029-03-23", "name": "Day of the Liberation of Southern Africa"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-04", "name": "Peace and National Reconciliation Day"},
+        {"date": "2029-04-30", "name": "Labour Day (bridge day)"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-09-17", "name": "Day of the Founder of the Nation and National Hero"},
+        {"date": "2029-11-02", "name": "All Souls' Day"},
+        {"date": "2029-11-11", "name": "Independence Day"},
+        {"date": "2029-12-24", "name": "Christmas and Family Day (bridge day)"},
+        {"date": "2029-12-25", "name": "Christmas and Family Day"},
+        {"date": "2029-12-31", "name": "New Year's Day (bridge day)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

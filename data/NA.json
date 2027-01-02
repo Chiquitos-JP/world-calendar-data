@@ -1,0 +1,145 @@
+{
+  "country": "NA",
+  "name": "Namibia",
+  "authority": "Public Holidays Act 26 of 1990, section 1 and schedule; proclamations of the president",
+  "note": "When a holiday falls on a Sunday, the next Monday is a holiday too, unless it is one already. One on a Saturday is not replaced. The president may declare further days, as is usual for national elections.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "where": "https://www.namibian.com.na/?s=public+holiday", "what": "A proclamation of the president for a further holiday"},
+    {"when": "yearly", "months": [1, 7], "where": "https://www.lac.org.na/namlex/Sundays.pdf", "what": "New proclamations and changes of the act"}
+  ],
+  "pages": [
+    {"url": "https://www.namibian.com.na/?s=public+holiday", "find": "(?i)public holiday", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.lac.org.na": {"name": "Legal Assistance Centre (annotated laws)", "type": "law_copy"},
+    "get.clockit.io": {"name": "ClockIt", "type": "other"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "May 28 rests on a proclamation of 2024, while the act lets the president declare a day only for a particular year. The act has not been changed yet.", "look_again": null},
+    {"kind": "weak_source", "text": "No further holiday was found for 2026. The list of proclamations was read as of July 15, 2026.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.lac.org.na/laws/annoSTAT/Public%20Holidays%20Act%2026%20of%201990.pdf",
+        "https://www.lac.org.na/namlex/Sundays.pdf",
+        "https://get.clockit.io/holidays/namibia"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-21", "name": "Independence Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Workers' Day"},
+        {"date": "2026-05-04", "name": "Cassinga Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-25", "name": "Africa Day"},
+        {"date": "2026-05-28", "name": "Genocide Remembrance Day"},
+        {"date": "2026-08-26", "name": "Heroes' Day"},
+        {"date": "2026-12-10", "name": "Day of the Namibian Women and International Human Rights Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Family Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.lac.org.na/laws/annoSTAT/Public%20Holidays%20Act%2026%20of%201990.pdf",
+        "https://www.lac.org.na/namlex/Sundays.pdf",
+        "https://get.clockit.io/holidays/namibia"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-21", "name": "Independence Day"},
+        {"date": "2027-03-22", "name": "Independence Day (in lieu)"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Workers' Day"},
+        {"date": "2027-05-04", "name": "Cassinga Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-25", "name": "Africa Day"},
+        {"date": "2027-05-28", "name": "Genocide Remembrance Day"},
+        {"date": "2027-08-26", "name": "Heroes' Day"},
+        {"date": "2027-12-10", "name": "Day of the Namibian Women and International Human Rights Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Family Day"},
+        {"date": "2027-12-27", "name": "Family Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.lac.org.na/laws/annoSTAT/Public%20Holidays%20Act%2026%20of%201990.pdf",
+        "https://www.lac.org.na/namlex/Sundays.pdf",
+        "https://get.clockit.io/holidays/namibia"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-21", "name": "Independence Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Workers' Day"},
+        {"date": "2028-05-04", "name": "Cassinga Day"},
+        {"date": "2028-05-25", "name": "Ascension Day; Africa Day"},
+        {"date": "2028-05-28", "name": "Genocide Remembrance Day"},
+        {"date": "2028-05-29", "name": "Genocide Remembrance Day (in lieu)"},
+        {"date": "2028-08-26", "name": "Heroes' Day"},
+        {"date": "2028-12-10", "name": "Day of the Namibian Women and International Human Rights Day"},
+        {"date": "2028-12-11", "name": "Day of the Namibian Women and International Human Rights Day (in lieu)"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Family Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.lac.org.na/laws/annoSTAT/Public%20Holidays%20Act%2026%20of%201990.pdf",
+        "https://www.lac.org.na/namlex/Sundays.pdf",
+        "https://get.clockit.io/holidays/namibia"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-21", "name": "Independence Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Workers' Day"},
+        {"date": "2029-05-04", "name": "Cassinga Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-25", "name": "Africa Day"},
+        {"date": "2029-05-28", "name": "Genocide Remembrance Day"},
+        {"date": "2029-08-26", "name": "Heroes' Day"},
+        {"date": "2029-08-27", "name": "Heroes' Day (in lieu)"},
+        {"date": "2029-12-10", "name": "Day of the Namibian Women and International Human Rights Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Family Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
