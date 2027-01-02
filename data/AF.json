@@ -24,7 +24,7 @@
   "issues": [
     {"kind": "source_not_opened", "text": "The site of the ministry of labour did not answer. The labour law was read on a blog; it names the Eids, August 19, the birthday of the Prophet and Ashura, and leaves other days to the Supreme Court.", "look_again": null},
     {"kind": "weak_source", "text": "2026: notices or press were found for both Eids, August 15 and August 19. February 15, April 28, May 1, Ashura, the birthday of the Prophet and August 31 come from lists on the web.", "look_again": null},
-    {"kind": "may_change", "text": "February 15, April 28 and the August days are set in the solar calendar (26 Dalw, 8 Sawr, 24 and 28 Asad, 9 Sunbula). In 2028 the days after March 20 may fall a day earlier.", "look_again": null}
+    {"kind": "may_change", "text": "February 15, April 28 and the August days are set in the solar calendar (26 Dalw, 8 Sawr, 24 and 28 Asad, 9 Sunbula). From March 20, 2028 each falls a day earlier than before, as the solar year 1407 starts on March 20; so does 1408, in 2029. The dates were worked out for each year with the start of the year used in Iran.", "look_again": null}
   ],
   "not_included": [],
   "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
@@ -120,11 +120,11 @@
       ],
       "holidays": [
         {"date": "2028-02-15", "name": "Liberation Day"},
-        {"date": "2028-04-28", "name": "Mujahideen Victory Day"},
+        {"date": "2028-04-27", "name": "Mujahideen Victory Day"},
         {"date": "2028-05-01", "name": "Labour Day"},
-        {"date": "2028-08-15", "name": "Victory Day of the Islamic Emirate"},
-        {"date": "2028-08-19", "name": "Independence Day"},
-        {"date": "2028-08-31", "name": "Departure of Foreign Troops Day"}
+        {"date": "2028-08-14", "name": "Victory Day of the Islamic Emirate"},
+        {"date": "2028-08-18", "name": "Independence Day"},
+        {"date": "2028-08-30", "name": "Departure of Foreign Troops Day"}
       ],
       "working_days": [],
       "may_move": [],
@@ -150,12 +150,12 @@
         "https://en.wikipedia.org/wiki/Public_holidays_in_Afghanistan"
       ],
       "holidays": [
-        {"date": "2029-02-15", "name": "Liberation Day"},
-        {"date": "2029-04-28", "name": "Mujahideen Victory Day"},
+        {"date": "2029-02-14", "name": "Liberation Day"},
+        {"date": "2029-04-27", "name": "Mujahideen Victory Day"},
         {"date": "2029-05-01", "name": "Labour Day"},
-        {"date": "2029-08-15", "name": "Victory Day of the Islamic Emirate"},
-        {"date": "2029-08-19", "name": "Independence Day"},
-        {"date": "2029-08-31", "name": "Departure of Foreign Troops Day"}
+        {"date": "2029-08-14", "name": "Victory Day of the Islamic Emirate"},
+        {"date": "2029-08-18", "name": "Independence Day"},
+        {"date": "2029-08-30", "name": "Departure of Foreign Troops Day"}
       ],
       "working_days": [],
       "may_move": [],
