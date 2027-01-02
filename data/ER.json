@@ -1,0 +1,170 @@
+{
+  "country": "ER",
+  "name": "Eritrea",
+  "authority": "Labour Proclamation No. 118/2001 (holidays recognised by law); Ministry of Information for the days as kept",
+  "note": "Holidays stay on their date, also on a weekend. In the year before a leap year the Ge'ez New Year is on September 12 and Meskel on September 28, and the next Epiphany is on January 20. Easter is the Orthodox one.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8, 1, 9], "where": "https://shabait.com/", "what": "Reports on the day each feast is kept"}
+  ],
+  "pages": [
+    {"url": "https://shabait.com/?s=holiday+celebrated+nationwide", "find": "(?i)celebrated nationwide", "may_be_empty": true}
+  ],
+  "publishers": {
+    "shabait.com": {"name": "Ministry of Information", "type": "government"},
+    "www.warnathgroup.com": {"name": "Warnath Group (English text of the proclamation)", "type": "law_copy"},
+    "www.officeholidays.com": {"name": "Office Holidays", "type": "other"},
+    "www.qppstudio.net": {"name": "QPP Studio", "type": "other"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "No official list of holidays was found. The proclamation only says that holidays recognised by law are paid. The list follows two private calendars, and the ministry of information reports on most of the religious days.", "look_again": null},
+    {"kind": "weak_source", "text": "December 25 is in some calendars and not in others; the Orthodox Christmas on January 7 is the one that the state reports on.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Fenkil Day (February), marked with a ceremony in Massawa"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.warnathgroup.com/wp-content/uploads/2017/11/The-Labour-Proclamation-of-Eritrea-No-118-of-2001.pdf",
+        "https://www.officeholidays.com/countries/eritrea/2026",
+        "https://shabait.com/2026/01/19/epiphany-colorfully-celebrated-nationwide-2/",
+        "https://shabait.com/2026/03/20/eid-al-fetir-al-mubarek-celebrated-nationwide-3/",
+        "https://shabait.com/2026/04/12/easter-holiday-celebrated-nationwide-2/",
+        "https://shabait.com/2026/05/27/eid-al-adha-celebrated-nationwide-10/",
+        "https://shabait.com/2026/08/25/eid-mewlid-al-nebi-celebrated-nationwide-4/",
+        "https://shabait.com/2026/09/11/public-celebration-in-connection-with-kudus-yohannes-holiday/",
+        "https://shabait.com/2026/09/27/meskel-celebrated-nationwide-2/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-07", "name": "Orthodox Christmas (Lidet)"},
+        {"date": "2026-01-19", "name": "Epiphany (Timket)"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-04-10", "name": "Good Friday (Orthodox)"},
+        {"date": "2026-04-12", "name": "Easter Sunday (Orthodox)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-24", "name": "Independence Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-06-20", "name": "Martyrs' Day"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday (Mewlid)"},
+        {"date": "2026-09-01", "name": "Revolution Day (Bahti Meskerem)"},
+        {"date": "2026-09-11", "name": "Ge'ez New Year (Kudus Yohannes)"},
+        {"date": "2026-09-27", "name": "Meskel"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.warnathgroup.com/wp-content/uploads/2017/11/The-Labour-Proclamation-of-Eritrea-No-118-of-2001.pdf",
+        "https://www.qppstudio.net/publicholidays2027/eritrea.htm",
+        "https://www.officeholidays.com/countries/eritrea/2026"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-07", "name": "Orthodox Christmas (Lidet)"},
+        {"date": "2027-01-19", "name": "Epiphany (Timket)"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-04-30", "name": "Good Friday (Orthodox)"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-02", "name": "Easter Sunday (Orthodox)"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-24", "name": "Independence Day"},
+        {"date": "2027-06-20", "name": "Martyrs' Day"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday (Mewlid)"},
+        {"date": "2027-09-01", "name": "Revolution Day (Bahti Meskerem)"},
+        {"date": "2027-09-12", "name": "Ge'ez New Year (Kudus Yohannes)"},
+        {"date": "2027-09-28", "name": "Meskel"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday (Mewlid)"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.warnathgroup.com/wp-content/uploads/2017/11/The-Labour-Proclamation-of-Eritrea-No-118-of-2001.pdf",
+        "https://www.qppstudio.net/publicholidays2027/eritrea.htm",
+        "https://www.officeholidays.com/countries/eritrea/2026"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-07", "name": "Orthodox Christmas (Lidet)"},
+        {"date": "2028-01-20", "name": "Epiphany (Timket)"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-04-14", "name": "Good Friday (Orthodox)"},
+        {"date": "2028-04-16", "name": "Easter Sunday (Orthodox)"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-24", "name": "Independence Day"},
+        {"date": "2028-06-20", "name": "Martyrs' Day"},
+        {"date": "2028-09-01", "name": "Revolution Day (Bahti Meskerem)"},
+        {"date": "2028-09-11", "name": "Ge'ez New Year (Kudus Yohannes)"},
+        {"date": "2028-09-27", "name": "Meskel"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Prophet's Birthday (Mewlid)", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.warnathgroup.com/wp-content/uploads/2017/11/The-Labour-Proclamation-of-Eritrea-No-118-of-2001.pdf",
+        "https://www.qppstudio.net/publicholidays2027/eritrea.htm",
+        "https://www.officeholidays.com/countries/eritrea/2026"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-07", "name": "Orthodox Christmas (Lidet)"},
+        {"date": "2029-01-19", "name": "Epiphany (Timket)"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-04-06", "name": "Good Friday (Orthodox)"},
+        {"date": "2029-04-08", "name": "Easter Sunday (Orthodox)"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-24", "name": "Independence Day"},
+        {"date": "2029-06-20", "name": "Martyrs' Day"},
+        {"date": "2029-09-01", "name": "Revolution Day (Bahti Meskerem)"},
+        {"date": "2029-09-11", "name": "Ge'ez New Year (Kudus Yohannes)"},
+        {"date": "2029-09-27", "name": "Meskel"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Prophet's Birthday (Mewlid)", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}

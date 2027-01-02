@@ -1,0 +1,152 @@
+{
+  "country": "SZ",
+  "name": "Eswatini",
+  "authority": "Public Holidays Act, 1938; Ministry of Home Affairs for declared days",
+  "note": "When a holiday falls on a Sunday, the next Monday is a holiday too. One on a Saturday is not moved. The days of Lutsango, Umhlanga and Incwala are announced each year, often only days before. Incwala follows the full moon nearest to December 21, so a year can have two Incwala Days or none.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 8, 12, 1], "where": "https://www.officeholidays.com/countries/swaziland/2027", "what": "The Monday of Lutsango (February or March), Umhlanga (August or September) and Incwala Day (December or January)"},
+    {"when": "before_event", "months": [4], "where": "https://40years.gov.sz/", "what": "Whether the King's Birthday is kept on another day"}
+  ],
+  "pages": [
+    {"url": "https://visiteswatini.com/events/", "find": "(?i)incwala day|umhlanga public holiday|tentative", "may_be_empty": false}
+  ],
+  "publishers": {
+    "business-eswatini.co.sz": {"name": "Business Eswatini, employers' federation (text of the act)", "type": "law_copy"},
+    "40years.gov.sz": {"name": "Government of Eswatini (anniversary site)", "type": "government"},
+    "visiteswatini.com": {"name": "Visit Eswatini, travel guide", "type": "other"},
+    "www.officeholidays.com": {"name": "Office Holidays", "type": "other"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The copy of the act has the schedule as of 1991. It still has July 22 and Commonwealth Day, which are no longer kept, and not Labour Day. Calendars say that Lutsango Day took the place of July 22 in 2025.", "look_again": null},
+    {"kind": "weak_source", "text": "2026: an official notice was found only for the King's Birthday. Lutsango, Umhlanga and both Incwala Days come from private calendars; the one on December 28 was marked as tentative by some.", "look_again": null},
+    {"kind": "watch_by_hand", "text": "The site of the government did not answer, so a program reads only a travel guide.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The yearly announcements of Lutsango Day, Umhlanga and Incwala Day"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://business-eswatini.co.sz/wp-content/uploads/2023/07/Public-Holidays-Act.pdf",
+        "https://40years.gov.sz/?p=1029",
+        "https://www.officeholidays.com/countries/swaziland/2026",
+        "https://www.officeholidays.com/holidays/swaziland/lutsango-day",
+        "https://visiteswatini.com/events/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-06", "name": "Incwala Day (January)"},
+        {"date": "2026-03-16", "name": "Lutsango Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-24", "name": "King's Birthday (moved from April 19)"},
+        {"date": "2026-04-25", "name": "National Flag Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-08-31", "name": "Umhlanga (Reed Dance) Day"},
+        {"date": "2026-09-06", "name": "Somhlolo (Independence) Day"},
+        {"date": "2026-09-07", "name": "Somhlolo (Independence) Day (in lieu)"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"},
+        {"date": "2026-12-28", "name": "Incwala Day (December)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2026-12-28", "name": "Incwala Day (December)"}
+      ],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://business-eswatini.co.sz/wp-content/uploads/2023/07/Public-Holidays-Act.pdf",
+        "https://visiteswatini.com/events/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-19", "name": "King's Birthday"},
+        {"date": "2027-04-25", "name": "National Flag Day"},
+        {"date": "2027-04-26", "name": "National Flag Day (in lieu)"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-09-06", "name": "Somhlolo (Independence) Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"},
+        {"date": "2027-12-27", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Lutsango Day", "expected": null},
+        {"name": "Umhlanga (Reed Dance) Day", "expected": null},
+        {"name": "Incwala Day", "expected": null}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://business-eswatini.co.sz/wp-content/uploads/2023/07/Public-Holidays-Act.pdf",
+        "https://visiteswatini.com/events/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-04-19", "name": "King's Birthday"},
+        {"date": "2028-04-25", "name": "National Flag Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-09-06", "name": "Somhlolo (Independence) Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Lutsango Day", "expected": null},
+        {"name": "Umhlanga (Reed Dance) Day", "expected": null},
+        {"name": "Incwala Day", "expected": null}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://business-eswatini.co.sz/wp-content/uploads/2023/07/Public-Holidays-Act.pdf",
+        "https://visiteswatini.com/events/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-19", "name": "King's Birthday"},
+        {"date": "2029-04-25", "name": "National Flag Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-09-06", "name": "Somhlolo (Independence) Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Lutsango Day", "expected": null},
+        {"name": "Umhlanga (Reed Dance) Day", "expected": null},
+        {"name": "Incwala Day", "expected": null}
+      ]
+    }
+  }
+}

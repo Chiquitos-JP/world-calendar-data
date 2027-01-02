@@ -1,0 +1,142 @@
+{
+  "country": "SO",
+  "name": "Somalia",
+  "authority": "Labour Code (Law No. 65 of 1972); Ministry of Foreign Affairs (list); Ministry of Labour and Social Affairs (notices)",
+  "note": "Weekends are Friday and Saturday. Holidays stay on their date. This is the list of the federal government; Somaliland keeps its own. The ministry of labour names the days off for each Eid shortly before.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8], "where": "https://molsa.gov.so/", "what": "The notice of the ministry of labour on the days off for each Eid"},
+    {"when": "yearly", "months": [1], "where": "https://web.mfa.gov.so/public-holidays/", "what": "A change of the list"}
+  ],
+  "pages": [
+    {"url": "https://web.mfa.gov.so/public-holidays/", "find": "(?i)holiday in somalia|commemorated annually|gained their independence|rabi|labour day is", "may_be_empty": false}
+  ],
+  "publishers": {
+    "web.mfa.gov.so": {"name": "Ministry of Foreign Affairs", "type": "government"},
+    "snu.edu.so": {"name": "Somali National University", "type": "public_body"},
+    "www.digifyworld.com": {"name": "DigifyWorld", "type": "other"},
+    "www.officeholidays.com": {"name": "Office Holidays", "type": "other"},
+    "ambmogadiscio.esteri.it": {"name": "Embassy of Italy in Mogadishu", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "missing_day", "text": "Private calendars also have New Year's Day, and some have Ashura and the Night Journey. The list of the ministry of foreign affairs has none of them, so they are left out.", "look_again": null},
+    {"kind": "weak_source", "text": "2026: no government notice was found for the Islamic holidays. The dates come from calendars; a notice of the national university closes May 26 to 28 for Eid al-Adha. Calendars have June 16 or 17 for the Islamic New Year.", "look_again": null},
+    {"kind": "source_not_opened", "text": "The labour code only says that workers rest on holidays recognised by the state. The number of days for each Eid (two here) comes from private calendars.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Somaliland: May 18 and 19 and, since 2026, December 26 (National Recognition Day)"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://web.mfa.gov.so/public-holidays/",
+        "https://snu.edu.so/Notices/ogeysiis-fasaxa-ciidul-adxaa-2026-2/",
+        "https://www.digifyworld.com/holidays/somalia/",
+        "https://www.officeholidays.com/countries/somalia/2026",
+        "https://ambmogadiscio.esteri.it/en/chi-siamo/gli-uffici/"
+      ],
+      "holidays": [
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2026-06-17", "name": "Islamic New Year"},
+        {"date": "2026-06-26", "name": "Independence Day of the northern regions"},
+        {"date": "2026-07-01", "name": "Independence and Republic Day"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2026-06-17", "name": "Islamic New Year"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://web.mfa.gov.so/public-holidays/",
+        "https://www.digifyworld.com/holidays/somalia/"
+      ],
+      "holidays": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-06-26", "name": "Independence Day of the northern regions"},
+        {"date": "2027-07-01", "name": "Independence and Republic Day"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://web.mfa.gov.so/public-holidays/",
+        "https://www.digifyworld.com/holidays/somalia/"
+      ],
+      "holidays": [
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-26", "name": "Independence Day of the northern regions"},
+        {"date": "2028-07-01", "name": "Independence and Republic Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2028-02-27"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2028-05-06"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://web.mfa.gov.so/public-holidays/",
+        "https://www.digifyworld.com/holidays/somalia/"
+      ],
+      "holidays": [
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-06-26", "name": "Independence Day of the northern regions"},
+        {"date": "2029-07-01", "name": "Independence and Republic Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2029-02-15"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2029-04-25"},
+        {"name": "Islamic New Year", "expected": "2029-05-14"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "country": "LY",
+  "name": "Libya",
+  "authority": "Law No. 5 of 2012 on official holidays; decisions of the prime minister (Government of National Unity)",
+  "note": "Weekends are Friday and Saturday. Holidays stay on their date, also on a weekend. The file follows the law and the decisions of the government in Tripoli. The government in the east issues its own decisions under the same law and sometimes gives other days.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8, 9, 10, 12], "where": "https://lana.gov.ly/search.php?lang=ar&q=%D8%B9%D8%B7%D9%84%D8%A9", "what": "The decision of the prime minister for each holiday"}
+  ],
+  "pages": [
+    {"url": "https://lana.gov.ly/search.php?lang=ar&q=%D8%B9%D8%B7%D9%84%D8%A9", "find": "عطلة", "may_be_empty": true}
+  ],
+  "publishers": {
+    "lana.gov.ly": {"name": "Libyan News Agency (state agency)", "type": "government"},
+    "laa.gov.ly": {"name": "Libyan Airports Authority", "type": "government"},
+    "wageindicator.org": {"name": "WageIndicator (lists the days of the law)", "type": "other"},
+    "rahhal.wego.com": {"name": "Wego travel blog (quotes the decisions)", "type": "other"},
+    "www.officeholidays.com": {"name": "Office Holidays", "type": "other"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The text of the law and of the decisions is on a legal site that refuses programs. The days of the law were read in a summary.", "look_again": null},
+    {"kind": "weak_source", "text": "2026: notices of the state agency were found for February 17, both Eids, September 16 and December 24. The Islamic New Year and the birthday of the Prophet come from a blog that quotes the decisions; no notice was seen for October 23.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Days given by the government in the east or by single towns, such as January 21 and 22, July 23 and December 15 to 17, 2026"},
+    {"kind": "public_employees", "text": "The fourth day of Eid al-Fitr (March 23, 2026)"},
+    {"kind": "collective_leave", "text": "Bridge days taken from the yearly leave, such as September 17, 2026"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://lana.gov.ly/post.php?id=351138&lang=ar",
+        "https://lana.gov.ly/post.php?id=352928&lang=ar",
+        "https://laa.gov.ly/%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%B5%D8%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7-%D8%A8%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D8%B9%D8%B7/",
+        "https://lana.gov.ly/post.php?id=358004&lang=ar",
+        "https://lana.gov.ly/post.php?id=365520&lang=ar",
+        "https://lana.gov.ly/post.php?id=372822&lang=en",
+        "https://wageindicator.org/ar-ly/work-in-libya/labour-law/annual-leave-and-holidays/",
+        "https://rahhal.wego.com/blog/%D8%A7%D9%84%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-2027/",
+        "https://www.officeholidays.com/countries/libya/2026"
+      ],
+      "holidays": [
+        {"date": "2026-02-17", "name": "Revolution Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-26", "name": "Arafat Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2026-05-29", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2026-06-16", "name": "Islamic New Year"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"},
+        {"date": "2026-09-16", "name": "Martyrs' Day"},
+        {"date": "2026-10-23", "name": "Liberation Day"},
+        {"date": "2026-12-24", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://wageindicator.org/ar-ly/work-in-libya/labour-law/annual-leave-and-holidays/",
+        "https://rahhal.wego.com/blog/%D8%A7%D9%84%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-2027/"
+      ],
+      "holidays": [
+        {"date": "2027-02-17", "name": "Revolution Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-15", "name": "Arafat Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"},
+        {"date": "2027-09-16", "name": "Martyrs' Day"},
+        {"date": "2027-10-23", "name": "Liberation Day"},
+        {"date": "2027-12-24", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-05-15", "name": "Arafat Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://wageindicator.org/ar-ly/work-in-libya/labour-law/annual-leave-and-holidays/",
+        "https://rahhal.wego.com/blog/%D8%A7%D9%84%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-2027/"
+      ],
+      "holidays": [
+        {"date": "2028-02-17", "name": "Revolution Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-09-16", "name": "Martyrs' Day"},
+        {"date": "2028-10-23", "name": "Liberation Day"},
+        {"date": "2028-12-24", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2028-02-27"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2028-02-28"},
+        {"name": "Arafat Day", "expected": "2028-05-04"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2028-05-06"},
+        {"name": "Eid al-Adha Holiday (3rd day)", "expected": "2028-05-07"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://wageindicator.org/ar-ly/work-in-libya/labour-law/annual-leave-and-holidays/",
+        "https://rahhal.wego.com/blog/%D8%A7%D9%84%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-2027/"
+      ],
+      "holidays": [
+        {"date": "2029-02-17", "name": "Revolution Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-09-16", "name": "Martyrs' Day"},
+        {"date": "2029-10-23", "name": "Liberation Day"},
+        {"date": "2029-12-24", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2029-02-15"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2029-02-16"},
+        {"name": "Arafat Day", "expected": "2029-04-23"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2029-04-25"},
+        {"name": "Eid al-Adha Holiday (3rd day)", "expected": "2029-04-26"},
+        {"name": "Islamic New Year", "expected": "2029-05-14"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}

@@ -199,6 +199,9 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
   its host (COMESA in Lilongwe, for Malawi).
 - A law on bridge days can reach back over New Year: in Angola, December 31, 2029 is off because January 1, 2030 is a Tuesday.
 - A post of a private person on a social network is not a source. Write the day as a `missing_day` issue (Lesotho, October 5, 2026).
+- A news agency's report that a feast was celebrated on a day confirms the date (Eritrea: Meskel on September 28 in some years),
+  but does not prove that it was a day off.
+- A blog or calendar may link to the government's own notices. Follow the link and cite the notice (all those of Sudan for 2026).
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).
