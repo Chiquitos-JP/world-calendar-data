@@ -1,0 +1,156 @@
+{
+  "country": "SI",
+  "name": "Slovenia",
+  "authority": "Zakon o praznikih in dela prostih dnevih v Republiki Sloveniji",
+  "note": "Holidays and work-free days under the law. A holiday on a weekend is not moved.",
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi/", "what": "Changes to the list of work-free days"}
+  ],
+  "pages": [
+    {"url": "https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi/", "find": "^\\d+\\. .*(januar|februar|april|maj|junij|avgust|oktober|november|december)|velikono|binkošt", "may_be_empty": false}
+  ],
+  "publishers": {
+    "eur-lex.europa.eu": {"name": "EUR-Lex, Official Journal of the European Union", "type": "law"},
+    "www.gov.si": {"name": "Government of Slovenia", "type": "government"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "observed", "text": "State holidays that are not work-free, such as June 8 and November 23"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "01-02", "name": "New Year's Holiday"},
+    {"day": "02-08", "name": "Prešeren Day"},
+    {"day": "easter", "name": "Easter Sunday"},
+    {"day": "easter+1", "name": "Easter Monday"},
+    {"day": "04-27", "name": "Day of Uprising Against Occupation"},
+    {"day": "05-01", "name": "Labour Day"},
+    {"day": "05-02", "name": "Labour Day Holiday"},
+    {"day": "easter+49", "name": "Whit Sunday"},
+    {"day": "06-25", "name": "Statehood Day"},
+    {"day": "08-15", "name": "Assumption Day"},
+    {"day": "10-31", "name": "Reformation Day"},
+    {"day": "11-01", "name": "Day of Remembrance of the Dead"},
+    {"day": "12-25", "name": "Christmas Day"},
+    {"day": "12-26", "name": "Independence and Unity Day"}
+  ],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year's Holiday"},
+        {"date": "2026-02-08", "name": "Prešeren Day"},
+        {"date": "2026-04-05", "name": "Easter Sunday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-27", "name": "Day of Uprising Against Occupation"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-02", "name": "Labour Day Holiday"},
+        {"date": "2026-05-24", "name": "Whit Sunday"},
+        {"date": "2026-06-25", "name": "Statehood Day"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-10-31", "name": "Reformation Day"},
+        {"date": "2026-11-01", "name": "Day of Remembrance of the Dead"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Independence and Unity Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi/",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606571"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "New Year's Holiday"},
+        {"date": "2027-02-08", "name": "Prešeren Day"},
+        {"date": "2027-03-28", "name": "Easter Sunday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-27", "name": "Day of Uprising Against Occupation"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-02", "name": "Labour Day Holiday"},
+        {"date": "2027-05-16", "name": "Whit Sunday"},
+        {"date": "2027-06-25", "name": "Statehood Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-10-31", "name": "Reformation Day"},
+        {"date": "2027-11-01", "name": "Day of Remembrance of the Dead"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Independence and Unity Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-02", "name": "New Year's Holiday"},
+        {"date": "2028-02-08", "name": "Prešeren Day"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-04-27", "name": "Day of Uprising Against Occupation"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-02", "name": "Labour Day Holiday"},
+        {"date": "2028-06-04", "name": "Whit Sunday"},
+        {"date": "2028-06-25", "name": "Statehood Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-10-31", "name": "Reformation Day"},
+        {"date": "2028-11-01", "name": "Day of Remembrance of the Dead"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Independence and Unity Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "New Year's Holiday"},
+        {"date": "2029-02-08", "name": "Prešeren Day"},
+        {"date": "2029-04-01", "name": "Easter Sunday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-27", "name": "Day of Uprising Against Occupation"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-02", "name": "Labour Day Holiday"},
+        {"date": "2029-05-20", "name": "Whit Sunday"},
+        {"date": "2029-06-25", "name": "Statehood Day"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-10-31", "name": "Reformation Day"},
+        {"date": "2029-11-01", "name": "Day of Remembrance of the Dead"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Independence and Unity Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
