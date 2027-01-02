@@ -1,0 +1,142 @@
+{
+  "country": "WF",
+  "name": "Wallis and Futuna",
+  "authority": "Prefect, Administrateur supérieur (yearly order)",
+  "note": "Each December the prefect fixes the paid days off of the next year: the 11 French days and three local feasts. Holidays stay on their date, also on a weekend.",
+  "next_year_by": 12,
+  "recheck_days": 180,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [12, 1], "where": "https://www.wallis-et-futuna.gouv.fr/Actualites/Presentation-de-Wallis-et-Futuna/Calendrier-des-ponts-et-jours-feries", "what": "The order that fixes the holidays of the next year"}
+  ],
+  "pages": [
+    {"url": "https://www.wallis-et-futuna.gouv.fr/Actualites/Presentation-de-Wallis-et-Futuna/Calendrier-des-ponts-et-jours-feries/{next_year}", "find": "(?i)arrêté|fériés", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.wallis-et-futuna.gouv.fr": {"name": "Prefecture of Wallis and Futuna", "type": "government"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The order for 2026 (no. 2025-805) was not found online. The order for 2027 names it; the days are the same in the orders for 2022, 2023, 2025 and 2027. The year 2026 stays an estimate until the order is read.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "Bridge days of 2026 for civil servants: January 2, April 27 and May 15"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly order of the prefect, above all for the three local feasts; it has named the same days every time"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "estimated",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15499/127127/file/A.%202026-881%20du%2028.12.2026%20jours%20f%C3%A9ri%C3%A9s%202027.pdf",
+        "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/14313/117620/file/Arr%C3%AAt%C3%A9%20jours%20f%C3%A9ri%C3%A9s%202025.pdf",
+        "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/14923/122658/file/Note_ponts2026.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-28", "name": "Saint Peter Chanel"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-08", "name": "Victory Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-06-29", "name": "Saints Peter and Paul"},
+        {"date": "2026-07-14", "name": "Bastille Day"},
+        {"date": "2026-07-29", "name": "Territory Day"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-11-11", "name": "Armistice Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15499/127127/file/A.%202026-881%20du%2028.12.2026%20jours%20f%C3%A9ri%C3%A9s%202027.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-28", "name": "Saint Peter Chanel"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-08", "name": "Victory Day"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-06-29", "name": "Saints Peter and Paul"},
+        {"date": "2027-07-14", "name": "Bastille Day"},
+        {"date": "2027-07-29", "name": "Territory Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-11-11", "name": "Armistice Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15499/127127/file/A.%202026-881%20du%2028.12.2026%20jours%20f%C3%A9ri%C3%A9s%202027.pdf",
+        "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/14313/117620/file/Arr%C3%AAt%C3%A9%20jours%20f%C3%A9ri%C3%A9s%202025.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-08", "name": "Victory Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-07-14", "name": "Bastille Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-11-11", "name": "Armistice Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Saint Peter Chanel", "expected": "2028-04-28"},
+        {"name": "Saints Peter and Paul", "expected": "2028-06-29"},
+        {"name": "Territory Day", "expected": "2028-07-29"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15499/127127/file/A.%202026-881%20du%2028.12.2026%20jours%20f%C3%A9ri%C3%A9s%202027.pdf",
+        "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/14313/117620/file/Arr%C3%AAt%C3%A9%20jours%20f%C3%A9ri%C3%A9s%202025.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-08", "name": "Victory Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-07-14", "name": "Bastille Day"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-11-11", "name": "Armistice Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Saint Peter Chanel", "expected": "2029-04-28"},
+        {"name": "Saints Peter and Paul", "expected": "2029-06-29"},
+        {"name": "Territory Day", "expected": "2029-07-29"}
+      ]
+    }
+  }
+}
