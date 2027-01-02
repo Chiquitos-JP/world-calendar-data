@@ -1,0 +1,105 @@
+{
+  "country": "CH",
+  "name": "Switzerland",
+  "authority": "SECO, Anhang Feiertage Schweiz (Arbeitsgesetz, Art. 20a)",
+  "note": "Only the four holidays that all 26 cantons have. Every canton has more of its own. A holiday on a weekend is not moved.",
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf", "what": "A new edition of the table of cantons (December 12, 2024)"},
+    {"when": "yearly", "months": [11, 12], "where": "https://zh.ch/de/wirtschaft-arbeit/arbeitsbedingungen/arbeitsssicherheit-gesundheitsschutz/arbeits-ruhezeiten/feiertage.html", "what": "The dates of a new year in Zurich"}
+  ],
+  "pages": [
+    {"url": "https://zh.ch/de/wirtschaft-arbeit/arbeitsbedingungen/arbeitsssicherheit-gesundheitsschutz/arbeits-ruhezeiten/feiertage.html", "find": "^20\\d\\d$|\\d\\d\\. \\w+$|gesetzliche Feiertage", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.seco.admin.ch": {"name": "State Secretariat for Economic Affairs (SECO)", "type": "government"},
+    "zh.ch": {"name": "Canton of Zurich", "type": "government"}
+  },
+  "issues": [
+    {"kind": "watch_by_hand", "text": "The table of cantons is a PDF, which the weekly look cannot read. It reads the page of the canton of Zurich in its place.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Holidays of some cantons only, such as Good Friday (24 of 26), Easter Monday, Whit Monday, May 1, Corpus Christi, Assumption Day, All Saints' Day and December 26"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "easter+39", "name": "Ascension Day"},
+    {"day": "08-01", "name": "National Day"},
+    {"day": "12-25", "name": "Christmas Day"}
+  ],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf",
+        "https://zh.ch/de/wirtschaft-arbeit/arbeitsbedingungen/arbeitsssicherheit-gesundheitsschutz/arbeits-ruhezeiten/feiertage.html"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-08-01", "name": "National Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf",
+        "https://zh.ch/de/wirtschaft-arbeit/arbeitsbedingungen/arbeitsssicherheit-gesundheitsschutz/arbeits-ruhezeiten/feiertage.html"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-08-01", "name": "National Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-08-01", "name": "National Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-08-01", "name": "National Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "country": "MX",
+  "name": "Mexico",
+  "authority": "Ley Federal del Trabajo, artículo 74",
+  "note": "Obligatory days of rest under the labour law. A holiday on a weekend is not moved. The day of a federal election is one too: June 6, 2027, a Sunday.",
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [1], "where": "https://www.gob.mx/profedet", "what": "The article on the days of rest of the new year"},
+    {"when": "yearly", "months": [11, 12], "where": "https://abm.org.mx/dias-feriados/", "what": "The days on which banks close in the next year, which name the three Mondays"},
+    {"when": "always", "months": [], "where": "https://www.gob.mx/profedet/articulos/sabes-cuales-son-los-dias-de-descanso-obligatorio-para-este-2026", "what": "Changes to article 74"}
+  ],
+  "pages": [
+    {"url": "https://www.gob.mx/profedet/articulos/sabes-cuales-son-los-dias-de-descanso-obligatorio-para-este-2026", "find": "^[IVX]+\\. ", "may_be_empty": false},
+    {"url": "https://abm.org.mx/dias-feriados/", "find": "^[IVX]+\\. |DOF \\d", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.gob.mx": {"name": "PROFEDET, Government of Mexico", "type": "government"},
+    "www.ine.mx": {"name": "Instituto Nacional Electoral", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The site of the Chamber of Deputies with the law did not answer. Article 74 was read where the labour defence office quotes it in full, in January 2026.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "Maundy Thursday, Good Friday, November 2 and December 12 (banks)"},
+    {"kind": "regional", "text": "Days of local elections"},
+    {"kind": "observed", "text": "October 1 every six years, when the presidency changes: next in 2030"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "all", "waits_for": ""},
+  "rules": [
+    {"day": "01-01", "name": "New Year's Day"},
+    {"day": "first mon from 02-01", "name": "Constitution Day"},
+    {"day": "first mon from 03-15", "name": "Benito Juárez's Birthday"},
+    {"day": "05-01", "name": "Labour Day"},
+    {"day": "09-16", "name": "Independence Day"},
+    {"day": "first mon from 11-15", "name": "Revolution Day"},
+    {"day": "12-25", "name": "Christmas Day"}
+  ],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gob.mx/profedet/articulos/sabes-cuales-son-los-dias-de-descanso-obligatorio-para-este-2026"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-02", "name": "Constitution Day"},
+        {"date": "2026-03-16", "name": "Benito Juárez's Birthday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-09-16", "name": "Independence Day"},
+        {"date": "2026-11-16", "name": "Revolution Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gob.mx/profedet/articulos/sabes-cuales-son-los-dias-de-descanso-obligatorio-para-este-2026",
+        "https://www.ine.mx/voto-y-elecciones/elecciones-2027/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-01", "name": "Constitution Day"},
+        {"date": "2027-03-15", "name": "Benito Juárez's Birthday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-06-06", "name": "Federal Election Day"},
+        {"date": "2027-09-16", "name": "Independence Day"},
+        {"date": "2027-11-15", "name": "Revolution Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.gob.mx/profedet/articulos/sabes-cuales-son-los-dias-de-descanso-obligatorio-para-este-2026"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-07", "name": "Constitution Day"},
+        {"date": "2028-03-20", "name": "Benito Juárez's Birthday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-09-16", "name": "Independence Day"},
+        {"date": "2028-11-20", "name": "Revolution Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.gob.mx/profedet/articulos/sabes-cuales-son-los-dias-de-descanso-obligatorio-para-este-2026"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-05", "name": "Constitution Day"},
+        {"date": "2029-03-19", "name": "Benito Juárez's Birthday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-09-16", "name": "Independence Day"},
+        {"date": "2029-11-19", "name": "Revolution Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
