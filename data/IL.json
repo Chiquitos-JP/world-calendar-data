@@ -1,0 +1,134 @@
+{
+  "country": "IL",
+  "name": "Israel",
+  "authority": "פקודת סדרי השלטון והמשפט, סעיף 18א; חוק יום העצמאות",
+  "note": "The days of rest under section 18A and Independence Day, by the Hebrew calendar. Each begins at sunset on the day before. Independence Day moves by a day or two when it or the day before it would touch the Sabbath. Weekends are Friday and Saturday; a holiday on a weekend is not moved.",
+  "next_year_by": 12,
+  "recheck_days": 180,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [1, 12], "where": "https://www.tase.co.il/en/content/knowledge_center/trading_vacation_schedule", "what": "The schedule of the year after next, and election days added to a year"}
+  ],
+  "pages": [
+    {"url": "https://www.tase.co.il/en/content/knowledge_center/trading_vacation_schedule", "find": "Vacation Schedule, 20\\d\\d|Election", "may_be_empty": false}
+  ],
+  "publishers": {
+    "blogs.loc.gov": {"name": "Law Library of Congress (United States)", "type": "government"},
+    "he.wikisource.org": {"name": "Hebrew Wikisource (copy of the laws)", "type": "law_copy"},
+    "www.hebcal.com": {"name": "Hebcal (Hebrew calendar)", "type": "other"},
+    "www.tase.co.il": {"name": "Tel Aviv Stock Exchange", "type": "other"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "The laws were read on a copy: the files of the Knesset refuse automated reading, and the pages of gov.il are drawn by script.", "look_again": null},
+    {"kind": "no_yearly_list", "text": "No list by the government was opened. The schedule of the stock exchange stands in for it up to 2028; it leaves out holidays on a Saturday. 2029 is worked out from the Hebrew calendar.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "half_day", "text": "The eves of the holidays, and the days between the first and last day of Passover and of Sukkot"},
+    {"kind": "optional", "text": "Purim, the Ninth of Av and other days that an employee may choose, and the holidays of Muslims, Christians and Druze, who may rest on their own days"},
+    {"kind": "regional", "text": "Days of municipal elections"}
+  ],
+  "outlook": {"announced_through": 2028, "by_rule": "most", "waits_for": "Days of elections to the Knesset"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%A9%D7%9C%D7%98%D7%95%D7%9F_%D7%95%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+        "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%95%D7%9D_%D7%94%D7%A2%D7%A6%D7%9E%D7%90%D7%95%D7%AA",
+        "https://www.tase.co.il/en/content/knowledge_center/trading_vacation_schedule",
+        "https://blogs.loc.gov/law/2026/10/falqs-israels-upcoming-election-on-october-27-2026/"
+      ],
+      "holidays": [
+        {"date": "2026-04-02", "name": "Passover (First Day)"},
+        {"date": "2026-04-08", "name": "Passover (Seventh Day)"},
+        {"date": "2026-04-22", "name": "Independence Day"},
+        {"date": "2026-05-22", "name": "Shavuot"},
+        {"date": "2026-09-12", "name": "Rosh Hashanah"},
+        {"date": "2026-09-13", "name": "Rosh Hashanah (Second Day)"},
+        {"date": "2026-09-21", "name": "Yom Kippur"},
+        {"date": "2026-09-26", "name": "Sukkot (First Day)"},
+        {"date": "2026-10-03", "name": "Shemini Atzeret (Simchat Torah)"},
+        {"date": "2026-10-27", "name": "Knesset Election Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%A9%D7%9C%D7%98%D7%95%D7%9F_%D7%95%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+        "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%95%D7%9D_%D7%94%D7%A2%D7%A6%D7%9E%D7%90%D7%95%D7%AA",
+        "https://www.tase.co.il/en/content/knowledge_center/trading_vacation_schedule",
+        "https://www.hebcal.com/holidays/2027?i=on"
+      ],
+      "holidays": [
+        {"date": "2027-04-22", "name": "Passover (First Day)"},
+        {"date": "2027-04-28", "name": "Passover (Seventh Day)"},
+        {"date": "2027-05-12", "name": "Independence Day"},
+        {"date": "2027-06-11", "name": "Shavuot"},
+        {"date": "2027-10-02", "name": "Rosh Hashanah"},
+        {"date": "2027-10-03", "name": "Rosh Hashanah (Second Day)"},
+        {"date": "2027-10-11", "name": "Yom Kippur"},
+        {"date": "2027-10-16", "name": "Sukkot (First Day)"},
+        {"date": "2027-10-23", "name": "Shemini Atzeret (Simchat Torah)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%A9%D7%9C%D7%98%D7%95%D7%9F_%D7%95%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+        "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%95%D7%9D_%D7%94%D7%A2%D7%A6%D7%9E%D7%90%D7%95%D7%AA",
+        "https://www.tase.co.il/en/content/knowledge_center/trading_vacation_schedule",
+        "https://www.hebcal.com/holidays/2028?i=on"
+      ],
+      "holidays": [
+        {"date": "2028-04-11", "name": "Passover (First Day)"},
+        {"date": "2028-04-17", "name": "Passover (Seventh Day)"},
+        {"date": "2028-05-02", "name": "Independence Day"},
+        {"date": "2028-05-31", "name": "Shavuot"},
+        {"date": "2028-09-21", "name": "Rosh Hashanah"},
+        {"date": "2028-09-22", "name": "Rosh Hashanah (Second Day)"},
+        {"date": "2028-09-30", "name": "Yom Kippur"},
+        {"date": "2028-10-05", "name": "Sukkot (First Day)"},
+        {"date": "2028-10-12", "name": "Shemini Atzeret (Simchat Torah)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%A9%D7%9C%D7%98%D7%95%D7%9F_%D7%95%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+        "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%95%D7%9D_%D7%94%D7%A2%D7%A6%D7%9E%D7%90%D7%95%D7%AA",
+        "https://www.hebcal.com/holidays/2029?i=on"
+      ],
+      "holidays": [
+        {"date": "2029-03-31", "name": "Passover (First Day)"},
+        {"date": "2029-04-06", "name": "Passover (Seventh Day)"},
+        {"date": "2029-04-19", "name": "Independence Day"},
+        {"date": "2029-05-20", "name": "Shavuot"},
+        {"date": "2029-09-10", "name": "Rosh Hashanah"},
+        {"date": "2029-09-11", "name": "Rosh Hashanah (Second Day)"},
+        {"date": "2029-09-19", "name": "Yom Kippur"},
+        {"date": "2029-09-24", "name": "Sukkot (First Day)"},
+        {"date": "2029-10-01", "name": "Shemini Atzeret (Simchat Torah)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
