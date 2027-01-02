@@ -1,0 +1,140 @@
+{
+  "country": "GR",
+  "name": "Greece",
+  "authority": "Ν. 4808/2021, άρθρο 60 (Επιθεώρηση Εργασίας)",
+  "note": "The nine obligatory holidays of the law, and Green Monday, Good Friday, Easter Sunday and Whit Monday from the lists of two EU bodies. Easter is Orthodox. A holiday on a weekend is not moved, except that the minister moves May 1 when it falls on a Sunday, in Holy Week or on Easter Monday.",
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://www.hli.gov.gr/ergasiakes-scheseis/nomothesia-ergasiakes-scheseis/amoivi/kyriaki-argies-amoivi/imeres-argias-2/", "what": "Changes to the obligatory holidays"},
+    {"when": "yearly", "months": [3, 4], "where": "https://www.hli.gov.gr/", "what": "The decision that moves May 1, in a year when it falls on a Sunday, in Holy Week or on Easter Monday"}
+  ],
+  "pages": [
+    {"url": "https://www.hli.gov.gr/ergasiakes-scheseis/nomothesia-ergasiakes-scheseis/amoivi/kyriaki-argies-amoivi/imeres-argias-2/", "find": "^\\d\\) Η|υποχρεωτικής αργίας|μετατίθεται", "may_be_empty": false}
+  ],
+  "publishers": {
+    "eur-lex.europa.eu": {"name": "EUR-Lex, Official Journal of the European Union", "type": "law"},
+    "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"},
+    "www.hli.gov.gr": {"name": "Hellenic Labour Inspectorate", "type": "government"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "2027: May 1 is the Saturday of Holy Week, so the minister is to move the holiday to another working day, by press reports May 4. No decision was found.", "look_again": "2027-04-01"},
+    {"kind": "weak_source", "text": "Green Monday, Good Friday and Whit Monday are not obligatory holidays in the labour law. They come from the lists of two EU bodies; the rule for public employees was not opened.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Local holidays set by the regions"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "Whether May 1 moves, and up to five more days that the minister may add"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.hli.gov.gr/ergasiakes-scheseis/nomothesia-ergasiakes-scheseis/amoivi/kyriaki-argies-amoivi/imeres-argias-2/",
+        "https://www.ema.europa.eu/en/documents/other/european-union-member-state-public-holidays-recorded-ctis-year-2026_en.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-06", "name": "Epiphany"},
+        {"date": "2026-02-23", "name": "Green Monday"},
+        {"date": "2026-03-25", "name": "Independence Day"},
+        {"date": "2026-04-10", "name": "Good Friday"},
+        {"date": "2026-04-12", "name": "Easter Sunday"},
+        {"date": "2026-04-13", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-06-01", "name": "Whit Monday"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-10-28", "name": "Ohi Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.hli.gov.gr/ergasiakes-scheseis/nomothesia-ergasiakes-scheseis/amoivi/kyriaki-argies-amoivi/imeres-argias-2/",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606571"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-06", "name": "Epiphany"},
+        {"date": "2027-03-15", "name": "Green Monday"},
+        {"date": "2027-03-25", "name": "Independence Day"},
+        {"date": "2027-04-30", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-02", "name": "Easter Sunday"},
+        {"date": "2027-05-03", "name": "Easter Monday"},
+        {"date": "2027-06-21", "name": "Whit Monday"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-10-28", "name": "Ohi Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-05-01", "name": "Labour Day"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.hli.gov.gr/ergasiakes-scheseis/nomothesia-ergasiakes-scheseis/amoivi/kyriaki-argies-amoivi/imeres-argias-2/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-06", "name": "Epiphany"},
+        {"date": "2028-02-28", "name": "Green Monday"},
+        {"date": "2028-03-25", "name": "Independence Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-10-28", "name": "Ohi Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.hli.gov.gr/ergasiakes-scheseis/nomothesia-ergasiakes-scheseis/amoivi/kyriaki-argies-amoivi/imeres-argias-2/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-06", "name": "Epiphany"},
+        {"date": "2029-02-19", "name": "Green Monday"},
+        {"date": "2029-03-25", "name": "Independence Day"},
+        {"date": "2029-04-06", "name": "Good Friday"},
+        {"date": "2029-04-08", "name": "Easter Sunday"},
+        {"date": "2029-04-09", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-28", "name": "Whit Monday"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-10-28", "name": "Ohi Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
