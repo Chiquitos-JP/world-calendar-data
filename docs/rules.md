@@ -25,7 +25,7 @@ Each rule has a number, the reason, and how it is kept.
    *Kept by:* the person who checks; `sources` links a page for each region, or one that covers them all.
 8. **Look again after the days have passed.** A yearly list is a plan. Search once more for days that were added, moved
    or cancelled during the year, above all Islamic dates, elections and mourning days.
-   *Why:* in 2026, Korea added two holidays in April, Thailand one in November, and India moved Bakrid by a day.
+   *Why:* in 2026, Korea added two holidays in April, Thailand one in November, and India added a day in April and moved Bakrid by a day.
    *Kept by:* `recheck_days`, and the person who checks.
 9. **No single collection is enough.** A list that covers many countries is a cross-check. The country's own law or
    announcement decides.
