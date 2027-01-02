@@ -101,7 +101,7 @@
     },
     "2028": {
       "status": "computed",
-      "state": "provisional",
+      "state": "partial",
       "checked_on": null,
       "sources": [
         "https://legalacts.ru/kodeks/TK-RF/chast-iii/razdel-v/glava-18/statja-112/"
@@ -125,11 +125,14 @@
       ],
       "working_days": [],
       "may_move": [],
-      "pending": []
+      "pending": [
+        {"name": "Day off (moved from the New Year holidays)", "expected": null},
+        {"name": "Second day off (moved from the New Year holidays)", "expected": null}
+      ]
     },
     "2029": {
       "status": "computed",
-      "state": "provisional",
+      "state": "partial",
       "checked_on": null,
       "sources": [
         "https://legalacts.ru/kodeks/TK-RF/chast-iii/razdel-v/glava-18/statja-112/"
@@ -153,7 +156,10 @@
       ],
       "working_days": [],
       "may_move": [],
-      "pending": []
+      "pending": [
+        {"name": "Day off (moved from the New Year holidays)", "expected": null},
+        {"name": "Second day off (moved from the New Year holidays)", "expected": null}
+      ]
     }
   }
 }

@@ -20,10 +20,10 @@
   },
   "issues": [
     {"kind": "source_not_opened", "text": "The newest text of the law that could be read is marked as valid until September 30, 2022. A later change could not be ruled out. The second law, on time limits, is marked as valid now and has the same special days.", "look_again": null},
-    {"kind": "weak_source", "text": "The law ties Carnival Day to the parade and does not name April 30, which comes from the carnival programmes of 2026 and 2027. In 2028 it is a Sunday, and the day may move.", "look_again": "2028-01-15"}
+    {"kind": "weak_source", "text": "The law ties Carnival Day to the parade and does not name April 30, which comes from the carnival programmes of 2026 and 2027. In 2028 it is a Sunday. Later years are open until the programme is out.", "look_again": "2028-01-15"}
   ],
   "not_included": [],
-  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The day of the carnival parade, for Carnival Day"},
   "rules": [],
   "years": {
     "2026": {
@@ -87,7 +87,7 @@
     },
     "2028": {
       "status": "computed",
-      "state": "provisional",
+      "state": "partial",
       "checked_on": null,
       "sources": [
         "https://lokaleregelgeving.overheid.nl/CVDR142704",
@@ -99,7 +99,6 @@
         {"date": "2028-04-16", "name": "Easter Sunday"},
         {"date": "2028-04-17", "name": "Easter Monday"},
         {"date": "2028-04-27", "name": "King's Day"},
-        {"date": "2028-04-30", "name": "Carnival Day"},
         {"date": "2028-05-01", "name": "Labour Day"},
         {"date": "2028-05-25", "name": "Ascension Day"},
         {"date": "2028-06-04", "name": "Whit Sunday"},
@@ -110,14 +109,14 @@
         {"date": "2028-12-26", "name": "Second Day of Christmas"}
       ],
       "working_days": [],
-      "may_move": [
-        {"date": "2028-04-30", "name": "Carnival Day"}
-      ],
-      "pending": []
+      "may_move": [],
+      "pending": [
+        {"name": "Carnival Day", "expected": "2028-04-30"}
+      ]
     },
     "2029": {
       "status": "computed",
-      "state": "provisional",
+      "state": "partial",
       "checked_on": null,
       "sources": [
         "https://lokaleregelgeving.overheid.nl/CVDR142704",
@@ -129,7 +128,6 @@
         {"date": "2029-04-01", "name": "Easter Sunday"},
         {"date": "2029-04-02", "name": "Easter Monday"},
         {"date": "2029-04-27", "name": "King's Day"},
-        {"date": "2029-04-30", "name": "Carnival Day"},
         {"date": "2029-05-01", "name": "Labour Day"},
         {"date": "2029-05-10", "name": "Ascension Day"},
         {"date": "2029-05-20", "name": "Whit Sunday"},
@@ -140,10 +138,10 @@
         {"date": "2029-12-26", "name": "Second Day of Christmas"}
       ],
       "working_days": [],
-      "may_move": [
-        {"date": "2029-04-30", "name": "Carnival Day"}
-      ],
-      "pending": []
+      "may_move": [],
+      "pending": [
+        {"name": "Carnival Day", "expected": "2029-04-30"}
+      ]
     }
   }
 }
