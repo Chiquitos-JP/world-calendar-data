@@ -16,7 +16,7 @@
     "www.wallis-et-futuna.gouv.fr": {"name": "Prefecture of Wallis and Futuna", "type": "government"}
   },
   "issues": [
-    {"kind": "source_not_opened", "text": "The order for 2026 (no. 2025-805) was not found online. The order for 2027 names it; the days are the same in the orders for 2022, 2023, 2025 and 2027.", "look_again": null}
+    {"kind": "source_not_opened", "text": "The order for 2026 (no. 2025-805) was not found online. The order for 2027 names it; the days are the same in the orders for 2022, 2023, 2025 and 2027. The year 2026 stays an estimate until the order is read.", "look_again": null}
   ],
   "not_included": [
     {"kind": "public_employees", "text": "Bridge days of 2026 for civil servants: January 2, April 27 and May 15"}
@@ -25,8 +25,8 @@
   "rules": [],
   "years": {
     "2026": {
-      "status": "computed",
-      "state": "confirmed",
+      "status": "estimated",
+      "state": "provisional",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15499/127127/file/A.%202026-881%20du%2028.12.2026%20jours%20f%C3%A9ri%C3%A9s%202027.pdf",
