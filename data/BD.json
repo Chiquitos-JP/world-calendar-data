@@ -1,0 +1,209 @@
+{
+  "country": "BD",
+  "name": "Bangladesh",
+  "authority": "জনপ্রশাসন মন্ত্রণালয়, প্রজ্ঞাপন (সাধারণ ছুটি ও নির্বাহী আদেশে সরকারি ছুটি)",
+  "note": "General holidays and holidays by executive order, for public offices. The weekend is Friday and Saturday. During the year the government often adds a day next to a festival, and makes a Saturday before it a working day.",
+  "next_year_by": 11,
+  "recheck_days": null,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "declared_days", "working_day_swaps"]},
+  "watch": [
+    {"when": "yearly", "months": [10, 11], "where": "https://mopa.gov.bd/", "what": "The notification with the list of the new year, after the cabinet has approved it"},
+    {"when": "before_event", "months": [1, 2, 3, 4, 5, 6, 8, 9, 10], "where": "https://en.prothomalo.com/bangladesh/government", "what": "Days added next to a festival, and Saturdays worked in exchange"}
+  ],
+  "pages": [
+    {"url": "https://bdgovernmentjobs.com/en/holiday-list/", "find": "added|working day|general holiday every year|2027|2028", "may_be_empty": false}
+  ],
+  "publishers": {
+    "objectstorage.ap-dcc-gazipur-1.oraclecloud15.com": {"name": "Ministry of Public Administration (file store of the government)", "type": "government"},
+    "en.prothomalo.com": {"name": "Prothom Alo", "type": "news"},
+    "www.thedailystar.net": {"name": "The Daily Star", "type": "news"},
+    "bdgovernmentjobs.com": {"name": "BD Government Jobs", "type": "other"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "2026: the list and the later changes were read in the press. The list of 2027 was read at the source.", "look_again": null},
+    {"kind": "no_shared_date", "text": "The Labour Act has private companies choose their festival holidays. The extra days of 2026 were given out for private offices too, and factories had days of their own.", "look_again": null},
+    {"kind": "address_changes", "text": "The list is a file with a random name. Look for it on the site of the ministry each year.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Chaitra Sankranti (April 13) in the three hill districts"},
+    {"kind": "sector", "text": "Bank holidays on July 1 and December 31; February 10, 2026 in industrial areas"},
+    {"kind": "optional", "text": "Optional holidays by religion, up to three days a year"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "some", "waits_for": "The notification of the ministry in November, and the sighting of the moon"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.thedailystar.net/news/bangladesh/news/govt-announces-official-list-public-holidays-2026-4031596",
+        "https://www.thedailystar.net/news/bangladesh/governance/news/gazette-issued-declaring-february-11-12-public-holidays-4090701",
+        "https://www.thedailystar.net/news/bangladesh/news/govt-declares-7-day-holiday-eid-ul-fitr-4121996",
+        "https://en.prothomalo.com/bangladesh/ztcjrer7g8",
+        "https://en.prothomalo.com/bangladesh/government/6u29ikn0r3",
+        "https://bdgovernmentjobs.com/en/holiday-list/"
+      ],
+      "holidays": [
+        {"date": "2026-02-04", "name": "Shab-e-Barat"},
+        {"date": "2026-02-11", "name": "Election Holiday"},
+        {"date": "2026-02-12", "name": "Election Holiday"},
+        {"date": "2026-02-21", "name": "Shaheed Day and International Mother Language Day"},
+        {"date": "2026-03-17", "name": "Shab-e-Qadr"},
+        {"date": "2026-03-18", "name": "Eid al-Fitr"},
+        {"date": "2026-03-19", "name": "Eid al-Fitr"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr; Jumatul Bida"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr"},
+        {"date": "2026-03-23", "name": "Eid al-Fitr"},
+        {"date": "2026-03-26", "name": "Independence Day"},
+        {"date": "2026-04-14", "name": "Bengali New Year"},
+        {"date": "2026-05-01", "name": "May Day; Buddha Purnima"},
+        {"date": "2026-05-25", "name": "Eid al-Adha"},
+        {"date": "2026-05-26", "name": "Eid al-Adha"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha"},
+        {"date": "2026-05-29", "name": "Eid al-Adha"},
+        {"date": "2026-05-30", "name": "Eid al-Adha"},
+        {"date": "2026-05-31", "name": "Eid al-Adha"},
+        {"date": "2026-06-26", "name": "Ashura"},
+        {"date": "2026-08-05", "name": "July Mass Uprising Day"},
+        {"date": "2026-08-26", "name": "Prophet's Birthday"},
+        {"date": "2026-09-04", "name": "Janmashtami"},
+        {"date": "2026-10-20", "name": "Durga Puja"},
+        {"date": "2026-10-21", "name": "Durga Puja"},
+        {"date": "2026-10-22", "name": "Durga Puja"},
+        {"date": "2026-11-07", "name": "National Revolution and Solidarity Day"},
+        {"date": "2026-12-16", "name": "Victory Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [
+        "2026-05-23",
+        "2026-10-17"
+      ],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mopa/2026/10/03fc1c89-fd52-46a7-abca-d5d373663001.pdf",
+        "https://en.prothomalo.com/bangladesh/dv8n7bn17x"
+      ],
+      "holidays": [
+        {"date": "2027-01-24", "name": "Shab-e-Barat"},
+        {"date": "2027-02-21", "name": "Shaheed Day and International Mother Language Day"},
+        {"date": "2027-03-05", "name": "Jumatul Bida"},
+        {"date": "2027-03-07", "name": "Shab-e-Qadr"},
+        {"date": "2027-03-08", "name": "Eid al-Fitr"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr"},
+        {"date": "2027-03-12", "name": "Eid al-Fitr"},
+        {"date": "2027-03-26", "name": "Independence Day"},
+        {"date": "2027-04-14", "name": "Bengali New Year"},
+        {"date": "2027-05-01", "name": "May Day"},
+        {"date": "2027-05-15", "name": "Eid al-Adha"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha"},
+        {"date": "2027-05-18", "name": "Eid al-Adha"},
+        {"date": "2027-05-19", "name": "Eid al-Adha"},
+        {"date": "2027-05-20", "name": "Eid al-Adha; Buddha Purnima"},
+        {"date": "2027-06-16", "name": "Ashura"},
+        {"date": "2027-08-05", "name": "July Mass Uprising Day"},
+        {"date": "2027-08-15", "name": "Prophet's Birthday"},
+        {"date": "2027-08-25", "name": "Janmashtami"},
+        {"date": "2027-10-09", "name": "Durga Puja"},
+        {"date": "2027-10-10", "name": "Durga Puja"},
+        {"date": "2027-11-07", "name": "National Revolution and Solidarity Day"},
+        {"date": "2027-12-16", "name": "Victory Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-01-24", "name": "Shab-e-Barat"},
+        {"date": "2027-03-07", "name": "Shab-e-Qadr"},
+        {"date": "2027-03-08", "name": "Eid al-Fitr"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr"},
+        {"date": "2027-03-12", "name": "Eid al-Fitr"},
+        {"date": "2027-05-15", "name": "Eid al-Adha"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha"},
+        {"date": "2027-05-18", "name": "Eid al-Adha"},
+        {"date": "2027-05-19", "name": "Eid al-Adha"},
+        {"date": "2027-05-20", "name": "Eid al-Adha"},
+        {"date": "2027-06-16", "name": "Ashura"},
+        {"date": "2027-08-15", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mopa/2026/10/03fc1c89-fd52-46a7-abca-d5d373663001.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-02-21", "name": "Shaheed Day and International Mother Language Day"},
+        {"date": "2028-03-26", "name": "Independence Day"},
+        {"date": "2028-04-14", "name": "Bengali New Year"},
+        {"date": "2028-05-01", "name": "May Day"},
+        {"date": "2028-08-05", "name": "July Mass Uprising Day"},
+        {"date": "2028-11-07", "name": "National Revolution and Solidarity Day"},
+        {"date": "2028-12-16", "name": "Victory Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Shab-e-Barat", "expected": null},
+        {"name": "Jumatul Bida", "expected": null},
+        {"name": "Shab-e-Qadr", "expected": null},
+        {"name": "Eid al-Fitr (five days)", "expected": "2028-02-27"},
+        {"name": "Eid al-Adha (six days)", "expected": "2028-05-06"},
+        {"name": "Buddha Purnima", "expected": null},
+        {"name": "Ashura", "expected": null},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"},
+        {"name": "Janmashtami", "expected": null},
+        {"name": "Durga Puja (two days)", "expected": null}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mopa/2026/10/03fc1c89-fd52-46a7-abca-d5d373663001.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-02-21", "name": "Shaheed Day and International Mother Language Day"},
+        {"date": "2029-03-26", "name": "Independence Day"},
+        {"date": "2029-04-14", "name": "Bengali New Year"},
+        {"date": "2029-05-01", "name": "May Day"},
+        {"date": "2029-08-05", "name": "July Mass Uprising Day"},
+        {"date": "2029-11-07", "name": "National Revolution and Solidarity Day"},
+        {"date": "2029-12-16", "name": "Victory Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Shab-e-Barat", "expected": null},
+        {"name": "Jumatul Bida", "expected": null},
+        {"name": "Shab-e-Qadr", "expected": null},
+        {"name": "Eid al-Fitr (five days)", "expected": "2029-02-15"},
+        {"name": "Eid al-Adha (six days)", "expected": "2029-04-25"},
+        {"name": "Buddha Purnima", "expected": null},
+        {"name": "Ashura", "expected": null},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"},
+        {"name": "Janmashtami", "expected": null},
+        {"name": "Durga Puja (two days)", "expected": null}
+      ]
+    }
+  }
+}

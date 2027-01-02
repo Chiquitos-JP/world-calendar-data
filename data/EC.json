@@ -1,0 +1,148 @@
+{
+  "country": "EC",
+  "name": "Ecuador",
+  "authority": "Código del Trabajo, artículo 65 (reforma: Registro Oficial, Suplemento 906, 20 de diciembre de 2016); decretos ejecutivos",
+  "note": "The law moves a holiday on a Tuesday to Monday, on a Wednesday or Thursday to Friday, on a Saturday to Friday, and on a Sunday to Monday. New Year, Christmas and Carnival stay. Two holidays in a row have rules of their own (November 2 and 3). Dates here are the days off. The president often adds a day off for everyone by decree: four in 2026.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://boletincontable.com/?s=feriado", "what": "Decrees that suspend work on one more day; the last one of 2026 came on the evening before"},
+    {"when": "yearly", "months": [9, 10, 11, 12, 1], "where": "https://www.turismo.gob.ec/", "what": "The calendar of the Vice Ministry of Tourism and the yearly decree with the schedule (the site did not answer in January 2027: look in the press too)"}
+  ],
+  "pages": [
+    {"url": "https://boletincontable.com/?s=feriado", "find": "(?i)feriado.*20[2-9][0-9]|decreto", "may_be_empty": false}
+  ],
+  "publishers": {
+    "files.eluniverso.com": {"name": "El Universo (copy of the Registro Oficial)", "type": "law_copy"},
+    "www.expreso.ec": {"name": "Expreso", "type": "news"},
+    "www.lexis.com.ec": {"name": "Lexis, legal publisher", "type": "law_copy"},
+    "procuraduria.utpl.edu.ec": {"name": "UTPL (copy of the Registro Oficial)", "type": "law_copy"},
+    "www.primicias.ec": {"name": "Primicias (copy of the decree)", "type": "law_copy"},
+    "boletincontable.com": {"name": "Boletín Contable", "type": "news"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "The sites of the ministries did not answer. The calendar of the Vice Ministry of Tourism for 2026 to 2030 was read in the press; it gives the same days off as the law.", "look_again": null},
+    {"kind": "may_change", "text": "Christmas 2027 and New Year 2028 fall on a Saturday. The calendar of the Vice Ministry leaves them there; the sentence of the law on Saturdays does not name them as an exception. A decree may settle it.", "look_again": "2027-12-01"},
+    {"kind": "may_change", "text": "No decree with the schedule of 2027 was found. It may add days that join a holiday to a weekend.", "look_again": "2027-02-01"}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Holidays of provinces and cities, such as December 6 in Quito and July 25 in Guayaquil"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly decree with the schedule, and days added by decree"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.expreso.ec/actualidad/calendario-de-feriados-en-ecuador-fechas-y-dias-de-descanso-hasta-el-2030-255534.html",
+        "https://files.eluniverso.com/archivos/2017/05/ro-sup-906-ref-serv-pub-cod-tra-20-12-2016.pdf",
+        "https://www.lexis.com.ec/noticias/gobierno-suspende-jornada-laboral-del-2-de-enero-de-2026-para-fomentar-el-turismo-interno",
+        "https://procuraduria.utpl.edu.ec/NormativaExterna/DECRETO%20No.%20354.pdf",
+        "https://www.primicias.ec/uploads/files/2026/06/25/Decreto_Ejecutivo_No._431.pdf",
+        "https://boletincontable.com/2026/09/23/feriado-20-de-noviembre-2026-presidente-noboa-emite-el-decreto-507/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "Additional Day Off (Decree 249)"},
+        {"date": "2026-02-16", "name": "Carnival Monday"},
+        {"date": "2026-02-17", "name": "Carnival Tuesday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-30", "name": "Additional Day Off (Decree 354)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-25", "name": "Battle of Pichincha"},
+        {"date": "2026-06-26", "name": "Additional Day Off (Decree 431)"},
+        {"date": "2026-08-10", "name": "First Cry of Independence"},
+        {"date": "2026-10-09", "name": "Independence of Guayaquil"},
+        {"date": "2026-11-02", "name": "All Souls' Day"},
+        {"date": "2026-11-03", "name": "Independence of Cuenca"},
+        {"date": "2026-11-20", "name": "Additional Day Off (Decree 507)"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.expreso.ec/actualidad/calendario-de-feriados-en-ecuador-fechas-y-dias-de-descanso-hasta-el-2030-255534.html",
+        "https://files.eluniverso.com/archivos/2017/05/ro-sup-906-ref-serv-pub-cod-tra-20-12-2016.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-08", "name": "Carnival Monday"},
+        {"date": "2027-02-09", "name": "Carnival Tuesday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-04-30", "name": "Labour Day"},
+        {"date": "2027-05-24", "name": "Battle of Pichincha"},
+        {"date": "2027-08-09", "name": "First Cry of Independence"},
+        {"date": "2027-10-08", "name": "Independence of Guayaquil"},
+        {"date": "2027-11-01", "name": "Independence of Cuenca"},
+        {"date": "2027-11-02", "name": "All Souls' Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://files.eluniverso.com/archivos/2017/05/ro-sup-906-ref-serv-pub-cod-tra-20-12-2016.pdf",
+        "https://www.expreso.ec/actualidad/calendario-de-feriados-en-ecuador-fechas-y-dias-de-descanso-hasta-el-2030-255534.html"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-28", "name": "Carnival Monday"},
+        {"date": "2028-02-29", "name": "Carnival Tuesday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-26", "name": "Battle of Pichincha"},
+        {"date": "2028-08-11", "name": "First Cry of Independence"},
+        {"date": "2028-10-09", "name": "Independence of Guayaquil"},
+        {"date": "2028-11-02", "name": "All Souls' Day"},
+        {"date": "2028-11-03", "name": "Independence of Cuenca"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-01-01", "name": "New Year's Day"}
+      ],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://files.eluniverso.com/archivos/2017/05/ro-sup-906-ref-serv-pub-cod-tra-20-12-2016.pdf",
+        "https://www.expreso.ec/actualidad/calendario-de-feriados-en-ecuador-fechas-y-dias-de-descanso-hasta-el-2030-255534.html"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-12", "name": "Carnival Monday"},
+        {"date": "2029-02-13", "name": "Carnival Tuesday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-30", "name": "Labour Day"},
+        {"date": "2029-05-25", "name": "Battle of Pichincha"},
+        {"date": "2029-08-10", "name": "First Cry of Independence"},
+        {"date": "2029-10-08", "name": "Independence of Guayaquil"},
+        {"date": "2029-11-01", "name": "Independence of Cuenca"},
+        {"date": "2029-11-02", "name": "All Souls' Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
