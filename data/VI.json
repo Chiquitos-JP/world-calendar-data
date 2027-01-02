@@ -22,13 +22,13 @@
     {"kind": "missing_day", "text": "The handbook is old. It also lists Organic Act Day, Supplication Day and Local Thanksgiving Day, which current lists do not have. They are left out.", "look_again": null},
     {"kind": "watch_by_hand", "text": "The front page of the government shows only the newest notices, so a notice on a holiday can be missed. Look by hand in November and December.", "look_again": "2027-11-15"},
     {"kind": "may_change", "text": "2027 is marked official because of the notice that gives January 4. That notice covers only the first days of January; the other days of 2027 follow the law.", "look_again": null},
-    {"kind": "may_change", "text": "How offices treat a holiday on a Saturday was not confirmed: in 2027 Juneteenth, Emancipation Day and Christmas Day.", "look_again": "2027-06-01"}
+    {"kind": "may_change", "text": "How offices treat a holiday on a Saturday was not confirmed: in 2027 Juneteenth, Emancipation Day and Christmas Day. Whether another day is off is open in each year.", "look_again": "2027-06-01"}
   ],
   "not_included": [
     {"kind": "regional", "text": "Administrative leave on one island only, such as for Carnival on St. Thomas and St. John and for the festival on St. Croix"},
     {"kind": "half_day", "text": "December 31, 2026 on St. Thomas and St. John, from noon"}
   ],
-  "outlook": {"announced_through": 2027, "by_rule": "all", "waits_for": ""},
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The notices of the governor, for holidays on a Saturday"},
   "rules": [],
   "years": {
     "2026": {
@@ -75,7 +75,7 @@
     },
     "2027": {
       "status": "official",
-      "state": "confirmed",
+      "state": "partial",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.vi.gov/governor-bryan-announces-updated-government-holiday-schedule-for-christmas-new-years-and-crucian-christmas-festival/",
@@ -108,11 +108,15 @@
       ],
       "working_days": [],
       "may_move": [],
-      "pending": []
+      "pending": [
+        {"name": "Another day off for Juneteenth, a Saturday", "expected": null},
+        {"name": "Another day off for Emancipation Day, a Saturday", "expected": null},
+        {"name": "Another day off for Christmas Day, a Saturday", "expected": null}
+      ]
     },
     "2028": {
       "status": "computed",
-      "state": "provisional",
+      "state": "partial",
       "checked_on": null,
       "sources": [
         "https://www.dopusvi.org/wp-content/uploads/2020/06/Employee-Handbook.pdf",
@@ -141,11 +145,14 @@
       ],
       "working_days": [],
       "may_move": [],
-      "pending": []
+      "pending": [
+        {"name": "Another day off for New Year's Day, a Saturday", "expected": null},
+        {"name": "Another day off for Veterans Day, a Saturday", "expected": null}
+      ]
     },
     "2029": {
       "status": "computed",
-      "state": "provisional",
+      "state": "partial",
       "checked_on": null,
       "sources": [
         "https://www.dopusvi.org/wp-content/uploads/2020/06/Employee-Handbook.pdf",
@@ -175,7 +182,10 @@
       ],
       "working_days": [],
       "may_move": [],
-      "pending": []
+      "pending": [
+        {"name": "Another day off for Three Kings Day, a Saturday", "expected": null},
+        {"name": "Another day off for Transfer Day, a Saturday", "expected": null}
+      ]
     }
   }
 }
