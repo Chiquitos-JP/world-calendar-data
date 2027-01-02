@@ -18,6 +18,7 @@
     "www.icmr.gov.in": {"name": "Indian Council of Medical Research (circular on the change)", "type": "public_body"}
   },
   "issues": [
+    {"kind": "may_change", "text": "2028: lists only the days with a fixed or Easter date, as they stand in the 2027 list.", "look_again": null},
     {"kind": "may_change", "text": "2027: Id-ul-Fitr may have moved; look again.", "look_again": "2027-03-15"},
     {"kind": "may_change", "text": "2027: Bakrid may have moved; look again.", "look_again": "2027-05-20"},
     {"kind": "may_change", "text": "2027: April 14 (Ambedkar) was added only on April 9 in 2026; look for the same.", "look_again": "2027-04-10"},
@@ -100,6 +101,38 @@
         {"date": "2027-08-15", "name": "Milad-un-Nabi"}
       ],
       "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://dopt.gov.in/static/uploads/2026/08/2ffd159748162a48c025f7e6ca5807d5.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-26", "name": "Republic Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-08-15", "name": "Independence Day"},
+        {"date": "2028-10-02", "name": "Mahatma Gandhi's Birthday"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Dr. B. R. Ambedkar's Birthday", "expected": "2028-04-14"},
+        {"name": "Holi", "expected": null},
+        {"name": "Id-ul-Fitr", "expected": null},
+        {"name": "Ram Navami", "expected": null},
+        {"name": "Mahavir Jayanti", "expected": null},
+        {"name": "Buddha Purnima", "expected": null},
+        {"name": "Id-ul-Zuha (Bakrid)", "expected": null},
+        {"name": "Muharram", "expected": null},
+        {"name": "Milad-un-Nabi", "expected": null},
+        {"name": "Janmashtami", "expected": null},
+        {"name": "Dussehra", "expected": null},
+        {"name": "Diwali", "expected": null},
+        {"name": "Guru Nanak's Birthday", "expected": null}
+      ]
     }
   }
 }

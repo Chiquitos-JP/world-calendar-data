@@ -89,6 +89,33 @@
       "working_days": [],
       "may_move": [],
       "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://xaydungchinhsach.chinhphu.vn/de-xuat-2-phuong-an-nghi-tet-nguyen-dan-2027-tet-dinh-mui-11926080513033257.htm",
+        "https://xaydungchinhsach.chinhphu.vn/bo-sung-2-ngay-nghi-le-duoc-huong-nguyen-luong-119261121140345748.htm",
+        "https://vov.gov.vn/lich-nghi-cac-ngay-le-nam-2027-duoc-huong-nguyen-luong-dtnew-1142474"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-03", "name": "Substitute Holiday"},
+        {"date": "2028-04-30", "name": "Reunification Day"},
+        {"date": "2028-05-01", "name": "International Labour Day"},
+        {"date": "2028-05-02", "name": "Substitute Holiday"},
+        {"date": "2028-07-27", "name": "War Invalids and Martyrs' Day"},
+        {"date": "2028-09-02", "name": "National Day"},
+        {"date": "2028-11-24", "name": "Vietnam Culture Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Tet (Lunar New Year)", "expected": "2028-01-26"},
+        {"name": "Hung Kings Commemoration Day", "expected": "2028-04-04"},
+        {"name": "National Day Holiday", "expected": null}
+      ]
     }
   }
 }
