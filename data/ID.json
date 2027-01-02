@@ -29,6 +29,7 @@
   "years": {
     "2026": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2026"
@@ -52,10 +53,13 @@
         {"date": "2026-08-25", "name": "Birthday of the Prophet Muhammad"},
         {"date": "2026-12-25", "name": "Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "official",
+      "state": "provisional",
       "checked_on": "2027-01-02",
       "sources": [
         "https://setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027",
@@ -81,7 +85,13 @@
         {"date": "2027-12-25", "name": "Christmas Day"},
         {"date": "2027-12-26", "name": "Ascension of the Prophet Muhammad"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-10", "name": "Eid al-Fitr"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr"},
+        {"date": "2027-05-17", "name": "Eid al-Adha"}
+      ],
+      "pending": []
     }
   }
 }

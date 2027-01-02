@@ -21,6 +21,7 @@
   "years": {
     "2026": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://astro.kasi.re.kr/kor/life/post/calendarData?year=2026",
@@ -51,10 +52,13 @@
         {"date": "2026-10-09", "name": "Hangeul Day"},
         {"date": "2026-12-25", "name": "Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156768474"
@@ -85,7 +89,9 @@
         {"date": "2027-12-25", "name": "Christmas Day"},
         {"date": "2027-12-27", "name": "Substitute Holiday"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     }
   }
 }

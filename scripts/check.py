@@ -41,7 +41,8 @@ ISSUE = {'weak_source', 'source_not_opened', 'missing_day', 'may_change', 'no_sh
 LEFT_OUT = {'regional', 'half_day', 'public_employees', 'optional', 'collective_leave', 'weekend_only', 'observed',
             'sector'}
 YEARS_AHEAD = 2  # the files hold the years that the next two years fall in (docs/rules.md, rule 12)
-YEAR_KEYS = {'status', 'checked_on', 'sources', 'holidays', 'working_days'}
+# state: confirmed, provisional or partial, see state()
+YEAR_KEYS = {'state', 'may_move', 'pending', 'status', 'checked_on', 'sources', 'holidays', 'working_days'}
 
 
 def read(code, folder=DATA):
@@ -107,6 +108,33 @@ def rule_problems(c):
     return out
 
 
+def state(y):
+    """How settled a year is. Stored in the file for readers, and worked out again here so that it cannot go wrong."""
+    if y['pending']:
+        return 'partial'
+    if y['may_move'] or not y['checked_on'] or y['status'] == 'estimated':
+        return 'provisional'
+    return 'confirmed'
+
+
+def state_problems(year, y):
+    out = []
+    names = {h['date']: h['name'] for h in y['holidays']}
+    for m in y['may_move']:
+        if m.keys() != {'date', 'name'} or m['name'] not in names.get(m['date'], '').split('; '):
+            out.append(f'{year} may_move must name a listed holiday: {m}')
+    for p in y['pending']:
+        if p.keys() != {'name', 'expected'} or not p['name'].strip():
+            out.append(f'{year} pending is unclear: {p}')
+        elif p['expected'] and dt.date.fromisoformat(p['expected']).year != int(year):
+            out.append(f"{year} pending has {p['expected']}")
+        elif any(p['name'] in n.split('; ') for n in names.values()):
+            out.append(f"{year} {p['name']} is both pending and listed")
+    if y['state'] != state(y):
+        out.append(f"{year} state must be {state(y)}, not {y['state']}")
+    return out
+
+
 def problems(code, c):
     out = []
     bad = lambda text: out.append(f'{code}: {text}')
@@ -123,6 +151,8 @@ def problems(code, c):
             continue
         if y['status'] not in STATUS:
             bad(f"{year} unknown status {y['status']}")
+        for text in state_problems(year, y):
+            bad(text)
         if y['checked_on']:
             dt.date.fromisoformat(y['checked_on'])
             if not y['sources']:
@@ -163,6 +193,13 @@ def stale(code, c, today):
         elif not y['checked_on'] or (c['recheck_days'] and (
                 today - dt.date.fromisoformat(y['checked_on'])).days > c['recheck_days']):
             out.append(where + f"check again, days may have been added (last: {y['checked_on'] or 'never'})")
+    for year, y in c['years'].items():
+        moved = [f"{m['name']} {m['date']}" for m in y['may_move'] if dt.date.fromisoformat(m['date']) < today]
+        if moved:
+            out.append(f"{code} {year}: these days have passed, confirm whether they moved: {', '.join(moved)}")
+        late = [p['name'] for p in y['pending'] if p['expected'] and dt.date.fromisoformat(p['expected']) < today]
+        if late:
+            out.append(f"{code} {year}: expected days have passed without a date: {', '.join(late)}")
     return out
 
 
@@ -185,7 +222,7 @@ def outlook(code, c, today):
     for year in range(today.year, today.year + YEARS_AHEAD + 1):
         y = c['years'].get(str(year))
         missing = missing or y is None
-        held.append(f"{year} {'not yet' if y is None else y['status'] if y['checked_on'] else y['status'] + ', unchecked'}")
+        held.append(f"{year} {'not yet' if y is None else y['state']}")
     months = sorted({m for w in c['watch'] if w['when'] == 'yearly' for m in w['months']})
     out = ['\t'.join([code, *held, f"known through {o['announced_through'] or 'the law'}", f"by rule: {o['by_rule']}"])]
     if missing:

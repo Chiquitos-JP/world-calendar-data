@@ -23,6 +23,7 @@
   "years": {
     "2026": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.mom.gov.sg/employment-practices/public-holidays"
@@ -43,10 +44,13 @@
         {"date": "2026-11-09", "name": "Deepavali Holiday"},
         {"date": "2026-12-25", "name": "Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "official",
+      "state": "provisional",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.mom.gov.sg/employment-practices/public-holidays"
@@ -65,7 +69,12 @@
         {"date": "2027-10-28", "name": "Deepavali"},
         {"date": "2027-12-25", "name": "Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-10", "name": "Hari Raya Puasa"},
+        {"date": "2027-05-17", "name": "Hari Raya Haji"}
+      ],
+      "pending": []
     }
   }
 }

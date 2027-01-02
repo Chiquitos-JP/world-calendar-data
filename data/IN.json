@@ -33,6 +33,7 @@
   "years": {
     "2026": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://dfe.gov.in/uploads/documents/list-of-gazetted-holidays-2026.pdf",
@@ -61,10 +62,13 @@
         {"date": "2026-11-24", "name": "Guru Nanak's Birthday"},
         {"date": "2026-12-25", "name": "Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "official",
+      "state": "provisional",
       "checked_on": "2027-01-02",
       "sources": [
         "https://dopt.gov.in/static/uploads/2026/08/2ffd159748162a48c025f7e6ca5807d5.pdf",
@@ -88,7 +92,14 @@
         {"date": "2027-11-14", "name": "Guru Nanak's Birthday"},
         {"date": "2027-12-25", "name": "Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-10", "name": "Id-ul-Fitr"},
+        {"date": "2027-05-17", "name": "Id-ul-Zuha (Bakrid)"},
+        {"date": "2027-06-16", "name": "Muharram"},
+        {"date": "2027-08-15", "name": "Milad-un-Nabi"}
+      ],
+      "pending": []
     }
   }
 }

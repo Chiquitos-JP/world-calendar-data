@@ -28,6 +28,7 @@
   "years": {
     "2026": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://lawphil.net/executive/proc/proc2025/proc_1006_2025.html",
@@ -56,10 +57,13 @@
         {"date": "2026-12-30", "name": "Rizal Day"},
         {"date": "2026-12-31", "name": "Last Day of the Year"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "official",
+      "state": "partial",
       "checked_on": "2027-01-02",
       "sources": [
         "https://lawphil.net/executive/proc/proc2026/proc_1427_2026.html"
@@ -84,7 +88,12 @@
         {"date": "2027-12-30", "name": "Rizal Day"},
         {"date": "2027-12-31", "name": "Last Day of the Year"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid'l Fitr", "expected": "2027-03-10"},
+        {"name": "Eid'l Adha", "expected": "2027-05-17"}
+      ]
     }
   }
 }

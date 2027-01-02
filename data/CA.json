@@ -26,6 +26,7 @@
   "years": {
     "2026": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.alberta.ca/alberta-general-holidays",
@@ -44,10 +45,13 @@
         {"date": "2026-12-25", "name": "Christmas Day"},
         {"date": "2026-12-26", "name": "Boxing Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.alberta.ca/alberta-general-holidays",
@@ -66,10 +70,13 @@
         {"date": "2027-12-25", "name": "Christmas Day"},
         {"date": "2027-12-26", "name": "Boxing Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2028": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.alberta.ca/alberta-general-holidays",
@@ -88,7 +95,9 @@
         {"date": "2028-12-25", "name": "Christmas Day"},
         {"date": "2028-12-26", "name": "Boxing Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     }
   }
 }

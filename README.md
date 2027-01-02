@@ -10,16 +10,23 @@ Public holidays and working-day swaps, one file per country, each with its sourc
   "years": {
     "2027": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": ["https://…"],
       "holidays": [{"date": "2027-01-01", "name": "New Year's Day"}],
-      "working_days": ["2027-02-14"]
+      "working_days": ["2027-02-14"],
+      "may_move": [],
+      "pending": []
     }
   }
 }
 ```
 
 - `status`: `official` (announced), `computed` (fixed by a rule in law) or `estimated` (not announced yet)
+- `state`: how settled the year is
+  - `confirmed`: every day is announced or fixed by law, and checked
+  - `provisional`: every day is listed, but some may still move (`may_move`), or nobody has checked the year yet
+  - `partial`: some holidays have no date yet (`pending`, with the day they are expected)
 - `checked_on`: null when no check has been recorded yet
 - `working_days`: weekend days that become working days
 - `note`: what the file covers. Regional days are usually not included

@@ -27,6 +27,7 @@
   "years": {
     "2026": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.thaipbs.or.th/news/content/500481",
@@ -56,10 +57,13 @@
         {"date": "2026-12-16", "name": "Special Holiday"},
         {"date": "2026-12-31", "name": "New Year's Eve"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.nationthailand.com/news/general/40070369"
@@ -89,7 +93,9 @@
         {"date": "2027-12-10", "name": "Constitution Day"},
         {"date": "2027-12-31", "name": "New Year's Eve"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     }
   }
 }

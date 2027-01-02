@@ -46,6 +46,11 @@ Each rule has a number, the reason, and how it is kept.
     left out, never guessed.
     *Why:* the further ahead, the more changes (laws, one-off days), and every extra year has to be looked after.
     *Kept by:* `scripts/draft.py` refuses to write them, `--fresh` reports them.
+13. **Settled, provisional and open are told apart.** Each year has a `state`. A day that may still move is in `may_move`; a
+    holiday without a date is in `pending` and never in `holidays`.
+    *Why:* `status` only says where the dates come from. An announced date can still move: in 2026 India moved Bakrid five
+    days before.
+    *Kept by:* `scripts/check.py` works out `state` again and compares; `--fresh` asks once such a day has passed.
 
 ## For readers of the data
 

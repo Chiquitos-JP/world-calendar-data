@@ -25,6 +25,7 @@
   "years": {
     "2026": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://data.gov.tw/dataset/14718",
@@ -54,10 +55,13 @@
         {"date": "2026-10-26", "name": "Retrocession Day Holiday"},
         {"date": "2026-12-25", "name": "Constitution Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://data.gov.tw/dataset/14718",
@@ -89,7 +93,9 @@
         {"date": "2027-12-25", "name": "Constitution Day"},
         {"date": "2027-12-31", "name": "Compensatory Holiday"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     }
   }
 }

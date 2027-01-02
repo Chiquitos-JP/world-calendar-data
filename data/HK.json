@@ -22,6 +22,7 @@
   "years": {
     "2026": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.gov.hk/en/about/abouthk/holiday/2026.htm"
@@ -45,10 +46,13 @@
         {"date": "2026-12-25", "name": "Christmas Day"},
         {"date": "2026-12-26", "name": "The first weekday after Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.gov.hk/en/about/abouthk/holiday/2027.htm"
@@ -72,7 +76,9 @@
         {"date": "2027-12-25", "name": "Christmas Day"},
         {"date": "2027-12-27", "name": "The first weekday after Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     }
   }
 }

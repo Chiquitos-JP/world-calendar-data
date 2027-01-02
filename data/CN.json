@@ -25,6 +25,7 @@
   "years": {
     "2026": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.news.cn/politics/20251104/88bcffd88ae249e58c699b8772548e3d/c.html"
@@ -71,10 +72,13 @@
         "2026-05-09",
         "2026-09-20",
         "2026-10-10"
-      ]
+      ],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.gov.cn/zhengce/content/202611/content_7085101.htm"
@@ -116,7 +120,9 @@
         "2027-05-08",
         "2027-09-26",
         "2027-10-09"
-      ]
+      ],
+      "may_move": [],
+      "pending": []
     }
   }
 }

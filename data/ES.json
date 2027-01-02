@@ -21,6 +21,7 @@
   "years": {
     "2026": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667"
@@ -35,10 +36,13 @@
         {"date": "2026-12-08", "name": "Immaculate Conception"},
         {"date": "2026-12-25", "name": "Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254"
@@ -54,7 +58,9 @@
         {"date": "2027-12-08", "name": "Immaculate Conception"},
         {"date": "2027-12-25", "name": "Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     }
   }
 }

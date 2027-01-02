@@ -43,6 +43,16 @@ out yet, what they wait for and when to look. A year that is not out stays out o
 The further ahead, the more can change: laws change, and one-off days are declared. The files hold the years that the
 next two years fall in (rule 12); look up later years only when you need them.
 
+## Settled, provisional or partly open
+
+`state` of a year is `confirmed`, `provisional` or `partial` (see the README). To change it, change what it follows from:
+
+- a day in `may_move` has passed or was confirmed: correct the date if it moved, and take it out of `may_move`
+- a day in `pending` was announced: move it to `holidays`, with its source
+- a draft was checked: set `checked_on`
+
+`confirmed` does not rule out one-off days that a government adds later; `upkeep.late_changes` says where that happens.
+
 ## Drafting a year from the law
 
 ```bash

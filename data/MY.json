@@ -31,6 +31,7 @@
   "years": {
     "2026": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.kln.gov.my/web/jpn_tokyo/holidays",
@@ -60,10 +61,13 @@
         {"date": "2026-11-09", "name": "Deepavali Holiday"},
         {"date": "2026-12-25", "name": "Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "official",
+      "state": "provisional",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.humanresourcesonline.net/malaysia-s-2027-public-holidays-full-list-of-federal-and-state-holidays"
@@ -87,7 +91,17 @@
         {"date": "2027-10-28", "name": "Deepavali"},
         {"date": "2027-12-25", "name": "Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-10", "name": "Hari Raya Aidilfitri"},
+        {"date": "2027-03-11", "name": "Hari Raya Aidilfitri Holiday"},
+        {"date": "2027-05-17", "name": "Hari Raya Haji"},
+        {"date": "2027-06-06", "name": "Awal Muharram"},
+        {"date": "2027-08-15", "name": "Maulidur Rasul"},
+        {"date": "2027-08-16", "name": "Maulidur Rasul Holiday"},
+        {"date": "2027-10-28", "name": "Deepavali"}
+      ],
+      "pending": []
     }
   }
 }
