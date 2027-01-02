@@ -90,11 +90,21 @@ def get(url):
         raise
 
 
+def patient(url, fetch=get):
+    """One more try when the line was bad. An answer that refuses us is an answer."""
+    try:
+        return fetch(url)
+    except urllib.error.HTTPError:
+        raise
+    except OSError:
+        return fetch(url)
+
+
 def address(page, today):
     return page['url'].replace('{next_year}', str(today.year + 1)).replace('{year}', str(today.year))
 
 
-def read(page, today, fetch=get):
+def read(page, today, fetch=patient):
     """The lines that count, or an exception when the page cannot be used."""
     got = fetch(address(page, today))
     found = [] if got is None else [x[:WIDTH] for x in lines(*got)
@@ -143,7 +153,7 @@ def post(code, body, run=gh):
     run('issue', 'create', '--title', f'{code}: a watched page changed', '--label', label, '--body', body)
 
 
-def main(args, folder=DATA, today=None, fetch=get, send=post):
+def main(args, folder=DATA, today=None, fetch=patient, send=post):
     today = today or dt.date.today()
     path = pathlib.Path(args[0])
     state = json.loads(path.read_text(encoding='utf-8')) if path.exists() else {}

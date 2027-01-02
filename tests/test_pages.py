@@ -7,6 +7,7 @@ import pathlib
 import sys
 import tempfile
 import unittest
+import urllib.error
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'scripts'))
 import pages  # noqa: E402
@@ -46,6 +47,17 @@ class Read(unittest.TestCase):
             with self.assertRaises(ValueError):
                 pages.read(page(), DAY, lambda url: got)
             self.assertEqual(pages.read(page(may_be_empty=True), DAY, lambda url: got), [])
+
+    def test_a_bad_line_gets_one_more_try_but_a_refusal_does_not(self):
+        for error, tries in ((TimeoutError(), 2), (urllib.error.HTTPError('u', 403, 'no', {}, None), 1)):
+            calls = []
+
+            def fetch(url):
+                calls.append(url)
+                raise error
+            with self.assertRaises(OSError):
+                pages.patient('u', fetch)
+            self.assertEqual(len(calls), tries)
 
     def test_the_year_in_an_address(self):
         self.assertEqual(pages.address(page('https://e.org/{year}/{next_year}'), DAY), 'https://e.org/2027/2028')
