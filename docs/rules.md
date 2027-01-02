@@ -56,7 +56,8 @@ Each rule has a number, the reason, and how it is kept.
     *Why:* the same new moon can fall on two dates in two time zones. In 2028 the Lunar New Year is January 26 in Hong Kong
     and January 27 in Korea.
     *Kept by:* the source of the year: HK, MO, SG and TW use the table of the Hong Kong Observatory (same time zone), KR the
-    table of its own observatory.
+    table of its own observatory. Where that table is not out yet (KR 2029), the lunar days stay in `pending`, with the
+    date that the new moon gives in that time zone.
 15. **When a holiday and its replacement day meet another holiday, the replacement moves on.** Work the chain out by hand.
     *Why:* in 2027 Awal Muharram (Sunday, June 6) is followed by the King's birthday, so Malaysia replaces it on Tuesday,
     June 8. Our file had left that day out.

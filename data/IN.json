@@ -135,6 +135,38 @@
         {"name": "Diwali", "expected": null},
         {"name": "Guru Nanak's Birthday", "expected": null}
       ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://dopt.gov.in/static/uploads/2026/08/2ffd159748162a48c025f7e6ca5807d5.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-26", "name": "Republic Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-08-15", "name": "Independence Day"},
+        {"date": "2029-10-02", "name": "Mahatma Gandhi's Birthday"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Dr. B. R. Ambedkar's Birthday", "expected": "2029-04-14"},
+        {"name": "Holi", "expected": null},
+        {"name": "Id-ul-Fitr", "expected": null},
+        {"name": "Ram Navami", "expected": null},
+        {"name": "Mahavir Jayanti", "expected": null},
+        {"name": "Buddha Purnima", "expected": null},
+        {"name": "Id-ul-Zuha (Bakrid)", "expected": null},
+        {"name": "Muharram", "expected": null},
+        {"name": "Milad-un-Nabi", "expected": null},
+        {"name": "Janmashtami", "expected": null},
+        {"name": "Dussehra", "expected": null},
+        {"name": "Diwali", "expected": null},
+        {"name": "Guru Nanak's Birthday", "expected": null}
+      ]
     }
   }
 }

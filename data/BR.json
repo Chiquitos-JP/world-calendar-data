@@ -111,6 +111,35 @@
         {"name": "Good Friday", "expected": "2028-04-14"},
         {"name": "Corpus Christi", "expected": "2028-06-15"}
       ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/L6802.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14759.htm"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-04-21", "name": "Tiradentes Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-09-07", "name": "Independence Day"},
+        {"date": "2029-10-12", "name": "Our Lady of Aparecida"},
+        {"date": "2029-11-02", "name": "All Souls' Day"},
+        {"date": "2029-11-15", "name": "Republic Proclamation Day"},
+        {"date": "2029-11-20", "name": "Black Consciousness Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Carnival", "expected": "2029-02-12"},
+        {"name": "Carnival", "expected": "2029-02-13"},
+        {"name": "Good Friday", "expected": "2029-03-30"},
+        {"name": "Corpus Christi", "expected": "2029-05-31"}
+      ]
     }
   }
 }

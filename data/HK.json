@@ -114,6 +114,37 @@
       "working_days": [],
       "may_move": [],
       "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.hk/en/about/abouthk/holiday/2027.htm",
+        "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2029e.txt"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "The first day of January"},
+        {"date": "2029-02-13", "name": "Lunar New Year’s Day"},
+        {"date": "2029-02-14", "name": "The second day of Lunar New Year"},
+        {"date": "2029-02-15", "name": "The third day of Lunar New Year"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-03-31", "name": "The day following Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-04", "name": "Ching Ming Festival"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-21", "name": "The day following the Birthday of the Buddha"},
+        {"date": "2029-06-16", "name": "Tuen Ng Festival"},
+        {"date": "2029-07-02", "name": "The day following Hong Kong Special Administrative Region Establishment Day"},
+        {"date": "2029-09-24", "name": "The second day following the Chinese Mid-Autumn Festival"},
+        {"date": "2029-10-01", "name": "National Day"},
+        {"date": "2029-10-16", "name": "Chung Yeung Festival"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "The first weekday after Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     }
   }
 }

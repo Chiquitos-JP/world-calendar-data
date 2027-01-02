@@ -144,6 +144,37 @@
         {"name": "Deepavali", "expected": null},
         {"name": "Replacement days and second days", "expected": null}
       ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://lawplayer.com/my/act/act-369",
+        "https://www.johor.gov.my/rakyat/cuti-umum-2-2",
+        "https://www.humanresourcesonline.net/malaysia-s-2027-public-holidays-full-list-of-federal-and-state-holidays"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-08-31", "name": "National Day (Merdeka)"},
+        {"date": "2029-09-16", "name": "Malaysia Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Chinese New Year", "expected": "2029-02-13"},
+        {"name": "Chinese New Year Holiday", "expected": "2029-02-14"},
+        {"name": "Agong's Birthday", "expected": "2029-06-04"},
+        {"name": "Hari Raya Aidilfitri", "expected": null},
+        {"name": "Hari Raya Haji", "expected": null},
+        {"name": "Wesak Day", "expected": null},
+        {"name": "Awal Muharram", "expected": null},
+        {"name": "Maulidur Rasul", "expected": null},
+        {"name": "Deepavali", "expected": null},
+        {"name": "Replacement days and second days", "expected": null}
+      ]
     }
   }
 }
