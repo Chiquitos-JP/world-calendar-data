@@ -56,7 +56,8 @@ Each rule has a number, the reason, and how it is kept.
     *Why:* the same new moon can fall on two dates in two time zones. In 2028 the Lunar New Year is January 26 in Hong Kong
     and January 27 in Korea.
     *Kept by:* the source of the year: HK, MO, SG and TW use the table of the Hong Kong Observatory (same time zone), KR the
-    table of its own observatory.
+    table of its own observatory. Where that table is not out yet (KR 2029), the lunar days stay in `pending`, with the
+    date that the new moon gives in that time zone.
 15. **When a holiday and its replacement day meet another holiday, the replacement moves on.** Work the chain out by hand.
     *Why:* in 2027 Awal Muharram (Sunday, June 6) is followed by the King's birthday, so Malaysia replaces it on Tuesday,
     June 8. Our file had left that day out.
@@ -74,6 +75,12 @@ Each rule has a number, the reason, and how it is kept.
     *Why:* in 2026 May 8 and September 15 stay holidays in Slovakia, with extra pay, but are working days. The list of the
     European Medicines Agency shows them, and still shows November 17, which stopped being a day of rest in 2025.
     *Kept by:* a person, who reads the law and not only a list; `, except in 2026` in a rule keeps the reason visible.
+
+19. **Years that fit do not prove a case they never had.** Before adding a year, list the holidays that fall on a weekend
+    in it, and read the source for each weekday that no earlier year had.
+    *Why:* Canada Day is July 2 when July 1 is a Sunday. The calculation fitted 2026 to 2028, where that never happens, and
+    was wrong for 2029.
+    *Kept by:* a person, who reads the exceptions in the source and not only the comparison.
 
 ## For readers of the data
 

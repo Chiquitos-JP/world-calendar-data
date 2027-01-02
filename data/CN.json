@@ -155,6 +155,35 @@
       "pending": [
         {"name": "Days that join the breaks, and the weekend days worked in return", "expected": null}
       ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.cn/zhengce/zhengceku/202411/content_6986381.htm",
+        "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2029e.txt"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-12", "name": "Spring Festival Eve"},
+        {"date": "2029-02-13", "name": "Chinese New Year"},
+        {"date": "2029-02-14", "name": "Spring Festival Holiday"},
+        {"date": "2029-02-15", "name": "Spring Festival Holiday"},
+        {"date": "2029-04-04", "name": "Qingming Festival"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-02", "name": "Labour Day Holiday"},
+        {"date": "2029-06-16", "name": "Dragon Boat Festival"},
+        {"date": "2029-09-22", "name": "Mid-Autumn Festival"},
+        {"date": "2029-10-01", "name": "National Day"},
+        {"date": "2029-10-02", "name": "National Day Holiday"},
+        {"date": "2029-10-03", "name": "National Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Days that join the breaks, and the weekend days worked in return", "expected": null}
+      ]
     }
   }
 }

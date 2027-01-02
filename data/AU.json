@@ -116,6 +116,33 @@
       "working_days": [],
       "may_move": [],
       "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.qld.gov.au/recreation/travel/holidays/public",
+        "https://www.wa.gov.au/service/employment/workplace-arrangements/public-holidays-western-australia",
+        "https://www.safework.sa.gov.au/resources/public-holidays",
+        "https://www.nsw.gov.au/about-nsw/public-holidays",
+        "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2000-096",
+        "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12145",
+        "https://www2.education.vic.gov.au/pal/public-holidays/overview"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-26", "name": "Australia Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-01", "name": "Easter Sunday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-25", "name": "Anzac Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     }
   }
 }
