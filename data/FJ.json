@@ -20,7 +20,7 @@
     "www.fijivillage.com": {"name": "Fijivillage", "type": "news"}
   },
   "issues": [
-    {"kind": "source_not_opened", "text": "2027: the gazette of November 11, 2026 was not found online. Two news sites print the same list of eleven days. The site of the government did not answer.", "look_again": "2027-02-01"},
+    {"kind": "source_not_opened", "text": "2027: the gazette of November 11, 2026 was not found online. Two news sites print the same list of eleven days, so the year stays provisional. The site of the government did not answer.", "look_again": "2027-02-01"},
     {"kind": "may_change", "text": "The list for 2026 was replaced on October 9, 2026, the day before Fiji Day: the holiday moved from Saturday, October 10 to Monday, October 12.", "look_again": null}
   ],
   "not_included": [],
@@ -54,12 +54,11 @@
     },
     "2027": {
       "status": "official",
-      "state": "confirmed",
+      "state": "provisional",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.fijitimes.com.fj/fiji-government-declares-11-public-holidays-for-2027/",
-        "https://fijionenews.com.fj/2027-public-holidays-gazetted/",
-        "https://www.parliament.gov.fj/wp-content/uploads/2026/10/GN-95-Declaration-of-Public-Holidays-for-2026-.pdf"
+        "https://fijionenews.com.fj/2027-public-holidays-gazetted/"
       ],
       "holidays": [
         {"date": "2027-01-01", "name": "New Year's Day"},
