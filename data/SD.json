@@ -1,0 +1,159 @@
+{
+  "country": "SD",
+  "name": "Sudan",
+  "authority": "General Secretariat of the Council of Ministers (notices)",
+  "note": "Weekends are Friday and Saturday. This is the list of the internationally recognised government; areas held by the Rapid Support Forces may differ. A notice names each holiday a few days before, also its length. There is no fixed rule for holidays on a weekend.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8, 12], "where": "https://sudan.gov.sd/?s=%D8%B9%D8%B7%D9%84%D8%A9", "what": "The notice for each holiday: first and last day"}
+  ],
+  "pages": [
+    {"url": "https://sudan.gov.sd/?s=%D8%B9%D8%B7%D9%84%D8%A9", "find": "عطلة", "may_be_empty": false}
+  ],
+  "publishers": {
+    "sudan.gov.sd": {"name": "Council of Ministers of Sudan", "type": "government"},
+    "rahhal.wego.com": {"name": "Wego travel blog (quotes the decisions)", "type": "other"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "The length of each Eid is set by notice. In 2026 Eid al-Fitr had six days (March 19 to 24), from the day before the feast. For 2027 four days from the feast are given; the notice may add more.", "look_again": null},
+    {"kind": "may_change", "text": "A day may be given when a holiday falls on a weekend, as on January 3, 2027. Christmas on a Friday in 2026 had none.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "For Christians only: the days around Christmas (December 24 to 26, January 6 to 8) and two days at Easter"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://sudan.gov.sd/%d8%b9%d8%b7%d9%84%d8%a9-%d8%b0%d9%83%d8%b1%d9%89-%d8%a3%d8%b9%d9%8a%d8%a7%d8%af-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d9%82%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d9%85%d8%ac%d9%8a%d8%af/",
+        "https://sudan.gov.sd/%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d9%8a%d8%b9%d9%84%d9%86-%d8%b9%d8%b7%d9%84%d8%a9-%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d9%81%d8%b7%d8%b1-%d8%a7%d9%84%d9%85%d8%a8%d8%a7/",
+        "https://sudan.gov.sd/%d8%b9%d8%b7%d9%84%d8%a9-%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%a3%d8%b6%d8%ad%d9%89-%d8%a7%d9%84%d9%85%d8%a8%d8%a7%d8%b1%d9%83/",
+        "https://sudan.gov.sd/%d8%a7%d9%84%d8%a3%d9%85%d8%a7%d9%86%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d9%85%d8%a9-%d9%84%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d8%b7%d9%84/",
+        "https://sudan.gov.sd/%d8%b9%d8%b7%d9%84%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d9%84%d8%af-%d8%a7%d9%84%d9%86%d8%a8%d9%88%d9%8a-%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d9%81-%d9%84%d9%84%d8%b9%d8%a7%d9%85-%d9%a1%d9%a4%d9%a4%d9%a8%d9%87/",
+        "https://sudan.gov.sd/%d8%a7%d9%84%d8%a3%d9%85%d8%a7%d9%86%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d9%85%d8%a9-%d9%84%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d8%b7%d9%84-2/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "Independence Day"},
+        {"date": "2026-03-19", "name": "Eid al-Fitr Holiday (day before)"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2026-03-23", "name": "Eid al-Fitr Holiday (4th day)"},
+        {"date": "2026-03-24", "name": "Eid al-Fitr Holiday (5th day)"},
+        {"date": "2026-05-26", "name": "Arafat Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2026-05-29", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2026-05-30", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2026-06-17", "name": "Islamic New Year"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://sudan.gov.sd/%d8%b9%d8%b7%d9%84%d8%a9-%d8%b0%d9%83%d8%b1%d9%89-%d8%a3%d8%b9%d9%8a%d8%a7%d8%af-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d9%82%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d9%85%d8%ac%d9%8a%d8%af-2/",
+        "https://rahhal.wego.com/blog/%D8%A7%D9%84%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-2027/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "Independence Day"},
+        {"date": "2027-01-03", "name": "Independence Day (day off in place of Friday)"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-03-12", "name": "Eid al-Fitr Holiday (4th day)"},
+        {"date": "2027-05-15", "name": "Arafat Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2027-05-19", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-03-12", "name": "Eid al-Fitr Holiday (4th day)"},
+        {"date": "2027-05-15", "name": "Arafat Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2027-05-19", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://rahhal.wego.com/blog/%D8%A7%D9%84%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-2027/",
+        "https://sudan.gov.sd/%d8%a7%d9%84%d8%a3%d9%85%d8%a7%d9%86%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d9%85%d8%a9-%d9%84%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d8%b7%d9%84-2/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "Independence Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2028-02-27"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2028-02-28"},
+        {"name": "Eid al-Fitr Holiday (4th day)", "expected": "2028-02-29"},
+        {"name": "Arafat Day", "expected": "2028-05-04"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2028-05-06"},
+        {"name": "Eid al-Adha Holiday (3rd day)", "expected": "2028-05-07"},
+        {"name": "Eid al-Adha Holiday (4th day)", "expected": "2028-05-08"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://rahhal.wego.com/blog/%D8%A7%D9%84%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-2027/",
+        "https://sudan.gov.sd/%d8%a7%d9%84%d8%a3%d9%85%d8%a7%d9%86%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d9%85%d8%a9-%d9%84%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d8%b7%d9%84-2/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "Independence Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2029-02-15"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2029-02-16"},
+        {"name": "Eid al-Fitr Holiday (4th day)", "expected": "2029-02-17"},
+        {"name": "Arafat Day", "expected": "2029-04-23"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2029-04-25"},
+        {"name": "Eid al-Adha Holiday (3rd day)", "expected": "2029-04-26"},
+        {"name": "Eid al-Adha Holiday (4th day)", "expected": "2029-04-27"},
+        {"name": "Islamic New Year", "expected": "2029-05-14"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}

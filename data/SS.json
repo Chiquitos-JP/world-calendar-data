@@ -1,0 +1,170 @@
+{
+  "country": "SS",
+  "name": "South Sudan",
+  "authority": "Ministry of Labour (circulars)",
+  "note": "Holidays stay on their date. The ministry of labour sends a circular a few days before each holiday. It may add the next day when a holiday falls on a weekend (July 31, 2023, for Martyrs' Day), but there is no fixed rule.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [3, 4, 5, 7, 12], "where": "https://mol.gov.ss/page/documents/circulars", "what": "The circular for each holiday: its length and when work resumes"},
+    {"when": "yearly", "months": [1, 2], "where": "https://mol.gov.ss/page/documents/circulars", "what": "A calendar for the whole year; the last one found is for 2022"}
+  ],
+  "pages": [
+    {"url": "https://mol.gov.ss/page/documents/circulars", "find": "(?i)holiday|spla day|martyrs|eid", "may_be_empty": false, "links": true}
+  ],
+  "publishers": {
+    "mol.gov.ss": {"name": "Ministry of Labour", "type": "government"},
+    "www.officeholidays.com": {"name": "Office Holidays", "type": "other"},
+    "www.qppstudio.net": {"name": "QPP Studio", "type": "other"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "The fixed days come from the calendar of the ministry for 2022, the last one on its site. It calls these full holidays.", "look_again": null},
+    {"kind": "weak_source", "text": "2026: a circular was found only for Easter. The days of the two Eids and the state funeral of November 13 come from a private calendar that quotes the announcement for the funeral. Calendars differ on whether the second day of Eid al-Adha is for Muslims only.", "look_again": null},
+    {"kind": "may_change", "text": "When a holiday falls on a Sunday, as SPLA Day does in 2027, the Monday may be declared. December 27 was added in 2022.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "January 9 (peace agreement), March 8, the birthday of the Prophet and other days that the ministry lists as observed only"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://mol.gov.ss/sites/default/files/2022-10/Public%20Holidays%20Calendar%202022.pdf",
+        "https://mol.gov.ss/circulars-and-other-documents/public-holiday-notice-easter-holiday-celebration-friday-3rd-april",
+        "https://www.officeholidays.com/countries/south-sudan/2026",
+        "https://www.officeholidays.com/holidays/south-sudan/state-funeral-of-general-yanga"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-04", "name": "Holy Saturday"},
+        {"date": "2026-04-05", "name": "Easter Sunday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-16", "name": "SPLA Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2026-07-09", "name": "Independence Day"},
+        {"date": "2026-07-30", "name": "Martyrs' Day"},
+        {"date": "2026-11-13", "name": "State funeral of General Joseph Lagu Yanga (one time only)"},
+        {"date": "2026-12-24", "name": "Christmas Holiday (December 24)"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Christmas Holiday (December 26)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday (2nd day)"}
+      ],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://mol.gov.ss/sites/default/files/2022-10/Public%20Holidays%20Calendar%202022.pdf",
+        "https://www.qppstudio.net/publicholidays2027/south_sudan.htm"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-27", "name": "Holy Saturday"},
+        {"date": "2027-03-28", "name": "Easter Sunday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha; SPLA Day"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-07-09", "name": "Independence Day"},
+        {"date": "2027-07-30", "name": "Martyrs' Day"},
+        {"date": "2027-12-24", "name": "Christmas Holiday (December 24)"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Christmas Holiday (December 26)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://mol.gov.ss/sites/default/files/2022-10/Public%20Holidays%20Calendar%202022.pdf",
+        "https://www.qppstudio.net/publicholidays2027/south_sudan.htm"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-15", "name": "Holy Saturday"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-16", "name": "SPLA Day"},
+        {"date": "2028-07-09", "name": "Independence Day"},
+        {"date": "2028-07-30", "name": "Martyrs' Day"},
+        {"date": "2028-12-24", "name": "Christmas Holiday (December 24)"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Christmas Holiday (December 26)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2028-02-27"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2028-02-28"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2028-05-06"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://mol.gov.ss/sites/default/files/2022-10/Public%20Holidays%20Calendar%202022.pdf",
+        "https://www.qppstudio.net/publicholidays2027/south_sudan.htm"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-03-31", "name": "Holy Saturday"},
+        {"date": "2029-04-01", "name": "Easter Sunday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-16", "name": "SPLA Day"},
+        {"date": "2029-07-09", "name": "Independence Day"},
+        {"date": "2029-07-30", "name": "Martyrs' Day"},
+        {"date": "2029-12-24", "name": "Christmas Holiday (December 24)"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Christmas Holiday (December 26)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2029-02-15"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2029-02-16"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2029-04-25"}
+      ]
+    }
+  }
+}

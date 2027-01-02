@@ -1,0 +1,149 @@
+{
+  "country": "SC",
+  "name": "Seychelles",
+  "authority": "Public Holidays Act (Cap. 195); Department of Public Administration",
+  "note": "When a holiday falls on a Sunday, the next Monday is a holiday too. One on a Saturday is not moved. The president may declare further days.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [12, 1], "where": "https://www.dpa.gov.sc/public-holidays", "what": "The list for the new year"},
+    {"when": "before_event", "months": [1, 6, 10], "where": "https://www.dpa.gov.sc/", "what": "A circular that declares a one-time public holiday"}
+  ],
+  "pages": [
+    {"url": "https://www.dpa.gov.sc/public-holidays", "find": "(?i)(mon|tue|wed|thu|fri|sat|sun) \\d\\d \\w+", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.dpa.gov.sc": {"name": "Department of Public Administration", "type": "government"},
+    "www.officeholidays.com": {"name": "Office Holidays", "type": "other"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The act itself could not be opened: the legal site refuses programs and the page of the central bank did not answer. The Monday rule was read on a private calendar; the official list for 2027 does not print August 16.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Easter Sunday"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.dpa.gov.sc/public-holidays",
+        "https://www.dpa.gov.sc/sites/default/files/documents/CIRCULAR%20NO.05%20OF%202026%20-%20DECLARATION%20OF%20PUBLIC%20HOLIDAY%20ON%2030TH%20JUNE%202026.pdf",
+        "https://www.officeholidays.com/countries/seychelles/2026"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday (2nd day)"},
+        {"date": "2026-02-01", "name": "Abolition of Slavery Day"},
+        {"date": "2026-02-02", "name": "Abolition of Slavery Day (in lieu)"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-04", "name": "Easter Saturday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-06-04", "name": "Corpus Christi"},
+        {"date": "2026-06-18", "name": "Constitution Day"},
+        {"date": "2026-06-29", "name": "Independence (National) Day"},
+        {"date": "2026-06-30", "name": "Public holiday after Independence Day (one time only)"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-11-02", "name": "All Saints' Day (in lieu)"},
+        {"date": "2026-12-08", "name": "Immaculate Conception"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.dpa.gov.sc/public-holidays",
+        "https://www.officeholidays.com/guide/seychelles"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "New Year Holiday (2nd day)"},
+        {"date": "2027-02-01", "name": "Abolition of Slavery Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-27", "name": "Easter Saturday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-27", "name": "Corpus Christi"},
+        {"date": "2027-06-18", "name": "Constitution Day"},
+        {"date": "2027-06-29", "name": "Independence (National) Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-08-16", "name": "Assumption Day (in lieu)"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-08", "name": "Immaculate Conception"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.dpa.gov.sc/public-holidays",
+        "https://www.officeholidays.com/guide/seychelles"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-02", "name": "New Year Holiday (2nd day)"},
+        {"date": "2028-01-03", "name": "New Year Holiday (2nd day) (in lieu)"},
+        {"date": "2028-02-01", "name": "Abolition of Slavery Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-15", "name": "Easter Saturday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-15", "name": "Corpus Christi"},
+        {"date": "2028-06-18", "name": "Constitution Day"},
+        {"date": "2028-06-19", "name": "Constitution Day (in lieu)"},
+        {"date": "2028-06-29", "name": "Independence (National) Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-12-08", "name": "Immaculate Conception"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.dpa.gov.sc/public-holidays",
+        "https://www.officeholidays.com/guide/seychelles"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "New Year Holiday (2nd day)"},
+        {"date": "2029-02-01", "name": "Abolition of Slavery Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-03-31", "name": "Easter Saturday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-31", "name": "Corpus Christi"},
+        {"date": "2029-06-18", "name": "Constitution Day"},
+        {"date": "2029-06-29", "name": "Independence (National) Day"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-12-08", "name": "Immaculate Conception"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
