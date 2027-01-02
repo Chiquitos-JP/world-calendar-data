@@ -1,0 +1,178 @@
+{
+  "country": "CL",
+  "name": "Chile",
+  "authority": "Ley 2.977 and the laws that change it (Biblioteca del Congreso Nacional)",
+  "note": "Each holiday has its own law. June 29 and October 12 move to the Monday of the same week from Tuesday, Wednesday or Thursday, and to the next Monday from Friday. October 31 moves to a Friday from Tuesday or Wednesday. A day is added around September 18 and 19 in some years, and on January 2 when January 1 is a Sunday.",
+  "next_year_by": 11,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://www.bcn.cl/leychile/navegar?idLey=2977", "what": "New laws on holidays. Congress sometimes adds a single day for one year, often in September"},
+    {"when": "yearly", "months": [11], "where": "https://www.feriados.cl/", "what": "A list of the next year that cites the law of each day, for comparison"}
+  ],
+  "pages": [
+    {"url": "https://www.feriados.cl/leyes.php", "find": "^\\d{1,2}\\.\\d{3}$", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.bcn.cl": {"name": "Biblioteca del Congreso Nacional, Ley Chile", "type": "law"},
+    "www.dt.gob.cl": {"name": "Dirección del Trabajo", "type": "government"}
+  },
+  "issues": [
+    {"kind": "watch_by_hand", "text": "Ley Chile draws the text of a law by script: it opens in a browser, not for a program.", "look_again": null},
+    {"kind": "may_change", "text": "The Day of Indigenous Peoples is the day of the winter solstice, June 20 or 21 in Chilean time. It was worked out here and agrees with two calendars.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "June 7 in Arica y Parinacota; August 20 in Chillán and Chillán Viejo"},
+    {"kind": "weekend_only", "text": "Days of national elections, which are holidays by law and fall on a Sunday"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.dt.gob.cl/legislacion/1611/w3-article-126661.html",
+        "https://www.bcn.cl/leychile/navegar?idLey=2977",
+        "https://www.bcn.cl/leychile/navegar?idLey=19668",
+        "https://www.bcn.cl/leychile/navegar?idLey=20148",
+        "https://www.bcn.cl/leychile/navegar?idLey=20215",
+        "https://www.bcn.cl/leychile/navegar?idLey=20299",
+        "https://www.bcn.cl/leychile/navegar?idLey=20983",
+        "https://www.bcn.cl/leychile/navegar?idLey=21357"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-04", "name": "Holy Saturday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-21", "name": "Navy Day"},
+        {"date": "2026-06-21", "name": "National Day of Indigenous Peoples"},
+        {"date": "2026-06-29", "name": "Saint Peter and Saint Paul"},
+        {"date": "2026-07-16", "name": "Our Lady of Mount Carmel"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-09-18", "name": "Independence Day"},
+        {"date": "2026-09-19", "name": "Army Day"},
+        {"date": "2026-10-12", "name": "Day of the Encounter of Two Worlds"},
+        {"date": "2026-10-31", "name": "Day of the Evangelical and Protestant Churches"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-12-08", "name": "Immaculate Conception"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.dt.gob.cl/legislacion/1611/w3-article-126661.html",
+        "https://www.bcn.cl/leychile/navegar?idLey=2977",
+        "https://www.bcn.cl/leychile/navegar?idLey=19668",
+        "https://www.bcn.cl/leychile/navegar?idLey=20148",
+        "https://www.bcn.cl/leychile/navegar?idLey=20215",
+        "https://www.bcn.cl/leychile/navegar?idLey=20299",
+        "https://www.bcn.cl/leychile/navegar?idLey=20983",
+        "https://www.bcn.cl/leychile/navegar?idLey=21357"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-27", "name": "Holy Saturday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-21", "name": "Navy Day"},
+        {"date": "2027-06-21", "name": "National Day of Indigenous Peoples"},
+        {"date": "2027-06-28", "name": "Saint Peter and Saint Paul"},
+        {"date": "2027-07-16", "name": "Our Lady of Mount Carmel"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-09-17", "name": "Additional National Holiday"},
+        {"date": "2027-09-18", "name": "Independence Day"},
+        {"date": "2027-09-19", "name": "Army Day"},
+        {"date": "2027-10-11", "name": "Day of the Encounter of Two Worlds"},
+        {"date": "2027-10-31", "name": "Day of the Evangelical and Protestant Churches"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-08", "name": "Immaculate Conception"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.dt.gob.cl/legislacion/1611/w3-article-126661.html",
+        "https://www.bcn.cl/leychile/navegar?idLey=2977",
+        "https://www.bcn.cl/leychile/navegar?idLey=19668",
+        "https://www.bcn.cl/leychile/navegar?idLey=20148",
+        "https://www.bcn.cl/leychile/navegar?idLey=20215",
+        "https://www.bcn.cl/leychile/navegar?idLey=20299",
+        "https://www.bcn.cl/leychile/navegar?idLey=20983",
+        "https://www.bcn.cl/leychile/navegar?idLey=21357"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-15", "name": "Holy Saturday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-21", "name": "Navy Day"},
+        {"date": "2028-06-20", "name": "National Day of Indigenous Peoples"},
+        {"date": "2028-06-26", "name": "Saint Peter and Saint Paul"},
+        {"date": "2028-07-16", "name": "Our Lady of Mount Carmel"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-09-18", "name": "Independence Day"},
+        {"date": "2028-09-19", "name": "Army Day"},
+        {"date": "2028-10-09", "name": "Day of the Encounter of Two Worlds"},
+        {"date": "2028-10-27", "name": "Day of the Evangelical and Protestant Churches"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-12-08", "name": "Immaculate Conception"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.dt.gob.cl/legislacion/1611/w3-article-126661.html",
+        "https://www.bcn.cl/leychile/navegar?idLey=2977",
+        "https://www.bcn.cl/leychile/navegar?idLey=19668",
+        "https://www.bcn.cl/leychile/navegar?idLey=20148",
+        "https://www.bcn.cl/leychile/navegar?idLey=20215",
+        "https://www.bcn.cl/leychile/navegar?idLey=20299",
+        "https://www.bcn.cl/leychile/navegar?idLey=20983",
+        "https://www.bcn.cl/leychile/navegar?idLey=21357"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-03-31", "name": "Holy Saturday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-21", "name": "Navy Day"},
+        {"date": "2029-06-20", "name": "National Day of Indigenous Peoples"},
+        {"date": "2029-07-02", "name": "Saint Peter and Saint Paul"},
+        {"date": "2029-07-16", "name": "Our Lady of Mount Carmel"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-09-17", "name": "Additional National Holiday"},
+        {"date": "2029-09-18", "name": "Independence Day"},
+        {"date": "2029-09-19", "name": "Army Day"},
+        {"date": "2029-10-15", "name": "Day of the Encounter of Two Worlds"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-11-02", "name": "Day of the Evangelical and Protestant Churches"},
+        {"date": "2029-12-08", "name": "Immaculate Conception"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

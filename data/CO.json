@@ -1,0 +1,159 @@
+{
+  "country": "CO",
+  "name": "Colombia",
+  "authority": "Ley 51 de 1983; Ley 2578 de 2026",
+  "note": "Ten holidays of law 51 and the one of law 2578 are kept on the next Monday when they do not fall on a Monday. Law 2578 added July 9 from 2026 on. The others stay on their date, also on a weekend.",
+  "next_year_by": 11,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4954", "what": "Changes to law 51, and the decision of the Constitutional Court on the holiday of July 9"}
+  ],
+  "pages": [
+    {"url": "https://www.buk.co/blog/calendario-festivos-2027-colombia", "find": "2578|Corte Constitucional", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.funcionpublica.gov.co": {"name": "Función Pública, Gestor Normativo", "type": "law"},
+    "www.apccolombia.gov.co": {"name": "APC Colombia (text of SUIN-Juriscol, Ministry of Justice)", "type": "law"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "A complaint against article 6 of law 2578, which made July 9 a holiday, is before the Constitutional Court. No ruling was found by January 2, 2027.", "look_again": "2027-05-01"}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "first mon from 01-06", "name": "Epiphany"}, {"day": "first mon from 03-19", "name": "Saint Joseph's Day"}, {"day": "easter-3", "name": "Maundy Thursday"}, {"day": "easter-2", "name": "Good Friday"}, {"day": "05-01", "name": "Labour Day"}, {"day": "easter+43", "name": "Ascension Day"}, {"day": "easter+64", "name": "Corpus Christi"}, {"day": "easter+71", "name": "Sacred Heart"}, {"day": "first mon from 06-29", "name": "Saint Peter and Saint Paul"}, {"day": "first mon from 07-09", "name": "Our Lady of the Rosary of Chiquinquirá"}, {"day": "07-20", "name": "Independence Day"}, {"day": "08-07", "name": "Battle of Boyacá"}, {"day": "first mon from 08-15", "name": "Assumption Day"}, {"day": "first mon from 10-12", "name": "Columbus Day"}, {"day": "first mon from 11-01", "name": "All Saints' Day"}, {"day": "first mon from 11-11", "name": "Independence of Cartagena"}, {"day": "12-08", "name": "Immaculate Conception"}, {"day": "12-25", "name": "Christmas Day"}],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4954",
+        "https://www.apccolombia.gov.co/sites/default/files/2026-06/LEY%202578%20DE%202026%20-%20Colombia%20_%20SUIN%20Juriscol.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-12", "name": "Epiphany"},
+        {"date": "2026-03-23", "name": "Saint Joseph's Day"},
+        {"date": "2026-04-02", "name": "Maundy Thursday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-18", "name": "Ascension Day"},
+        {"date": "2026-06-08", "name": "Corpus Christi"},
+        {"date": "2026-06-15", "name": "Sacred Heart"},
+        {"date": "2026-06-29", "name": "Saint Peter and Saint Paul"},
+        {"date": "2026-07-13", "name": "Our Lady of the Rosary of Chiquinquirá"},
+        {"date": "2026-07-20", "name": "Independence Day"},
+        {"date": "2026-08-07", "name": "Battle of Boyacá"},
+        {"date": "2026-08-17", "name": "Assumption Day"},
+        {"date": "2026-10-12", "name": "Columbus Day"},
+        {"date": "2026-11-02", "name": "All Saints' Day"},
+        {"date": "2026-11-16", "name": "Independence of Cartagena"},
+        {"date": "2026-12-08", "name": "Immaculate Conception"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4954",
+        "https://www.apccolombia.gov.co/sites/default/files/2026-06/LEY%202578%20DE%202026%20-%20Colombia%20_%20SUIN%20Juriscol.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-11", "name": "Epiphany"},
+        {"date": "2027-03-22", "name": "Saint Joseph's Day"},
+        {"date": "2027-03-25", "name": "Maundy Thursday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-10", "name": "Ascension Day"},
+        {"date": "2027-05-31", "name": "Corpus Christi"},
+        {"date": "2027-06-07", "name": "Sacred Heart"},
+        {"date": "2027-07-05", "name": "Saint Peter and Saint Paul"},
+        {"date": "2027-07-12", "name": "Our Lady of the Rosary of Chiquinquirá"},
+        {"date": "2027-07-20", "name": "Independence Day"},
+        {"date": "2027-08-07", "name": "Battle of Boyacá"},
+        {"date": "2027-08-16", "name": "Assumption Day"},
+        {"date": "2027-10-18", "name": "Columbus Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-11-15", "name": "Independence of Cartagena"},
+        {"date": "2027-12-08", "name": "Immaculate Conception"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4954",
+        "https://www.apccolombia.gov.co/sites/default/files/2026-06/LEY%202578%20DE%202026%20-%20Colombia%20_%20SUIN%20Juriscol.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-10", "name": "Epiphany"},
+        {"date": "2028-03-20", "name": "Saint Joseph's Day"},
+        {"date": "2028-04-13", "name": "Maundy Thursday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-29", "name": "Ascension Day"},
+        {"date": "2028-06-19", "name": "Corpus Christi"},
+        {"date": "2028-06-26", "name": "Sacred Heart"},
+        {"date": "2028-07-03", "name": "Saint Peter and Saint Paul"},
+        {"date": "2028-07-10", "name": "Our Lady of the Rosary of Chiquinquirá"},
+        {"date": "2028-07-20", "name": "Independence Day"},
+        {"date": "2028-08-07", "name": "Battle of Boyacá"},
+        {"date": "2028-08-21", "name": "Assumption Day"},
+        {"date": "2028-10-16", "name": "Columbus Day"},
+        {"date": "2028-11-06", "name": "All Saints' Day"},
+        {"date": "2028-11-13", "name": "Independence of Cartagena"},
+        {"date": "2028-12-08", "name": "Immaculate Conception"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4954",
+        "https://www.apccolombia.gov.co/sites/default/files/2026-06/LEY%202578%20DE%202026%20-%20Colombia%20_%20SUIN%20Juriscol.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-08", "name": "Epiphany"},
+        {"date": "2029-03-19", "name": "Saint Joseph's Day"},
+        {"date": "2029-03-29", "name": "Maundy Thursday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-14", "name": "Ascension Day"},
+        {"date": "2029-06-04", "name": "Corpus Christi"},
+        {"date": "2029-06-11", "name": "Sacred Heart"},
+        {"date": "2029-07-02", "name": "Saint Peter and Saint Paul"},
+        {"date": "2029-07-09", "name": "Our Lady of the Rosary of Chiquinquirá"},
+        {"date": "2029-07-20", "name": "Independence Day"},
+        {"date": "2029-08-07", "name": "Battle of Boyacá"},
+        {"date": "2029-08-20", "name": "Assumption Day"},
+        {"date": "2029-10-15", "name": "Columbus Day"},
+        {"date": "2029-11-05", "name": "All Saints' Day"},
+        {"date": "2029-11-12", "name": "Independence of Cartagena"},
+        {"date": "2029-12-08", "name": "Immaculate Conception"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
