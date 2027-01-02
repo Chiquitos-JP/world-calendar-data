@@ -15,7 +15,7 @@
     "lawphil.net": {"name": "Lawphil Project (copies of proclamations)", "type": "law_copy"}
   },
   "issues": [
-    {"kind": "may_change", "text": "2028: Republic Act 9492 moves several holidays to the nearest Monday, but the yearly proclamations kept the day itself. Days that are not a Monday in 2028 wait for the proclamation.", "look_again": null},
+    {"kind": "may_change", "text": "2028: Republic Act 9492 moves several holidays to the nearest Monday, and holidays on a Wednesday or Sunday to a Monday, but the yearly proclamations kept the day itself. Every day that the law could move in 2028 waits for the proclamation.", "look_again": null},
     {"kind": "missing_day", "text": "2027: Eid'l Fitr (around March 10) is not proclaimed yet.", "look_again": "2027-03-01"},
     {"kind": "missing_day", "text": "2027: Eid'l Adha (around May 17) is not proclaimed yet.", "look_again": "2027-05-10"},
     {"kind": "weak_source", "text": "Proclamations were read on a copy; the Official Gazette refuses automated reading.", "look_again": null}
@@ -113,10 +113,8 @@
         {"date": "2028-06-12", "name": "Independence Day"},
         {"date": "2028-08-21", "name": "Ninoy Aquino Day"},
         {"date": "2028-08-28", "name": "National Heroes Day"},
-        {"date": "2028-11-01", "name": "All Saints' Day"},
         {"date": "2028-12-08", "name": "Feast of the Immaculate Conception of Mary"},
-        {"date": "2028-12-25", "name": "Christmas Day"},
-        {"date": "2028-12-31", "name": "Last Day of the Year"}
+        {"date": "2028-12-25", "name": "Christmas Day"}
       ],
       "working_days": [],
       "may_move": [],
@@ -125,10 +123,12 @@
         {"name": "Araw ng Kagitingan", "expected": "2028-04-09"},
         {"name": "Black Saturday", "expected": "2028-04-15"},
         {"name": "National Elections", "expected": "2028-05-08"},
+        {"name": "All Saints' Day", "expected": "2028-11-01"},
         {"name": "All Souls' Day", "expected": "2028-11-02"},
         {"name": "Bonifacio Day", "expected": "2028-11-30"},
         {"name": "Christmas Eve", "expected": "2028-12-24"},
         {"name": "Rizal Day", "expected": "2028-12-30"},
+        {"name": "Last Day of the Year", "expected": "2028-12-31"},
         {"name": "Eid'l Fitr", "expected": null},
         {"name": "Eid'l Adha", "expected": null}
       ]
