@@ -128,6 +128,10 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
   "holiday" in the country's language before settling for the press: Bangladesh's later notices were all there.
 - A yearly list on the site of a ministry may be a scan. Turn the page into a picture and read it; then look for the later
   notices, which win over the list (Pakistan 2026: all four Islamic holidays differ from the list of January).
+- When a ministry's site does not answer, another arm of the state may hold the same thing: the search page of the official
+  gazette lists every decree that gives a day off, and the ministry in charge of tourism may print a calendar for years ahead (Ecuador).
+- A law may hold a holiday that comes only once in some years, which yearly lists do not warn of (Panama: the day a president
+  takes office, next on July 1, 2029). Read the article to its end.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).
