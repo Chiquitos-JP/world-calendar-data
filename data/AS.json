@@ -18,7 +18,7 @@
     "www.americansamoa.gov": {"name": "American Samoa Government", "type": "government"}
   },
   "issues": [
-    {"kind": "missing_day", "text": "Press search results say that offices also closed on Thursday, April 16, 2026 for Flag Day. No memorandum was found on the official list, so the day is left out.", "look_again": null},
+    {"kind": "missing_day", "text": "Press search results say that offices also closed on Thursday, April 16, 2026 for Flag Day. No memorandum was found on the official list, so the day is open.", "look_again": "2027-03-01"},
     {"kind": "weak_source", "text": "Memorial Day and Flag Day 2026 follow from the law. No memorandum for them was found on the official list.", "look_again": null},
     {"kind": "may_change", "text": "Flag Day 2027 is a Saturday. The regulation gives Friday, April 16. In 2021 the government took the Monday after.", "look_again": "2027-04-01"}
   ],
@@ -30,7 +30,7 @@
   "years": {
     "2026": {
       "status": "official",
-      "state": "confirmed",
+      "state": "partial",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.americansamoa.gov/generalmemorandums",
@@ -65,7 +65,9 @@
       ],
       "working_days": [],
       "may_move": [],
-      "pending": []
+      "pending": [
+        {"name": "Day off on April 16, 2026 (Flag Day), by press reports", "expected": null}
+      ]
     },
     "2027": {
       "status": "computed",

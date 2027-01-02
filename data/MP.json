@@ -18,7 +18,7 @@
   },
   "issues": [
     {"kind": "source_not_opened", "text": "The yearly memorandum with the list of legal holidays was not opened. The site of the governor refuses programs.", "look_again": null},
-    {"kind": "missing_day", "text": "January 2, 2026: the Board of Nursing was closed. Whether the whole government had leave was not confirmed, so the day is left out.", "look_again": null},
+    {"kind": "missing_day", "text": "January 2, 2026: the Board of Nursing was closed. Whether the whole government had leave was not confirmed, so the day is open.", "look_again": "2027-03-01"},
     {"kind": "may_change", "text": "Election day 2028 is a legal holiday by law. Its date was worked out. A runoff would be a further holiday.", "look_again": null}
   ],
   "not_included": [
@@ -30,7 +30,7 @@
   "years": {
     "2026": {
       "status": "official",
-      "state": "confirmed",
+      "state": "partial",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.cnmilaw.org/pdf/cmc_section/T1/311.pdf",
@@ -66,7 +66,9 @@
       ],
       "working_days": [],
       "may_move": [],
-      "pending": []
+      "pending": [
+        {"name": "Administrative leave on January 2, 2026", "expected": null}
+      ]
     },
     "2027": {
       "status": "computed",

@@ -97,6 +97,11 @@ Each rule has a number, the reason, and how it is kept.
     year stays `provisional`. `scripts/check.py` works this out from the types in `publishers`. (Found in review, 2027-01-02:
     Senegal 2026 was `confirmed` on payroll sites and news.)
 
+23. **An open question about a day keeps its year open.** When something points to a day off but no notice confirms it, put the
+    day in `pending` and set `look_again`. A line in `issues` alone does not reach those who read only `state`.
+    *Why:* the year said `confirmed` while its own notes said a day might be missing. (Found in review, 2027-01-03: American
+    Samoa 2026 and the U.S. Virgin Islands 2027.)
+
 ## For readers of the data
 
 Fetch only the countries you need, one file each. If a file cannot be fetched or parsed, keep your last good copy of
