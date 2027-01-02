@@ -104,7 +104,7 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
 - `publishers.type`: `government`, `law` (an official legal publication), `law_copy` (a copy kept by someone else),
   `public_body`, `news`, `other`
 - `issues.kind`: `weak_source`, `source_not_opened`, `missing_day`, `may_change`, `no_shared_date`, `no_yearly_list`,
-  `address_changes`, `watch_by_hand` (no page that a machine can read, or not reliably). `look_again` is a date, or null when no day is known
+  `address_changes`, `watch_by_hand` (no page that a machine can read, or not reliably), `suspended` (holidays that are not days off for now; only then may a year have none). `look_again` is a date, or null when no day is known
 - `not_included.kind`: `regional`, `half_day`, `public_employees`, `optional`, `collective_leave`, `weekend_only`,
   `observed` (replacement days), `sector` (banks, some companies)
 
@@ -135,6 +135,10 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
 - A country may count its year from another month. Nepal's list runs from mid-April to mid-April, so one of our years needs two
   lists, and a calendar made from only one of them misses days (January to March).
 - A decree that gives extra days may cover public bodies only (Georgia, January). Read whom it names before adding the days.
+- A law may be rewritten while news reports still tell of an earlier draft (Armenia, July 2026: days of remembrance that were said
+  to become days off). Read the text that was signed, and give the address of its newest version.
+- Most calendars list the holidays of Ukraine, but under martial law none of them is a day off. Check after every prolongation.
+- A page drawn by a script looks empty to a program (Myanmar). Open it in a browser before calling it empty.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).

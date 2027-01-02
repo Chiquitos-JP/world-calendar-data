@@ -1,0 +1,207 @@
+{
+  "country": "MM",
+  "name": "Myanmar",
+  "authority": "ပြည်ထောင်စုအစိုးရ; State Gazette",
+  "note": "Days off for offices, under section 25 of the Negotiable Instruments Act. Holidays on a weekend are not replaced. A working day between two holidays may be off, and a Saturday becomes a working day for it.",
+  "next_year_by": 12,
+  "recheck_days": 60,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "declared_days", "working_day_swaps"]},
+  "watch": [
+    {"when": "yearly", "months": [10, 11, 12], "where": "https://evisa.moip.gov.mm/notice/public-holiday", "what": "The list for the next year and its replacement workdays (announced at the end of October 2026 for 2027)"},
+    {"when": "before_event", "months": [5, 10, 11], "where": "https://www.moi.gov.mm/news", "what": "Notices on Eid al-Adha and Deepavali, and on changed replacement workdays"}
+  ],
+  "pages": [],
+  "publishers": {
+    "evisa.moip.gov.mm": {"name": "Ministry of Immigration and Population (eVisa)", "type": "government"},
+    "mewashingtondc.org": {"name": "Embassy of Myanmar, Washington, D.C.", "type": "government"},
+    "www.moi.gov.mm": {"name": "Ministry of Information", "type": "government"},
+    "www.scbmm.com": {"name": "Siam Commercial Bank Myanmar", "type": "other"},
+    "www.myanmarlabournews.com": {"name": "Myanmar Labour News", "type": "news"},
+    "www.thestar.com.my": {"name": "The Star", "type": "news"},
+    "news-eleven.com": {"name": "Eleven Media", "type": "news"}
+  },
+  "issues": [
+    {"kind": "watch_by_hand", "text": "A script draws the page with the list, so the program cannot read it. Look by hand from the end of October.", "look_again": "2027-10-31"},
+    {"kind": "weak_source", "text": "2026: the list of the embassy leaves out days on a weekend; those and the two replacement workdays come from the page of a bank. Another calendar puts the February one on Sunday, February 22. Eid al-Adha was not in the yearly list, and its notice was not found.", "look_again": null},
+    {"kind": "weak_source", "text": "2027: two news reports of the gazette put Chinese New Year on February 7; the eVisa page says February 6. Both are on a weekend. The eVisa page also names Eid al-Fitr where the gazette has Eid al-Adha.", "look_again": null},
+    {"kind": "missing_day", "text": "No notice for Deepavali 2026 was found. Other calendars put it on Sunday, November 8.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "Holidays of banks, which are announced apart"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "some", "waits_for": "The yearly list in the gazette; Eid al-Adha and Deepavali are announced on their own"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://mewashingtondc.org/wp-content/uploads/2025/10/Holiday-list-2026.pdf",
+        "https://www.moi.gov.mm/news/78592",
+        "https://www.scbmm.com/en/about-us/national-holiday",
+        "https://www.myanmarlabournews.com/en/posts/there-will-be-32-public-holidays-in-2026"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday"},
+        {"date": "2026-01-04", "name": "Independence Day"},
+        {"date": "2026-02-12", "name": "Union Day"},
+        {"date": "2026-02-13", "name": "Union Day Holiday"},
+        {"date": "2026-02-16", "name": "Chinese New Year Holiday (in place of February 21)"},
+        {"date": "2026-02-17", "name": "Chinese New Year"},
+        {"date": "2026-03-02", "name": "Peasants' Day; Full Moon Day of Tabaung"},
+        {"date": "2026-03-27", "name": "Armed Forces Day"},
+        {"date": "2026-04-11", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2026-04-12", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2026-04-13", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2026-04-14", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2026-04-15", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2026-04-16", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2026-04-17", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2026-04-18", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2026-04-19", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2026-04-30", "name": "Full Moon Day of Kason"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-28", "name": "Eid al-Adha"},
+        {"date": "2026-07-19", "name": "Martyrs' Day"},
+        {"date": "2026-07-29", "name": "Full Moon Day of Waso"},
+        {"date": "2026-10-25", "name": "Thadingyut Holiday"},
+        {"date": "2026-10-26", "name": "Full Moon Day of Thadingyut"},
+        {"date": "2026-10-27", "name": "Thadingyut Holiday"},
+        {"date": "2026-11-23", "name": "Tazaungdaing Holiday"},
+        {"date": "2026-11-24", "name": "Full Moon Day of Tazaungmone"},
+        {"date": "2026-12-04", "name": "National Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [
+        "2026-01-10",
+        "2026-02-21"
+      ],
+      "may_move": [],
+      "pending": [
+        {"name": "Deepavali", "expected": null}
+      ]
+    },
+    "2027": {
+      "status": "official",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://evisa.moip.gov.mm/notice/public-holiday",
+        "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/31/myanmar-to-have-34-public-holidays-in-2027-including-nine-day-thingyan-break",
+        "https://news-eleven.com/article/316524"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-04", "name": "Independence Day"},
+        {"date": "2027-01-08", "name": "Karen New Year"},
+        {"date": "2027-02-07", "name": "Chinese New Year"},
+        {"date": "2027-02-12", "name": "Union Day"},
+        {"date": "2027-03-01", "name": "Peasants' Day Holiday (in place of March 6)"},
+        {"date": "2027-03-02", "name": "Peasants' Day"},
+        {"date": "2027-03-22", "name": "Full Moon Day of Tabaung"},
+        {"date": "2027-03-27", "name": "Armed Forces Day"},
+        {"date": "2027-04-10", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2027-04-11", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2027-04-12", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2027-04-13", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2027-04-14", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2027-04-15", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2027-04-16", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2027-04-17", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2027-04-18", "name": "Thingyan (Myanmar New Year)"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-20", "name": "Full Moon Day of Kason"},
+        {"date": "2027-05-21", "name": "Kason Holiday (in place of May 29)"},
+        {"date": "2027-07-18", "name": "Full Moon Day of Waso"},
+        {"date": "2027-07-19", "name": "Martyrs' Day"},
+        {"date": "2027-10-14", "name": "Thadingyut Holiday"},
+        {"date": "2027-10-15", "name": "Full Moon Day of Thadingyut"},
+        {"date": "2027-10-16", "name": "Thadingyut Holiday"},
+        {"date": "2027-11-13", "name": "Full Moon Day of Tazaungmone"},
+        {"date": "2027-11-22", "name": "National Day Holiday (in place of November 27)"},
+        {"date": "2027-11-23", "name": "National Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-27", "name": "Karen New Year Holiday"},
+        {"date": "2027-12-28", "name": "Karen New Year"}
+      ],
+      "working_days": [
+        "2027-03-06",
+        "2027-05-29",
+        "2027-11-27"
+      ],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Adha", "expected": "2027-05-17"},
+        {"name": "Deepavali", "expected": null}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://evisa.moip.gov.mm/notice/public-holiday"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-04", "name": "Independence Day"},
+        {"date": "2028-02-12", "name": "Union Day"},
+        {"date": "2028-03-02", "name": "Peasants' Day"},
+        {"date": "2028-03-27", "name": "Armed Forces Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-07-19", "name": "Martyrs' Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Chinese New Year", "expected": "2028-01-26"},
+        {"name": "Full Moon Day of Tabaung", "expected": null},
+        {"name": "Thingyan (Myanmar New Year, about nine days)", "expected": "2028-04-13"},
+        {"name": "Full Moon Day of Kason", "expected": null},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Full Moon Day of Waso", "expected": null},
+        {"name": "Thadingyut (about three days)", "expected": null},
+        {"name": "Deepavali", "expected": null},
+        {"name": "Full Moon Day of Tazaungmone", "expected": null},
+        {"name": "National Day", "expected": null},
+        {"name": "Karen New Year", "expected": null}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://evisa.moip.gov.mm/notice/public-holiday"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-04", "name": "Independence Day"},
+        {"date": "2029-02-12", "name": "Union Day"},
+        {"date": "2029-03-02", "name": "Peasants' Day"},
+        {"date": "2029-03-27", "name": "Armed Forces Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-07-19", "name": "Martyrs' Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Chinese New Year", "expected": "2029-02-13"},
+        {"name": "Full Moon Day of Tabaung", "expected": null},
+        {"name": "Thingyan (Myanmar New Year, about nine days)", "expected": "2029-04-13"},
+        {"name": "Full Moon Day of Kason", "expected": null},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Full Moon Day of Waso", "expected": null},
+        {"name": "Thadingyut (about three days)", "expected": null},
+        {"name": "Deepavali", "expected": null},
+        {"name": "Full Moon Day of Tazaungmone", "expected": null},
+        {"name": "National Day", "expected": null},
+        {"name": "Karen New Year", "expected": null}
+      ]
+    }
+  }
+}

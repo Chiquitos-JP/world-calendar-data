@@ -1,0 +1,88 @@
+{
+  "country": "UA",
+  "name": "Ukraine",
+  "authority": "Кодекс законів про працю України, стаття 73; Закон № 2136-IX, стаття 6",
+  "note": "While martial law lasts, public holidays are ordinary working days: nothing is moved from a weekend, and the day before is not shortened. The days that would be off again after it (Article 73): January 1, March 8, Orthodox Easter Sunday, May 1, May 8, Orthodox Pentecost Sunday, June 28, July 15, August 24, October 1 and December 25.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "before_event", "months": [1, 4, 7, 10], "where": "https://www.rada.gov.ua/", "what": "Whether parliament prolongs martial law, every 90 days; the present term ends on January 29, 2027"},
+    {"when": "yearly", "months": [12], "where": "https://www.me.gov.ua/Documents/Print?lang=uk-UA&amp=&id=7ca63edc-a033-4a4e-a29b-9157cb5a69a2", "what": "Article 6 of Law 2136-IX: Article 73 of the Labour Code still does not apply"}
+  ],
+  "pages": [
+    {"url": "https://www.me.gov.ua/Documents/Print?lang=uk-UA&amp=&id=7ca63edc-a033-4a4e-a29b-9157cb5a69a2", "find": "статей 71-73|святкові і неробочі дні", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.me.gov.ua": {"name": "Міністерство економіки, довкілля та сільського господарства України", "type": "government"},
+    "dp.dsp.gov.ua": {"name": "Держпраці (State Labour Service)", "type": "government"},
+    "ipress.ua": {"name": "iPress.ua", "type": "news"},
+    "services.dtkt.ua": {"name": "Дебет-Кредит", "type": "news"}
+  },
+  "issues": [
+    {"kind": "suspended", "text": "Public holidays are not days off while martial law lasts. If it ends, the days of Article 73 come back, and the files for that year must be filled.", "look_again": "2027-01-29"},
+    {"kind": "source_not_opened", "text": "The site of the parliament did not give the text of the laws to a program. Article 6 was read in the comment of the ministry; the list of Article 73 and the term of martial law come from the press.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2026, "by_rule": "some", "waits_for": "The end of martial law"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://dp.dsp.gov.ua/novyny/%D1%89%D0%BE%D0%B4%D0%BE-%D0%B7%D0%B0%D1%81%D1%82%D0%BE%D1%81%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F-%D1%81%D0%B2%D1%8F%D1%82%D0%BA%D0%BE%D0%B2%D0%B8%D1%85-%D1%96-%D0%BD%D0%B5%D1%80%D0%BE%D0%B1%D0%BE/",
+        "https://www.me.gov.ua/Documents/Print?lang=uk-UA&amp=&id=7ca63edc-a033-4a4e-a29b-9157cb5a69a2"
+      ],
+      "holidays": [],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.me.gov.ua/Documents/Print?lang=uk-UA&amp=&id=7ca63edc-a033-4a4e-a29b-9157cb5a69a2",
+        "https://ipress.ua/news/rada_prodovzhyla_voiennyy_stan_ta_mobilizatsiyu_do_29_sichnya_2027_roku_391897.html",
+        "https://services.dtkt.ua/catalogues/sviatkovi-ta-neroboci-dn/196-sviatkovi-ta-neroboci-dni-u-2027-roci-povnii-perelik-sviat-v-ukrayini-zgidno-st-73-kzpp"
+      ],
+      "holidays": [],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Public holidays, if martial law ends", "expected": null}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.me.gov.ua/Documents/Print?lang=uk-UA&amp=&id=7ca63edc-a033-4a4e-a29b-9157cb5a69a2"
+      ],
+      "holidays": [],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Public holidays, if martial law ends", "expected": null}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.me.gov.ua/Documents/Print?lang=uk-UA&amp=&id=7ca63edc-a033-4a4e-a29b-9157cb5a69a2"
+      ],
+      "holidays": [],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Public holidays, if martial law ends", "expected": null}
+      ]
+    }
+  }
+}

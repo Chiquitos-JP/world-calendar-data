@@ -1,0 +1,164 @@
+{
+  "country": "BH",
+  "name": "Bahrain",
+  "authority": "HRH the Crown Prince and Prime Minister (circulars)",
+  "note": "A circular closes ministries and public institutions for each holiday, about a week before. Weekends are Friday and Saturday; a holiday that falls on one is given back on the next working day.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "proclamation", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8, 12], "where": "https://www.crownprince.bh/en/?s=holiday", "what": "The circular for each holiday: its days, and the day given back when it falls on Friday or Saturday"},
+    {"when": "yearly", "months": [12], "where": "https://www.cbb.gov.bh/official-bank-holidays/", "what": "The holidays of banks for the next year; expected dates for the Islamic ones"}
+  ],
+  "pages": [
+    {"url": "https://www.crownprince.bh/en/?s=holiday", "find": "(?i)holiday.* circular|circular .*(holiday|Labour Day|birth)", "may_be_empty": false},
+    {"url": "https://www.cbb.gov.bh/official-bank-holidays/", "find": "(?i)^\\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December) 20\\d\\d|Holidays During", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.crownprince.bh": {"name": "HRH the Crown Prince and Prime Minister", "type": "government"},
+    "www.cbb.gov.bh": {"name": "Central Bank of Bahrain", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "Only the New Year holiday of 2027 has a circular. The other days of 2027 come from the list of the central bank, which gives expected dates for the Islamic holidays and no day for Arafah.", "look_again": null},
+    {"kind": "source_not_opened", "text": "The decree that made June 1 a holiday from 2027 (Day of Pledge and Loyalty) was not opened; the list of the central bank has the day.", "look_again": null},
+    {"kind": "no_shared_date", "text": "Private companies follow the labour law, which was not opened. They may give fewer days, such as no day for Arafah.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2026, "by_rule": "some", "waits_for": "The circular for each holiday, and the moon for the Islamic ones"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.crownprince.bh/en/news/94554/",
+        "https://www.crownprince.bh/en/news/98541/",
+        "https://www.crownprince.bh/en/news/99042/",
+        "https://www.crownprince.bh/en/news/99563/",
+        "https://www.crownprince.bh/en/news/99992/",
+        "https://www.crownprince.bh/en/news/100053/",
+        "https://www.crownprince.bh/en/news/100779/",
+        "https://www.crownprince.bh/en/news/105309/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-23", "name": "Day off for Eid al-Fitr"},
+        {"date": "2026-03-24", "name": "Day off for Eid al-Fitr"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-03", "name": "Day off for Labour Day"},
+        {"date": "2026-05-26", "name": "Day of Arafah"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-05-29", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-05-31", "name": "Day off for Eid al-Adha"},
+        {"date": "2026-06-16", "name": "Islamic New Year"},
+        {"date": "2026-06-25", "name": "Ashura"},
+        {"date": "2026-06-26", "name": "Ashura Holiday"},
+        {"date": "2026-06-28", "name": "Day off for Ashura"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"},
+        {"date": "2026-12-16", "name": "National Day"},
+        {"date": "2026-12-17", "name": "National Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.crownprince.bh/en/news/105846/",
+        "https://www.cbb.gov.bh/official-bank-holidays/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-03", "name": "Day off for New Year's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday"},
+        {"date": "2027-06-01", "name": "Day of Pledge and Loyalty"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-06-14", "name": "Ashura"},
+        {"date": "2027-06-15", "name": "Ashura Holiday"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"},
+        {"date": "2027-12-16", "name": "National Day"},
+        {"date": "2027-12-17", "name": "National Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-06-14", "name": "Ashura"},
+        {"date": "2027-06-15", "name": "Ashura Holiday"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"}
+      ],
+      "pending": [
+        {"name": "Day of Arafah", "expected": "2027-05-15"},
+        {"name": "Day off for Labour Day", "expected": "2027-05-02"},
+        {"name": "Day off for National Day", "expected": "2027-12-19"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.cbb.gov.bh/official-bank-holidays/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-01", "name": "Day of Pledge and Loyalty"},
+        {"date": "2028-12-16", "name": "National Day"},
+        {"date": "2028-12-17", "name": "National Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr (three days)", "expected": "2028-02-27"},
+        {"name": "Eid al-Adha (from the day of Arafah)", "expected": "2028-05-04"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Ashura (two days)", "expected": "2028-06-03"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.cbb.gov.bh/official-bank-holidays/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-06-01", "name": "Day of Pledge and Loyalty"},
+        {"date": "2029-12-16", "name": "National Day"},
+        {"date": "2029-12-17", "name": "National Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr (three days)", "expected": "2029-02-15"},
+        {"name": "Eid al-Adha (from the day of Arafah)", "expected": "2029-04-23"},
+        {"name": "Islamic New Year", "expected": "2029-05-15"},
+        {"name": "Ashura (two days)", "expected": "2029-05-24"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}

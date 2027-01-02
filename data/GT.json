@@ -1,0 +1,128 @@
+{
+  "country": "GT",
+  "name": "Guatemala",
+  "authority": "Código de Trabajo, artículo 127; Ley que Promueve el Turismo Interno (Decreto 42-2010)",
+  "note": "For private companies. Army Day (June 30) is taken on a Monday: the one before when it falls on Tuesday or Wednesday, the one after from Thursday to Sunday. May 1 and October 20 stay on their date since the Constitutional Court ruled on it in 2020. Other holidays are not moved from a weekend.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [12], "where": "https://www.mintrabajo.gob.gt/?s=asueto", "what": "Notices of the ministry of labour on days off (asuetos), and whether Article 127 or the law on domestic tourism has changed"}
+  ],
+  "pages": [
+    {"url": "https://www.mintrabajo.gob.gt/?s=asueto", "find": "(?i)asueto|feriado", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.amsclae.gob.gt": {"name": "AMSCLAE, a public authority (copy of the Labour Code)", "type": "government"},
+    "vestex.com.gt": {"name": "VESTEX (copy of the ruling of the Constitutional Court, file 5536-2018)", "type": "law_copy"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "No calendar of the ministry of labour was found. The days follow from the Labour Code, read on the site of another public authority, and from a copy of the court ruling that quotes the law on domestic tourism.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "half_day", "text": "December 24 and 31, from noon"},
+    {"kind": "regional", "text": "The feast day of each town, such as August 15 in Guatemala City"},
+    {"kind": "sector", "text": "Mother's Day (May 10), for working mothers"},
+    {"kind": "public_employees", "text": "Wednesday of Holy Week, from noon"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "easter-3", "name": "Maundy Thursday"}, {"day": "easter-2", "name": "Good Friday"}, {"day": "easter-1", "name": "Holy Saturday"}, {"day": "05-01", "name": "Labour Day"}, {"day": "first mon from 06-28", "name": "Army Day (in place of June 30)"}, {"day": "09-15", "name": "Independence Day"}, {"day": "10-20", "name": "Revolution Day"}, {"day": "11-01", "name": "All Saints' Day"}, {"day": "12-25", "name": "Christmas Day"}],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.amsclae.gob.gt/wp-content/uploads/2026/08/10.-DECRETO-1441-CODIGO-DE-TRABAJO.pdf",
+        "https://vestex.com.gt/wp-content/uploads/2024/10/Sentencia-CC-Ley-Promocion-Turismo-Interno.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-02", "name": "Maundy Thursday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-04", "name": "Holy Saturday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-06-29", "name": "Army Day (in place of June 30)"},
+        {"date": "2026-09-15", "name": "Independence Day"},
+        {"date": "2026-10-20", "name": "Revolution Day"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.amsclae.gob.gt/wp-content/uploads/2026/08/10.-DECRETO-1441-CODIGO-DE-TRABAJO.pdf",
+        "https://vestex.com.gt/wp-content/uploads/2024/10/Sentencia-CC-Ley-Promocion-Turismo-Interno.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-25", "name": "Maundy Thursday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-27", "name": "Holy Saturday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-06-28", "name": "Army Day (in place of June 30)"},
+        {"date": "2027-09-15", "name": "Independence Day"},
+        {"date": "2027-10-20", "name": "Revolution Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.amsclae.gob.gt/wp-content/uploads/2026/08/10.-DECRETO-1441-CODIGO-DE-TRABAJO.pdf",
+        "https://vestex.com.gt/wp-content/uploads/2024/10/Sentencia-CC-Ley-Promocion-Turismo-Interno.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-13", "name": "Maundy Thursday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-15", "name": "Holy Saturday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-07-03", "name": "Army Day (in place of June 30)"},
+        {"date": "2028-09-15", "name": "Independence Day"},
+        {"date": "2028-10-20", "name": "Revolution Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.amsclae.gob.gt/wp-content/uploads/2026/08/10.-DECRETO-1441-CODIGO-DE-TRABAJO.pdf",
+        "https://vestex.com.gt/wp-content/uploads/2024/10/Sentencia-CC-Ley-Promocion-Turismo-Interno.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-29", "name": "Maundy Thursday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-03-31", "name": "Holy Saturday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-07-02", "name": "Army Day (in place of June 30)"},
+        {"date": "2029-09-15", "name": "Independence Day"},
+        {"date": "2029-10-20", "name": "Revolution Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

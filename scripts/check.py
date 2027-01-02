@@ -37,7 +37,7 @@ LATE = {'islamic_dates', 'declared_days', 'law_change', 'working_day_swaps'}
 WHEN = {'yearly', 'before_event', 'always'}
 PUBLISHER = {'government', 'law', 'law_copy', 'public_body', 'news', 'other'}
 ISSUE = {'weak_source', 'source_not_opened', 'missing_day', 'may_change', 'no_shared_date', 'no_yearly_list',
-         'address_changes', 'watch_by_hand'}
+         'address_changes', 'watch_by_hand', 'suspended'}
 LEFT_OUT = {'regional', 'half_day', 'public_employees', 'optional', 'collective_leave', 'weekend_only', 'observed',
             'sector'}
 YEARS_AHEAD = 2  # the files hold the years that the next two years fall in (docs/rules.md, rule 12)
@@ -176,7 +176,8 @@ def problems(code, c):
             if not y['sources']:
                 bad(f'{year} has checked_on but no source')
         days = [h['date'] for h in y['holidays']]
-        if not days:
+        # Only a country whose holidays are suspended (Ukraine under martial law) may have a year without one.
+        if not days and not any(i.get('kind') == 'suspended' for i in c['issues']):
             bad(f'{year} has no holidays')
         for label, dates in (('holidays', days), ('working_days', y['working_days'])):
             if dates != sorted(set(dates)):
