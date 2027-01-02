@@ -8,8 +8,10 @@
   "years": {
     "2026": {
       "status": "computed",
-      "checked_on": null,
-      "sources": [],
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates"
+      ],
       "holidays": [
         {"date": "2026-01-01", "name": "New Year's Day"},
         {"date": "2026-01-02", "name": "Day after New Year's Day"},
@@ -27,8 +29,10 @@
     },
     "2027": {
       "status": "computed",
-      "checked_on": null,
-      "sources": [],
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates"
+      ],
       "holidays": [
         {"date": "2027-01-01", "name": "New Year's Day"},
         {"date": "2027-01-04", "name": "Day after New Year's Day"},

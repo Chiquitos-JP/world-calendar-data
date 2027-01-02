@@ -8,8 +8,12 @@
   "years": {
     "2026": {
       "status": "official",
-      "checked_on": null,
-      "sources": [],
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://astro.kasi.re.kr/kor/life/post/calendarData?year=2026",
+        "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156758983",
+        "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156768474"
+      ],
       "holidays": [
         {"date": "2026-01-01", "name": "New Year's Day"},
         {"date": "2026-02-16", "name": "Seollal Holiday"},
@@ -17,10 +21,13 @@
         {"date": "2026-02-18", "name": "Seollal Holiday"},
         {"date": "2026-03-01", "name": "Independence Movement Day"},
         {"date": "2026-03-02", "name": "Substitute Holiday"},
+        {"date": "2026-05-01", "name": "Labor Day"},
         {"date": "2026-05-05", "name": "Children's Day"},
         {"date": "2026-05-24", "name": "Buddha's Birthday"},
         {"date": "2026-05-25", "name": "Substitute Holiday"},
+        {"date": "2026-06-03", "name": "Local Elections"},
         {"date": "2026-06-06", "name": "Memorial Day"},
+        {"date": "2026-07-17", "name": "Constitution Day"},
         {"date": "2026-08-15", "name": "Liberation Day"},
         {"date": "2026-08-17", "name": "Substitute Holiday"},
         {"date": "2026-09-24", "name": "Chuseok Holiday"},

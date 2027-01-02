@@ -2,14 +2,17 @@
   "country": "TH",
   "name": "Thailand",
   "authority": "ธนาคารแห่งประเทศไทย・閣議決定",
-  "note": "2027 follows the Bank of Thailand list. The cabinet may add special holidays later.",
+  "note": "Days off for both government and banks, plus National Labour Day (banks and companies) and the special holiday of 2026-01-02 (government only). Days for government offices only, such as the Royal Ploughing Ceremony and Buddhist Lent Day, and the Bangkok-only holiday of 2026-10-16 are not included. The cabinet may add special holidays later.",
   "next_year_by": 8,
   "recheck_days": 120,
   "years": {
     "2026": {
       "status": "official",
-      "checked_on": null,
-      "sources": [],
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.thaipbs.or.th/news/content/500481",
+        "https://www.bot.or.th/th/news-and-media/news/news-20261117.html"
+      ],
       "holidays": [
         {"date": "2026-01-01", "name": "New Year's Day"},
         {"date": "2026-01-02", "name": "Special Holiday"},
@@ -31,6 +34,7 @@
         {"date": "2026-12-05", "name": "King Bhumibol's Birthday"},
         {"date": "2026-12-07", "name": "Substitute Holiday"},
         {"date": "2026-12-10", "name": "Constitution Day"},
+        {"date": "2026-12-16", "name": "Special Holiday"},
         {"date": "2026-12-31", "name": "New Year's Eve"}
       ],
       "working_days": []
