@@ -1,0 +1,137 @@
+{
+  "country": "CU",
+  "name": "Cuba",
+  "authority": "Código de Trabajo (Ley 189 of 2026, before it Ley 116); Ministerio de Trabajo y Seguridad Social",
+  "note": "Only when May 1 or October 10 falls on a Sunday is the next Monday a day off. Others are not moved. The ministry gives Good Friday off by a notice each year, and explains each holiday in a notice a few days before.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [3, 4, 7, 10, 12], "where": "https://www.canalcaribe.icrt.cu/?s=receso+laboral", "what": "The notice of the ministry for Good Friday, and any further day of rest"}
+  ],
+  "pages": [
+    {"url": "https://www.canalcaribe.icrt.cu/?s=receso+laboral", "find": "(?i)receso laboral|feriado", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.radioprogreso.icrt.cu": {"name": "Radio Progreso (state broadcaster, prints the notice)", "type": "public_body"},
+    "www.cuba.cu": {"name": "Portal Cuba (text of the draft code)", "type": "public_body"},
+    "www.cubadebate.cu": {"name": "Cubadebate", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The official journal refuses programs. The labour code of 2026 was read in its draft; the notices of the ministry agree with it.", "look_again": null},
+    {"kind": "may_change", "text": "A notice can add a day, as on July 28, 2023 and January 3, 2022, when January 2 fell on a Sunday. That happens again in 2028.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Easter Sunday"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The yearly notice of the ministry of labour for Good Friday"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "http://www.cubadebate.cu/noticias/2026/04/02/nota-informativa-sobre-el-dia-de-receso-laboral-con-motivo-del-viernes-santo-del-ano-2026/",
+        "http://www.cubadebate.cu/noticias/2026/04/30/informan-tratamiento-laboral-y-salarial-para-este-primero-de-mayo/",
+        "http://www.cubadebate.cu/noticias/2026/07/23/los-dias-25-26-y-27-de-julio-recesan-las-actividades-laborales/",
+        "http://www.cubadebate.cu/noticias/2026/10/10/ministerio-de-trabajo-y-seguridad-social-informa-sobre-tratamiento-laboral-y-salarial-para-el-10-de-octubre/",
+        "https://www.radioprogreso.icrt.cu/ministerio-de-trabajo-y-seguridad-social-informa-tratamiento-laboral-y-salarial-para-dias-feriados/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "Triumph of the Revolution"},
+        {"date": "2026-01-02", "name": "New Year Holiday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-07-25", "name": "Commemoration of the Assault on Moncada"},
+        {"date": "2026-07-26", "name": "Day of National Rebellion"},
+        {"date": "2026-07-27", "name": "Commemoration of the Assault on Moncada (2nd day)"},
+        {"date": "2026-10-10", "name": "Start of the Wars of Independence"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.radioprogreso.icrt.cu/ministerio-de-trabajo-y-seguridad-social-informa-tratamiento-laboral-y-salarial-para-dias-feriados/",
+        "http://www.cuba.cu/sociedad/2025-12-25/que-dice-el-anteproyecto-del-codigo-de-trabajo-sobre-el-regimen-de-trabajo-y-descanso/68358"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "Triumph of the Revolution"},
+        {"date": "2027-01-02", "name": "New Year Holiday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-07-25", "name": "Commemoration of the Assault on Moncada"},
+        {"date": "2027-07-26", "name": "Day of National Rebellion"},
+        {"date": "2027-07-27", "name": "Commemoration of the Assault on Moncada (2nd day)"},
+        {"date": "2027-10-10", "name": "Start of the Wars of Independence"},
+        {"date": "2027-10-11", "name": "Start of the Wars of Independence (in lieu)"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-26", "name": "Good Friday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.radioprogreso.icrt.cu/ministerio-de-trabajo-y-seguridad-social-informa-tratamiento-laboral-y-salarial-para-dias-feriados/",
+        "http://www.cuba.cu/sociedad/2025-12-25/que-dice-el-anteproyecto-del-codigo-de-trabajo-sobre-el-regimen-de-trabajo-y-descanso/68358"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "Triumph of the Revolution"},
+        {"date": "2028-01-02", "name": "New Year Holiday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-07-25", "name": "Commemoration of the Assault on Moncada"},
+        {"date": "2028-07-26", "name": "Day of National Rebellion"},
+        {"date": "2028-07-27", "name": "Commemoration of the Assault on Moncada (2nd day)"},
+        {"date": "2028-10-10", "name": "Start of the Wars of Independence"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-04-14", "name": "Good Friday"}
+      ],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.radioprogreso.icrt.cu/ministerio-de-trabajo-y-seguridad-social-informa-tratamiento-laboral-y-salarial-para-dias-feriados/",
+        "http://www.cuba.cu/sociedad/2025-12-25/que-dice-el-anteproyecto-del-codigo-de-trabajo-sobre-el-regimen-de-trabajo-y-descanso/68358"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "Triumph of the Revolution"},
+        {"date": "2029-01-02", "name": "New Year Holiday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-07-25", "name": "Commemoration of the Assault on Moncada"},
+        {"date": "2029-07-26", "name": "Day of National Rebellion"},
+        {"date": "2029-07-27", "name": "Commemoration of the Assault on Moncada (2nd day)"},
+        {"date": "2029-10-10", "name": "Start of the Wars of Independence"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-31", "name": "New Year's Eve"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-03-30", "name": "Good Friday"}
+      ],
+      "pending": []
+    }
+  }
+}

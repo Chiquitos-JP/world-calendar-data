@@ -1,0 +1,154 @@
+{
+  "country": "HT",
+  "name": "Haiti",
+  "authority": "Décret du 11 décembre 2024 sur les jours fériés; Code du travail; Secrétariat général de la Présidence (notes)",
+  "note": "Holidays stay on their date and are not replaced on a weekend. A notice each year says how long offices close for Carnival.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 8, 12], "where": "https://www.juno7.ht/", "what": "The notice of the presidency or the prime minister: \"jours fériés\", \"chômés\""}
+  ],
+  "pages": [
+    {"url": "https://lequotidien509.com/?s=jours+f%C3%A9ri%C3%A9s", "find": "(?i)f[ée]ri[ée]|ch[ôo]m", "may_be_empty": true}
+  ],
+  "publishers": {
+    "hditcabinetvolmar.com": {"name": "HDIT Cabinet Volmar, law firm (lists the decree and the labour code)", "type": "law_copy"},
+    "www.qppstudio.net": {"name": "QPP Studio", "type": "other"},
+    "www.juno7.ht": {"name": "Juno7", "type": "news"},
+    "www.haitilibre.com": {"name": "HaitiLibre", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The decree of 2024 was read as listed by a law firm, not in the official journal.", "look_again": null},
+    {"kind": "may_change", "text": "Ash Wednesday was a day off by notice in 2026. It is not in the decree, so it is left out of later years.", "look_again": null},
+    {"kind": "weak_source", "text": "2026: notices were found in the press for Carnival and for August 14 and 15. The other days follow from the decree; the press says that September 20 is not kept everywhere.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "half_day", "text": "Carnival Monday, from noon"},
+    {"kind": "sector", "text": "Afternoons of December 24 and 31, for banks"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The notice on the days of Carnival"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://hditcabinetvolmar.com/journal/nouveaux-jours-feries-en-haiti/",
+        "https://www.juno7.ht/jours-chomes-carnaval-haiti-2026/",
+        "https://www.haitilibre.com/en/news-46855-haiti-news-zapping.html",
+        "https://www.juno7.ht/haiti-14-15-aout-2026-jours-feries-chomes/",
+        "https://www.qppstudio.net/public-holidays/haiti.htm"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "Ancestors' Day"},
+        {"date": "2026-02-17", "name": "Carnival Tuesday (Mardi Gras)"},
+        {"date": "2026-02-18", "name": "Ash Wednesday (one time only)"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-01", "name": "Labour and Agriculture Day"},
+        {"date": "2026-05-18", "name": "Flag and University Day"},
+        {"date": "2026-06-04", "name": "Corpus Christi"},
+        {"date": "2026-08-14", "name": "Bois-Caïman and Union for Liberty Day"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-09-20", "name": "Dessalines Day"},
+        {"date": "2026-10-17", "name": "Death of Dessalines"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-11-02", "name": "All Souls' Day"},
+        {"date": "2026-11-18", "name": "Battle of Vertières Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://hditcabinetvolmar.com/journal/nouveaux-jours-feries-en-haiti/",
+        "https://www.qppstudio.net/public-holidays/haiti.htm"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "Ancestors' Day"},
+        {"date": "2027-02-09", "name": "Carnival Tuesday (Mardi Gras)"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Labour and Agriculture Day"},
+        {"date": "2027-05-18", "name": "Flag and University Day"},
+        {"date": "2027-05-27", "name": "Corpus Christi"},
+        {"date": "2027-08-14", "name": "Bois-Caïman and Union for Liberty Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-09-20", "name": "Dessalines Day"},
+        {"date": "2027-10-17", "name": "Death of Dessalines"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-11-02", "name": "All Souls' Day"},
+        {"date": "2027-11-18", "name": "Battle of Vertières Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://hditcabinetvolmar.com/journal/nouveaux-jours-feries-en-haiti/",
+        "https://www.qppstudio.net/public-holidays/haiti.htm"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-02", "name": "Ancestors' Day"},
+        {"date": "2028-02-29", "name": "Carnival Tuesday (Mardi Gras)"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour and Agriculture Day"},
+        {"date": "2028-05-18", "name": "Flag and University Day"},
+        {"date": "2028-06-15", "name": "Corpus Christi"},
+        {"date": "2028-08-14", "name": "Bois-Caïman and Union for Liberty Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-09-20", "name": "Dessalines Day"},
+        {"date": "2028-10-17", "name": "Death of Dessalines"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-11-02", "name": "All Souls' Day"},
+        {"date": "2028-11-18", "name": "Battle of Vertières Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://hditcabinetvolmar.com/journal/nouveaux-jours-feries-en-haiti/",
+        "https://www.qppstudio.net/public-holidays/haiti.htm"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "Ancestors' Day"},
+        {"date": "2029-02-13", "name": "Carnival Tuesday (Mardi Gras)"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-05-01", "name": "Labour and Agriculture Day"},
+        {"date": "2029-05-18", "name": "Flag and University Day"},
+        {"date": "2029-05-31", "name": "Corpus Christi"},
+        {"date": "2029-08-14", "name": "Bois-Caïman and Union for Liberty Day"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-09-20", "name": "Dessalines Day"},
+        {"date": "2029-10-17", "name": "Death of Dessalines"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-11-02", "name": "All Souls' Day"},
+        {"date": "2029-11-18", "name": "Battle of Vertières Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
