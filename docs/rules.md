@@ -67,6 +67,9 @@ Each rule has a number, the reason, and how it is kept.
     `watch`, all answered, but several showed a machine nothing about holidays.
     *Kept by:* `scripts/pages.py` reports a page that failed four weeks running; `scripts/check.py` refuses a country
     without `pages` unless a machine compares it or an issue says `watch_by_hand`.
+17. **Never trust the order of a list you did not sort.** Pick the newest by its date.
+    *Why:* GitHub returned the saved states of `watch.yml` by number. The newest one, by five minutes, came third of four.
+    *Kept by:* `max_by(.created_at)` in `watch.yml`; a person, when a program takes the first of a list.
 
 ## For readers of the data
 
