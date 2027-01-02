@@ -1,0 +1,145 @@
+{
+  "country": "VU",
+  "name": "Vanuatu",
+  "authority": "Public Holidays Act (Cap. 114), consolidated edition 2025, changed by Act 9 of 2025",
+  "note": "Holidays stay on their date. Since 2025 a holiday on a Sunday is no longer followed by a free Monday; many calendars still show one. The president may declare more days on the advice of the prime minister.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 7, 10, 11], "where": "https://vbtc.vu/?s=public+holiday", "what": "Days declared by the president, such as election days"},
+    {"when": "yearly", "months": [6, 12], "where": "https://parliament.gov.vu/", "what": "Bills that amend the Public Holidays Act"}
+  ],
+  "pages": [
+    {"url": "https://vbtc.vu/?s=public+holiday", "find": "(?i)public holiday", "may_be_empty": true}
+  ],
+  "publishers": {
+    "parliament.gov.vu": {"name": "Parliament of Vanuatu", "type": "law"},
+    "vbtc.vu": {"name": "Vanuatu Broadcasting and Television Corporation", "type": "news"},
+    "www.officeholidays.com": {"name": "Office Holidays", "type": "other"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "A bill of 2025 also wished to rename Lini Day and to swap Children's Day and Unity Day. The consolidated act has no such change.", "look_again": null},
+    {"kind": "no_yearly_list", "text": "No list for 2026 or 2027 was found, nor any one-off day declared in 2026. The holiday page of the government site still shows an old year.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Days of the six provinces, such as Shefa Day (June 18) and Sanma Day (September 24). Since 2025 they must not be declared as public holidays."}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "02-21", "name": "Father Walter Lini Day"}, {"day": "03-05", "name": "Custom Chiefs' Day"}, {"day": "easter-2", "name": "Good Friday"}, {"day": "easter+1", "name": "Easter Monday"}, {"day": "05-01", "name": "Labour Day"}, {"day": "easter+39", "name": "Ascension Day"}, {"day": "07-24", "name": "Children's Day"}, {"day": "07-30", "name": "Independence Day"}, {"day": "08-15", "name": "Assumption Day"}, {"day": "10-05", "name": "Constitution Day"}, {"day": "11-29", "name": "National Unity Day"}, {"day": "12-25", "name": "Christmas Day"}, {"day": "12-26", "name": "Family Day"}],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://parliament.gov.vu/index.php/bills-laws/archive/1005/file",
+        "https://vbtc.vu/july-24-confirmed-as-public-holiday/",
+        "https://www.officeholidays.com/countries/vanuatu/2026"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-21", "name": "Father Walter Lini Day"},
+        {"date": "2026-03-05", "name": "Custom Chiefs' Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-07-24", "name": "Children's Day"},
+        {"date": "2026-07-30", "name": "Independence Day"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-10-05", "name": "Constitution Day"},
+        {"date": "2026-11-29", "name": "National Unity Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Family Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://parliament.gov.vu/index.php/bills-laws/archive/1005/file",
+        "https://vbtc.vu/july-24-confirmed-as-public-holiday/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-21", "name": "Father Walter Lini Day"},
+        {"date": "2027-03-05", "name": "Custom Chiefs' Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-07-24", "name": "Children's Day"},
+        {"date": "2027-07-30", "name": "Independence Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-10-05", "name": "Constitution Day"},
+        {"date": "2027-11-29", "name": "National Unity Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Family Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://parliament.gov.vu/index.php/bills-laws/archive/1005/file",
+        "https://vbtc.vu/july-24-confirmed-as-public-holiday/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-21", "name": "Father Walter Lini Day"},
+        {"date": "2028-03-05", "name": "Custom Chiefs' Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-07-24", "name": "Children's Day"},
+        {"date": "2028-07-30", "name": "Independence Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-10-05", "name": "Constitution Day"},
+        {"date": "2028-11-29", "name": "National Unity Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Family Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://parliament.gov.vu/index.php/bills-laws/archive/1005/file",
+        "https://vbtc.vu/july-24-confirmed-as-public-holiday/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-21", "name": "Father Walter Lini Day"},
+        {"date": "2029-03-05", "name": "Custom Chiefs' Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-07-24", "name": "Children's Day"},
+        {"date": "2029-07-30", "name": "Independence Day"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-10-05", "name": "Constitution Day"},
+        {"date": "2029-11-29", "name": "National Unity Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Family Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

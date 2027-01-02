@@ -214,6 +214,10 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
 - A yearly official list can carry a typing error in the year (Bhutan and Timor-Leste for 2027 print 2026 in places). Compare the
   weekday, or the calendar pages behind the list, before trusting or rejecting a date.
 - "Government holiday" and "public holiday" can be two things in one country (Maldives). Read which offices the notice names.
+- On a law site, look for the amending acts as well as the act. Tuvalu's new holiday (March 9, from 2027) was in no calendar or
+  news item; only the line "amended by" showed it.
+- A weekend rule can be repealed while brochures and calendars still apply it (Vanuatu, 2025). Read the newest text of the law.
+- The gazette and the ministry's own notice for one year can differ (Solomon Islands 2026). Open both.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).

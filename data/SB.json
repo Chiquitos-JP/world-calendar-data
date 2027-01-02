@@ -1,0 +1,131 @@
+{
+  "country": "SB",
+  "name": "Solomon Islands",
+  "authority": "Public Holidays Act (Cap. 151); yearly notice of the Ministry of Home Affairs",
+  "note": "The ministry publishes a notice for each year, and a gazette with the same days. Holy Saturday is a holiday. What happens when a holiday falls on a weekend is decided by the notice. Each province has one more holiday of its own.",
+  "next_year_by": 12,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12, 1], "where": "https://theislandsun.com.sb/?s=public+holidays", "what": "The gazette for the next year (November 5, 2025 for 2026) and the notice of the ministry"},
+    {"when": "before_event", "months": [6, 12], "where": "https://theislandsun.com.sb/?s=public+holidays", "what": "Changes for a holiday on a weekend"}
+  ],
+  "pages": [
+    {"url": "https://theislandsun.com.sb/?s=public+holidays", "find": "(?i)public holiday", "may_be_empty": true}
+  ],
+  "publishers": {
+    "solomons.gov.sb": {"name": "Solomon Islands Government", "type": "government"},
+    "theislandsun.com.sb": {"name": "Island Sun", "type": "news"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "2027: no gazette or notice was found on January 3, 2027. The days follow from the lists for 2025 and 2026.", "look_again": "2027-02-01"},
+    {"kind": "may_change", "text": "Christmas Day 2027 is a Saturday and December 26 a Sunday. Only Monday, December 27 is given in lieu here; the notice may add Tuesday, December 28.", "look_again": "2027-12-01"},
+    {"kind": "weak_source", "text": "2026: the gazette has December 26 and leaves out the King's Birthday; the later notice of the ministry has June 12 and, in place of Saturday, December 26, Monday, December 28. Both December days are listed.", "look_again": null},
+    {"kind": "address_changes", "text": "The home page of the government turns programs away; the files themselves open.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "One holiday for each province, such as Guadalcanal (August 1), Malaita (moved to November 18 in 2026) and Western (December 7)"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The yearly notice, for holidays on a weekend"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://solomons.gov.sb/wp-content/uploads/2026/04/National-and-Provincial-Public-Holidays-2026.pdf",
+        "https://solomons.gov.sb/wp-content/uploads/2025/11/Gaz-No.-157-Wednesday-5th-November-2025.pdf",
+        "https://theislandsun.com.sb/2026-public-holidays-announced/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-04", "name": "Holy Saturday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-06-12", "name": "King's Birthday"},
+        {"date": "2026-07-07", "name": "Independence Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "National Day of Thanksgiving"},
+        {"date": "2026-12-28", "name": "National Day of Thanksgiving (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://solomons.gov.sb/wp-content/uploads/2026/04/National-and-Provincial-Public-Holidays-2026.pdf",
+        "https://solomons.gov.sb/wp-content/uploads/2025/04/2025-public-Holidays-calendar_.pdf",
+        "https://solomons.gov.sb/wp-content/uploads/2025/11/Gaz-No.-157-Wednesday-5th-November-2025.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-27", "name": "Holy Saturday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-06-11", "name": "King's Birthday"},
+        {"date": "2027-07-07", "name": "Independence Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "National Day of Thanksgiving"},
+        {"date": "2027-12-27", "name": "National Day of Thanksgiving (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-12-27", "name": "National Day of Thanksgiving (in lieu)"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://solomons.gov.sb/wp-content/uploads/2026/04/National-and-Provincial-Public-Holidays-2026.pdf",
+        "https://solomons.gov.sb/wp-content/uploads/2025/04/2025-public-Holidays-calendar_.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-15", "name": "Holy Saturday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-06-09", "name": "King's Birthday"},
+        {"date": "2028-07-07", "name": "Independence Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "National Day of Thanksgiving"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://solomons.gov.sb/wp-content/uploads/2026/04/National-and-Provincial-Public-Holidays-2026.pdf",
+        "https://solomons.gov.sb/wp-content/uploads/2025/04/2025-public-Holidays-calendar_.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-03-31", "name": "Holy Saturday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-06-08", "name": "King's Birthday"},
+        {"date": "2029-07-07", "name": "Independence Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "National Day of Thanksgiving"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

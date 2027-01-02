@@ -1,0 +1,133 @@
+{
+  "country": "TO",
+  "name": "Tonga",
+  "authority": "Public Holidays Act (Cap. 22.26, edition of 2016), section 2; Prime Minister's Office (yearly list)",
+  "note": "Emancipation Day, Constitution Day and the December 4 anniversary are always kept on a Monday: the one before when the day is a Tuesday or Wednesday, the one after when it is a Thursday to Sunday. The birthdays of the king and the crown prince move to Monday only from a Sunday. New Year, Easter, ANZAC Day, Christmas and Boxing Day never move.",
+  "next_year_by": 11,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [11], "where": "https://matangitonga.to/tag/public-holiday-acts", "what": "The media release \"Tonga public holidays\" for the next year (November 17, 2025 for 2026)"},
+    {"when": "before_event", "months": [3, 6], "where": "https://matangitonga.to/tag/public-holiday-acts", "what": "Special holidays approved by cabinet"}
+  ],
+  "pages": [
+    {"url": "https://talanoaotonga.to/?s=public+holiday", "find": "(?i)public holiday", "may_be_empty": true}
+  ],
+  "publishers": {
+    "ago.gov.to": {"name": "Attorney General's Office of Tonga", "type": "law"},
+    "pmo.gov.to": {"name": "Prime Minister's Office of Tonga", "type": "government"},
+    "matangitonga.to": {"name": "Matangi Tonga", "type": "news"},
+    "talanoaotonga.to": {"name": "Talanoa ʻo Tonga", "type": "news"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "2027: the list of the Prime Minister's Office was not found. The days follow from the act, which gives every day of the list for 2026.", "look_again": "2027-02-01"},
+    {"kind": "address_changes", "text": "The site of the Prime Minister's Office turns some programs away. The release of November 2025 opened as a PDF.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2026, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://pmo.gov.to/wp-content/uploads/2025/11/Public-Holidays-for-2026.pdf",
+        "https://ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1919/1919-0008/PublicHolidaysAct_2.pdf",
+        "https://matangitonga.to/2026/03/09/special-public-holiday-commemorate-centennial-queen-salote-college",
+        "https://matangitonga.to/2026/06/17/public-holiday-26-june-marks-200th-year-arrival-christianity-tonga",
+        "https://talanoaotonga.to/tonga-declares-public-holiday-for-bicentennial-of-christianitys-establishment/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-12", "name": "100 years of Queen Salote College (one time only)"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-25", "name": "ANZAC Day"},
+        {"date": "2026-06-08", "name": "Emancipation Day (observed)"},
+        {"date": "2026-06-26", "name": "200 years of Christianity in Tonga (one time only)"},
+        {"date": "2026-07-04", "name": "Birthday of King Tupou VI"},
+        {"date": "2026-09-17", "name": "Birthday of Crown Prince Tupoutoʻa ʻUlukalala"},
+        {"date": "2026-11-02", "name": "Constitution Day (observed)"},
+        {"date": "2026-12-07", "name": "Anniversary of the Coronation of King George Tupou I (observed)"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1919/1919-0008/PublicHolidaysAct_2.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-25", "name": "ANZAC Day"},
+        {"date": "2027-06-07", "name": "Emancipation Day (observed)"},
+        {"date": "2027-07-05", "name": "Birthday of King Tupou VI (observed)"},
+        {"date": "2027-09-17", "name": "Birthday of Crown Prince Tupoutoʻa ʻUlukalala"},
+        {"date": "2027-11-08", "name": "Constitution Day (observed)"},
+        {"date": "2027-12-06", "name": "Anniversary of the Coronation of King George Tupou I (observed)"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1919/1919-0008/PublicHolidaysAct_2.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-04-25", "name": "ANZAC Day"},
+        {"date": "2028-06-05", "name": "Emancipation Day (observed)"},
+        {"date": "2028-07-04", "name": "Birthday of King Tupou VI"},
+        {"date": "2028-09-18", "name": "Birthday of Crown Prince Tupoutoʻa ʻUlukalala (observed)"},
+        {"date": "2028-11-06", "name": "Constitution Day (observed)"},
+        {"date": "2028-12-04", "name": "Anniversary of the Coronation of King George Tupou I"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1919/1919-0008/PublicHolidaysAct_2.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-25", "name": "ANZAC Day"},
+        {"date": "2029-06-04", "name": "Emancipation Day"},
+        {"date": "2029-07-04", "name": "Birthday of King Tupou VI"},
+        {"date": "2029-09-17", "name": "Birthday of Crown Prince Tupoutoʻa ʻUlukalala"},
+        {"date": "2029-11-05", "name": "Constitution Day (observed)"},
+        {"date": "2029-12-03", "name": "Anniversary of the Coronation of King George Tupou I (observed)"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

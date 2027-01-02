@@ -1,0 +1,144 @@
+{
+  "country": "PW",
+  "name": "Palau",
+  "authority": "Palau National Code, title 1, chapter 7, as amended by RPPL 10-15; orders of the President",
+  "note": "A holiday on a Saturday is kept on the Friday before, one on a Sunday on the Monday after; both the day itself and the observed day are listed. The president may declare more holidays by order. Good Friday is not a holiday.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "before_event", "months": [3, 5, 6, 9, 10, 11], "where": "https://islandtimes.org/?s=holiday", "what": "Orders of the president on single holidays"},
+    {"when": "yearly", "months": [1], "where": "https://www.palaugov.pw/?s=holiday", "what": "A new law on holidays; the president wished to end United Nations Day and to bring back Veterans Day"}
+  ],
+  "pages": [
+    {"url": "https://www.palaugov.pw/?s=holiday", "find": "(?i)legal holiday|holiday (law|order|proclam)", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.palaugov.pw": {"name": "Government of Palau", "type": "government"},
+    "islandtimes.org": {"name": "Island Times", "type": "news"},
+    "palau.embassy.gov.au": {"name": "Australian Embassy in Palau", "type": "public_body"},
+    "en.wikipedia.org": {"name": "Wikipedia", "type": "other"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "President's Day (June 1) and Independence Day (October 1) are not in the law of 2017, which leaves room for days declared by the president. No order was found; they come from the press, an embassy and calendars. For 2027 to 2029 they wait for an order.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": null, "by_rule": "most", "waits_for": "Orders of the president, for President's Day, Independence Day and election day"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.palaugov.pw/wp-content/uploads/2017/11/RPPL-No.-10-15-re.-Family-Day-Holiday.pdf",
+        "https://palau.embassy.gov.au/kror/aboutus.html",
+        "https://islandtimes.org/election-day-declared-national-holiday-family-day-to-precede-thanksgiving/",
+        "https://en.wikipedia.org/wiki/2026_in_Palau"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-15", "name": "Youth Day"},
+        {"date": "2026-03-16", "name": "Youth Day (observed)"},
+        {"date": "2026-05-05", "name": "Senior Citizens Day"},
+        {"date": "2026-06-01", "name": "President's Day"},
+        {"date": "2026-07-09", "name": "Constitution Day"},
+        {"date": "2026-09-07", "name": "Labor Day"},
+        {"date": "2026-10-01", "name": "Independence Day"},
+        {"date": "2026-10-23", "name": "United Nations Day (observed)"},
+        {"date": "2026-10-24", "name": "United Nations Day"},
+        {"date": "2026-11-26", "name": "Thanksgiving Day"},
+        {"date": "2026-11-27", "name": "Family Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.palaugov.pw/wp-content/uploads/2017/11/RPPL-No.-10-15-re.-Family-Day-Holiday.pdf",
+        "https://islandtimes.org/election-day-declared-national-holiday-family-day-to-precede-thanksgiving/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-15", "name": "Youth Day"},
+        {"date": "2027-05-05", "name": "Senior Citizens Day"},
+        {"date": "2027-07-09", "name": "Constitution Day"},
+        {"date": "2027-09-06", "name": "Labor Day"},
+        {"date": "2027-10-24", "name": "United Nations Day"},
+        {"date": "2027-10-25", "name": "United Nations Day (observed)"},
+        {"date": "2027-11-25", "name": "Thanksgiving Day"},
+        {"date": "2027-11-26", "name": "Family Day"},
+        {"date": "2027-12-24", "name": "Christmas Day (observed)"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-31", "name": "New Year's Day (observed)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "President's Day", "expected": "2027-06-01"},
+        {"name": "Independence Day", "expected": "2027-10-01"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.palaugov.pw/wp-content/uploads/2017/11/RPPL-No.-10-15-re.-Family-Day-Holiday.pdf",
+        "https://islandtimes.org/election-day-declared-national-holiday-family-day-to-precede-thanksgiving/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-15", "name": "Youth Day"},
+        {"date": "2028-05-05", "name": "Senior Citizens Day"},
+        {"date": "2028-07-09", "name": "Constitution Day"},
+        {"date": "2028-07-10", "name": "Constitution Day (observed)"},
+        {"date": "2028-09-04", "name": "Labor Day"},
+        {"date": "2028-10-24", "name": "United Nations Day"},
+        {"date": "2028-11-23", "name": "Thanksgiving Day"},
+        {"date": "2028-11-24", "name": "Family Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "President's Day", "expected": "2028-06-01"},
+        {"name": "Independence Day", "expected": "2028-10-01"},
+        {"name": "Independence Day (observed)", "expected": "2028-10-02"},
+        {"name": "National Day of Democracy (general election)", "expected": "2028-11-07"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.palaugov.pw/wp-content/uploads/2017/11/RPPL-No.-10-15-re.-Family-Day-Holiday.pdf",
+        "https://islandtimes.org/election-day-declared-national-holiday-family-day-to-precede-thanksgiving/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-15", "name": "Youth Day"},
+        {"date": "2029-05-04", "name": "Senior Citizens Day (observed)"},
+        {"date": "2029-05-05", "name": "Senior Citizens Day"},
+        {"date": "2029-07-09", "name": "Constitution Day"},
+        {"date": "2029-09-03", "name": "Labor Day"},
+        {"date": "2029-10-24", "name": "United Nations Day"},
+        {"date": "2029-11-22", "name": "Thanksgiving Day"},
+        {"date": "2029-11-23", "name": "Family Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "President's Day", "expected": "2029-06-01"},
+        {"name": "Independence Day", "expected": "2029-10-01"}
+      ]
+    }
+  }
+}
