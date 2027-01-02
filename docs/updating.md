@@ -143,6 +143,11 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
   other calendars also miss (Azerbaijan 2026: five days off in place of weekends, 241 working days).
 - A rule for holidays on a weekend may depend on which days the law calls working days. In Bolivia a Saturday is one, so only a
   Sunday holiday gives a Monday.
+- Some calendar sites forbid programs to fetch their pages (timeanddate.com says so at the top of each page). Do not fetch them with
+  a script, not even for a cross-check: use another list, or look by hand.
+- A law may print dates of the Western calendar that hold only in an ordinary year. In Ethiopia the New Year and Meskel come a day
+  later in the year before a leap year (2027), and Epiphany a day later in the leap year.
+- A holiday may be added the evening before (Paraguay, June 30, 2026, after a football match). A weekly look comes too late for that.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).

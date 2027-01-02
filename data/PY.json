@@ -1,0 +1,162 @@
+{
+  "country": "PY",
+  "name": "Paraguay",
+  "authority": "Ley N° 7544/2025; Poder Ejecutivo (decretos)",
+  "note": "A decree may move four holidays (March 1, June 12, June 20 and September 29) to the Monday before or after, and may add up to three holidays a year. Other holidays stay on their date and are not replaced on a weekend.",
+  "next_year_by": null,
+  "recheck_days": 45,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 5, 6, 8, 9, 11], "where": "https://www.presidencia.gov.py/?s=feriado", "what": "The decree that moves a holiday (in 2026: two weeks to five weeks before it) or adds one (in 2026: the evening before, and ten days before)"}
+  ],
+  "pages": [
+    {"url": "https://www.presidencia.gov.py/?s=feriado", "find": "(?i)feriado", "may_be_empty": false}
+  ],
+  "publishers": {
+    "baselegal.com.py": {"name": "Base Legal", "type": "law_copy"},
+    "www.presidencia.gov.py": {"name": "Presidencia de la República del Paraguay", "type": "government"},
+    "decretos.presidencia.gov.py": {"name": "Presidencia de la República del Paraguay (decretos)", "type": "government"},
+    "grupovierci.brightspotcdn.com": {"name": "Grupo Vierci (copy of the signed decree)", "type": "news"},
+    "www.hoy.com.py": {"name": "HOY", "type": "news"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "2027: no decree has moved or added a day yet. June 12 is a Saturday, June 20 a Sunday and September 29 a Wednesday, so they may go to a Monday.", "look_again": "2027-05-20"},
+    {"kind": "source_not_opened", "text": "The library of the congress did not answer, so the law was read on a copy.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "Days off for public employees only, such as the Wednesday of Holy Week, when a decree gives them"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The decrees that move or add holidays during the year"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://baselegal.com.py/docs/b0876711-7481-11f1-84ad-0200170c11d6",
+        "https://www.presidencia.gov.py/noticias/poder-ejecutivo-promulga-nueva-ley-de-feriados-y-podria-estrenarse-con-triunfo-de-la-seleccion/",
+        "https://decretos.presidencia.gov.py/api/norma/download/699c672be1fa06195895c66d",
+        "https://grupovierci.brightspotcdn.com/39/cd/808fd5cf4b2a91e60a5b066dcbd0/decreto-6215-traslado-feriado-20-al-22-de-junio.pdf",
+        "https://baselegal.com.py/docs/74054000-7482-11f1-84ad-0200170c11d6",
+        "https://www.hoy.com.py/nacionales/2026/08/21/feriado-del-29-de-septiembre-se-adelanta-al-lunes-28",
+        "https://decretos.presidencia.gov.py/api/norma/download/6b099691e2c7f5412b3c1214"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-02", "name": "Heroes' Day (moved from March 1)"},
+        {"date": "2026-04-02", "name": "Maundy Thursday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Independence Day"},
+        {"date": "2026-05-15", "name": "Independence Day"},
+        {"date": "2026-06-12", "name": "Chaco Armistice Day"},
+        {"date": "2026-06-22", "name": "Constitution Day (moved from June 20)"},
+        {"date": "2026-06-30", "name": "World Cup victory (one time only)"},
+        {"date": "2026-08-15", "name": "Foundation of Asunción"},
+        {"date": "2026-09-28", "name": "Battle of Boquerón Day (moved from September 29)"},
+        {"date": "2026-12-07", "name": "Eve of the Virgin of Caacupé (by decree)"},
+        {"date": "2026-12-08", "name": "Virgin of Caacupé"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://baselegal.com.py/docs/b0876711-7481-11f1-84ad-0200170c11d6",
+        "https://www.presidencia.gov.py/noticias/poder-ejecutivo-promulga-nueva-ley-de-feriados-y-podria-estrenarse-con-triunfo-de-la-seleccion/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-01", "name": "Heroes' Day"},
+        {"date": "2027-03-25", "name": "Maundy Thursday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-14", "name": "Independence Day"},
+        {"date": "2027-05-15", "name": "Independence Day"},
+        {"date": "2027-06-12", "name": "Chaco Armistice Day"},
+        {"date": "2027-06-20", "name": "Constitution Day"},
+        {"date": "2027-08-15", "name": "Foundation of Asunción"},
+        {"date": "2027-09-29", "name": "Battle of Boquerón Day"},
+        {"date": "2027-12-08", "name": "Virgin of Caacupé"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-06-12", "name": "Chaco Armistice Day"},
+        {"date": "2027-06-20", "name": "Constitution Day"},
+        {"date": "2027-09-29", "name": "Battle of Boquerón Day"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://baselegal.com.py/docs/b0876711-7481-11f1-84ad-0200170c11d6",
+        "https://www.presidencia.gov.py/noticias/poder-ejecutivo-promulga-nueva-ley-de-feriados-y-podria-estrenarse-con-triunfo-de-la-seleccion/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-01", "name": "Heroes' Day"},
+        {"date": "2028-04-13", "name": "Maundy Thursday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-14", "name": "Independence Day"},
+        {"date": "2028-05-15", "name": "Independence Day"},
+        {"date": "2028-06-12", "name": "Chaco Armistice Day"},
+        {"date": "2028-06-20", "name": "Constitution Day"},
+        {"date": "2028-08-15", "name": "Foundation of Asunción"},
+        {"date": "2028-09-29", "name": "Battle of Boquerón Day"},
+        {"date": "2028-12-08", "name": "Virgin of Caacupé"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-03-01", "name": "Heroes' Day"},
+        {"date": "2028-06-12", "name": "Chaco Armistice Day"},
+        {"date": "2028-06-20", "name": "Constitution Day"},
+        {"date": "2028-09-29", "name": "Battle of Boquerón Day"}
+      ],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://baselegal.com.py/docs/b0876711-7481-11f1-84ad-0200170c11d6",
+        "https://www.presidencia.gov.py/noticias/poder-ejecutivo-promulga-nueva-ley-de-feriados-y-podria-estrenarse-con-triunfo-de-la-seleccion/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-01", "name": "Heroes' Day"},
+        {"date": "2029-03-29", "name": "Maundy Thursday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-14", "name": "Independence Day"},
+        {"date": "2029-05-15", "name": "Independence Day"},
+        {"date": "2029-06-12", "name": "Chaco Armistice Day"},
+        {"date": "2029-06-20", "name": "Constitution Day"},
+        {"date": "2029-08-15", "name": "Foundation of Asunción"},
+        {"date": "2029-09-29", "name": "Battle of Boquerón Day"},
+        {"date": "2029-12-08", "name": "Virgin of Caacupé"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-03-01", "name": "Heroes' Day"},
+        {"date": "2029-06-12", "name": "Chaco Armistice Day"},
+        {"date": "2029-06-20", "name": "Constitution Day"},
+        {"date": "2029-09-29", "name": "Battle of Boquerón Day"}
+      ],
+      "pending": []
+    }
+  }
+}

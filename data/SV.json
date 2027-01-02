@@ -1,0 +1,133 @@
+{
+  "country": "SV",
+  "name": "El Salvador",
+  "authority": "Código de Trabajo, artículo 190; Decretos Legislativos 339 de 2016 y 208 de 2012",
+  "note": "Holidays stay on their date and are not replaced on a weekend.",
+  "next_year_by": null,
+  "recheck_days": 90,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [12], "where": "https://www.asamblea.gob.sv/", "what": "New decrees that add a day off, for good or for one year, and changes of Article 190 of the Labour Code"}
+  ],
+  "pages": [
+    {"url": "https://www.mtps.gob.sv/", "find": "(?i)asueto", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.asamblea.gob.sv": {"name": "Asamblea Legislativa de El Salvador", "type": "law"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "No yearly list of the government was found; the days follow from the code and two decrees. A search found no decree that added a day in 2026.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "August 3 and 5 in the city of San Salvador; the main day of the local feast elsewhere"},
+    {"kind": "public_employees", "text": "The longer leave of public employees at Holy Week, in August and at the end of the year"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "easter-3", "name": "Maundy Thursday"}, {"day": "easter-2", "name": "Good Friday"}, {"day": "easter-1", "name": "Holy Saturday"}, {"day": "05-01", "name": "Labour Day"}, {"day": "05-10", "name": "Mother's Day"}, {"day": "06-17", "name": "Father's Day"}, {"day": "08-06", "name": "Feast of the Divine Saviour of the World"}, {"day": "09-15", "name": "Independence Day"}, {"day": "11-02", "name": "All Souls' Day"}, {"day": "12-25", "name": "Christmas Day"}],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/544BBF89-AF33-40FB-9C2E-75C4C505B173.pdf",
+        "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/67F9738A-3C6C-4A57-8610-EEA40234E516.pdf",
+        "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/171117_073305431_archivo_documento_legislativo.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-02", "name": "Maundy Thursday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-04", "name": "Holy Saturday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-10", "name": "Mother's Day"},
+        {"date": "2026-06-17", "name": "Father's Day"},
+        {"date": "2026-08-06", "name": "Feast of the Divine Saviour of the World"},
+        {"date": "2026-09-15", "name": "Independence Day"},
+        {"date": "2026-11-02", "name": "All Souls' Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/544BBF89-AF33-40FB-9C2E-75C4C505B173.pdf",
+        "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/67F9738A-3C6C-4A57-8610-EEA40234E516.pdf",
+        "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/171117_073305431_archivo_documento_legislativo.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-25", "name": "Maundy Thursday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-27", "name": "Holy Saturday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-10", "name": "Mother's Day"},
+        {"date": "2027-06-17", "name": "Father's Day"},
+        {"date": "2027-08-06", "name": "Feast of the Divine Saviour of the World"},
+        {"date": "2027-09-15", "name": "Independence Day"},
+        {"date": "2027-11-02", "name": "All Souls' Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/544BBF89-AF33-40FB-9C2E-75C4C505B173.pdf",
+        "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/67F9738A-3C6C-4A57-8610-EEA40234E516.pdf",
+        "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/171117_073305431_archivo_documento_legislativo.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-13", "name": "Maundy Thursday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-15", "name": "Holy Saturday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-10", "name": "Mother's Day"},
+        {"date": "2028-06-17", "name": "Father's Day"},
+        {"date": "2028-08-06", "name": "Feast of the Divine Saviour of the World"},
+        {"date": "2028-09-15", "name": "Independence Day"},
+        {"date": "2028-11-02", "name": "All Souls' Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/544BBF89-AF33-40FB-9C2E-75C4C505B173.pdf",
+        "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/67F9738A-3C6C-4A57-8610-EEA40234E516.pdf",
+        "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/171117_073305431_archivo_documento_legislativo.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-29", "name": "Maundy Thursday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-03-31", "name": "Holy Saturday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Mother's Day"},
+        {"date": "2029-06-17", "name": "Father's Day"},
+        {"date": "2029-08-06", "name": "Feast of the Divine Saviour of the World"},
+        {"date": "2029-09-15", "name": "Independence Day"},
+        {"date": "2029-11-02", "name": "All Souls' Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
