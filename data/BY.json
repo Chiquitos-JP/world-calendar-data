@@ -1,0 +1,132 @@
+{
+  "country": "BY",
+  "name": "Belarus",
+  "authority": "Указ Президента № 157 от 26 марта 1998 г.; постановления Совета Министров о переносе рабочих дней",
+  "note": "Holidays stay on their date, also on a weekend. Each year the government may move a working day next to a holiday to a Saturday. A company may choose another Saturday.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["working_day_swaps", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [7, 8, 9, 10, 11], "where": "https://neg.by/novosti/otkrytj/", "what": "The decree of the Council of Ministers on moving working days in the next year; it came in July 2025 and in October 2026"}
+  ],
+  "pages": [
+    {"url": "https://neg.by/novosti/otkrytj/", "find": "(?i)перенос\\S* рабоч", "may_be_empty": true}
+  ],
+  "publishers": {
+    "neg.by": {"name": "Национальная экономическая газета", "type": "news"},
+    "www.sb.by": {"name": "СБ. Беларусь сегодня", "type": "news"},
+    "ilex.by": {"name": "ilex (legal information)", "type": "other"},
+    "www.gb.by": {"name": "Главный бухгалтер", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The official legal sites (pravo.by, etalonline.by) did not answer a program. The decrees no. 397 of July 22, 2025 and no. 499 of October 3, 2026 were read in the press.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Orthodox and Catholic Easter Sunday"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly decree that moves working days to Saturdays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://ilex.by/news/perenosy-rabochih-dnej-i-dlinnye-vyhodnye-v-belarusi-kak-otdyhaem-v-2026-godu/",
+        "https://www.gb.by/novosti/o-perenose-rabocego-dnya-v-2026-godu"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday"},
+        {"date": "2026-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2026-03-08", "name": "Women's Day"},
+        {"date": "2026-04-20", "name": "Day off (work moved to April 25)"},
+        {"date": "2026-04-21", "name": "Radunitsa (Day of Remembrance)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-09", "name": "Victory Day"},
+        {"date": "2026-07-03", "name": "Independence Day"},
+        {"date": "2026-11-07", "name": "October Revolution Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [
+        "2026-04-25"
+      ],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://neg.by/novosti/otkrytj/perenos-rabochego-dnya-v-2027-godu-v-belarusi-stali-izvestny-daty/",
+        "https://www.sb.by/articles/sovmin-ustanovil-kak-belorusy-budut-rabotat-i-otdykhat-v-2027-godu-.html",
+        "https://ilex.by/news/perenosy-rabochih-dnej-i-dlinnye-vyhodnye-v-belarusi-kak-otdyhaem-v-2026-godu/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "New Year Holiday"},
+        {"date": "2027-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2027-03-08", "name": "Women's Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-09", "name": "Victory Day"},
+        {"date": "2027-05-10", "name": "Day off (work moved to May 8)"},
+        {"date": "2027-05-11", "name": "Radunitsa (Day of Remembrance)"},
+        {"date": "2027-07-03", "name": "Independence Day"},
+        {"date": "2027-11-07", "name": "October Revolution Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [
+        "2027-05-08"
+      ],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://ilex.by/news/perenosy-rabochih-dnej-i-dlinnye-vyhodnye-v-belarusi-kak-otdyhaem-v-2026-godu/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-02", "name": "New Year Holiday"},
+        {"date": "2028-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2028-03-08", "name": "Women's Day"},
+        {"date": "2028-04-25", "name": "Radunitsa (Day of Remembrance)"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-09", "name": "Victory Day"},
+        {"date": "2028-07-03", "name": "Independence Day"},
+        {"date": "2028-11-07", "name": "October Revolution Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://ilex.by/news/perenosy-rabochih-dnej-i-dlinnye-vyhodnye-v-belarusi-kak-otdyhaem-v-2026-godu/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "New Year Holiday"},
+        {"date": "2029-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2029-03-08", "name": "Women's Day"},
+        {"date": "2029-04-17", "name": "Radunitsa (Day of Remembrance)"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-09", "name": "Victory Day"},
+        {"date": "2029-07-03", "name": "Independence Day"},
+        {"date": "2029-11-07", "name": "October Revolution Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

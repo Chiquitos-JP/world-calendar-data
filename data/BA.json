@@ -1,0 +1,118 @@
+{
+  "country": "BA",
+  "name": "Bosnia and Herzegovina",
+  "authority": "Закон о празницима Републике Српске (43/07); Zakon o praznicima (Federacija BiH); Zakon o praznicima Brčko distrikta (19/02, 19/22)",
+  "note": "Only the days off for everyone in both entities and in the Brčko District. There is no common law on holidays. When the second day of New Year or of Labour Day is a Sunday, the next Monday is off too. Many offices also close on the religious holidays below.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [12], "where": "https://www.paragraf.ba/neradni-dani-fbih.html", "what": "The days off of the next year in the Federation; the pages for the other entity and for Brčko are linked there"},
+    {"when": "before_event", "months": [4], "where": "https://moje.ba/korisno/neradni-dani/2027/fbih", "what": "Whether Monday, May 3, 2027 is off in the Federation as well"}
+  ],
+  "pages": [
+    {"url": "https://www.paragraf.ba/neradni-dani-fbih-{year}.html", "find": "(?i)odluk|\\d\\. (?:i \\d\\. )?(?:januar|maj|mart)", "may_be_empty": true}
+  ],
+  "publishers": {
+    "srpskikalendar.rs": {"name": "Srpski kalendar (quotes the law of Republika Srpska)", "type": "other"},
+    "www.paragraf.ba": {"name": "Paragraf Lex BA", "type": "other"},
+    "www.rtvslon.ba": {"name": "RTV Slon", "type": "news"},
+    "www.dnevnik.ba": {"name": "Dnevnik.ba", "type": "news"},
+    "www.fondpiors.org": {"name": "Фонд ПИО Републике Српске", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "no_shared_date", "text": "The entities share no national day. Independence Day (March 1) and Statehood Day (November 25) are kept only in the Federation; Republic Day (January 9), Victory Day (May 9) and the day of the Dayton agreement (November 21) are off only in Republika Srpska.", "look_again": null},
+    {"kind": "may_change", "text": "Sources differ on the Monday after a Sunday holiday in the Federation: the press says the law gives it, another site says the government decides each time. This touches May 3, 2027 and January 3, 2028.", "look_again": "2027-04-20"},
+    {"kind": "source_not_opened", "text": "The site of the government of Republika Srpska did not answer, so the laws were read as quoted by the press, a public fund and calendar sites.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Federation: March 1 and November 25. Republika Srpska: January 9, May 9 and November 21"},
+    {"kind": "optional", "text": "Religious holidays, which are days off for believers of that faith: Orthodox and Catholic Christmas with its eve, Good Friday, Easter and Easter Monday of both churches, and the two Bajrams"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.paragraf.ba/neradni-dani-fbih-2026.html",
+        "https://www.paragraf.ba/neradni-dani-republike-srpske.html",
+        "https://www.dnevnik.ba/vijesti/u-fbih-1-i-2-svibanj-neradni-dani-povodom-medunarodnog-praznika-rada/",
+        "https://www.fondpiors.org/?p=23695"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-02", "name": "Labour Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.paragraf.ba/neradni-dani-fbih-2027.html",
+        "https://www.paragraf.ba/neradni-dani-republike-srpske-2027.html",
+        "https://srpskikalendar.rs/lat/neradni-dani/republika-srpska/2027/",
+        "https://www.rtvslon.ba/neradni-dani-u-2027-godini-kada-gradjani-fbih-mogu-spojiti-praznike-i-vikende/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "New Year Holiday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-02", "name": "Labour Day Holiday"},
+        {"date": "2027-05-03", "name": "Labour Day Holiday (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-05-03", "name": "Labour Day Holiday (in lieu)"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://srpskikalendar.rs/lat/neradni-dani/republika-srpska/2027/",
+        "https://www.rtvslon.ba/neradni-dani-u-2027-godini-kada-gradjani-fbih-mogu-spojiti-praznike-i-vikende/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-02", "name": "New Year Holiday"},
+        {"date": "2028-01-03", "name": "New Year Holiday (in lieu)"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-02", "name": "Labour Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-01-03", "name": "New Year Holiday (in lieu)"}
+      ],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://srpskikalendar.rs/lat/neradni-dani/republika-srpska/2027/",
+        "https://www.rtvslon.ba/neradni-dani-u-2027-godini-kada-gradjani-fbih-mogu-spojiti-praznike-i-vikende/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "New Year Holiday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-02", "name": "Labour Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

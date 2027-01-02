@@ -1,0 +1,149 @@
+{
+  "country": "TM",
+  "name": "Turkmenistan",
+  "authority": "Türkmenistanyň Zähmet kodeksi, 81-nji madda; Zähmet we ilaty durmuş taýdan goramak ministrligi; decrees of the president",
+  "note": "When a holiday falls on a Sunday, the day off moves to the next working day. The president signs a decree for each case a few days before. One on a Saturday is not replaced.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "declared_days", "working_day_swaps"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12], "where": "https://www.mlsp.gov.tm/", "what": "The production calendar (önümçilik senenamasy) of the next year"},
+    {"when": "before_event", "months": [3, 5, 9, 12], "where": "https://turkmenistan.gov.tm/ru", "what": "The decree that moves a day off or names the day of Oraza bayramy"}
+  ],
+  "pages": [
+    {"url": "https://www.mlsp.gov.tm/", "find": "20\\d\\d-nj[iy] ýyl", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.mlsp.gov.tm": {"name": "Türkmenistanyň Zähmet we ilaty durmuş taýdan goramak ministrligi", "type": "government"},
+    "turkmenistan.gov.tm": {"name": "Türkmenistan: Altyn asyr (state news)", "type": "government"},
+    "www.turkmenistan.gov.tm": {"name": "Türkmenistan: Altyn asyr (state news)", "type": "government"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "The calendar for 2027 does not name the days in place of a Sunday. March 23, May 19 and December 13 follow from the rule, and the working hours it prints for those months count one day less. A decree confirms each one shortly before.", "look_again": "2027-03-15"},
+    {"kind": "weak_source", "text": "No decree was found for Gurban Bayramy 2026; May 27 to 29 come from the calendar of the ministry.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The moon for the two Bayrams, and the decrees that move a day off"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.mlsp.gov.tm/uploads/onumcilik/9d089bf3dda2cbd3b580361c58a92577.pdf",
+        "https://www.turkmenistan.gov.tm/ru/post/104235/ukaz-prezidenta-turkmenistana-o-prazdnovanii-oraza-bajramy-i-perenose-vyhodnogo-dnya-po-sluchayu-nacionalnogo-prazdnika-vesny",
+        "https://turkmenistan.gov.tm/ru/post/110301/ukaz-prezidenta-turkmenistana-ob-obyavlenii-nerabochim-dnyom-28-sentyabrya-2026-goda-i-o-perenose-vyhodnogo-dnya-vypadayushchego-na-den-nezavisimosti-turkmenistana"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-03-09", "name": "International Women's Day (in lieu)"},
+        {"date": "2026-03-20", "name": "Oraza Bayramy (Eid al-Fitr)"},
+        {"date": "2026-03-21", "name": "National Spring Holiday (Nowruz)"},
+        {"date": "2026-03-22", "name": "National Spring Holiday (2nd day)"},
+        {"date": "2026-03-23", "name": "National Spring Holiday (2nd day) (in lieu)"},
+        {"date": "2026-05-18", "name": "Constitution and State Flag Day"},
+        {"date": "2026-05-27", "name": "Gurban Bayramy (Eid al-Adha)"},
+        {"date": "2026-05-28", "name": "Gurban Bayramy (Eid al-Adha) (2nd day)"},
+        {"date": "2026-05-29", "name": "Gurban Bayramy (Eid al-Adha) (3rd day)"},
+        {"date": "2026-09-27", "name": "Independence Day"},
+        {"date": "2026-09-28", "name": "35 years of independence (one time only)"},
+        {"date": "2026-09-29", "name": "Independence Day (in lieu)"},
+        {"date": "2026-10-06", "name": "Day of Remembrance"},
+        {"date": "2026-12-12", "name": "International Day of Neutrality"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.mlsp.gov.tm/uploads/onumcilik/33fe7c5061eddcc21ae1cdf1e430dbe3.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-03-09", "name": "Oraza Bayramy (Eid al-Fitr)"},
+        {"date": "2027-03-21", "name": "National Spring Holiday (Nowruz)"},
+        {"date": "2027-03-22", "name": "National Spring Holiday (2nd day)"},
+        {"date": "2027-03-23", "name": "National Spring Holiday (Nowruz) (in lieu)"},
+        {"date": "2027-05-16", "name": "Gurban Bayramy (Eid al-Adha)"},
+        {"date": "2027-05-17", "name": "Gurban Bayramy (Eid al-Adha) (2nd day)"},
+        {"date": "2027-05-18", "name": "Constitution and State Flag Day; Gurban Bayramy (Eid al-Adha) (3rd day)"},
+        {"date": "2027-05-19", "name": "Gurban Bayramy (Eid al-Adha) (in lieu)"},
+        {"date": "2027-09-27", "name": "Independence Day"},
+        {"date": "2027-10-06", "name": "Day of Remembrance"},
+        {"date": "2027-12-12", "name": "International Day of Neutrality"},
+        {"date": "2027-12-13", "name": "International Day of Neutrality (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Oraza Bayramy (Eid al-Fitr)"},
+        {"date": "2027-03-23", "name": "National Spring Holiday (Nowruz) (in lieu)"},
+        {"date": "2027-05-16", "name": "Gurban Bayramy (Eid al-Adha)"},
+        {"date": "2027-05-17", "name": "Gurban Bayramy (Eid al-Adha) (2nd day)"},
+        {"date": "2027-05-18", "name": "Gurban Bayramy (Eid al-Adha) (3rd day)"},
+        {"date": "2027-05-19", "name": "Gurban Bayramy (Eid al-Adha) (in lieu)"},
+        {"date": "2027-12-13", "name": "International Day of Neutrality (in lieu)"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.mlsp.gov.tm/uploads/onumcilik/33fe7c5061eddcc21ae1cdf1e430dbe3.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-03-21", "name": "National Spring Holiday (Nowruz)"},
+        {"date": "2028-03-22", "name": "National Spring Holiday (2nd day)"},
+        {"date": "2028-05-18", "name": "Constitution and State Flag Day"},
+        {"date": "2028-09-27", "name": "Independence Day"},
+        {"date": "2028-10-06", "name": "Day of Remembrance"},
+        {"date": "2028-12-12", "name": "International Day of Neutrality"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Oraza Bayramy (Eid al-Fitr)", "expected": "2028-02-26"},
+        {"name": "Gurban Bayramy (Eid al-Adha)", "expected": "2028-05-05"},
+        {"name": "Gurban Bayramy (Eid al-Adha) (2nd day)", "expected": "2028-05-06"},
+        {"name": "Gurban Bayramy (Eid al-Adha) (3rd day)", "expected": "2028-05-07"},
+        {"name": "Gurban Bayramy (Eid al-Adha) (in lieu)", "expected": "2028-05-08"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.mlsp.gov.tm/uploads/onumcilik/33fe7c5061eddcc21ae1cdf1e430dbe3.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-03-21", "name": "National Spring Holiday (Nowruz)"},
+        {"date": "2029-03-22", "name": "National Spring Holiday (2nd day)"},
+        {"date": "2029-05-18", "name": "Constitution and State Flag Day"},
+        {"date": "2029-09-27", "name": "Independence Day"},
+        {"date": "2029-10-06", "name": "Day of Remembrance"},
+        {"date": "2029-12-12", "name": "International Day of Neutrality"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Oraza Bayramy (Eid al-Fitr)", "expected": "2029-02-14"},
+        {"name": "Gurban Bayramy (Eid al-Adha)", "expected": "2029-04-24"},
+        {"name": "Gurban Bayramy (Eid al-Adha) (2nd day)", "expected": "2029-04-25"},
+        {"name": "Gurban Bayramy (Eid al-Adha) (3rd day)", "expected": "2029-04-26"}
+      ]
+    }
+  }
+}

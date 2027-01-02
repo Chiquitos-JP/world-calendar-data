@@ -1,0 +1,180 @@
+{
+  "country": "KG",
+  "name": "Kyrgyzstan",
+  "authority": "Трудовой кодекс Кыргызской Республики, статьи 65-1 и 66; Министерство труда, социального обеспечения и миграции",
+  "note": "Holidays stay on their date and are not replaced on a weekend. Since the labour code of 2025 working days are no longer moved to Saturdays. The day of an election of the president or parliament is a day off.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [8, 11, 12], "where": "https://mlsp.gov.kg/ru/", "what": "The production calendar (производственный календарь) of the next year; the one for 2027 was replaced in December"},
+    {"when": "before_event", "months": [3, 5], "where": "https://mlsp.gov.kg/ru/", "what": "The day of Orozo Ait and Kurman Ait"}
+  ],
+  "pages": [
+    {"url": "https://mlsp.gov.kg/ru/", "find": "(?i)производственн\\S+ календар", "may_be_empty": false}
+  ],
+  "publishers": {
+    "drive.google.com": {"name": "Министерство труда, социального обеспечения и миграции (files linked from mlsp.gov.kg)", "type": "government"},
+    "mlsp.gov.kg": {"name": "Министерство труда, социального обеспечения и миграции", "type": "government"},
+    "zakon.kg": {"name": "zakon.kg (copy of the labour code)", "type": "law_copy"},
+    "kaktus.media": {"name": "Kaktus.media", "type": "news"},
+    "economist.kg": {"name": "Economist.kg", "type": "news"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "Until July 1, 2027 the cabinet may declare paid days off for the whole country or a part of it.", "look_again": "2027-07-01"},
+    {"kind": "address_changes", "text": "The calendars are files on a shared drive, linked from the home page of the ministry. Look there for a newer one.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "Days off for bodies paid from the budget: January 8 and 9, 2026; September 1, 2026 in Bishkek; January 8, 2027"},
+    {"kind": "observed", "text": "Holidays on which work goes on, some with a shorter day: February 23, April 7, November 7 and 8"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://drive.google.com/file/d/1x7wTsdYQms8ofvDM-clIteXTwAbicPC_/view?usp=sharing",
+        "https://zakon.kg/law/tk-kr/st-66/",
+        "https://mlsp.gov.kg/ru/2026/03/11/v-mintruda-napomnili-o-vyhodnyh-dnyah-v-svyazi-s-prazdnikami-orozo-ajt-i-nooruz/",
+        "https://kaktus.media/doc/546320_napominaem_27_maia_v_kyrgyzstane_vyhodnoy_den.html"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday (2nd day)"},
+        {"date": "2026-01-03", "name": "New Year Holiday (3rd day)"},
+        {"date": "2026-01-04", "name": "New Year Holiday (4th day)"},
+        {"date": "2026-01-05", "name": "New Year Holiday (5th day)"},
+        {"date": "2026-01-06", "name": "New Year Holiday (6th day)"},
+        {"date": "2026-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-03-20", "name": "Orozo Ait (Eid al-Fitr)"},
+        {"date": "2026-03-21", "name": "Nooruz"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-02", "name": "May Holiday (2nd day)"},
+        {"date": "2026-05-03", "name": "May Holiday (3rd day)"},
+        {"date": "2026-05-04", "name": "May Holiday (4th day)"},
+        {"date": "2026-05-05", "name": "Constitution Day"},
+        {"date": "2026-05-06", "name": "May Holiday (6th day)"},
+        {"date": "2026-05-07", "name": "May Holiday (7th day)"},
+        {"date": "2026-05-08", "name": "May Holiday (8th day)"},
+        {"date": "2026-05-09", "name": "Victory Day"},
+        {"date": "2026-05-27", "name": "Kurman Ait (Eid al-Adha)"},
+        {"date": "2026-08-31", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://drive.google.com/file/d/1yq0-Db9q3cmEf-0TNE9llI0tdQEQ4tX3/view?usp=sharing",
+        "https://zakon.kg/law/tk-kr/st-65-1/",
+        "https://economist.kg/exclusive/2026/12/03/proizvodstvennyy-kalendar-kyrgyzstan-2027/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "New Year Holiday (2nd day)"},
+        {"date": "2027-01-03", "name": "New Year Holiday (3rd day)"},
+        {"date": "2027-01-04", "name": "New Year Holiday (4th day)"},
+        {"date": "2027-01-05", "name": "New Year Holiday (5th day)"},
+        {"date": "2027-01-06", "name": "New Year Holiday (6th day)"},
+        {"date": "2027-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2027-01-27", "name": "Presidential election (one time only)"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-03-21", "name": "Nooruz"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-02", "name": "May Holiday (2nd day)"},
+        {"date": "2027-05-03", "name": "May Holiday (3rd day)"},
+        {"date": "2027-05-04", "name": "May Holiday (4th day)"},
+        {"date": "2027-05-05", "name": "Constitution Day"},
+        {"date": "2027-05-06", "name": "May Holiday (6th day)"},
+        {"date": "2027-05-07", "name": "May Holiday (7th day)"},
+        {"date": "2027-05-08", "name": "May Holiday (8th day)"},
+        {"date": "2027-05-09", "name": "Victory Day"},
+        {"date": "2027-08-31", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Orozo Ait (Eid al-Fitr)", "expected": "2027-03-09"},
+        {"name": "Kurman Ait (Eid al-Adha)", "expected": "2027-05-16"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://zakon.kg/law/tk-kr/st-66/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-02", "name": "New Year Holiday (2nd day)"},
+        {"date": "2028-01-03", "name": "New Year Holiday (3rd day)"},
+        {"date": "2028-01-04", "name": "New Year Holiday (4th day)"},
+        {"date": "2028-01-05", "name": "New Year Holiday (5th day)"},
+        {"date": "2028-01-06", "name": "New Year Holiday (6th day)"},
+        {"date": "2028-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-03-21", "name": "Nooruz"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-02", "name": "May Holiday (2nd day)"},
+        {"date": "2028-05-03", "name": "May Holiday (3rd day)"},
+        {"date": "2028-05-04", "name": "May Holiday (4th day)"},
+        {"date": "2028-05-05", "name": "Constitution Day"},
+        {"date": "2028-05-06", "name": "May Holiday (6th day)"},
+        {"date": "2028-05-07", "name": "May Holiday (7th day)"},
+        {"date": "2028-05-08", "name": "May Holiday (8th day)"},
+        {"date": "2028-05-09", "name": "Victory Day"},
+        {"date": "2028-08-31", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Orozo Ait (Eid al-Fitr)", "expected": "2028-02-26"},
+        {"name": "Kurman Ait (Eid al-Adha)", "expected": "2028-05-05"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://zakon.kg/law/tk-kr/st-66/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "New Year Holiday (2nd day)"},
+        {"date": "2029-01-03", "name": "New Year Holiday (3rd day)"},
+        {"date": "2029-01-04", "name": "New Year Holiday (4th day)"},
+        {"date": "2029-01-05", "name": "New Year Holiday (5th day)"},
+        {"date": "2029-01-06", "name": "New Year Holiday (6th day)"},
+        {"date": "2029-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-03-21", "name": "Nooruz"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-02", "name": "May Holiday (2nd day)"},
+        {"date": "2029-05-03", "name": "May Holiday (3rd day)"},
+        {"date": "2029-05-04", "name": "May Holiday (4th day)"},
+        {"date": "2029-05-05", "name": "Constitution Day"},
+        {"date": "2029-05-06", "name": "May Holiday (6th day)"},
+        {"date": "2029-05-07", "name": "May Holiday (7th day)"},
+        {"date": "2029-05-08", "name": "May Holiday (8th day)"},
+        {"date": "2029-05-09", "name": "Victory Day"},
+        {"date": "2029-08-31", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Orozo Ait (Eid al-Fitr)", "expected": "2029-02-14"},
+        {"name": "Kurman Ait (Eid al-Adha)", "expected": "2029-04-24"}
+      ]
+    }
+  }
+}

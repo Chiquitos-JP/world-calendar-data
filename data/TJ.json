@@ -1,0 +1,171 @@
+{
+  "country": "TJ",
+  "name": "Tajikistan",
+  "authority": "Закон Республики Таджикистан «О праздничных днях», статья 3; постановления Правительства о переносе выходных дней",
+  "note": "For a five-day week. When a holiday falls on a day off, the next working day is off too. The government moves one or two working days a year to a Saturday, mostly around Navruz. May 1 is a holiday in name but a working day.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "working_day_swaps", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12], "where": "https://tj.sputniknews.ru/", "what": "The calendar of days off for the next year, with the moved days"},
+    {"when": "before_event", "months": [3, 5], "where": "https://tj.sputniknews.ru/", "what": "The day of Idi Ramazon and Idi Qurbon, set by the council of ulema"}
+  ],
+  "pages": [
+    {"url": "https://asiaplus.news/", "find": "(?i)выходн\\S+ д|нерабоч", "may_be_empty": true}
+  ],
+  "publishers": {
+    "tj.sputniknews.ru": {"name": "Sputnik Таджикистан (calendar of the Federation of Trade Unions)", "type": "news"},
+    "www.icnl.org": {"name": "ICNL (copy of the law)", "type": "law_copy"},
+    "sugdpressa.tj": {"name": "Сугдская правда", "type": "news"},
+    "caravan-info.pro": {"name": "Караван Инфо", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The government decisions on moved days were not found. The days come from a picture with the calendar of the trade unions, printed by the press for both years.", "look_again": null},
+    {"kind": "weak_source", "text": "The copy of the law still lists May 1 as a day off. The calendars for 2026 and 2027 and the press show it as a working day.", "look_again": null},
+    {"kind": "may_change", "text": "September 10, 2027 (worked on September 4) and March 26, 2027 (worked on March 20) are read from that picture only.", "look_again": "2027-03-01"}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Holidays on which work goes on: Army Day (February 23), May 1, Tirgon (July 1)"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The moon for the two Ids, and the yearly decision that moves working days"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://tj.sputniknews.ru/20251209/kalendar-tajikistan-2026-god-1073656435.html",
+        "https://sugdpressa.tj/2026/03/05/v-marte-zhiteli-tadzhikistana-budut-otdyhat-15-dnej-2/",
+        "https://tj.sputniknews.ru/20260523/prazdnik-maya-vyhodnyh-tajikistan-idi-kurbon-1077752441.html",
+        "https://caravan-info.pro/tri-dnja-otdyha-v-chest-edinstva-zhitelej-tadzhikistana-zhdut-dlinnye-vyhodnye-v-konce-ijunja/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "Day off (work moved to January 10)"},
+        {"date": "2026-03-08", "name": "Mother's Day"},
+        {"date": "2026-03-09", "name": "Mother's Day (in lieu)"},
+        {"date": "2026-03-20", "name": "Idi Ramazon (Eid al-Fitr)"},
+        {"date": "2026-03-21", "name": "Navruz"},
+        {"date": "2026-03-22", "name": "Navruz Holiday (2nd day)"},
+        {"date": "2026-03-23", "name": "Navruz Holiday (3rd day)"},
+        {"date": "2026-03-24", "name": "Navruz Holiday (4th day)"},
+        {"date": "2026-03-25", "name": "Navruz (in lieu)"},
+        {"date": "2026-03-26", "name": "Navruz Holiday (2nd day) (in lieu)"},
+        {"date": "2026-03-27", "name": "Day off (work moved to March 14)"},
+        {"date": "2026-05-09", "name": "Victory Day"},
+        {"date": "2026-05-11", "name": "Victory Day (in lieu)"},
+        {"date": "2026-05-27", "name": "Idi Qurbon (Eid al-Adha)"},
+        {"date": "2026-06-27", "name": "National Unity Day"},
+        {"date": "2026-06-29", "name": "National Unity Day (in lieu)"},
+        {"date": "2026-09-09", "name": "Independence Day"},
+        {"date": "2026-11-06", "name": "Constitution Day"}
+      ],
+      "working_days": [
+        "2026-01-10",
+        "2026-03-14"
+      ],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://tj.sputniknews.ru/20261113/kalendar-prazdniki-tajikistan-2027-god-1082142884.html",
+        "https://www.icnl.org/wp-content/uploads/Tajikistan_holidays.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-08", "name": "Mother's Day"},
+        {"date": "2027-03-09", "name": "Idi Ramazon (Eid al-Fitr)"},
+        {"date": "2027-03-21", "name": "Navruz"},
+        {"date": "2027-03-22", "name": "Navruz Holiday (2nd day)"},
+        {"date": "2027-03-23", "name": "Navruz Holiday (3rd day)"},
+        {"date": "2027-03-24", "name": "Navruz Holiday (4th day)"},
+        {"date": "2027-03-25", "name": "Navruz (in lieu)"},
+        {"date": "2027-03-26", "name": "Day off (work moved to March 20)"},
+        {"date": "2027-05-09", "name": "Victory Day"},
+        {"date": "2027-05-10", "name": "Victory Day (in lieu)"},
+        {"date": "2027-05-16", "name": "Idi Qurbon (Eid al-Adha)"},
+        {"date": "2027-05-17", "name": "Idi Qurbon (Eid al-Adha) (in lieu)"},
+        {"date": "2027-06-27", "name": "National Unity Day"},
+        {"date": "2027-06-28", "name": "National Unity Day (in lieu)"},
+        {"date": "2027-09-09", "name": "Independence Day"},
+        {"date": "2027-09-10", "name": "Day off (work moved to September 4)"},
+        {"date": "2027-11-06", "name": "Constitution Day"},
+        {"date": "2027-11-08", "name": "Constitution Day (in lieu)"}
+      ],
+      "working_days": [
+        "2027-03-20",
+        "2027-09-04"
+      ],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Idi Ramazon (Eid al-Fitr)"},
+        {"date": "2027-05-16", "name": "Idi Qurbon (Eid al-Adha)"},
+        {"date": "2027-05-17", "name": "Idi Qurbon (Eid al-Adha) (in lieu)"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.icnl.org/wp-content/uploads/Tajikistan_holidays.pdf",
+        "https://tj.sputniknews.ru/20261113/kalendar-prazdniki-tajikistan-2027-god-1082142884.html"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-03", "name": "New Year's Day (in lieu)"},
+        {"date": "2028-03-08", "name": "Mother's Day"},
+        {"date": "2028-03-21", "name": "Navruz"},
+        {"date": "2028-03-22", "name": "Navruz Holiday (2nd day)"},
+        {"date": "2028-03-23", "name": "Navruz Holiday (3rd day)"},
+        {"date": "2028-03-24", "name": "Navruz Holiday (4th day)"},
+        {"date": "2028-05-09", "name": "Victory Day"},
+        {"date": "2028-06-27", "name": "National Unity Day"},
+        {"date": "2028-09-09", "name": "Independence Day"},
+        {"date": "2028-09-11", "name": "Independence Day (in lieu)"},
+        {"date": "2028-11-06", "name": "Constitution Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Idi Ramazon (Eid al-Fitr)", "expected": "2028-02-26"},
+        {"name": "Idi Ramazon (Eid al-Fitr) (in lieu)", "expected": "2028-02-28"},
+        {"name": "Idi Qurbon (Eid al-Adha)", "expected": "2028-05-05"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.icnl.org/wp-content/uploads/Tajikistan_holidays.pdf",
+        "https://tj.sputniknews.ru/20261113/kalendar-prazdniki-tajikistan-2027-god-1082142884.html"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-08", "name": "Mother's Day"},
+        {"date": "2029-03-21", "name": "Navruz"},
+        {"date": "2029-03-22", "name": "Navruz Holiday (2nd day)"},
+        {"date": "2029-03-23", "name": "Navruz Holiday (3rd day)"},
+        {"date": "2029-03-24", "name": "Navruz Holiday (4th day)"},
+        {"date": "2029-03-26", "name": "Navruz Holiday (4th day) (in lieu)"},
+        {"date": "2029-05-09", "name": "Victory Day"},
+        {"date": "2029-06-27", "name": "National Unity Day"},
+        {"date": "2029-09-09", "name": "Independence Day"},
+        {"date": "2029-09-10", "name": "Independence Day (in lieu)"},
+        {"date": "2029-11-06", "name": "Constitution Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Idi Ramazon (Eid al-Fitr)", "expected": "2029-02-14"},
+        {"name": "Idi Qurbon (Eid al-Adha)", "expected": "2029-04-24"}
+      ]
+    }
+  }
+}

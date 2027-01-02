@@ -161,6 +161,12 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
   given only by order: Jamaica, December 27, 2021.
 - After an election, search the site of parliament or the gazette for "holiday proclamation". Grenada's November 6, 2026 was in no
   calendar.
+- A calendar that prints only the working hours of each month still shows the days in lieu: divide by 8 and compare with the
+  weekdays (Turkmenistan 2027).
+- The text of a law on a government site can be older than its newest change. Compare it with the last notice before that holiday
+  (Montenegro, Njegoš Day).
+- A calendar printed as a picture in a news article can have moved days that the article leaves out. Check the picture against the
+  yearly total (Tajikistan).
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).

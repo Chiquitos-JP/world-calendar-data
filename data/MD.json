@@ -1,0 +1,139 @@
+{
+  "country": "MD",
+  "name": "Moldova",
+  "authority": "Codul muncii, articolul 111; Hotărârea Parlamentului nr. 433/1990",
+  "note": "Holidays stay on their date and are not replaced on a weekend. The government may give public bodies an extra day off and have it worked on a Saturday; it did not do so for 2026, and no such decision for 2027 was found.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "working_day_swaps"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12, 1], "where": "https://remont.md/ro/blog/calendarul_zilelor_lucratoare_si_de_odihna_in_2027_planificarea_unui_an_eficient_si_linistit/", "what": "A government decision that moves days off of public bodies (transferul zilelor de odihnă), and changes to Article 111"}
+  ],
+  "pages": [
+    {"url": "https://remont.md/ro/blog/calendarul_zilelor_lucratoare_si_de_odihna_in_2027_planificarea_unui_an_eficient_si_linistit/", "find": "(?i)transfer|o astfel de decizie", "may_be_empty": false}
+  ],
+  "publishers": {
+    "remont.md": {"name": "Remont.md (quotes the Labour Code)", "type": "other"},
+    "educont.md": {"name": "Educont (quotes the Labour Code)", "type": "other"},
+    "radiochisinau.md": {"name": "Radio Chișinău", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The official law site refuses programs, so Article 111 was read as quoted by two sites and the radio. They agree on every day and on the number of working days (251 in 2026, 252 in 2027).", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "The feast day of each town (hram), a day off there: October 14 in Chișinău, May 22 in Bălți"},
+    {"kind": "public_employees", "text": "Days that the government moves for public bodies only"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "01-07", "name": "Orthodox Christmas Day"}, {"day": "01-08", "name": "Orthodox Christmas Holiday"}, {"day": "03-08", "name": "International Women's Day"}, {"day": "orthodox", "name": "Orthodox Easter Sunday"}, {"day": "orthodox+1", "name": "Orthodox Easter Monday"}, {"day": "orthodox+8", "name": "Memorial Easter (Paștele Blajinilor)"}, {"day": "05-01", "name": "Labour Day"}, {"day": "05-09", "name": "Europe Day and Day of Remembrance"}, {"day": "06-01", "name": "Children's Day"}, {"day": "08-27", "name": "Independence Day"}, {"day": "08-31", "name": "Language Day"}, {"day": "12-25", "name": "Christmas Day"}],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://remont.md/ro/blog/calendarul_zilelor_lucratoare_si_de_odihna_in_2026_planificarea_unui_an_eficient_si_linistit/",
+        "https://radiochisinau.md/cate-zile-libere-vor-avea-angajatii-din-sectorul-bugetar-in-2026-lista-sarbatorilor-in-r-moldova---218912.html"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2026-01-08", "name": "Orthodox Christmas Holiday"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-04-12", "name": "Orthodox Easter Sunday"},
+        {"date": "2026-04-13", "name": "Orthodox Easter Monday"},
+        {"date": "2026-04-20", "name": "Memorial Easter (Paștele Blajinilor)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-09", "name": "Europe Day and Day of Remembrance"},
+        {"date": "2026-06-01", "name": "Children's Day"},
+        {"date": "2026-08-27", "name": "Independence Day"},
+        {"date": "2026-08-31", "name": "Language Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://remont.md/ro/blog/calendarul_zilelor_lucratoare_si_de_odihna_in_2027_planificarea_unui_an_eficient_si_linistit/",
+        "https://educont.md/zile-libere-si-sarbatori-oficiale-in-republica-moldova/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2027-01-08", "name": "Orthodox Christmas Holiday"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-02", "name": "Orthodox Easter Sunday"},
+        {"date": "2027-05-03", "name": "Orthodox Easter Monday"},
+        {"date": "2027-05-09", "name": "Europe Day and Day of Remembrance"},
+        {"date": "2027-05-10", "name": "Memorial Easter (Paștele Blajinilor)"},
+        {"date": "2027-06-01", "name": "Children's Day"},
+        {"date": "2027-08-27", "name": "Independence Day"},
+        {"date": "2027-08-31", "name": "Language Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://remont.md/ro/blog/calendarul_zilelor_lucratoare_si_de_odihna_in_2027_planificarea_unui_an_eficient_si_linistit/",
+        "https://educont.md/zile-libere-si-sarbatori-oficiale-in-republica-moldova/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2028-01-08", "name": "Orthodox Christmas Holiday"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-04-16", "name": "Orthodox Easter Sunday"},
+        {"date": "2028-04-17", "name": "Orthodox Easter Monday"},
+        {"date": "2028-04-24", "name": "Memorial Easter (Paștele Blajinilor)"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-09", "name": "Europe Day and Day of Remembrance"},
+        {"date": "2028-06-01", "name": "Children's Day"},
+        {"date": "2028-08-27", "name": "Independence Day"},
+        {"date": "2028-08-31", "name": "Language Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://remont.md/ro/blog/calendarul_zilelor_lucratoare_si_de_odihna_in_2027_planificarea_unui_an_eficient_si_linistit/",
+        "https://educont.md/zile-libere-si-sarbatori-oficiale-in-republica-moldova/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2029-01-08", "name": "Orthodox Christmas Holiday"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-04-08", "name": "Orthodox Easter Sunday"},
+        {"date": "2029-04-09", "name": "Orthodox Easter Monday"},
+        {"date": "2029-04-16", "name": "Memorial Easter (Paștele Blajinilor)"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-09", "name": "Europe Day and Day of Remembrance"},
+        {"date": "2029-06-01", "name": "Children's Day"},
+        {"date": "2029-08-27", "name": "Independence Day"},
+        {"date": "2029-08-31", "name": "Language Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

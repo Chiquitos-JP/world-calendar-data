@@ -1,0 +1,133 @@
+{
+  "country": "ME",
+  "name": "Montenegro",
+  "authority": "Zakon o državnim i drugim praznicima (27/07, 36/13, 145/21, 3/23, 30/23)",
+  "note": "Each holiday lasts two days. When the first is a Sunday, the next two days are off; when the second is a Sunday, the next Monday is off.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [12], "where": "https://srpskikalendar.rs/lat/neradni-dani/crna-gora/2027/", "what": "The list of laws at the foot of the page: a new change to the law on holidays"},
+    {"when": "before_event", "months": [4, 5, 7, 11, 12], "where": "https://www.dan.co.me/", "what": "The notice of the ministry of labour before each holiday (neradni dani)"}
+  ],
+  "pages": [
+    {"url": "https://srpskikalendar.rs/lat/neradni-dani/crna-gora/{year}/", "find": "(?i)Sl\\. list|neradn", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.gov.me": {"name": "Vlada Crne Gore", "type": "government"},
+    "srpskikalendar.rs": {"name": "Srpski kalendar (quotes the law)", "type": "other"},
+    "www.dan.co.me": {"name": "Dan", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The text on the site of the government is from 2022 and gives Njegoš Day one day. The changes of 2023 that made it two days were not opened; the press confirms November 13 and 14, 2026 as days off.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "optional", "text": "Religious holidays, which are paid days off for believers only: Orthodox and Catholic Christmas with its eve, Good Friday and Easter Monday, All Saints, the two Bajrams, Passover and Yom Kippur"},
+    {"kind": "observed", "text": "Day of the Ecological State (September 20), on which work goes on"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.me/en/documents/927f23a3-db4e-4f65-9f29-ce3c9dde0c90",
+        "https://srpskikalendar.rs/lat/neradni-dani/crna-gora/2026/",
+        "https://www.dan.co.me/vijesti/drustvo/za-njegosev-dan-neradni-petak-i-subota/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-02", "name": "Labour Day Holiday"},
+        {"date": "2026-05-21", "name": "Independence Day"},
+        {"date": "2026-05-22", "name": "Independence Day Holiday"},
+        {"date": "2026-07-13", "name": "Statehood Day"},
+        {"date": "2026-07-14", "name": "Statehood Day Holiday"},
+        {"date": "2026-11-13", "name": "Njegoš Day"},
+        {"date": "2026-11-14", "name": "Njegoš Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.me/en/documents/927f23a3-db4e-4f65-9f29-ce3c9dde0c90",
+        "https://srpskikalendar.rs/lat/neradni-dani/crna-gora/2027/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "New Year Holiday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-02", "name": "Labour Day Holiday"},
+        {"date": "2027-05-03", "name": "Labour Day (in lieu)"},
+        {"date": "2027-05-21", "name": "Independence Day"},
+        {"date": "2027-05-22", "name": "Independence Day Holiday"},
+        {"date": "2027-07-13", "name": "Statehood Day"},
+        {"date": "2027-07-14", "name": "Statehood Day Holiday"},
+        {"date": "2027-11-13", "name": "Njegoš Day"},
+        {"date": "2027-11-14", "name": "Njegoš Day Holiday"},
+        {"date": "2027-11-15", "name": "Njegoš Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.gov.me/en/documents/927f23a3-db4e-4f65-9f29-ce3c9dde0c90",
+        "https://srpskikalendar.rs/lat/neradni-dani/crna-gora/2027/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-02", "name": "New Year Holiday"},
+        {"date": "2028-01-03", "name": "New Year (in lieu)"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-02", "name": "Labour Day Holiday"},
+        {"date": "2028-05-21", "name": "Independence Day"},
+        {"date": "2028-05-22", "name": "Independence Day Holiday"},
+        {"date": "2028-05-23", "name": "Independence Day (in lieu)"},
+        {"date": "2028-07-13", "name": "Statehood Day"},
+        {"date": "2028-07-14", "name": "Statehood Day Holiday"},
+        {"date": "2028-11-13", "name": "Njegoš Day"},
+        {"date": "2028-11-14", "name": "Njegoš Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.gov.me/en/documents/927f23a3-db4e-4f65-9f29-ce3c9dde0c90",
+        "https://srpskikalendar.rs/lat/neradni-dani/crna-gora/2027/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "New Year Holiday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-02", "name": "Labour Day Holiday"},
+        {"date": "2029-05-21", "name": "Independence Day"},
+        {"date": "2029-05-22", "name": "Independence Day Holiday"},
+        {"date": "2029-07-13", "name": "Statehood Day"},
+        {"date": "2029-07-14", "name": "Statehood Day Holiday"},
+        {"date": "2029-11-13", "name": "Njegoš Day"},
+        {"date": "2029-11-14", "name": "Njegoš Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
