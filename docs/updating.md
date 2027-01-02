@@ -218,6 +218,10 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
   news item; only the line "amended by" showed it.
 - A weekend rule can be repealed while brochures and calendars still apply it (Vanuatu, 2025). Read the newest text of the law.
 - The gazette and the ministry's own notice for one year can differ (Solomon Islands 2026). Open both.
+- A country on the solar Hijri calendar has no fixed dates in ours: Nowruz is March 21 in 2026 and 2027, but March 20 in 2028 and
+  2029. Iran's days are written out year by year. Its year runs from March to March, so `{year}` cannot stand in the address.
+- A page can look empty to a program and open normally in a browser (the law on the site of the Iraqi cabinet). Try a browser once
+  before writing that there is no official source.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).

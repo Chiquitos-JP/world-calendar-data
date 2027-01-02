@@ -1,0 +1,186 @@
+{
+  "country": "YE",
+  "name": "Yemen",
+  "authority": "القانون رقم (2) لسنة 2000 بشأن الإجازات والعطلات الرسمية; وزارة الخدمة المدنية والتأمينات",
+  "note": "Two authorities publish holiday notices. This list follows the law of 2000 and the ministry of civil service of the internationally recognised government in Aden. Weekends are Friday and Saturday. A holiday on either day is replaced by the next working day. Eid al-Fitr runs from 29 Ramadan to 3 Shawwal, Eid al-Adha from the day of Arafah to the fourth day.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [3, 4, 5, 6, 9, 10, 11], "where": "https://pmo-ye.net/", "what": "The circular of the ministry of civil service for each holiday, with the days in lieu"}
+  ],
+  "pages": [
+    {"url": "https://pmo-ye.net/", "find": "إجازة|عطلة", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.almarsd.net": {"name": "Al Marsd (text of the law)", "type": "law_copy"},
+    "pmo-ye.net": {"name": "Office of the Prime Minister, Aden", "type": "government"},
+    "www.aden-tm.net": {"name": "Aden Time", "type": "news"},
+    "adentodey.net": {"name": "Aden Today", "type": "news"},
+    "althawry.net": {"name": "Al Thawry", "type": "news"},
+    "yemeneco.org": {"name": "Yemen Eco", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The law was read on two copies; the government sites with the text did not answer.", "look_again": null},
+    {"kind": "no_shared_date", "text": "The authorities in Sanaa publish their own notices, which may have other days. Their closure for Eid al-Fitr 2026 ended a day earlier, on March 23.", "look_again": null},
+    {"kind": "may_change", "text": "The closure for Eid al-Fitr starts on 29 Ramadan. If Ramadan has 30 days in 2027 it is a day longer.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "May 25, 2026, which was off for public staff as a day of annual leave"},
+    {"kind": "optional", "text": "Prophet's Birthday and Ashura, which are not in the law"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.almarsd.net/archives/997",
+        "https://pmo-ye.net/post/11793",
+        "https://pmo-ye.net/post/11973",
+        "https://www.aden-tm.net/news/361132",
+        "https://yemeneco.org/archives/126815",
+        "https://adentodey.net/archives/281941",
+        "https://althawry.net/72957/",
+        "https://althawry.net/74698/",
+        "https://althawry.net/78801/"
+      ],
+      "holidays": [
+        {"date": "2026-03-18", "name": "Eid al-Fitr Eve (29 Ramadan)"},
+        {"date": "2026-03-19", "name": "Eid al-Fitr Eve (30 Ramadan)"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2026-03-23", "name": "Eid al-Fitr (in lieu)"},
+        {"date": "2026-03-24", "name": "Eid al-Fitr Holiday (2nd day) (in lieu)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-03", "name": "Labour Day (in lieu)"},
+        {"date": "2026-05-22", "name": "National Unity Day"},
+        {"date": "2026-05-24", "name": "National Unity Day (in lieu)"},
+        {"date": "2026-05-26", "name": "Day of Arafah"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2026-05-29", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2026-05-30", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2026-05-31", "name": "Eid al-Adha Holiday (3rd day) (in lieu)"},
+        {"date": "2026-06-01", "name": "Eid al-Adha Holiday (4th day) (in lieu)"},
+        {"date": "2026-06-16", "name": "Islamic New Year"},
+        {"date": "2026-09-26", "name": "Revolution Day (September 26)"},
+        {"date": "2026-09-27", "name": "Revolution Day (September 26) (in lieu)"},
+        {"date": "2026-10-14", "name": "Revolution Day (October 14)"},
+        {"date": "2026-11-30", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.almarsd.net/archives/997",
+        "https://pmo-ye.net/post/11793"
+      ],
+      "holidays": [
+        {"date": "2027-03-08", "name": "Eid al-Fitr Eve (29 Ramadan)"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-02", "name": "Labour Day (in lieu)"},
+        {"date": "2027-05-15", "name": "Day of Arafah"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2027-05-19", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2027-05-20", "name": "Day of Arafah (in lieu)"},
+        {"date": "2027-05-22", "name": "National Unity Day"},
+        {"date": "2027-05-23", "name": "National Unity Day (in lieu)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-09-26", "name": "Revolution Day (September 26)"},
+        {"date": "2027-10-14", "name": "Revolution Day (October 14)"},
+        {"date": "2027-11-30", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-08", "name": "Eid al-Fitr Eve (29 Ramadan)"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-05-15", "name": "Day of Arafah"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2027-05-19", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2027-05-20", "name": "Day of Arafah (in lieu)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.almarsd.net/archives/997",
+        "https://pmo-ye.net/post/11793"
+      ],
+      "holidays": [
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-22", "name": "National Unity Day"},
+        {"date": "2028-09-26", "name": "Revolution Day (September 26)"},
+        {"date": "2028-10-14", "name": "Revolution Day (October 14)"},
+        {"date": "2028-10-15", "name": "Revolution Day (October 14) (in lieu)"},
+        {"date": "2028-11-30", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr Eve (29 Ramadan)", "expected": "2028-02-25"},
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2028-02-27"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2028-02-28"},
+        {"name": "Day of Arafah", "expected": "2028-05-04"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2028-05-06"},
+        {"name": "Eid al-Adha Holiday (3rd day)", "expected": "2028-05-07"},
+        {"name": "Eid al-Adha Holiday (4th day)", "expected": "2028-05-08"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.almarsd.net/archives/997",
+        "https://pmo-ye.net/post/11793"
+      ],
+      "holidays": [
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-22", "name": "National Unity Day"},
+        {"date": "2029-09-26", "name": "Revolution Day (September 26)"},
+        {"date": "2029-10-14", "name": "Revolution Day (October 14)"},
+        {"date": "2029-11-30", "name": "Independence Day"},
+        {"date": "2029-12-02", "name": "Independence Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr Eve (29 Ramadan)", "expected": "2029-02-13"},
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2029-02-15"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2029-02-16"},
+        {"name": "Day of Arafah", "expected": "2029-04-23"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2029-04-25"},
+        {"name": "Eid al-Adha Holiday (3rd day)", "expected": "2029-04-26"},
+        {"name": "Eid al-Adha Holiday (4th day)", "expected": "2029-04-27"},
+        {"name": "Islamic New Year", "expected": "2029-05-14"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "country": "IQ",
+  "name": "Iraq",
+  "authority": "قانون العطلات الرسمية رقم (12) لسنة 2024; مجلس الوزراء",
+  "note": "Federal list. Weekends are Friday and Saturday; the cabinet may make a Saturday a working day. Holidays stay on their date and are not replaced on a weekend. The cabinet may add up to seven days a year and uses them, often a few days before. If the Shia and the Sunni endowments name different days for an Eid, the holiday runs from the earlier first day to the later last day.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://964media.com/", "what": "Decisions of the cabinet on extra days off (تعطيل الدوام الرسمي), often two to five days before"},
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8], "where": "https://shafaq.com/", "what": "The days of the two Eids, named by the endowments and the cabinet"},
+    {"when": "yearly", "months": [12], "where": "https://cabinet.iq/ar/static/mFTR4SIxc!iRMmQ", "what": "The law on official holidays: the same list of days"}
+  ],
+  "pages": [
+    {"url": "https://egazat.com/ar/country/iq/{year}.html", "find": "عطلة|تعطيل|مجلس الوزراء", "may_be_empty": false}
+  ],
+  "publishers": {
+    "cabinet.iq": {"name": "General Secretariat of the Council of Ministers", "type": "government"},
+    "egazat.com": {"name": "Egazat, calendar site (quotes the decisions)", "type": "other"},
+    "www.kurdistan24.net": {"name": "Kurdistan24", "type": "news"},
+    "www.emaratalyoum.com": {"name": "Emarat Al Youm", "type": "news"},
+    "www.rudawarabia.net": {"name": "Rudaw", "type": "news"},
+    "shafaq.com": {"name": "Shafaq News", "type": "news"},
+    "baghdadtoday.news": {"name": "Baghdad Today", "type": "news"},
+    "almansour.tv": {"name": "Al Mansour TV", "type": "news"},
+    "964media.com": {"name": "964media", "type": "news"},
+    "rojnews.news": {"name": "RojNews", "type": "news"}
+  },
+  "issues": [
+    {"kind": "watch_by_hand", "text": "The page of the cabinet with the law needs a browser; a machine sees an empty page.", "look_again": null},
+    {"kind": "source_not_opened", "text": "The law was read on the site of the cabinet. The scan of the official gazette (issue 4777) did not answer.", "look_again": null},
+    {"kind": "may_change", "text": "National Day (October 3), Victory Day (December 10), Arbaeen and a day for Christmas are not in the law for everyone. The cabinet declared them in 2026 and may do so again.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "The Kurdistan Region has its own list"},
+    {"kind": "regional", "text": "Up to three more days around religious holidays in Najaf, Karbala, Kadhimiya and Samarra, and days off of single governorates"},
+    {"kind": "sector", "text": "Feasts that the law gives only to Christians, Mandaeans and Yazidis"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://cabinet.iq/ar/static/mFTR4SIxc!iRMmQ",
+        "https://egazat.com/ar/country/iq/2026.html",
+        "https://www.kurdistan24.net/ar/story/901253/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%B9%D8%B7%D9%84%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%81%D8%B7%D8%B1-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83",
+        "https://www.emaratalyoum.com/life/four-sides/2026-04-01-1.2030794",
+        "https://www.rudawarabia.net/arabic/categories/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82/958578",
+        "https://shafaq.com/ar/%D9%85%D8%AC%D8%AA%D9%80%D9%85%D8%B9/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D9%85-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%8A%D9%88%D9%85%D9%8A-3-%D9%884-%D8%A8-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84-%D8%B1%D8%A8%D8%B9%D9%8A%D9%86%D9%8A%D8%A9",
+        "https://baghdadtoday.news/304578--.html",
+        "https://www.kurdistan24.net/ar/story/942174",
+        "https://rojnews.news/ar/laarq-mjls-lwzr-ystnfd-rsydh-lqnwny-mn-laatl-ldfy-laam-2026",
+        "https://almansour.tv/2026/12/08/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D9%85-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A/",
+        "https://964media.com/749460/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-06", "name": "Army Day"},
+        {"date": "2026-03-16", "name": "Remembrance of the Crimes of the Baath Regime"},
+        {"date": "2026-03-18", "name": "Eid al-Fitr Closure (declared)"},
+        {"date": "2026-03-19", "name": "Eid al-Fitr Closure (declared)"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday (2nd day); Nowruz"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2026-03-23", "name": "Eid al-Fitr Closure (declared)"},
+        {"date": "2026-04-01", "name": "World Cup Qualification Holiday (one time)"},
+        {"date": "2026-04-02", "name": "World Cup Qualification Holiday (one time)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-26", "name": "Day of Arafah (declared)"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2026-05-29", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2026-05-30", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2026-06-04", "name": "Eid al-Ghadir"},
+        {"date": "2026-06-16", "name": "Islamic New Year"},
+        {"date": "2026-06-25", "name": "Ashura"},
+        {"date": "2026-08-03", "name": "Arbaeen Holiday (declared)"},
+        {"date": "2026-08-04", "name": "Arbaeen (declared)"},
+        {"date": "2026-08-12", "name": "Death of the Prophet (declared)"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"},
+        {"date": "2026-09-30", "name": "National Day Closure (declared)"},
+        {"date": "2026-10-01", "name": "National Day Closure (declared)"},
+        {"date": "2026-10-03", "name": "National Day (declared)"},
+        {"date": "2026-12-10", "name": "Victory Day (declared)"},
+        {"date": "2026-12-24", "name": "Christmas Holiday (declared)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://cabinet.iq/ar/static/mFTR4SIxc!iRMmQ",
+        "https://egazat.com/ar/country/iq/2027.html"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-06", "name": "Army Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-03-16", "name": "Remembrance of the Crimes of the Baath Regime"},
+        {"date": "2027-03-21", "name": "Nowruz"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2027-05-19", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2027-05-24", "name": "Eid al-Ghadir"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-06-15", "name": "Ashura"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2027-05-19", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2027-05-24", "name": "Eid al-Ghadir"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-06-15", "name": "Ashura"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://cabinet.iq/ar/static/mFTR4SIxc!iRMmQ"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-06", "name": "Army Day"},
+        {"date": "2028-03-16", "name": "Remembrance of the Crimes of the Baath Regime"},
+        {"date": "2028-03-21", "name": "Nowruz"},
+        {"date": "2028-05-01", "name": "Labour Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2028-02-27"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2028-02-28"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2028-05-06"},
+        {"name": "Eid al-Adha Holiday (3rd day)", "expected": "2028-05-07"},
+        {"name": "Eid al-Adha Holiday (4th day)", "expected": "2028-05-08"},
+        {"name": "Eid al-Ghadir", "expected": "2028-05-13"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Ashura", "expected": "2028-06-03"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://cabinet.iq/ar/static/mFTR4SIxc!iRMmQ"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-06", "name": "Army Day"},
+        {"date": "2029-03-16", "name": "Remembrance of the Crimes of the Baath Regime"},
+        {"date": "2029-03-21", "name": "Nowruz"},
+        {"date": "2029-05-01", "name": "Labour Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2029-02-15"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2029-02-16"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2029-04-25"},
+        {"name": "Eid al-Adha Holiday (3rd day)", "expected": "2029-04-26"},
+        {"name": "Eid al-Adha Holiday (4th day)", "expected": "2029-04-27"},
+        {"name": "Eid al-Ghadir", "expected": "2029-05-02"},
+        {"name": "Islamic New Year", "expected": "2029-05-14"},
+        {"name": "Ashura", "expected": "2029-05-23"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}

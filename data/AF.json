@@ -1,0 +1,176 @@
+{
+  "country": "AF",
+  "name": "Afghanistan",
+  "authority": "وزارت کار و امور اجتماعی (notices); قانون کار امارت اسلامی افغانستان",
+  "note": "This list follows the notices of the ministry of labour of the present (Taliban) administration. Fridays are off and Thursday is a short working day. Nowruz is no longer a holiday. Holidays are not replaced. The ministry names the days of each Eid shortly before, often in line with Saudi Arabia.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8], "where": "https://af.shafaqna.com/", "what": "Notices of the ministry of labour (رخصتی عمومی), one to three days before"}
+  ],
+  "pages": [
+    {"url": "https://af.shafaqna.com/", "find": "رخصتی", "may_be_empty": true}
+  ],
+  "publishers": {
+    "habibi2006.blogfa.com": {"name": "Blog with the text of the labour law", "type": "law_copy"},
+    "en.wikipedia.org": {"name": "Wikipedia", "type": "other"},
+    "www.bakhtarnews.af": {"name": "Bakhtar, state news agency", "type": "government"},
+    "www.officeholidays.com": {"name": "Office Holidays, calendar site", "type": "other"},
+    "sedayedarya.tv": {"name": "Sedaye Darya", "type": "news"},
+    "af.shafaqna.com": {"name": "Shafaqna Afghanistan", "type": "news"},
+    "gowharshadmedia.com": {"name": "Gowharshad Media", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The site of the ministry of labour did not answer. The labour law was read on a blog; it names the Eids, August 19, the birthday of the Prophet and Ashura, and leaves other days to the Supreme Court.", "look_again": null},
+    {"kind": "weak_source", "text": "2026: notices or press were found for both Eids, August 15 and August 19. February 15, April 28, May 1, Ashura, the birthday of the Prophet and August 31 come from lists on the web.", "look_again": null},
+    {"kind": "may_change", "text": "February 15, April 28 and the August days are set in the solar calendar (26 Dalw, 8 Sawr, 24 and 28 Asad, 9 Sunbula). In 2028 the days after March 20 may fall a day earlier.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://habibi2006.blogfa.com/post/128",
+        "https://en.wikipedia.org/wiki/Public_holidays_in_Afghanistan",
+        "https://www.bakhtarnews.af/dr/%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%DA%86%D9%87%D8%A7%D8%B1-%D8%B1%D9%88%D8%B2-%D8%B1%D8%AE%D8%B5%D8%AA%DB%8C-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%D8%B1%D9%88%D8%B2-%D8%B9%D8%B1%D9%81%D9%87-%D9%88-%D8%B9%DB%8C%D8%AF-%D9%82%D8%B1%D8%A8%D8%A7%D9%86-%D8%AF%D8%B1%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86",
+        "https://www.officeholidays.com/countries/afghanistan/2026",
+        "https://sedayedarya.tv/da/2026/03/22/%DA%86%D9%87%D8%A7%D8%B1%D9%85%DB%8C%D9%86-%D8%B1%D9%88%D8%B2-%D8%B9%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86-%D9%86%DB%8C%D8%B2-%D8%B1%D8%AE%D8%B5%D8%AA%DB%8C/",
+        "https://af.shafaqna.com/FA/668161",
+        "https://gowharshadmedia.com/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%DA%A9%D8%A7%D8%B1-%D9%88-%D8%A7%D9%85%D9%88%D8%B1-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C-%DB%B2%DB%B8-%D8%A7%D8%B3%D8%AF-%D8%B1%D8%A7-%D8%B1%D8%AE%D8%B5%D8%AA%DB%8C/"
+      ],
+      "holidays": [
+        {"date": "2026-02-15", "name": "Liberation Day"},
+        {"date": "2026-03-19", "name": "Eid al-Fitr"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Closure (4th day, declared)"},
+        {"date": "2026-04-28", "name": "Mujahideen Victory Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-26", "name": "Day of Arafah"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2026-05-29", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2026-05-30", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2026-06-25", "name": "Ashura"},
+        {"date": "2026-08-15", "name": "Victory Day of the Islamic Emirate"},
+        {"date": "2026-08-19", "name": "Independence Day"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"},
+        {"date": "2026-08-31", "name": "Departure of Foreign Troops Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2026-06-25", "name": "Ashura"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://habibi2006.blogfa.com/post/128",
+        "https://en.wikipedia.org/wiki/Public_holidays_in_Afghanistan"
+      ],
+      "holidays": [
+        {"date": "2027-02-15", "name": "Liberation Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-04-28", "name": "Mujahideen Victory Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-15", "name": "Day of Arafah"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2027-05-19", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2027-06-15", "name": "Ashura"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"},
+        {"date": "2027-08-15", "name": "Victory Day of the Islamic Emirate"},
+        {"date": "2027-08-19", "name": "Independence Day"},
+        {"date": "2027-08-31", "name": "Departure of Foreign Troops Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-05-15", "name": "Day of Arafah"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2027-05-19", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2027-06-15", "name": "Ashura"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://habibi2006.blogfa.com/post/128",
+        "https://en.wikipedia.org/wiki/Public_holidays_in_Afghanistan"
+      ],
+      "holidays": [
+        {"date": "2028-02-15", "name": "Liberation Day"},
+        {"date": "2028-04-28", "name": "Mujahideen Victory Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-08-15", "name": "Victory Day of the Islamic Emirate"},
+        {"date": "2028-08-19", "name": "Independence Day"},
+        {"date": "2028-08-31", "name": "Departure of Foreign Troops Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2028-02-27"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2028-02-28"},
+        {"name": "Day of Arafah", "expected": "2028-05-04"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2028-05-06"},
+        {"name": "Eid al-Adha Holiday (3rd day)", "expected": "2028-05-07"},
+        {"name": "Eid al-Adha Holiday (4th day)", "expected": "2028-05-08"},
+        {"name": "Ashura", "expected": "2028-06-03"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://habibi2006.blogfa.com/post/128",
+        "https://en.wikipedia.org/wiki/Public_holidays_in_Afghanistan"
+      ],
+      "holidays": [
+        {"date": "2029-02-15", "name": "Liberation Day"},
+        {"date": "2029-04-28", "name": "Mujahideen Victory Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-08-15", "name": "Victory Day of the Islamic Emirate"},
+        {"date": "2029-08-19", "name": "Independence Day"},
+        {"date": "2029-08-31", "name": "Departure of Foreign Troops Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2029-02-15"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2029-02-16"},
+        {"name": "Day of Arafah", "expected": "2029-04-23"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2029-04-25"},
+        {"name": "Eid al-Adha Holiday (3rd day)", "expected": "2029-04-26"},
+        {"name": "Eid al-Adha Holiday (4th day)", "expected": "2029-04-27"},
+        {"name": "Ashura", "expected": "2029-05-23"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}

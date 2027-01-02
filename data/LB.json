@@ -1,0 +1,199 @@
+{
+  "country": "LB",
+  "name": "Lebanon",
+  "authority": "المرسوم رقم 15215 لعام 2005 وتعديلاته; رئاسة مجلس الوزراء (memoranda)",
+  "note": "Weekends are Saturday and Sunday. The decree covers public offices and private companies. Holidays are not replaced, but when May 1 falls on a Sunday or a holiday private companies close the next day. When both Good Fridays are the same day, the Saturday after is off too. A memorandum names the days before each holiday and often adds one, such as the two Easter Mondays.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "where": "https://pcm.gov.lb/documents/category/memos-and-circulars/", "what": "The memorandum for each holiday (إقفال الإدارات العامة), a few days before"},
+    {"when": "yearly", "months": [12, 1], "where": "https://www.abl.org.lb/french/news/official-holidays", "what": "The list of the banks for the new year"}
+  ],
+  "pages": [
+    {"url": "https://pcm.gov.lb/documents/category/memos-and-circulars/", "find": "إقفال|اقفال", "may_be_empty": false}
+  ],
+  "publishers": {
+    "pcm.gov.lb": {"name": "Presidency of the Council of Ministers", "type": "government"},
+    "www.abl.org.lb": {"name": "Association of Banks in Lebanon", "type": "other"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "Easter Mondays are not in the decree. The memoranda of 2026 closed them and the banks list them for 2027.", "look_again": null},
+    {"kind": "may_change", "text": "Resistance and Liberation Day (May 25) is to be marked on a Sunday by the decree, but offices closed on May 25, 2026 by memorandum. The banks do not list it for 2027.", "look_again": "2027-05-15"},
+    {"kind": "may_change", "text": "Independence Day 2026 fell on a Sunday and a memorandum closed offices on Monday, although the decree gives no day in its place.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Martyrs' Day, marked on the first Sunday of May"},
+    {"kind": "half_day", "text": "February 14 (Rafik Hariri): in 2026 only for public offices that work on Saturday"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays, and the memoranda on the Easter Mondays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://pcm.gov.lb/administration-and-institutions/official-holidays-and-public-holidays/",
+        "https://pcm.gov.lb/documents/762/",
+        "https://pcm.gov.lb/documents/758/",
+        "https://pcm.gov.lb/documents/756/",
+        "https://pcm.gov.lb/documents/748/",
+        "https://pcm.gov.lb/documents/752/",
+        "https://pcm.gov.lb/documents/746/",
+        "https://pcm.gov.lb/documents/744/",
+        "https://pcm.gov.lb/documents/740/",
+        "https://pcm.gov.lb/documents/738/",
+        "https://pcm.gov.lb/documents/736/",
+        "https://pcm.gov.lb/documents/734/",
+        "https://pcm.gov.lb/documents/730/",
+        "https://pcm.gov.lb/documents/722/",
+        "https://pcm.gov.lb/documents/719/",
+        "https://pcm.gov.lb/documents/715/",
+        "https://pcm.gov.lb/documents/708/",
+        "https://pcm.gov.lb/documents/45170/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-06", "name": "Armenian Christmas and Epiphany"},
+        {"date": "2026-02-09", "name": "Saint Maron's Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Closure (declared)"},
+        {"date": "2026-03-23", "name": "Eid al-Fitr Closure (declared)"},
+        {"date": "2026-03-25", "name": "Annunciation Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday (by memorandum)"},
+        {"date": "2026-04-09", "name": "National Day of Mourning (one time)"},
+        {"date": "2026-04-10", "name": "Orthodox Good Friday"},
+        {"date": "2026-04-13", "name": "Orthodox Easter Monday (by memorandum)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-25", "name": "Resistance and Liberation Day (declared)"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2026-05-29", "name": "Eid al-Adha Closure (declared)"},
+        {"date": "2026-06-16", "name": "Islamic New Year"},
+        {"date": "2026-06-26", "name": "Ashura"},
+        {"date": "2026-08-04", "name": "National Day of Mourning (Beirut Port Explosion)"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"},
+        {"date": "2026-11-22", "name": "Independence Day"},
+        {"date": "2026-11-23", "name": "Independence Day (in lieu, declared)"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://pcm.gov.lb/administration-and-institutions/official-holidays-and-public-holidays/",
+        "https://pcm.gov.lb/documents/45170/",
+        "https://www.abl.org.lb/french/news/official-holidays"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-06", "name": "Armenian Christmas and Epiphany"},
+        {"date": "2027-02-09", "name": "Saint Maron's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-25", "name": "Annunciation Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-04-30", "name": "Orthodox Good Friday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-06-15", "name": "Ashura"},
+        {"date": "2027-08-04", "name": "National Day of Mourning (Beirut Port Explosion)"},
+        {"date": "2027-08-15", "name": "Assumption Day; Prophet's Birthday"},
+        {"date": "2027-11-22", "name": "Independence Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-06-15", "name": "Ashura"},
+        {"date": "2027-08-15", "name": "Prophet's Birthday"}
+      ],
+      "pending": [
+        {"name": "Easter Monday (by memorandum)", "expected": "2027-03-29"},
+        {"name": "Orthodox Easter Monday (by memorandum)", "expected": "2027-05-03"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://pcm.gov.lb/administration-and-institutions/official-holidays-and-public-holidays/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-06", "name": "Armenian Christmas and Epiphany"},
+        {"date": "2028-02-09", "name": "Saint Maron's Day"},
+        {"date": "2028-03-25", "name": "Annunciation Day"},
+        {"date": "2028-04-14", "name": "Good Friday; Orthodox Good Friday"},
+        {"date": "2028-04-15", "name": "Saturday after Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-08-04", "name": "National Day of Mourning (Beirut Port Explosion)"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-11-22", "name": "Independence Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2028-02-27"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2028-05-06"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Ashura", "expected": "2028-06-03"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-04"},
+        {"name": "Easter Monday (by memorandum)", "expected": "2028-04-17"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://pcm.gov.lb/administration-and-institutions/official-holidays-and-public-holidays/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-06", "name": "Armenian Christmas and Epiphany"},
+        {"date": "2029-02-09", "name": "Saint Maron's Day"},
+        {"date": "2029-03-25", "name": "Annunciation Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-06", "name": "Orthodox Good Friday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-08-04", "name": "National Day of Mourning (Beirut Port Explosion)"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-11-22", "name": "Independence Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2029-02-15"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2029-04-25"},
+        {"name": "Islamic New Year", "expected": "2029-05-14"},
+        {"name": "Ashura", "expected": "2029-05-23"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-25"},
+        {"name": "Easter Monday (by memorandum)", "expected": "2029-04-02"},
+        {"name": "Orthodox Easter Monday (by memorandum)", "expected": "2029-04-09"}
+      ]
+    }
+  }
+}
