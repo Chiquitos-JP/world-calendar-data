@@ -3,8 +3,23 @@
   "name": "Finland",
   "authority": "University of Helsinki Almanac Office",
   "note": "Holidays that can fall on a weekday. Midsummer Eve and Christmas Eve are days off in most collective agreements, not by law. Holidays that always fall on a Saturday or Sunday are not included, such as Midsummer Day and All Saints Day.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [11], "where": "https://www.sttinfo.fi/", "what": "University of Helsinki release on weekday holidays of the next year"}
+  ],
+  "publishers": {
+    "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"},
+    "www.helsinki.fi": {"name": "University of Helsinki", "type": "public_body"},
+    "www.sttinfo.fi": {"name": "University of Helsinki (press release)", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The laws were not opened; dates rest on the university almanac.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "weekend_only", "text": "Midsummer Day, All Saints Day, Easter Sunday and Whit Sunday"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

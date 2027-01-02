@@ -3,8 +3,30 @@
   "name": "Australia",
   "authority": "Australian Government",
   "note": "Days shared by all states and territories only. State holidays are not included. Anzac Day 2027 falls on a Sunday and is left out because there is no shared day: some states take April 25, some April 26, some both. Easter Sunday is shared from 2027, when Tasmania's change first applies.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 180,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [10, 11], "where": "https://www.nsw.gov.au/about-nsw/public-holidays", "what": "Lists of each state; above all Anzac Day and Christmas on weekends"},
+    {"when": "always", "months": [], "where": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2000-096", "what": "State law changes, and one-off days of mourning"}
+  ],
+  "publishers": {
+    "legislation.nt.gov.au": {"name": "Northern Territory legislation", "type": "law"},
+    "www.act.gov.au": {"name": "ACT Government", "type": "government"},
+    "www.legislation.tas.gov.au": {"name": "Tasmanian legislation", "type": "law"},
+    "www.nsw.gov.au": {"name": "NSW Government", "type": "government"},
+    "www.qld.gov.au": {"name": "Queensland Government", "type": "government"},
+    "www.safework.sa.gov.au": {"name": "SafeWork SA", "type": "government"},
+    "www.wa.gov.au": {"name": "WA Government", "type": "government"},
+    "www2.education.vic.gov.au": {"name": "Victorian Department of Education", "type": "government"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The ACT lists refuse automated reading. They were read through search results.", "look_again": null},
+    {"kind": "no_shared_date", "text": "Anzac Day 2027 has no date shared by all states.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "State holidays, such as Labour Day and the King's Birthday"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

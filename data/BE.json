@@ -3,8 +3,21 @@
   "name": "Belgium",
   "authority": "FOD Werkgelegenheid, Arbeid en Sociaal Overleg",
   "note": "The ten legal holidays. A holiday on a Sunday or another usual day off is replaced by a day that each company chooses. Days of the communities and regions are not included.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://werk.belgie.be/nl/themas/feestdagen-en-verloven/feestdagen", "what": "Changes to the ten legal holidays"}
+  ],
+  "publishers": {
+    "werk.belgie.be": {"name": "Federal Public Service Employment", "type": "government"},
+    "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "regional", "text": "Days of the communities and regions"},
+    {"kind": "observed", "text": "Replacement days chosen by each company"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

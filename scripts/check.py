@@ -3,7 +3,9 @@
 
   python3 scripts/check.py             format and consistency of every country (offline)
   python3 scripts/check.py JP CN       only these countries
-  python3 scripts/check.py --fresh     also report years that are missing, estimated or due for a re-check
+  python3 scripts/check.py --fresh     also report years that are missing, estimated or due for a re-check,
+                                       open issues whose day has come, and differences from machine-readable sources
+  python3 scripts/check.py --agenda    where to look this month, for what (always exits 0)
 
 Every country is checked on its own. A broken file or an unreachable source is reported for that
 country, and the others are still checked (docs/rules.md, rule 1).
@@ -17,16 +19,61 @@ import re
 import sys
 import time
 import urllib.request
+from urllib.parse import urlsplit
 
 DATA = pathlib.Path(__file__).resolve().parent.parent / 'data'
 JP_URL = 'https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv'
 STATUS = {'official', 'computed', 'estimated'}
-KEYS = {'country', 'name', 'authority', 'note', 'next_year_by', 'recheck_days', 'years'}
+KEYS = {'country', 'name', 'authority', 'note', 'next_year_by', 'recheck_days', 'years',
+        'upkeep', 'watch', 'publishers', 'issues', 'not_included'}
+# What the words mean: docs/updating.md
+BASIS = {'yearly_list', 'law', 'proclamation'}
+LATE = {'islamic_dates', 'declared_days', 'law_change', 'working_day_swaps'}
+WHEN = {'yearly', 'before_event', 'always'}
+PUBLISHER = {'government', 'law', 'law_copy', 'public_body', 'news', 'other'}
+ISSUE = {'weak_source', 'source_not_opened', 'missing_day', 'may_change', 'no_shared_date', 'no_yearly_list',
+         'address_changes'}
+LEFT_OUT = {'regional', 'half_day', 'public_employees', 'optional', 'collective_leave', 'weekend_only', 'observed',
+            'sector'}
 YEAR_KEYS = {'status', 'checked_on', 'sources', 'holidays', 'working_days'}
 
 
 def read(code, folder=DATA):
     return json.loads((folder / f'{code}.json').read_text(encoding='utf-8'))
+
+
+def upkeep_problems(c):
+    """The fields that tell a person or a program how to keep the country up to date."""
+    out = []
+    shape = lambda item, keys, label: item.keys() == keys or out.append(f'{label} keys differ: {sorted(item)}')
+    u = c['upkeep']
+    if shape(u, {'basis', 'machine_source', 'late_changes'}, 'upkeep') is True:
+        if u['basis'] not in BASIS or set(u['late_changes']) - LATE:
+            out.append('upkeep has an unknown word')
+    if not c['watch']:
+        out.append('watch is empty: say where to look')
+    for w in c['watch']:
+        if shape(w, {'when', 'months', 'where', 'what'}, 'watch') is True:
+            if w['when'] not in WHEN or not w['where'].startswith('https://') or not w['what'].strip():
+                out.append(f"watch is unclear: {w['what']}")
+            if any(m not in range(1, 13) for m in w['months']) or (w['when'] == 'always') == bool(w['months']):
+                out.append(f"watch months are wrong: {w['what']}")
+    used = {urlsplit(s).netloc for y in c['years'].values() for s in y.get('sources', [])}
+    if used != c['publishers'].keys():
+        out.append(f"publishers must name every source and no other: {sorted(used ^ c['publishers'].keys())}")
+    for host, p in c['publishers'].items():
+        if p.keys() != {'name', 'type'} or p['type'] not in PUBLISHER or not p['name'].strip():
+            out.append(f'publisher {host} is unclear')
+    for i in c['issues']:
+        if shape(i, {'kind', 'text', 'look_again'}, 'issues') is True:
+            if i['kind'] not in ISSUE or not i['text'].strip():
+                out.append(f"issue is unclear: {i['text']}")
+            if i['look_again']:
+                dt.date.fromisoformat(i['look_again'])
+    for n in c['not_included']:
+        if shape(n, {'kind', 'text'}, 'not_included') is True and (n['kind'] not in LEFT_OUT or not n['text'].strip()):
+            out.append(f"not_included is unclear: {n['text']}")
+    return out
 
 
 def problems(code, c):
@@ -37,6 +84,8 @@ def problems(code, c):
         return out
     if c['country'] != code or not re.fullmatch('[A-Z]{2}', code):
         bad('country must match the file name')
+    for text in upkeep_problems(c):
+        bad(text)
     for year, y in c['years'].items():
         if y.keys() != YEAR_KEYS:
             bad(f'{year} keys differ: {sorted(y.keys() ^ YEAR_KEYS)}')
@@ -85,6 +134,48 @@ def stale(code, c, today):
     return out
 
 
+def due_issues(code, c, today):
+    return [f"{code}: look again ({i['kind']}): {i['text']}" for i in c['issues']
+            if i['look_again'] and dt.date.fromisoformat(i['look_again']) <= today]
+
+
+def agenda(code, c, today):
+    """Where to look this month, and issues that come due within 31 days."""
+    out = [f"{code}\t{w['when']}\t{w['what']}\t{w['where']}" for w in c['watch'] if today.month in w['months']]
+    return out + [f"{code}\tissue {i['look_again']}\t{i['text']}" for i in c['issues']
+                  if i['look_again'] and dt.date.fromisoformat(i['look_again']) <= today + dt.timedelta(days=31)]
+
+
+def parse_gb(text):
+    return {e['date'] for e in json.loads(text)['england-and-wales']['events']}
+
+
+def parse_fr(text):
+    return set(json.loads(text))
+
+
+def parse_hk(text):
+    days = {e['dtstart'][0] for e in json.loads(text)['vcalendar'][0]['vevent']}
+    return {dt.datetime.strptime(d, '%Y%m%d').date().isoformat() for d in days}
+
+
+def feed_diff(live, c, today):
+    """Compare the years from this one on. A year that the feed does not hold yet is skipped, except this year."""
+    out = []
+    for year, y in c['years'].items():
+        days = {d for d in live if d.startswith(year)}
+        if int(year) < today.year or (not days and int(year) > today.year):
+            continue
+        diff = days ^ {h['date'] for h in y['holidays']}
+        if diff:
+            out.append(f"{c['country']} {year}: differs from {c['upkeep']['machine_source']} on {', '.join(sorted(diff))}")
+    return out
+
+
+def feed(parse):
+    return lambda c, today: feed_diff(parse(fetch(c['upkeep']['machine_source']).decode('utf-8-sig')), c, today)
+
+
 def parse_jp(text):
     """Cabinet Office CSV -> set of ISO dates. Any unreadable line is an error, not a removed holiday."""
     got = set()
@@ -112,12 +203,12 @@ def jp_diff(live, c, today):
     return out
 
 
-def read_jp():
+def fetch(url):
     for attempt in range(3):
         try:
-            req = urllib.request.Request(JP_URL, headers={'User-Agent': 'world-calendar-data/1.0'})
+            req = urllib.request.Request(url, headers={'User-Agent': 'world-calendar-data/1.0'})
             with urllib.request.urlopen(req, timeout=30) as r:
-                return parse_jp(r.read().decode('cp932'))
+                return r.read()
         except OSError:
             if attempt == 2:
                 raise
@@ -125,7 +216,8 @@ def read_jp():
 
 
 # Countries with a source a machine can compare with. Each reader is called only for its own country.
-LIVE = {'JP': lambda c, today: jp_diff(read_jp(), c, today)}
+LIVE = {'JP': lambda c, today: jp_diff(parse_jp(fetch(JP_URL).decode('cp932')), c, today),
+        'GB': feed(parse_gb), 'FR': feed(parse_fr), 'HK': feed(parse_hk)}
 
 
 def check_country(code, folder=DATA, today=None, live=LIVE):
@@ -136,7 +228,7 @@ def check_country(code, folder=DATA, today=None, live=LIVE):
         found = problems(code, c)
         if found or today is None:
             return found
-        found = stale(code, c, today)
+        found = stale(code, c, today) + due_issues(code, c, today)
         if code in live:
             found += live[code](c, today)
     except Exception as e:  # noqa: BLE001  "could not check" is a finding, not a pass
@@ -150,6 +242,14 @@ def main(args):
     if not codes:
         print('no data')
         return 1
+    if '--agenda' in args:
+        for code in codes:
+            try:
+                lines = agenda(code, read(code), dt.date.today())
+            except Exception as e:  # noqa: BLE001 - one broken file must not hide the others
+                lines = [f'{code}\tcould not read: {type(e).__name__}: {e}']
+            print(*lines, sep='\n', end='\n' if lines else '')
+        return 0
     found = {code: check_country(code, today=today) for code in codes}
     for code, lines in found.items():
         for line in lines:

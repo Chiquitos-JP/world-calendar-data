@@ -31,6 +31,11 @@ Each rule has a number, the reason, and how it is kept.
    announcement decides.
    *Why:* the 2027 list of the European Medicines Agency puts Swedish Midsummer a week too early.
    *Kept by:* the person who checks; `sources` names the law or announcement as well.
+10. **How to keep a country up to date is part of its file.** Where to look, for what and when (`watch`), who publishes
+    the source (`publishers`), what is open (`issues`) and what is left out (`not_included`).
+    *Why:* knowledge that only the last checker has is lost, and no program can act on it. In 2026, two closures in India
+    were missed because nobody had written down where such notices appear.
+    *Kept by:* `scripts/check.py` refuses a file without them; `--agenda` and `--fresh` read them. Words: `updating.md`.
 
 ## For readers of the data
 

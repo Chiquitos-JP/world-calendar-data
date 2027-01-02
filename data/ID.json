@@ -5,6 +5,25 @@
   "note": "National holidays only. Collective leave days (cuti bersama) are not included: they use up annual leave and are optional for private companies. Islamic dates are confirmed shortly before the day.",
   "next_year_by": 10,
   "recheck_days": 120,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [9, 10], "where": "https://setneg.go.id/", "what": "Joint decree of three ministers"},
+    {"when": "before_event", "months": [3, 5], "where": "https://kemenag.go.id/", "what": "Isbat session that fixes Eid al-Fitr and Eid al-Adha"},
+    {"when": "always", "months": [], "where": "https://setneg.go.id/", "what": "Changes to the decree, and election days"}
+  ],
+  "publishers": {
+    "kemenkopmk.go.id": {"name": "Coordinating Ministry for Human Development", "type": "government"},
+    "setneg.go.id": {"name": "State Secretariat", "type": "government"},
+    "www.setneg.go.id": {"name": "State Secretariat", "type": "government"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "2027: Eid al-Fitr may have moved; look again.", "look_again": "2027-03-15"},
+    {"kind": "may_change", "text": "2027: Eid al-Adha may have moved; look again.", "look_again": "2027-05-20"}
+  ],
+  "not_included": [
+    {"kind": "collective_leave", "text": "Cuti bersama: 8 days in 2026 and 8 in 2027"},
+    {"kind": "regional", "text": "Regional holidays"}
+  ],
   "years": {
     "2026": {
       "status": "official",

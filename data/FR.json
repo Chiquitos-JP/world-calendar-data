@@ -3,8 +3,19 @@
   "name": "France",
   "authority": "Service-Public.fr",
   "note": "Metropolitan France. Alsace-Moselle days are not included.",
-  "next_year_by": null,
+  "next_year_by": 11,
   "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": "https://calendrier.api.gouv.fr/jours-feries/metropole.json", "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://calendrier.api.gouv.fr/jours-feries/metropole.json", "what": "Compared by machine every week"}
+  ],
+  "publishers": {
+    "calendrier.api.gouv.fr": {"name": "French government API", "type": "government"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "regional", "text": "Alsace-Moselle and overseas territories"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

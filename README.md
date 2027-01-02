@@ -23,6 +23,10 @@ Public holidays and working-day swaps, one file per country, each with its sourc
 - `checked_on`: null when no check has been recorded yet
 - `working_days`: weekend days that become working days
 - `note`: what the file covers. Regional days are usually not included
+- `publishers`: who stands behind each address in `sources`, and what kind of source it is
+- `issues`: what is still open or weak, and the day to look again
+- `not_included`: what the file leaves out, and could hold later
+- `watch`, `upkeep`: where to look, for what, and when. See [docs/updating.md](docs/updating.md)
 
 Countries and regions: AT, AU, BE, BR, CA, CN, CZ, DE, DK, ES, FI, FR, GB (England and Wales), HK, ID, IE, IN, IT, JP, KR, MO, MY, NL, NO, NZ, PH, PL, PT, SE, SG, TH, TR, TW, US, VN. Years: 2026 and 2027.
 
@@ -31,6 +35,7 @@ Countries are independent of each other: if one stops, the rest keep working. Se
 ```bash
 python3 scripts/check.py            # format and consistency
 python3 scripts/check.py --fresh    # what needs a new look
+python3 scripts/check.py --agenda   # where to look this month, and for what
 python3 -m unittest discover tests
 ```
 

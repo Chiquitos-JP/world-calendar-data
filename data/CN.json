@@ -4,7 +4,22 @@
   "authority": "国务院办公厅（部分节假日安排的通知）",
   "note": "working_days are weekend days that become working days.",
   "next_year_by": 11,
-  "recheck_days": null,
+  "recheck_days": 180,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["working_day_swaps"]},
+  "watch": [
+    {"when": "yearly", "months": [10, 11], "where": "https://www.gov.cn/zhengce/", "what": "State Council notice on the holiday arrangement, with the working weekend days"}
+  ],
+  "publishers": {
+    "www.gov.cn": {"name": "State Council of China", "type": "government"},
+    "www.news.cn": {"name": "Xinhua (state news agency)", "type": "news"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "2026: a news agency report, not the State Council notice itself.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "half_day", "text": "Half days for groups such as women and youth"},
+    {"kind": "regional", "text": "Days of autonomous regions"}
+  ],
   "years": {
     "2026": {
       "status": "official",

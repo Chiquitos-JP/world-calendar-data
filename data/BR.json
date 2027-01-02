@@ -4,7 +4,25 @@
   "authority": "Ministério da Gestão（Portaria de feriados）",
   "note": "Includes Carnival and Corpus Christi, which are optional days (ponto facultativo). Other optional days and half days for federal offices are not included.",
   "next_year_by": 12,
-  "recheck_days": null,
+  "recheck_days": 180,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [12], "where": "https://www.gov.br/gestao/pt-br/assuntos/noticias", "what": "The yearly ordinance on holidays and optional days"},
+    {"when": "always", "months": [], "where": "https://agenciagov.ebc.com.br/", "what": "Optional days added during the year"}
+  ],
+  "publishers": {
+    "agenciagov.ebc.com.br": {"name": "Agência Gov", "type": "government"},
+    "files.cercomp.ufg.br": {"name": "Universidade Federal de Goiás (copy of the ordinance)", "type": "law_copy"},
+    "www.gov.br": {"name": "Ministério da Gestão", "type": "government"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "2026: the ordinance was read on a university copy.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "optional", "text": "Other optional days for federal offices"},
+    {"kind": "half_day", "text": "Ash Wednesday morning, December 24 and 31"},
+    {"kind": "regional", "text": "State and city holidays"}
+  ],
   "years": {
     "2026": {
       "status": "official",

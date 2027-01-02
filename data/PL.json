@@ -3,8 +3,21 @@
   "name": "Poland",
   "authority": "Ustawa o dniach wolnych od pracy",
   "note": "Days off under the law. December 24 is a day off since 2025.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://api.sejm.gov.pl/eli/acts/DU/2025/296/text.pdf", "what": "Changes to the law on days off; December 24 was added this way"}
+  ],
+  "publishers": {
+    "api.sejm.gov.pl": {"name": "Sejm (official journal)", "type": "law"},
+    "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "weekend_only", "text": "Ordinary Sundays"},
+    {"kind": "observed", "text": "A day off owed for a holiday on a Saturday"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

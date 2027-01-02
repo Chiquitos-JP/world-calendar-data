@@ -3,8 +3,19 @@
   "name": "United Kingdom (England and Wales)",
   "authority": "UK Government (bank holidays)",
   "note": "England and Wales only. Scotland and Northern Ireland differ.",
-  "next_year_by": null,
+  "next_year_by": 11,
   "recheck_days": null,
+  "upkeep": {"basis": "yearly_list", "machine_source": "https://www.gov.uk/bank-holidays.json", "late_changes": ["declared_days"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://www.gov.uk/bank-holidays.json", "what": "Compared by machine every week; royal events may add a day"}
+  ],
+  "publishers": {
+    "www.gov.uk": {"name": "GOV.UK", "type": "government"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "regional", "text": "Scotland and Northern Ireland"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

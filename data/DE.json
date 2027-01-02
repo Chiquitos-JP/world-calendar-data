@@ -3,8 +3,23 @@
   "name": "Germany",
   "authority": "Federal states of Germany",
   "note": "Days shared by all 16 states only.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [12], "where": "https://innen.hessen.de/buerger-staat/feiertage", "what": "Dates of the next year"},
+    {"when": "always", "months": [], "where": "https://innen.hessen.de/buerger-staat/feiertage", "what": "Days that all states add, such as one-off holidays"}
+  ],
+  "publishers": {
+    "innen.hessen.de": {"name": "Hesse Ministry of the Interior", "type": "government"},
+    "www.bundestag.de": {"name": "Bundestag research service", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "That these days are shared by all 16 states rests on a Bundestag paper of 2014.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "State holidays, such as Epiphany and Corpus Christi"}
+  ],
   "years": {
     "2026": {
       "status": "computed",

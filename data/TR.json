@@ -3,8 +3,23 @@
   "name": "Türkiye",
   "authority": "2429 sayılı Kanun・Diyanet İşleri Başkanlığı",
   "note": "Full days only. The afternoons before Ramadan Feast, Sacrifice Feast and Republic Day are also holidays by law but are not included. Extra leave for public employees is not included.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 180,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [12], "where": "https://vakithesaplama.diyanet.gov.tr/", "what": "Religious calendar of the next year"},
+    {"when": "before_event", "months": [3, 5], "where": "https://www.mevzuat.gov.tr/", "what": "Extra leave for public employees around the two feasts"}
+  ],
+  "publishers": {
+    "ogm.meb.gov.tr": {"name": "Ministry of National Education", "type": "government"},
+    "vakithesaplama.diyanet.gov.tr": {"name": "Presidency of Religious Affairs", "type": "government"},
+    "www.mevzuat.gov.tr": {"name": "Legislation Information System", "type": "law"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "half_day", "text": "Afternoons before the two feasts and Republic Day"},
+    {"kind": "public_employees", "text": "Extra leave that joins a feast to a weekend"}
+  ],
   "years": {
     "2026": {
       "status": "official",

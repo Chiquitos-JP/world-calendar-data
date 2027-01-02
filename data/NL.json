@@ -3,8 +3,18 @@
   "name": "Netherlands",
   "authority": "Rijksoverheid (Officiële feestdagen)",
   "note": "Official holidays listed by the government. No law makes them days off: contracts decide, and many people work on Good Friday and Liberation Day.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": []},
+  "watch": [
+    {"when": "yearly", "months": [1], "where": "https://www.rijksoverheid.nl/onderwerpen/arbeidsovereenkomst-en-cao/vraag-en-antwoord/officiele-feestdagen", "what": "The page shows this year and the next"}
+  ],
+  "publishers": {
+    "ondernemersplein.overheid.nl": {"name": "Business portal of the Dutch government", "type": "government"},
+    "www.rijksoverheid.nl": {"name": "Government of the Netherlands", "type": "government"}
+  },
+  "issues": [],
+  "not_included": [],
   "years": {
     "2026": {
       "status": "official",

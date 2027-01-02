@@ -4,7 +4,23 @@
   "authority": "Government of Canada（Public holidays）",
   "note": "Most common days across provinces. Not every day is a holiday everywhere: Easter Monday is not a general holiday under the Canada Labour Code, and it is optional in some provinces, as is Boxing Day. Substitute days for weekends are not included.",
   "next_year_by": 9,
-  "recheck_days": null,
+  "recheck_days": 365,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [9], "where": "https://www.alberta.ca/alberta-general-holidays", "what": "Dates of the next year"},
+    {"when": "always", "months": [], "where": "https://www.parl.ca/", "what": "New federal holidays"}
+  ],
+  "publishers": {
+    "www.alberta.ca": {"name": "Government of Alberta", "type": "government"},
+    "www.parl.ca": {"name": "Parliament of Canada", "type": "law"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "Checked against the list of one province (Alberta) and the federal law; federal pages refuse automated reading.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Provincial days"},
+    {"kind": "observed", "text": "Substitute days for weekends"}
+  ],
   "years": {
     "2026": {
       "status": "official",

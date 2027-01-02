@@ -3,8 +3,20 @@
   "name": "Czechia",
   "authority": "Zákon č. 245/2000 Sb.",
   "note": "State holidays and other holidays under the law. A holiday on a weekend is not moved.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://www.zakonyprolidi.cz/cs/2000-245", "what": "New versions of law 245/2000"}
+  ],
+  "publishers": {
+    "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"},
+    "www.zakonyprolidi.cz": {"name": "Zákony pro lidi (copy of the law)", "type": "law_copy"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "The law was read on a copy.", "look_again": null}
+  ],
+  "not_included": [],
   "years": {
     "2026": {
       "status": "computed",

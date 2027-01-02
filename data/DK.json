@@ -3,8 +3,26 @@
   "name": "Denmark",
   "authority": "Folkekirken・European Medicines Agency",
   "note": "Church holidays. June 5 (Constitution Day) and December 24 are days off for many people but are not included. Store Bededag ended as a holiday in 2024; a bill to bring it back, planned from 2030, is expected in spring 2027.",
-  "next_year_by": null,
-  "recheck_days": null,
+  "next_year_by": 11,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "before_event", "months": [3, 4, 5, 6], "where": "https://www.folkekirken.dk/aktuelt/nyheder", "what": "The bill on Store Bededag"},
+    {"when": "yearly", "months": [12], "where": "https://eur-lex.europa.eu/", "what": "Public holidays of the next year, Official Journal C series"}
+  ],
+  "publishers": {
+    "eur-lex.europa.eu": {"name": "Official Journal of the European Union", "type": "law"},
+    "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"},
+    "www.folkekirken.dk": {"name": "Church of Denmark", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The law itself could not be opened; dates rest on lists of EU bodies.", "look_again": null},
+    {"kind": "may_change", "text": "A bill to bring back Store Bededag, planned from 2030, is expected in spring 2027.", "look_again": "2027-06-01"}
+  ],
+  "not_included": [
+    {"kind": "optional", "text": "Constitution Day (June 5) and December 24"},
+    {"kind": "regional", "text": "Greenland and the Faroe Islands"}
+  ],
   "years": {
     "2026": {
       "status": "computed",
