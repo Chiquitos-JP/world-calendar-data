@@ -1,0 +1,131 @@
+{
+  "country": "FM",
+  "name": "Micronesia",
+  "authority": "Code of the Federated States of Micronesia, title 1, chapter 6, changed by Public Law 21-209",
+  "note": "National holidays. A holiday on a Saturday is kept on the Friday before, one on a Sunday on the Monday after; both the day itself and the observed day are listed. Each of the four states has more holidays of its own. Good Friday is not a national holiday.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [1], "where": "https://fsmembassy.fm/embassy-holidays/", "what": "The list of the year, and any new national holiday"},
+    {"when": "before_event", "months": [3, 5, 10, 11], "where": "https://gov.fm/category/gov-news/", "what": "Proclamations of the president"}
+  ],
+  "pages": [
+    {"url": "https://fsmembassy.fm/embassy-holidays/", "find": "(?i)^(January|March|May|October|November|December) \\d+", "may_be_empty": false}
+  ],
+  "publishers": {
+    "fsmlaw.org": {"name": "Legal Information System of the Federated States of Micronesia", "type": "law"},
+    "fsmembassy.fm": {"name": "Embassy of the Federated States of Micronesia in the United States", "type": "government"},
+    "gov.fm": {"name": "Government of the Federated States of Micronesia", "type": "government"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "The code on the law site is the edition of 2014, without Presidents Day. That day was added by Public Law 21-209 in 2020; the law was read as described by the embassy, and the government marked the day on November 23, 2026.", "look_again": null},
+    {"kind": "may_change", "text": "The code binds the national government. States and private employers may keep other days.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Holidays of Chuuk, Kosrae, Pohnpei and Yap, such as Yap Day, Kosrae Liberation Day and the constitution days of the states; Good Friday is a holiday in some states only"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://fsmlaw.org/fsm/code/title01/t1ch6_2014.html",
+        "https://fsmembassy.fm/first-annual-presidents-day-to-be-celebrated-november-23rd-2021/",
+        "https://fsmembassy.fm/embassy-holidays/",
+        "https://gov.fm/fsm-commemorates-presidents-day-with-unveiling-of-portraits-in-tribute-to-nations-nine-presidents/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-31", "name": "Micronesian Culture and Tradition Day"},
+        {"date": "2026-05-10", "name": "Federated States of Micronesia Day"},
+        {"date": "2026-05-11", "name": "Federated States of Micronesia Day (observed)"},
+        {"date": "2026-10-23", "name": "United Nations Day (observed)"},
+        {"date": "2026-10-24", "name": "United Nations Day"},
+        {"date": "2026-11-03", "name": "Independence Day"},
+        {"date": "2026-11-11", "name": "FSM Veterans of Foreign Wars Day"},
+        {"date": "2026-11-23", "name": "Presidents Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://fsmlaw.org/fsm/code/title01/t1ch6_2014.html",
+        "https://fsmembassy.fm/first-annual-presidents-day-to-be-celebrated-november-23rd-2021/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-31", "name": "Micronesian Culture and Tradition Day"},
+        {"date": "2027-05-10", "name": "Federated States of Micronesia Day"},
+        {"date": "2027-10-24", "name": "United Nations Day"},
+        {"date": "2027-10-25", "name": "United Nations Day (observed)"},
+        {"date": "2027-11-03", "name": "Independence Day"},
+        {"date": "2027-11-11", "name": "FSM Veterans of Foreign Wars Day"},
+        {"date": "2027-11-23", "name": "Presidents Day"},
+        {"date": "2027-12-24", "name": "Christmas Day (observed)"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-31", "name": "New Year's Day (observed)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://fsmlaw.org/fsm/code/title01/t1ch6_2014.html",
+        "https://fsmembassy.fm/first-annual-presidents-day-to-be-celebrated-november-23rd-2021/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-31", "name": "Micronesian Culture and Tradition Day"},
+        {"date": "2028-05-10", "name": "Federated States of Micronesia Day"},
+        {"date": "2028-10-24", "name": "United Nations Day"},
+        {"date": "2028-11-03", "name": "Independence Day"},
+        {"date": "2028-11-10", "name": "FSM Veterans of Foreign Wars Day (observed)"},
+        {"date": "2028-11-11", "name": "FSM Veterans of Foreign Wars Day"},
+        {"date": "2028-11-23", "name": "Presidents Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://fsmlaw.org/fsm/code/title01/t1ch6_2014.html",
+        "https://fsmembassy.fm/first-annual-presidents-day-to-be-celebrated-november-23rd-2021/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Micronesian Culture and Tradition Day (observed)"},
+        {"date": "2029-03-31", "name": "Micronesian Culture and Tradition Day"},
+        {"date": "2029-05-10", "name": "Federated States of Micronesia Day"},
+        {"date": "2029-10-24", "name": "United Nations Day"},
+        {"date": "2029-11-02", "name": "Independence Day (observed)"},
+        {"date": "2029-11-03", "name": "Independence Day"},
+        {"date": "2029-11-11", "name": "FSM Veterans of Foreign Wars Day"},
+        {"date": "2029-11-12", "name": "FSM Veterans of Foreign Wars Day (observed)"},
+        {"date": "2029-11-23", "name": "Presidents Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

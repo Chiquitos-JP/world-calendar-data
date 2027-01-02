@@ -1,0 +1,135 @@
+{
+  "country": "FJ",
+  "name": "Fiji",
+  "authority": "Employment Relations Act 2007, sections 64 and 65; yearly declaration of the Minister for Employment in the Government Gazette",
+  "note": "The minister declares the holidays of each year in the gazette, in autumn of the year before. A holiday on a weekend is usually given on the next Monday instead, and the weekend day is then a normal day. Easter Saturday is a holiday. Girmit Day and Ratu Sir Lala Sukuna Day were set on Fridays in 2026 and 2027.",
+  "next_year_by": 11,
+  "recheck_days": 60,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [9, 10, 11], "where": "https://www.fijitimes.com.fj/?s=public+holidays", "what": "The cabinet decision in September and the declaration of the next year in the gazette in November"},
+    {"when": "before_event", "months": [8, 10, 12], "where": "https://www.fijitimes.com.fj/?s=public+holidays", "what": "A new declaration that moves a day, as for Fiji Day in October 2026"}
+  ],
+  "pages": [
+    {"url": "https://www.fijitimes.com.fj/?s=public+holidays", "find": "(?i)public holiday", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.parliament.gov.fj": {"name": "Parliament of Fiji (copy of the Government Gazette)", "type": "government"},
+    "www.fijitimes.com.fj": {"name": "The Fiji Times", "type": "news"},
+    "fijionenews.com.fj": {"name": "Fiji One News", "type": "news"},
+    "www.fijivillage.com": {"name": "Fijivillage", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "2027: the gazette of November 11, 2026 was not found online. Two news sites print the same list of eleven days, so the year stays provisional. The site of the government did not answer.", "look_again": "2027-02-01"},
+    {"kind": "may_change", "text": "The list for 2026 was replaced on October 9, 2026, the day before Fiji Day: the holiday moved from Saturday, October 10 to Monday, October 12.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly declaration, for Girmit Day, Ratu Sir Lala Sukuna Day, the Prophet's Birthday, Diwali and holidays on a weekend"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.parliament.gov.fj/wp-content/uploads/2026/10/GN-95-Declaration-of-Public-Holidays-for-2026-.pdf",
+        "https://www.fijivillage.com/news/fiji-day-public-holiday-on-monday-12th-october-9c6bbf/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-04", "name": "Easter Saturday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-15", "name": "Girmit Day"},
+        {"date": "2026-05-29", "name": "Ratu Sir Lala Sukuna Day"},
+        {"date": "2026-08-24", "name": "Prophet Mohammed's Birthday"},
+        {"date": "2026-10-12", "name": "Fiji Day (observed)"},
+        {"date": "2026-11-09", "name": "Diwali"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-28", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.fijitimes.com.fj/fiji-government-declares-11-public-holidays-for-2027/",
+        "https://fijionenews.com.fj/2027-public-holidays-gazetted/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-27", "name": "Easter Saturday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-14", "name": "Girmit Day"},
+        {"date": "2027-05-28", "name": "Ratu Sir Lala Sukuna Day"},
+        {"date": "2027-08-16", "name": "Prophet Mohammed's Birthday"},
+        {"date": "2027-10-11", "name": "Fiji Day (observed)"},
+        {"date": "2027-10-29", "name": "Diwali"},
+        {"date": "2027-12-27", "name": "Christmas Day (observed)"},
+        {"date": "2027-12-28", "name": "Boxing Day (observed)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.parliament.gov.fj/wp-content/uploads/2026/10/GN-95-Declaration-of-Public-Holidays-for-2026-.pdf",
+        "https://www.fijitimes.com.fj/fiji-government-declares-11-public-holidays-for-2027/"
+      ],
+      "holidays": [
+        {"date": "2028-01-03", "name": "New Year's Day (observed)"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-15", "name": "Easter Saturday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-10-10", "name": "Fiji Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-01-03", "name": "New Year's Day (observed)"}
+      ],
+      "pending": [
+        {"name": "Girmit Day", "expected": null},
+        {"name": "Ratu Sir Lala Sukuna Day", "expected": "2028-05-26"},
+        {"name": "Prophet Mohammed's Birthday", "expected": null},
+        {"name": "Diwali", "expected": "2028-10-17"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.parliament.gov.fj/wp-content/uploads/2026/10/GN-95-Declaration-of-Public-Holidays-for-2026-.pdf",
+        "https://www.fijitimes.com.fj/fiji-government-declares-11-public-holidays-for-2027/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-03-31", "name": "Easter Saturday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-10-10", "name": "Fiji Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Girmit Day", "expected": null},
+        {"name": "Ratu Sir Lala Sukuna Day", "expected": "2029-05-25"},
+        {"name": "Prophet Mohammed's Birthday", "expected": null},
+        {"name": "Diwali", "expected": "2029-11-05"}
+      ]
+    }
+  }
+}

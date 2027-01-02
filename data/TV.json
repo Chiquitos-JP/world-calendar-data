@@ -1,0 +1,160 @@
+{
+  "country": "TV",
+  "name": "Tuvalu",
+  "authority": "Public Holidays Act (Cap. 4.50), Schedule, changed by the Public Holidays (Amendment) Act 2026",
+  "note": "For public offices; most employers follow. When a holiday falls on a Saturday or Sunday, the next Monday is a holiday too, and the Tuesday when Monday is already one. The minister may order otherwise, or set a Monday near a holiday in its place. The act gives no date for Good Friday and Easter Monday: they are kept as appointed. March 9 is a new holiday from 2027. National Children's Day is the Monday after White Sunday, the second Sunday of October.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6], "where": "https://tuvalu-legislation.tv/cms/component/legislation/?view=index_all&Itemid=683", "what": "Notices that appoint Good Friday and Easter Monday, or another day for the King's Birthday"},
+    {"when": "yearly", "months": [1, 11], "where": "https://tuvalu-legislation.tv/cms/component/legislation/?view=index_all&Itemid=683", "what": "New acts that change the Public Holidays Act"}
+  ],
+  "pages": [
+    {"url": "https://tuvalu-legislation.tv/cms/component/legislation/?view=index_all&Itemid=683", "find": "(?i)public holidays", "may_be_empty": false}
+  ],
+  "publishers": {
+    "tuvalu-legislation.tv": {"name": "Office of the Attorney General of Tuvalu", "type": "law"},
+    "tuvalu.highcommission.gov.au": {"name": "Australian High Commission in Tuvalu", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "The act puts the King's Birthday on the second Saturday in June \"or as appointed\". No notice was found for 2026; an embassy closed on June 8.", "look_again": null},
+    {"kind": "no_yearly_list", "text": "No yearly list was found. The days come from the act. Good Friday and Easter Monday 2026 come from the list of an embassy.", "look_again": null},
+    {"kind": "weak_source", "text": "The embassy's list for 2026 calls August 3 National Children's Day and has no holiday on October 12. The act, as revised in 2022, has National Youth Day on the first Monday of August and National Children's Day on the Monday after White Sunday. This file follows the act. The act does not say which Sunday is White Sunday.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Days of single islands, such as Te Po o Tefolaha (Nanumea), Bogin te Ieka (Nui) and Cyclone Day (Funafuti)"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "most", "waits_for": "The appointment of Good Friday and Easter Monday"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://tuvalu-legislation.tv/cms/images/LEGISLATION/PRINCIPAL/1937/1937-0005/1937-0005_2.pdf",
+        "https://tuvalu.highcommission.gov.au/fnfu/aboutus.html"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-11", "name": "Gospel Day (Te Aso o te Tala Lei)"},
+        {"date": "2026-06-13", "name": "King's Birthday"},
+        {"date": "2026-06-15", "name": "King's Birthday (in lieu)"},
+        {"date": "2026-08-03", "name": "National Youth Day"},
+        {"date": "2026-10-01", "name": "Tuvalu Day"},
+        {"date": "2026-10-02", "name": "Tuvalu Day Holiday (2nd day)"},
+        {"date": "2026-10-12", "name": "National Children's Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"},
+        {"date": "2026-12-28", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2026-06-13", "name": "King's Birthday"},
+        {"date": "2026-06-15", "name": "King's Birthday (in lieu)"}
+      ],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://tuvalu-legislation.tv/cms/images/LEGISLATION/PRINCIPAL/1937/1937-0005/1937-0005_2.pdf",
+        "https://tuvalu-legislation.tv/cms/images/LEGISLATION/AMENDING/2026/2026-0004/2026-0004.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-09", "name": "Commemoration of the Motufoua Secondary School Fire Tragedy"},
+        {"date": "2027-05-10", "name": "Gospel Day (Te Aso o te Tala Lei)"},
+        {"date": "2027-06-12", "name": "King's Birthday"},
+        {"date": "2027-06-14", "name": "King's Birthday (in lieu)"},
+        {"date": "2027-08-02", "name": "National Youth Day"},
+        {"date": "2027-10-01", "name": "Tuvalu Day"},
+        {"date": "2027-10-02", "name": "Tuvalu Day Holiday (2nd day)"},
+        {"date": "2027-10-04", "name": "Tuvalu Day Holiday (2nd day) (in lieu)"},
+        {"date": "2027-10-11", "name": "National Children's Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"},
+        {"date": "2027-12-27", "name": "Christmas Day (in lieu)"},
+        {"date": "2027-12-28", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-06-12", "name": "King's Birthday"},
+        {"date": "2027-06-14", "name": "King's Birthday (in lieu)"}
+      ],
+      "pending": [
+        {"name": "Good Friday", "expected": "2027-03-26"},
+        {"name": "Easter Monday", "expected": "2027-03-29"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://tuvalu-legislation.tv/cms/images/LEGISLATION/PRINCIPAL/1937/1937-0005/1937-0005_2.pdf",
+        "https://tuvalu-legislation.tv/cms/images/LEGISLATION/AMENDING/2026/2026-0004/2026-0004.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-03", "name": "New Year's Day (in lieu)"},
+        {"date": "2028-03-09", "name": "Commemoration of the Motufoua Secondary School Fire Tragedy"},
+        {"date": "2028-05-15", "name": "Gospel Day (Te Aso o te Tala Lei)"},
+        {"date": "2028-06-10", "name": "King's Birthday"},
+        {"date": "2028-06-12", "name": "King's Birthday (in lieu)"},
+        {"date": "2028-08-07", "name": "National Youth Day"},
+        {"date": "2028-10-01", "name": "Tuvalu Day"},
+        {"date": "2028-10-02", "name": "Tuvalu Day Holiday (2nd day)"},
+        {"date": "2028-10-03", "name": "Tuvalu Day (in lieu)"},
+        {"date": "2028-10-09", "name": "National Children's Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-06-10", "name": "King's Birthday"},
+        {"date": "2028-06-12", "name": "King's Birthday (in lieu)"}
+      ],
+      "pending": [
+        {"name": "Good Friday", "expected": "2028-04-14"},
+        {"name": "Easter Monday", "expected": "2028-04-17"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://tuvalu-legislation.tv/cms/images/LEGISLATION/PRINCIPAL/1937/1937-0005/1937-0005_2.pdf",
+        "https://tuvalu-legislation.tv/cms/images/LEGISLATION/AMENDING/2026/2026-0004/2026-0004.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-09", "name": "Commemoration of the Motufoua Secondary School Fire Tragedy"},
+        {"date": "2029-05-14", "name": "Gospel Day (Te Aso o te Tala Lei)"},
+        {"date": "2029-06-09", "name": "King's Birthday"},
+        {"date": "2029-06-11", "name": "King's Birthday (in lieu)"},
+        {"date": "2029-08-06", "name": "National Youth Day"},
+        {"date": "2029-10-01", "name": "Tuvalu Day"},
+        {"date": "2029-10-02", "name": "Tuvalu Day Holiday (2nd day)"},
+        {"date": "2029-10-15", "name": "National Children's Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-06-09", "name": "King's Birthday"},
+        {"date": "2029-06-11", "name": "King's Birthday (in lieu)"}
+      ],
+      "pending": [
+        {"name": "Good Friday", "expected": "2029-03-30"},
+        {"name": "Easter Monday", "expected": "2029-04-02"}
+      ]
+    }
+  }
+}

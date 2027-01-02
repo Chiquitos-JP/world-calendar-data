@@ -1,0 +1,176 @@
+{
+  "country": "NR",
+  "name": "Nauru",
+  "authority": "Public Service Act 2016, section 81; notices of the President in the Government Gazette",
+  "note": "The list is made for the public service; no law for other employers was found. When a holiday falls on a Saturday or Sunday, the next Monday is a holiday too; for Independence Day and Christmas also the Tuesday. A notice a few days before confirms each day.",
+  "next_year_by": 1,
+  "recheck_days": 60,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [1], "where": "https://www.nauru.gov.nr/government-information-office/government-gazette.aspx", "what": "The notice \"Public Holidays\" of the new year (January 9 in 2026)"},
+    {"when": "before_event", "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "where": "https://www.nauru.gov.nr/government-information-office/government-gazette.aspx", "what": "The notice for each holiday, and special holidays such as days of mourning"}
+  ],
+  "pages": [
+    {"url": "https://www.nauru.gov.nr/government-information-office/media-release.aspx", "find": "(?i)holiday", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.nauru.gov.nr": {"name": "Government of Nauru (Government Gazette)", "type": "government"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "2027: the list was not in the gazette on January 3, 2027. The days follow from the list for 2026 and its rule for weekends.", "look_again": "2027-01-20"},
+    {"kind": "watch_by_hand", "text": "The gazette page shows only numbers, not titles. A person has to open the notices.", "look_again": null},
+    {"kind": "may_change", "text": "Saturday, January 31, 2026: by the rule Tuesday, February 3 was a holiday too, but the notice gave Friday, January 30 and Monday, February 2. In 2027 Tuesday, February 2 may differ in the same way.", "look_again": "2027-02-01"}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The yearly notice in the gazette"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.nauru.gov.nr/media/218544/gazette_07-26.pdf",
+        "https://www.nauru.gov.nr/media/218926/gazette-28-26.pdf",
+        "https://www.nauru.gov.nr/media/218934/gazette-29-26.pdf",
+        "https://www.nauru.gov.nr/media/219878/gazette-75-26.pdf",
+        "https://www.nauru.gov.nr/media/219976/gazette_81-26.pdf",
+        "https://www.nauru.gov.nr/media/220784/gazette-171-26.pdf",
+        "https://www.nauru.gov.nr/media/221756/gazette_257-26.pdf",
+        "https://www.nauru.gov.nr/media/326028/gazette-435-26.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-30", "name": "Special holiday: 58 years of independence and 80 years since the return from Chuuk (one time only)"},
+        {"date": "2026-01-31", "name": "Independence Day"},
+        {"date": "2026-02-01", "name": "Day following Independence Day"},
+        {"date": "2026-02-02", "name": "Independence Day (in lieu)"},
+        {"date": "2026-03-02", "name": "Mourning for former President Ludwig Scotty (one time only)"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-03-09", "name": "International Women's Day (in lieu)"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-07", "name": "Easter Tuesday"},
+        {"date": "2026-05-17", "name": "Constitution Day"},
+        {"date": "2026-05-18", "name": "Constitution Day (in lieu)"},
+        {"date": "2026-06-26", "name": "Eigigu Day"},
+        {"date": "2026-06-29", "name": "Remembrance Day"},
+        {"date": "2026-07-01", "name": "RONPHOS Handover Day"},
+        {"date": "2026-07-25", "name": "International Day for Judicial Well-Being"},
+        {"date": "2026-07-27", "name": "International Day for Judicial Well-Being (in lieu)"},
+        {"date": "2026-08-19", "name": "Ibumin Earoeni Day"},
+        {"date": "2026-09-25", "name": "Sir Hammer DeRoburt Day"},
+        {"date": "2026-10-26", "name": "Angam Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Day following Christmas"},
+        {"date": "2026-12-28", "name": "Day following Christmas (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.nauru.gov.nr/media/218544/gazette_07-26.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-31", "name": "Independence Day"},
+        {"date": "2027-02-01", "name": "Day following Independence Day"},
+        {"date": "2027-02-02", "name": "Independence Day (in lieu)"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-03-30", "name": "Easter Tuesday"},
+        {"date": "2027-05-17", "name": "Constitution Day"},
+        {"date": "2027-06-26", "name": "Eigigu Day"},
+        {"date": "2027-06-28", "name": "Eigigu Day (in lieu)"},
+        {"date": "2027-06-29", "name": "Remembrance Day"},
+        {"date": "2027-07-01", "name": "RONPHOS Handover Day"},
+        {"date": "2027-07-25", "name": "International Day for Judicial Well-Being"},
+        {"date": "2027-07-26", "name": "International Day for Judicial Well-Being (in lieu)"},
+        {"date": "2027-08-19", "name": "Ibumin Earoeni Day"},
+        {"date": "2027-09-25", "name": "Sir Hammer DeRoburt Day"},
+        {"date": "2027-09-27", "name": "Sir Hammer DeRoburt Day (in lieu)"},
+        {"date": "2027-10-26", "name": "Angam Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Day following Christmas"},
+        {"date": "2027-12-27", "name": "Christmas Day (in lieu)"},
+        {"date": "2027-12-28", "name": "Day following Christmas (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-02-02", "name": "Independence Day (in lieu)"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.nauru.gov.nr/media/218544/gazette_07-26.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-03", "name": "New Year's Day (in lieu)"},
+        {"date": "2028-01-31", "name": "Independence Day"},
+        {"date": "2028-02-01", "name": "Day following Independence Day"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-04-18", "name": "Easter Tuesday"},
+        {"date": "2028-05-17", "name": "Constitution Day"},
+        {"date": "2028-06-26", "name": "Eigigu Day"},
+        {"date": "2028-06-29", "name": "Remembrance Day"},
+        {"date": "2028-07-01", "name": "RONPHOS Handover Day"},
+        {"date": "2028-07-03", "name": "RONPHOS Handover Day (in lieu)"},
+        {"date": "2028-07-25", "name": "International Day for Judicial Well-Being"},
+        {"date": "2028-08-19", "name": "Ibumin Earoeni Day"},
+        {"date": "2028-08-21", "name": "Ibumin Earoeni Day (in lieu)"},
+        {"date": "2028-09-25", "name": "Sir Hammer DeRoburt Day"},
+        {"date": "2028-10-26", "name": "Angam Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Day following Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.nauru.gov.nr/media/218544/gazette_07-26.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-31", "name": "Independence Day"},
+        {"date": "2029-02-01", "name": "Day following Independence Day"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-03", "name": "Easter Tuesday"},
+        {"date": "2029-05-17", "name": "Constitution Day"},
+        {"date": "2029-06-26", "name": "Eigigu Day"},
+        {"date": "2029-06-29", "name": "Remembrance Day"},
+        {"date": "2029-07-01", "name": "RONPHOS Handover Day"},
+        {"date": "2029-07-02", "name": "RONPHOS Handover Day (in lieu)"},
+        {"date": "2029-07-25", "name": "International Day for Judicial Well-Being"},
+        {"date": "2029-08-19", "name": "Ibumin Earoeni Day"},
+        {"date": "2029-08-20", "name": "Ibumin Earoeni Day (in lieu)"},
+        {"date": "2029-09-25", "name": "Sir Hammer DeRoburt Day"},
+        {"date": "2029-10-26", "name": "Angam Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Day following Christmas"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

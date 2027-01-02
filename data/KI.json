@@ -1,0 +1,157 @@
+{
+  "country": "KI",
+  "name": "Kiribati",
+  "authority": "Public Holidays Ordinance (Cap. 81); yearly list of the Public Service Office",
+  "note": "The Public Service Office publishes the list of each year in December. Many holidays are kept \"in honour of\" a day on a Friday or Monday near it, and the list adds days around National Day and New Year. From 2027 on, only the days that do not depend on the list are given as holidays.",
+  "next_year_by": 12,
+  "recheck_days": 60,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [12, 1], "where": "https://www.pso.gov.ki/?s=public+holidays", "what": "The list \"National Public Holidays\" of the new year, as a PDF that is a picture"}
+  ],
+  "pages": [
+    {"url": "https://www.pso.gov.ki/?s=public+holidays", "find": "(?i)national public holidays", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.pso.gov.ki": {"name": "Public Service Office of Kiribati", "type": "government"},
+    "kiribati.embassy.gov.au": {"name": "Australian High Commission in Kiribati", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "2027: the list was not on the site on January 3, 2027. Eleven holidays wait for it.", "look_again": "2027-01-20"}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The yearly list of the Public Service Office"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.pso.gov.ki/wp-content/uploads/2025/12/Public-Holidays-for-2026.pdf",
+        "https://kiribati.embassy.gov.au/twaa/home.html"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "Kiribati Holiday (January 2)"},
+        {"date": "2026-03-09", "name": "In honour of International Women's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-07", "name": "National Health Day"},
+        {"date": "2026-05-01", "name": "International Labour Day"},
+        {"date": "2026-06-22", "name": "In honour of National Police Day"},
+        {"date": "2026-07-10", "name": "Gospel Day"},
+        {"date": "2026-07-13", "name": "In honour of National Day"},
+        {"date": "2026-07-14", "name": "Kiribati Culture and Senior Citizens Day"},
+        {"date": "2026-07-15", "name": "Kiribati Special Day"},
+        {"date": "2026-08-03", "name": "National Youth and Children's Day"},
+        {"date": "2026-10-05", "name": "World Teachers Day"},
+        {"date": "2026-12-11", "name": "In honour of Human Rights Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-28", "name": "In honour of Boxing Day (Gift Day)"},
+        {"date": "2026-12-29", "name": "Kiribati Holiday (December 29)"},
+        {"date": "2026-12-30", "name": "Kiribati Holiday (December 30)"},
+        {"date": "2026-12-31", "name": "Kiribati Holiday (December 31)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.pso.gov.ki/wp-content/uploads/2025/12/Public-Holidays-for-2026.pdf",
+        "https://www.pso.gov.ki/kiribati-national-public-holidays-2025/",
+        "https://www.pso.gov.ki/public-holidays/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-07-12", "name": "National Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "International Women's Day", "expected": "2027-03-08"},
+        {"name": "National Health Day", "expected": "2027-04-07"},
+        {"name": "International Labour Day", "expected": "2027-05-01"},
+        {"name": "National Police Day", "expected": null},
+        {"name": "Gospel Day", "expected": "2027-07-10"},
+        {"name": "Kiribati Culture and Senior Citizens Day", "expected": null},
+        {"name": "Kiribati Special Day", "expected": null},
+        {"name": "National Youth and Children's Day", "expected": "2027-08-02"},
+        {"name": "World Teachers Day", "expected": "2027-10-05"},
+        {"name": "Human Rights Day", "expected": "2027-12-10"},
+        {"name": "Boxing Day (Gift Day)", "expected": "2027-12-26"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.pso.gov.ki/wp-content/uploads/2025/12/Public-Holidays-for-2026.pdf",
+        "https://www.pso.gov.ki/kiribati-national-public-holidays-2025/",
+        "https://www.pso.gov.ki/public-holidays/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-07-12", "name": "National Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "International Women's Day", "expected": "2028-03-08"},
+        {"name": "National Health Day", "expected": "2028-04-07"},
+        {"name": "International Labour Day", "expected": "2028-05-01"},
+        {"name": "National Police Day", "expected": null},
+        {"name": "Gospel Day", "expected": "2028-07-10"},
+        {"name": "Kiribati Culture and Senior Citizens Day", "expected": null},
+        {"name": "Kiribati Special Day", "expected": null},
+        {"name": "National Youth and Children's Day", "expected": "2028-08-07"},
+        {"name": "World Teachers Day", "expected": "2028-10-05"},
+        {"name": "Human Rights Day", "expected": "2028-12-10"},
+        {"name": "Boxing Day (Gift Day)", "expected": "2028-12-26"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.pso.gov.ki/wp-content/uploads/2025/12/Public-Holidays-for-2026.pdf",
+        "https://www.pso.gov.ki/kiribati-national-public-holidays-2025/",
+        "https://www.pso.gov.ki/public-holidays/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-07-12", "name": "National Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "International Women's Day", "expected": "2029-03-08"},
+        {"name": "National Health Day", "expected": "2029-04-07"},
+        {"name": "International Labour Day", "expected": "2029-05-01"},
+        {"name": "National Police Day", "expected": null},
+        {"name": "Gospel Day", "expected": "2029-07-10"},
+        {"name": "Kiribati Culture and Senior Citizens Day", "expected": null},
+        {"name": "Kiribati Special Day", "expected": null},
+        {"name": "National Youth and Children's Day", "expected": "2029-08-06"},
+        {"name": "World Teachers Day", "expected": "2029-10-05"},
+        {"name": "Human Rights Day", "expected": "2029-12-10"},
+        {"name": "Boxing Day (Gift Day)", "expected": "2029-12-26"}
+      ]
+    }
+  }
+}

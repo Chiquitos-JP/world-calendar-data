@@ -1,0 +1,143 @@
+{
+  "country": "MH",
+  "name": "Marshall Islands",
+  "authority": "Public Holidays Act 1988 (1 MIRC Ch. 9); Public Service Commission (yearly calendar and memos)",
+  "note": "For public offices; most employers follow. A holiday on a Saturday is kept on the Friday before, one on a Sunday on the Monday after; both the day itself and the observed day are listed. The Public Service Commission may declare special holidays by memo, often a few days before.",
+  "next_year_by": 12,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12], "where": "https://www.pscrmi.net/ho/rmi-holiday-memos", "what": "The calendar of the next year"},
+    {"when": "before_event", "months": [2, 4, 7, 9, 11, 12], "where": "https://www.pscrmi.net/ho/rmi-holiday-memos", "what": "Memos on special holidays, such as the days before Christmas and New Year, and election days"}
+  ],
+  "pages": [
+    {"url": "https://www.pscrmi.net/ho/rmi-holiday-memos", "find": "(?i)\\(\\w+day\\)|\\d{4} calendar", "may_be_empty": false}
+  ],
+  "publishers": {
+    "rmiparliament.org": {"name": "Nitijela (parliament) of the Marshall Islands", "type": "law"},
+    "www.pscrmi.net": {"name": "Public Service Commission of the Marshall Islands", "type": "government"},
+    "rmicourts.org": {"name": "Judiciary of the Marshall Islands", "type": "government"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "The calendar for 2027 does not show December 31, 2027. By the act it is a holiday, because January 1, 2028 is a Saturday.", "look_again": "2027-12-01"},
+    {"kind": "missing_day", "text": "The judiciary and parliament name the third Monday of November of an election year as a holiday (November 15, 2027). It is not in the schedule of the act that was read, nor in the calendar for 2027.", "look_again": "2027-10-15"}
+  ],
+  "not_included": [
+    {"kind": "half_day", "text": "December 23 and 30, 2026: government offices closed at noon"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "Memos of the Public Service Commission on special holidays and election days"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.pscrmi.net/ho/rmi-holiday-memos",
+        "https://www.pscrmi.net/ho/_files/ugd/8c401f_01b6094f10ce46159cbbcbd99199cecb.pdf",
+        "https://www.pscrmi.net/ho/_files/ugd/8c401f_b0ea49dc38d84201852946197d0d4210.pdf",
+        "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/1988/1988-0016/1988-0016_1.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-01", "name": "Nuclear Victims Remembrance Day"},
+        {"date": "2026-03-02", "name": "Nuclear Victims Remembrance Day (observed)"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-01", "name": "Constitution Day"},
+        {"date": "2026-07-03", "name": "Fisherman's Day"},
+        {"date": "2026-07-10", "name": "Constitutional Convention election (one time only)"},
+        {"date": "2026-09-04", "name": "Dri-jerbal Day (Labor Day)"},
+        {"date": "2026-09-25", "name": "Manit Day"},
+        {"date": "2026-11-17", "name": "President's Day"},
+        {"date": "2026-12-04", "name": "Gospel Day"},
+        {"date": "2026-12-24", "name": "Special Holiday before Christmas (one time only)"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-31", "name": "Special Holiday before New Year (one time only)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.pscrmi.net/ho/_files/ugd/8c401f_5d764198af5e43638d0ee567773ec29b.pdf",
+        "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/1988/1988-0016/1988-0016_1.pdf",
+        "https://rmicourts.org/office-hours-and-public-holidays/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-01", "name": "Nuclear Victims Remembrance Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-04-30", "name": "Constitution Day (observed)"},
+        {"date": "2027-05-01", "name": "Constitution Day"},
+        {"date": "2027-07-02", "name": "Fisherman's Day"},
+        {"date": "2027-09-03", "name": "Dri-jerbal Day (Labor Day)"},
+        {"date": "2027-09-24", "name": "Manit Day"},
+        {"date": "2027-11-17", "name": "President's Day"},
+        {"date": "2027-12-03", "name": "Gospel Day"},
+        {"date": "2027-12-24", "name": "Christmas Day (observed)"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-31", "name": "New Year's Day (observed)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-12-31", "name": "New Year's Day (observed)"}
+      ],
+      "pending": [
+        {"name": "General Election Day", "expected": "2027-11-15"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/1988/1988-0016/1988-0016_1.pdf",
+        "https://www.pscrmi.net/ho/rmi-holiday-memos"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-01", "name": "Nuclear Victims Remembrance Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Constitution Day"},
+        {"date": "2028-07-07", "name": "Fisherman's Day"},
+        {"date": "2028-09-01", "name": "Dri-jerbal Day (Labor Day)"},
+        {"date": "2028-09-29", "name": "Manit Day"},
+        {"date": "2028-11-17", "name": "President's Day"},
+        {"date": "2028-12-01", "name": "Gospel Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/1988/1988-0016/1988-0016_1.pdf",
+        "https://www.pscrmi.net/ho/rmi-holiday-memos"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-01", "name": "Nuclear Victims Remembrance Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-05-01", "name": "Constitution Day"},
+        {"date": "2029-07-06", "name": "Fisherman's Day"},
+        {"date": "2029-09-07", "name": "Dri-jerbal Day (Labor Day)"},
+        {"date": "2029-09-28", "name": "Manit Day"},
+        {"date": "2029-11-16", "name": "President's Day (observed)"},
+        {"date": "2029-11-17", "name": "President's Day"},
+        {"date": "2029-12-07", "name": "Gospel Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
