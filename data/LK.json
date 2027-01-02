@@ -1,0 +1,174 @@
+{
+  "country": "LK",
+  "name": "Sri Lanka",
+  "authority": "Holidays Act, No. 29 of 1971; yearly order in the Gazette",
+  "note": "Days that the yearly order makes both public and bank holidays. A holiday on a weekend is not moved. Islamic dates may move by a day with the sighting of the moon.",
+  "next_year_by": 7,
+  "recheck_days": 120,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [5, 6, 7], "where": "https://documents.gov.lk/", "what": "The order under section 4 of the Holidays Act for the next year, in an extraordinary gazette"},
+    {"when": "before_event", "months": [3, 5, 8], "where": "https://labourdept.gov.lk/", "what": "Changes to a date of the order"}
+  ],
+  "pages": [
+    {"url": "https://1teachmore.lk/?s=public+bank+holidays", "find": "[Hh]olidays.*20\\d\\d|20\\d\\d.*[Hh]olidays", "may_be_empty": true}
+  ],
+  "publishers": {
+    "tamilguru.lk": {"name": "TamilGuru.lk (copy of the gazette)", "type": "law_copy"},
+    "www.dailymirror.lk": {"name": "Daily Mirror", "type": "news"},
+    "1teachmore.lk": {"name": "TeachMore (list from the gazette)", "type": "other"},
+    "timecal.net": {"name": "TimeCal (list from the gazette)", "type": "other"},
+    "srilankamirror.com": {"name": "Sri Lanka Mirror", "type": "news"},
+    "labourdept.gov.lk": {"name": "Department of Labour", "type": "government"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "The links to the gazettes on documents.gov.lk answered \"not found\". The order for 2027 (No. 2493/05) was read in full on a copy; that for 2026 (No. 2438/22, changed by No. 2485/14) on lists taken from it.", "look_again": null},
+    {"kind": "may_change", "text": "2027: Eid al-Fitr, Eid al-Adha and the birthday of the Prophet follow the sighting of the moon.", "look_again": "2027-03-08"}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "Shops and offices have a shorter list (mercantile holidays), set apart from this one"},
+    {"kind": "public_employees", "text": "Wednesdays from March 18 to April 1, 2026, when public offices, schools and courts closed to save fuel"}
+  ],
+  "outlook": {"announced_through": 2027, "by_rule": "some", "waits_for": "The yearly order, which sets the days of the lunar calendars"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://1teachmore.lk/public-and-bank-holidays-for-2026/",
+        "https://timecal.net/public-holidays-sri-lanka/2026",
+        "https://srilankamirror.com/news/holiday-granted-for-vesak-revised/",
+        "https://labourdept.gov.lk/public-holidays-following-veask-poya-day-2026/"
+      ],
+      "holidays": [
+        {"date": "2026-01-03", "name": "Duruthu Full Moon Poya Day"},
+        {"date": "2026-01-15", "name": "Tamil Thai Pongal Day"},
+        {"date": "2026-02-01", "name": "Navam Full Moon Poya Day"},
+        {"date": "2026-02-04", "name": "Independence Day"},
+        {"date": "2026-02-15", "name": "Maha Shivarathri Day"},
+        {"date": "2026-03-02", "name": "Medin Full Moon Poya Day"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr"},
+        {"date": "2026-04-01", "name": "Bak Full Moon Poya Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-13", "name": "Day Prior to Sinhala and Tamil New Year Day"},
+        {"date": "2026-04-14", "name": "Sinhala and Tamil New Year Day"},
+        {"date": "2026-05-01", "name": "May Day / Vesak Full Moon Poya Day"},
+        {"date": "2026-05-28", "name": "Eid al-Adha"},
+        {"date": "2026-05-30", "name": "Adhi Poson Full Moon Poya Day"},
+        {"date": "2026-05-31", "name": "Day Following Vesak Full Moon Poya Day"},
+        {"date": "2026-06-29", "name": "Poson Full Moon Poya Day"},
+        {"date": "2026-07-29", "name": "Esala Full Moon Poya Day"},
+        {"date": "2026-08-26", "name": "Prophet's Birthday"},
+        {"date": "2026-08-27", "name": "Nikini Full Moon Poya Day"},
+        {"date": "2026-09-26", "name": "Binara Full Moon Poya Day"},
+        {"date": "2026-10-25", "name": "Vap Full Moon Poya Day"},
+        {"date": "2026-11-08", "name": "Deepawali"},
+        {"date": "2026-11-24", "name": "Il Full Moon Poya Day"},
+        {"date": "2026-12-23", "name": "Unduvap Full Moon Poya Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://tamilguru.lk/wp-content/uploads/2026/06/Public-and-Bank-Holidays-for-the-Year-2027-2493-05_E.pdf",
+        "https://www.dailymirror.lk/print/breaking-news/2027-public-and-bank-holidays-gazetted/108-344844"
+      ],
+      "holidays": [
+        {"date": "2027-01-15", "name": "Tamil Thai Pongal Day"},
+        {"date": "2027-01-22", "name": "Duruthu Full Moon Poya Day"},
+        {"date": "2027-02-04", "name": "Independence Day"},
+        {"date": "2027-02-20", "name": "Navam Full Moon Poya Day"},
+        {"date": "2027-03-06", "name": "Maha Shivarathri Day"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr"},
+        {"date": "2027-03-22", "name": "Medin Full Moon Poya Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-04-13", "name": "Day Prior to Sinhala and Tamil New Year Day"},
+        {"date": "2027-04-14", "name": "Sinhala and Tamil New Year Day"},
+        {"date": "2027-04-20", "name": "Bak Full Moon Poya Day"},
+        {"date": "2027-05-01", "name": "May Day"},
+        {"date": "2027-05-17", "name": "Eid al-Adha"},
+        {"date": "2027-05-19", "name": "Vesak Full Moon Poya Day"},
+        {"date": "2027-05-20", "name": "Day Following Vesak Full Moon Poya Day"},
+        {"date": "2027-06-18", "name": "Poson Full Moon Poya Day"},
+        {"date": "2027-07-18", "name": "Esala Full Moon Poya Day"},
+        {"date": "2027-08-15", "name": "Prophet's Birthday"},
+        {"date": "2027-08-16", "name": "Nikini Full Moon Poya Day"},
+        {"date": "2027-09-15", "name": "Binara Full Moon Poya Day"},
+        {"date": "2027-10-15", "name": "Vap Full Moon Poya Day"},
+        {"date": "2027-10-28", "name": "Deepawali"},
+        {"date": "2027-11-13", "name": "Il Full Moon Poya Day"},
+        {"date": "2027-12-13", "name": "Unduvap Full Moon Poya Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-10", "name": "Eid al-Fitr"},
+        {"date": "2027-05-17", "name": "Eid al-Adha"},
+        {"date": "2027-08-15", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://tamilguru.lk/wp-content/uploads/2026/06/Public-and-Bank-Holidays-for-the-Year-2027-2493-05_E.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-02-04", "name": "Independence Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "May Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Full Moon Poya Days", "expected": null},
+        {"name": "Day Following Vesak Full Moon Poya Day", "expected": null},
+        {"name": "Tamil Thai Pongal Day", "expected": null},
+        {"name": "Maha Shivarathri Day", "expected": null},
+        {"name": "Sinhala and Tamil New Year (two days)", "expected": null},
+        {"name": "Deepawali", "expected": null},
+        {"name": "Eid al-Fitr", "expected": null},
+        {"name": "Eid al-Adha", "expected": null},
+        {"name": "Prophet's Birthday", "expected": null}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://tamilguru.lk/wp-content/uploads/2026/06/Public-and-Bank-Holidays-for-the-Year-2027-2493-05_E.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-02-04", "name": "Independence Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-05-01", "name": "May Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Full Moon Poya Days", "expected": null},
+        {"name": "Day Following Vesak Full Moon Poya Day", "expected": null},
+        {"name": "Tamil Thai Pongal Day", "expected": null},
+        {"name": "Maha Shivarathri Day", "expected": null},
+        {"name": "Sinhala and Tamil New Year (two days)", "expected": null},
+        {"name": "Deepawali", "expected": null},
+        {"name": "Eid al-Fitr", "expected": null},
+        {"name": "Eid al-Adha", "expected": null},
+        {"name": "Prophet's Birthday", "expected": null}
+      ]
+    }
+  }
+}

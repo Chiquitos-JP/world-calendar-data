@@ -1,0 +1,160 @@
+{
+  "country": "AR",
+  "name": "Argentina",
+  "authority": "Ley 27.399; Decreto 614/2025; Jefatura de Gabinete de Ministros",
+  "note": "National holidays. Four of them move to a Monday: from Tuesday or Wednesday to the one before, from Thursday or Friday to the one after. When one of the four falls on a weekend, the Chief of Cabinet may move it to the Friday before or the Monday after, by a resolution.",
+  "next_year_by": 1,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": "https://www.argentina.gob.ar/sites/default/files/holidays-2026-es.json", "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [1, 11, 12], "where": "https://www.argentina.gob.ar/feriados", "what": "The list of the new year, and the resolutions on days for tourism and on holidays that fall on a weekend"},
+    {"when": "always", "months": [], "where": "https://www.boletinoficial.gob.ar/", "what": "Decrees that declare a single holiday, such as the one for the visit of the Pope in 2026"}
+  ],
+  "pages": [
+    {"url": "https://www.argentina.gob.ar/sites/default/files/holidays-2027-es.json", "find": "\"(name|startDate)\": \"", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.argentina.gob.ar": {"name": "Argentina.gob.ar", "type": "government"},
+    "www.boletinoficial.gob.ar": {"name": "Boletín Oficial de la República Argentina", "type": "law"}
+  },
+  "issues": [
+    {"kind": "missing_day", "text": "2027: the official list was not out on January 2. The days follow from the law. Not settled yet: whether November 20, a Saturday, is moved, and the days for tourism.", "look_again": "2027-02-01"}
+  ],
+  "not_included": [
+    {"kind": "optional", "text": "Non-working days, on which a private employer may choose to open: Maundy Thursday and the days for tourism (in 2026: March 23, July 10 and December 7)"},
+    {"kind": "optional", "text": "Days for members of the Jewish, Islamic and Armenian communities"},
+    {"kind": "regional", "text": "Provincial days, such as November 10 and 11, 2026 for the visit of the Pope"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "Holidays on a weekend that may be moved, and single days declared by decree"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.argentina.gob.ar/sites/default/files/holidays-2026-es.json",
+        "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "https://www.argentina.gob.ar/normativa/nacional/norma-430580/texto"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-16", "name": "Carnival Monday"},
+        {"date": "2026-02-17", "name": "Carnival Tuesday"},
+        {"date": "2026-03-24", "name": "Day of Remembrance for Truth and Justice"},
+        {"date": "2026-04-02", "name": "Malvinas Veterans Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-25", "name": "May Revolution Day"},
+        {"date": "2026-06-15", "name": "General Güemes Day"},
+        {"date": "2026-06-20", "name": "Flag Day (General Belgrano)"},
+        {"date": "2026-07-09", "name": "Independence Day"},
+        {"date": "2026-08-17", "name": "General San Martín Day"},
+        {"date": "2026-10-12", "name": "Day of Respect for Cultural Diversity"},
+        {"date": "2026-11-09", "name": "Visit of Pope Leo XIV"},
+        {"date": "2026-11-23", "name": "National Sovereignty Day"},
+        {"date": "2026-12-08", "name": "Immaculate Conception"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "https://www.boletinoficial.gob.ar/detalleAviso/primera/330457/20250828"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-08", "name": "Carnival Monday"},
+        {"date": "2027-02-09", "name": "Carnival Tuesday"},
+        {"date": "2027-03-24", "name": "Day of Remembrance for Truth and Justice"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-04-02", "name": "Malvinas Veterans Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-25", "name": "May Revolution Day"},
+        {"date": "2027-06-20", "name": "Flag Day (General Belgrano)"},
+        {"date": "2027-06-21", "name": "General Güemes Day"},
+        {"date": "2027-07-09", "name": "Independence Day"},
+        {"date": "2027-08-16", "name": "General San Martín Day"},
+        {"date": "2027-10-11", "name": "Day of Respect for Cultural Diversity"},
+        {"date": "2027-11-20", "name": "National Sovereignty Day"},
+        {"date": "2027-12-08", "name": "Immaculate Conception"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-11-20", "name": "National Sovereignty Day"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "https://www.boletinoficial.gob.ar/detalleAviso/primera/330457/20250828"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-28", "name": "Carnival Monday"},
+        {"date": "2028-02-29", "name": "Carnival Tuesday"},
+        {"date": "2028-03-24", "name": "Day of Remembrance for Truth and Justice"},
+        {"date": "2028-04-02", "name": "Malvinas Veterans Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "May Revolution Day"},
+        {"date": "2028-06-17", "name": "General Güemes Day"},
+        {"date": "2028-06-20", "name": "Flag Day (General Belgrano)"},
+        {"date": "2028-07-09", "name": "Independence Day"},
+        {"date": "2028-08-21", "name": "General San Martín Day"},
+        {"date": "2028-10-16", "name": "Day of Respect for Cultural Diversity"},
+        {"date": "2028-11-20", "name": "National Sovereignty Day"},
+        {"date": "2028-12-08", "name": "Immaculate Conception"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-06-17", "name": "General Güemes Day"}
+      ],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "https://www.boletinoficial.gob.ar/detalleAviso/primera/330457/20250828"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-12", "name": "Carnival Monday"},
+        {"date": "2029-02-13", "name": "Carnival Tuesday"},
+        {"date": "2029-03-24", "name": "Day of Remembrance for Truth and Justice"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Malvinas Veterans Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-25", "name": "May Revolution Day"},
+        {"date": "2029-06-17", "name": "General Güemes Day"},
+        {"date": "2029-06-20", "name": "Flag Day (General Belgrano)"},
+        {"date": "2029-07-09", "name": "Independence Day"},
+        {"date": "2029-08-20", "name": "General San Martín Day"},
+        {"date": "2029-10-15", "name": "Day of Respect for Cultural Diversity"},
+        {"date": "2029-11-19", "name": "National Sovereignty Day"},
+        {"date": "2029-12-08", "name": "Immaculate Conception"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-06-17", "name": "General Güemes Day"}
+      ],
+      "pending": []
+    }
+  }
+}
