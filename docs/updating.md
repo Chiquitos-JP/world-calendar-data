@@ -124,6 +124,8 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
   June 17, 2027). When they differ from the law, read the article on moving days again, then follow the law.
 - A second notice may move a day that the first one set (Jordan moved New Year 2027 to December 31, 2026 nine days later). Lists
   made in between stay wrong: look for the latest notice at the source, and check both sides of the turn of the year.
+- A list of orders on a ministry's site often has a search box that a web address can use (`?search=`). Search for the word
+  "holiday" in the country's language before settling for the press: Bangladesh's later notices were all there.
 - A yearly list on the site of a ministry may be a scan. Turn the page into a picture and read it; then look for the later
   notices, which win over the list (Pakistan 2026: all four Islamic holidays differ from the list of January).
 - A page that still shows last year's list is not proof that nothing changed.

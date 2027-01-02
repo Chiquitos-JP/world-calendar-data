@@ -7,22 +7,22 @@
   "recheck_days": null,
   "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "declared_days", "working_day_swaps"]},
   "watch": [
-    {"when": "yearly", "months": [10, 11], "where": "https://mopa.gov.bd/", "what": "The notification with the list of the new year, after the cabinet has approved it"},
-    {"when": "before_event", "months": [1, 2, 3, 4, 5, 6, 8, 9, 10], "where": "https://en.prothomalo.com/bangladesh/government", "what": "Days added next to a festival, and Saturdays worked in exchange"}
+    {"when": "yearly", "months": [10, 11], "where": "https://mopa.gov.bd/pages/go-ultimates?search=%E0%A6%9B%E0%A7%81%E0%A6%9F%E0%A6%BF", "what": "The notification with the list of the new year, after the cabinet has approved it"},
+    {"when": "before_event", "months": [1, 2, 3, 4, 5, 6, 8, 9, 10], "where": "https://mopa.gov.bd/pages/go-ultimates?search=%E0%A6%9B%E0%A7%81%E0%A6%9F%E0%A6%BF", "what": "Days added next to a festival, and Saturdays worked in exchange"}
   ],
   "pages": [
-    {"url": "https://bdgovernmentjobs.com/en/holiday-list/", "find": "added|working day|general holiday every year|2027|2028", "may_be_empty": false}
+    {"url": "https://mopa.gov.bd/pages/go-ultimates?search=%E0%A6%9B%E0%A7%81%E0%A6%9F%E0%A6%BF", "find": "ছুটি.*(২০২|ঘোষণা|প্রজ্ঞাপন)", "may_be_empty": false}
   ],
   "publishers": {
     "objectstorage.ap-dcc-gazipur-1.oraclecloud15.com": {"name": "Ministry of Public Administration (file store of the government)", "type": "government"},
+    "muscat.mofa.gov.bd": {"name": "Embassy of Bangladesh, Muscat", "type": "government"},
     "en.prothomalo.com": {"name": "Prothom Alo", "type": "news"},
-    "www.thedailystar.net": {"name": "The Daily Star", "type": "news"},
-    "bdgovernmentjobs.com": {"name": "BD Government Jobs", "type": "other"}
+    "www.thedailystar.net": {"name": "The Daily Star", "type": "news"}
   },
   "issues": [
-    {"kind": "weak_source", "text": "2026: the list and the later changes were read in the press. The list of 2027 was read at the source.", "look_again": null},
-    {"kind": "no_shared_date", "text": "The Labour Act has private companies choose their festival holidays. The extra days of 2026 were given out for private offices too, and factories had days of their own.", "look_again": null},
-    {"kind": "address_changes", "text": "The list is a file with a random name. Look for it on the site of the ministry each year.", "look_again": null}
+    {"kind": "weak_source", "text": "2026: the yearly notification itself was not found. Its days were read on the page of an embassy and in the press. The five later notifications, and the list of 2027, were read at the source.", "look_again": null},
+    {"kind": "no_shared_date", "text": "The Labour Act has private companies choose their festival holidays. The extra days of 2026 cover private offices too; for factories the notifications point to the Ministry of Labour.", "look_again": null},
+    {"kind": "address_changes", "text": "The list is a file with a random name. Find it by searching for ছুটি (holiday) among the orders of the ministry, as in watch.", "look_again": null}
   ],
   "not_included": [
     {"kind": "regional", "text": "Chaitra Sankranti (April 13) in the three hill districts"},
@@ -37,12 +37,13 @@
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
+        "https://muscat.mofa.gov.bd/pages/static-pages/695266af35ce18e1c05aac69",
         "https://www.thedailystar.net/news/bangladesh/news/govt-announces-official-list-public-holidays-2026-4031596",
-        "https://www.thedailystar.net/news/bangladesh/governance/news/gazette-issued-declaring-february-11-12-public-holidays-4090701",
-        "https://www.thedailystar.net/news/bangladesh/news/govt-declares-7-day-holiday-eid-ul-fitr-4121996",
-        "https://en.prothomalo.com/bangladesh/ztcjrer7g8",
-        "https://en.prothomalo.com/bangladesh/government/6u29ikn0r3",
-        "https://bdgovernmentjobs.com/en/holiday-list/"
+        "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mopa/2026/0/947ab09e-f78b-48a7-ab04-0f65ef8c676b.pdf",
+        "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mopa/2026/2/3032280b-9b19-46aa-ae93-66afb17b0d33.pdf",
+        "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mopa/2026/4/1edcd3b7-92bb-4fd6-858f-23a258774209.pdf",
+        "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mopa/2026/9/9928633c-a89f-44c5-bdea-3835e9445a5e.pdf",
+        "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mopa/2026/9/c2238493-30af-4bf7-b93e-fcd1506024dd.pdf"
       ],
       "holidays": [
         {"date": "2026-02-04", "name": "Shab-e-Barat"},
