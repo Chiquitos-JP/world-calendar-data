@@ -1,0 +1,213 @@
+{
+  "country": "NP",
+  "name": "Nepal",
+  "authority": "गृह मन्त्रालय; नेपाल राजपत्र",
+  "note": "Days off for the whole country, for public offices and schools. The list runs by the Nepali year, from mid-April to mid-April, so each of our years joins two lists. Since April 6, 2026 the weekend of public offices is Saturday and Sunday; before that only Saturday was off.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [2, 3], "where": "https://moha.gov.np/page/holidays", "what": "The list for the next Nepali year: 2084 is expected around the end of February 2027, and fills April 2027 to April 2028"},
+    {"when": "before_event", "months": [3, 5, 8, 9, 10, 11], "where": "https://moha.gov.np/search?q=%E0%A4%AC%E0%A4%BF%E0%A4%A6%E0%A4%BE", "what": "Notices that fix the two Eids or add a day, a few days before"}
+  ],
+  "pages": [
+    {"url": "https://moha.gov.np/page/holidays", "find": "सालको सरकारी|सालका विदा", "may_be_empty": false}
+  ],
+  "publishers": {
+    "moha.gov.np": {"name": "गृह मन्त्रालय (Ministry of Home Affairs)", "type": "government"},
+    "kathmandupost.com": {"name": "The Kathmandu Post", "type": "news"},
+    "www.dcnepal.com": {"name": "DC Nepal", "type": "news"},
+    "www.gorkhapatraonline.com": {"name": "Gorkhapatra, state newspaper", "type": "news"},
+    "english.nepalpress.com": {"name": "Nepal Press", "type": "news"},
+    "khabarhub.com": {"name": "Khabarhub", "type": "news"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "Nothing after April 13, 2027 is announced yet, except days with a fixed date. The list for 2084 should come around the end of February.", "look_again": "2027-03-01"},
+    {"kind": "weak_source", "text": "2026: the two Eids, the election holidays, September 8 and November 16 were added by notices that were read in the press; the ministry shows them as pictures.", "look_again": null},
+    {"kind": "no_shared_date", "text": "Private companies follow the Labour Act, which was not opened. They may give fewer days.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Holi, which has no shared date: March 2, 2026 and March 21, 2027 in the 56 hill and mountain districts (with Kathmandu), and one day later in the 21 districts of the Terai; Gai Jatra, Indra Jatra, Ghode Jatra and Bhoto Jatra in the Kathmandu Valley"},
+    {"kind": "optional", "text": "Days for one community or faith, for women or for people with disabilities, such as Teej, Gaura, Jitiya, Guru Nanak Jayanti and the birthday of the Prophet"},
+    {"kind": "sector", "text": "Basant Panchami, for schools only"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "some", "waits_for": "The yearly list in the gazette, and the moon for the two Eids"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://moha.gov.np/upload/e66443e81e8cc9c4fa5c099a1fb1bb87/files/%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A8_%E0%A4%B8%E0%A4%BE%E0%A4%B2%E0%A4%95%E0%A5%8B_%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%9C%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%AC%E0%A4%BF%E0%A4%A6%E0%A4%BE_%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80.pdf",
+        "https://moha.gov.np/upload/e66443e81e8cc9c4fa5c099a1fb1bb87/files/%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A4%BE%E0%A4%B2%E0%A4%95%E0%A5%8B_%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%9C%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A4%BE_(67_11_18).pdf",
+        "https://kathmandupost.com/national/2026/02/24/government-declares-three-day-public-holiday-for-march-5-election",
+        "https://www.dcnepal.com/2026/03/746878/",
+        "https://www.gorkhapatraonline.com/news/207005",
+        "https://english.nepalpress.com/2026/09/08/gen-z-martyrs-day-public-holiday-today/",
+        "https://khabarhub.com/2026/13/1047283/"
+      ],
+      "holidays": [
+        {"date": "2026-01-11", "name": "Prithvi Jayanti (National Unity Day)"},
+        {"date": "2026-01-15", "name": "Maghe Sankranti"},
+        {"date": "2026-01-19", "name": "Sonam Lhosar"},
+        {"date": "2026-01-30", "name": "Martyrs' Day"},
+        {"date": "2026-02-15", "name": "Maha Shivaratri"},
+        {"date": "2026-02-18", "name": "Gyalpo Lhosar"},
+        {"date": "2026-02-19", "name": "Democracy Day"},
+        {"date": "2026-03-04", "name": "Election Holiday"},
+        {"date": "2026-03-05", "name": "Election Day"},
+        {"date": "2026-03-06", "name": "Election Holiday"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr"},
+        {"date": "2026-03-27", "name": "Ram Navami"},
+        {"date": "2026-04-14", "name": "Nepali New Year"},
+        {"date": "2026-05-01", "name": "Buddha Jayanti; Labour Day"},
+        {"date": "2026-05-28", "name": "Eid al-Adha"},
+        {"date": "2026-05-29", "name": "Republic Day"},
+        {"date": "2026-08-28", "name": "Raksha Bandhan"},
+        {"date": "2026-09-04", "name": "Krishna Janmashtami"},
+        {"date": "2026-09-08", "name": "Gen Z Martyrs' Day"},
+        {"date": "2026-09-19", "name": "Constitution Day"},
+        {"date": "2026-10-11", "name": "Ghatasthapana"},
+        {"date": "2026-10-17", "name": "Dashain Holiday"},
+        {"date": "2026-10-18", "name": "Dashain Holiday"},
+        {"date": "2026-10-19", "name": "Dashain Holiday"},
+        {"date": "2026-10-20", "name": "Dashain Holiday"},
+        {"date": "2026-10-21", "name": "Dashain"},
+        {"date": "2026-10-22", "name": "Dashain Holiday"},
+        {"date": "2026-10-23", "name": "Dashain Holiday"},
+        {"date": "2026-11-08", "name": "Tihar (Laxmi Puja)"},
+        {"date": "2026-11-09", "name": "Tihar Holiday"},
+        {"date": "2026-11-10", "name": "Tihar Holiday"},
+        {"date": "2026-11-11", "name": "Tihar Holiday"},
+        {"date": "2026-11-12", "name": "Tihar Holiday"},
+        {"date": "2026-11-15", "name": "Chhath"},
+        {"date": "2026-11-16", "name": "Chhath Holiday"},
+        {"date": "2026-12-24", "name": "Udhauli, Yomari Punhi"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-30", "name": "Tamu Lhosar"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://moha.gov.np/upload/e66443e81e8cc9c4fa5c099a1fb1bb87/files/%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A4%BE%E0%A4%B2%E0%A4%95%E0%A5%8B_%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%9C%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A4%BE_(67_11_18).pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-11", "name": "Prithvi Jayanti (National Unity Day)"},
+        {"date": "2027-01-15", "name": "Maghe Sankranti"},
+        {"date": "2027-01-30", "name": "Martyrs' Day"},
+        {"date": "2027-02-07", "name": "Sonam Lhosar"},
+        {"date": "2027-02-19", "name": "Democracy Day"},
+        {"date": "2027-03-06", "name": "Maha Shivaratri"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-03-09", "name": "Gyalpo Lhosar"},
+        {"date": "2027-04-14", "name": "Nepali New Year"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2027-03-10"},
+        {"name": "Ram Navami", "expected": "2027-04-15"},
+        {"name": "Eid al-Adha", "expected": "2027-05-17"},
+        {"name": "Buddha Jayanti", "expected": "2027-05-20"},
+        {"name": "Republic Day", "expected": "2027-05-29"},
+        {"name": "Raksha Bandhan", "expected": "2027-08-17"},
+        {"name": "Krishna Janmashtami", "expected": "2027-08-25"},
+        {"name": "Constitution Day", "expected": "2027-09-19"},
+        {"name": "Ghatasthapana", "expected": "2027-09-30"},
+        {"name": "Dashain (about seven days)", "expected": "2027-10-06"},
+        {"name": "Tihar (about five days)", "expected": "2027-10-29"},
+        {"name": "Chhath", "expected": "2027-11-04"},
+        {"name": "Udhauli, Yomari Punhi", "expected": "2027-12-13"},
+        {"name": "Tamu Lhosar", "expected": "2027-12-30"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://moha.gov.np/upload/e66443e81e8cc9c4fa5c099a1fb1bb87/files/%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A4%BE%E0%A4%B2%E0%A4%95%E0%A5%8B_%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%9C%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A4%BE_(67_11_18).pdf"
+      ],
+      "holidays": [
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Prithvi Jayanti", "expected": "2028-01-11"},
+        {"name": "Maghe Sankranti", "expected": "2028-01-15"},
+        {"name": "Martyrs' Day", "expected": "2028-01-30"},
+        {"name": "Democracy Day", "expected": "2028-02-19"},
+        {"name": "Nepali New Year", "expected": "2028-04-13"},
+        {"name": "Republic Day", "expected": "2028-05-28"},
+        {"name": "Constitution Day", "expected": "2028-09-19"},
+        {"name": "Sonam Lhosar", "expected": null},
+        {"name": "Maha Shivaratri", "expected": null},
+        {"name": "Gyalpo Lhosar", "expected": null},
+        {"name": "Ram Navami", "expected": null},
+        {"name": "Buddha Jayanti", "expected": null},
+        {"name": "Raksha Bandhan", "expected": null},
+        {"name": "Krishna Janmashtami", "expected": null},
+        {"name": "Ghatasthapana", "expected": null},
+        {"name": "Dashain (about seven days)", "expected": null},
+        {"name": "Tihar (about five days)", "expected": null},
+        {"name": "Chhath", "expected": null},
+        {"name": "Udhauli, Yomari Punhi", "expected": null},
+        {"name": "Tamu Lhosar", "expected": "2028-12-30"},
+        {"name": "Eid al-Fitr", "expected": "2028-02-27"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://moha.gov.np/upload/e66443e81e8cc9c4fa5c099a1fb1bb87/files/%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A4%BE%E0%A4%B2%E0%A4%95%E0%A5%8B_%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%9C%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A4%BE_(67_11_18).pdf"
+      ],
+      "holidays": [
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Prithvi Jayanti", "expected": "2029-01-11"},
+        {"name": "Maghe Sankranti", "expected": "2029-01-15"},
+        {"name": "Martyrs' Day", "expected": "2029-01-30"},
+        {"name": "Democracy Day", "expected": "2029-02-19"},
+        {"name": "Nepali New Year", "expected": "2029-04-14"},
+        {"name": "Republic Day", "expected": "2029-05-29"},
+        {"name": "Constitution Day", "expected": "2029-09-19"},
+        {"name": "Sonam Lhosar", "expected": null},
+        {"name": "Maha Shivaratri", "expected": null},
+        {"name": "Gyalpo Lhosar", "expected": null},
+        {"name": "Ram Navami", "expected": null},
+        {"name": "Buddha Jayanti", "expected": null},
+        {"name": "Raksha Bandhan", "expected": null},
+        {"name": "Krishna Janmashtami", "expected": null},
+        {"name": "Ghatasthapana", "expected": null},
+        {"name": "Dashain (about seven days)", "expected": null},
+        {"name": "Tihar (about five days)", "expected": null},
+        {"name": "Chhath", "expected": null},
+        {"name": "Udhauli, Yomari Punhi", "expected": null},
+        {"name": "Tamu Lhosar", "expected": "2029-12-30"},
+        {"name": "Eid al-Fitr", "expected": "2029-02-15"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"}
+      ]
+    }
+  }
+}

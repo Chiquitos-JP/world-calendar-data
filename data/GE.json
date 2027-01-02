@@ -1,0 +1,150 @@
+{
+  "country": "GE",
+  "name": "Georgia",
+  "authority": "საქართველოს შრომის კოდექსი, მუხლი 30",
+  "note": "Holidays stay on their date, also on a weekend. The government may add days by decree; the decrees of the last two Decembers gave extra days around Orthodox Christmas to public bodies only.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [12], "where": "https://matsne.gov.ge/", "what": "The decree on extra days off in January, published around December 23 (search for უქმე დღე)"},
+    {"when": "yearly", "months": [12], "where": "https://matsne.gov.ge/ka/document/view/1155567", "what": "Article 30 of the Labour Code: the same list of days"}
+  ],
+  "pages": [
+    {"url": "https://matsne.gov.ge/ka/document/view/1155567", "find": "უქმე დღე|იანვარი –|მაისი|აგვისტო –|ოქტომბერი –|ნოემბერი –|სააღდგომო", "may_be_empty": false}
+  ],
+  "publishers": {
+    "matsne.gov.ge": {"name": "Legislative Herald of Georgia", "type": "law"}
+  },
+  "issues": [],
+  "not_included": [
+    {"kind": "public_employees", "text": "Days off by decree for public bodies only, read in the press: January 5 and 6, 2026; January 4, 5, 6 and 8, 2027"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "01-02", "name": "New Year Holiday"}, {"day": "01-07", "name": "Orthodox Christmas Day"}, {"day": "01-19", "name": "Epiphany"}, {"day": "03-03", "name": "Mother's Day"}, {"day": "03-08", "name": "International Women's Day"}, {"day": "04-09", "name": "Day of National Unity"}, {"day": "orthodox-2", "name": "Good Friday"}, {"day": "orthodox-1", "name": "Holy Saturday"}, {"day": "orthodox", "name": "Easter Sunday"}, {"day": "orthodox+1", "name": "Easter Monday (Day of Remembrance of the Dead)"}, {"day": "05-09", "name": "Victory Day"}, {"day": "05-12", "name": "Saint Andrew's Day"}, {"day": "05-17", "name": "Day of Family Purity and Respect for Parents"}, {"day": "05-26", "name": "Independence Day"}, {"day": "08-28", "name": "Dormition of the Mother of God (Mariamoba)"}, {"day": "10-14", "name": "Svetitskhovloba"}, {"day": "11-23", "name": "Saint George's Day (Giorgoba)"}],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://matsne.gov.ge/ka/document/view/1155567"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday"},
+        {"date": "2026-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2026-01-19", "name": "Epiphany"},
+        {"date": "2026-03-03", "name": "Mother's Day"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-04-09", "name": "Day of National Unity"},
+        {"date": "2026-04-10", "name": "Good Friday"},
+        {"date": "2026-04-11", "name": "Holy Saturday"},
+        {"date": "2026-04-12", "name": "Easter Sunday"},
+        {"date": "2026-04-13", "name": "Easter Monday (Day of Remembrance of the Dead)"},
+        {"date": "2026-05-09", "name": "Victory Day"},
+        {"date": "2026-05-12", "name": "Saint Andrew's Day"},
+        {"date": "2026-05-17", "name": "Day of Family Purity and Respect for Parents"},
+        {"date": "2026-05-26", "name": "Independence Day"},
+        {"date": "2026-08-28", "name": "Dormition of the Mother of God (Mariamoba)"},
+        {"date": "2026-10-14", "name": "Svetitskhovloba"},
+        {"date": "2026-11-23", "name": "Saint George's Day (Giorgoba)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://matsne.gov.ge/ka/document/view/1155567"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-02", "name": "New Year Holiday"},
+        {"date": "2027-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2027-01-19", "name": "Epiphany"},
+        {"date": "2027-03-03", "name": "Mother's Day"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-04-09", "name": "Day of National Unity"},
+        {"date": "2027-04-30", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Holy Saturday"},
+        {"date": "2027-05-02", "name": "Easter Sunday"},
+        {"date": "2027-05-03", "name": "Easter Monday (Day of Remembrance of the Dead)"},
+        {"date": "2027-05-09", "name": "Victory Day"},
+        {"date": "2027-05-12", "name": "Saint Andrew's Day"},
+        {"date": "2027-05-17", "name": "Day of Family Purity and Respect for Parents"},
+        {"date": "2027-05-26", "name": "Independence Day"},
+        {"date": "2027-08-28", "name": "Dormition of the Mother of God (Mariamoba)"},
+        {"date": "2027-10-14", "name": "Svetitskhovloba"},
+        {"date": "2027-11-23", "name": "Saint George's Day (Giorgoba)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://matsne.gov.ge/ka/document/view/1155567"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-02", "name": "New Year Holiday"},
+        {"date": "2028-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2028-01-19", "name": "Epiphany"},
+        {"date": "2028-03-03", "name": "Mother's Day"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-04-09", "name": "Day of National Unity"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-15", "name": "Holy Saturday"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-04-17", "name": "Easter Monday (Day of Remembrance of the Dead)"},
+        {"date": "2028-05-09", "name": "Victory Day"},
+        {"date": "2028-05-12", "name": "Saint Andrew's Day"},
+        {"date": "2028-05-17", "name": "Day of Family Purity and Respect for Parents"},
+        {"date": "2028-05-26", "name": "Independence Day"},
+        {"date": "2028-08-28", "name": "Dormition of the Mother of God (Mariamoba)"},
+        {"date": "2028-10-14", "name": "Svetitskhovloba"},
+        {"date": "2028-11-23", "name": "Saint George's Day (Giorgoba)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://matsne.gov.ge/ka/document/view/1155567"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-02", "name": "New Year Holiday"},
+        {"date": "2029-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2029-01-19", "name": "Epiphany"},
+        {"date": "2029-03-03", "name": "Mother's Day"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-04-06", "name": "Good Friday"},
+        {"date": "2029-04-07", "name": "Holy Saturday"},
+        {"date": "2029-04-08", "name": "Easter Sunday"},
+        {"date": "2029-04-09", "name": "Day of National Unity; Easter Monday (Day of Remembrance of the Dead)"},
+        {"date": "2029-05-09", "name": "Victory Day"},
+        {"date": "2029-05-12", "name": "Saint Andrew's Day"},
+        {"date": "2029-05-17", "name": "Day of Family Purity and Respect for Parents"},
+        {"date": "2029-05-26", "name": "Independence Day"},
+        {"date": "2029-08-28", "name": "Dormition of the Mother of God (Mariamoba)"},
+        {"date": "2029-10-14", "name": "Svetitskhovloba"},
+        {"date": "2029-11-23", "name": "Saint George's Day (Giorgoba)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

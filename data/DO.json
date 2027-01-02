@@ -1,0 +1,129 @@
+{
+  "country": "DO",
+  "name": "Dominican Republic",
+  "authority": "Ley 139-97; Ministerio de Trabajo",
+  "note": "Five holidays move: from Tuesday or Wednesday to the Monday before, from Thursday or Friday to the Monday after, and work goes on on the date itself. They are January 6, January 26, May 1, August 16 and November 6. August 16 stays when a president takes office (every four years, next in 2028). May 1 on a Sunday moves to Monday. The others stay, also on a weekend.",
+  "next_year_by": 11,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [10, 11], "where": "https://mt.gob.do/category/noticias/dias-feriados/", "what": "The notice of the Ministry of Labour with the holidays of the next year"}
+  ],
+  "pages": [
+    {"url": "https://mt.gob.do/category/noticias/dias-feriados/", "find": "(?i)feriado", "may_be_empty": false}
+  ],
+  "publishers": {
+    "mt.gob.do": {"name": "Ministerio de Trabajo", "type": "government"},
+    "republica-dominicana.justia.com": {"name": "Justia (copy of Ley 139-97)", "type": "law_copy"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "A bill in the Senate would keep January 6 and January 26 on their date. The lists for 2026 and 2027 still move them.", "look_again": "2027-10-01"}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://mt.gob.do/ministerio-de-trabajo-informa-dias-feriados-correspondientes-al-ano-2026/",
+        "https://republica-dominicana.justia.com/nacionales/leyes/ley-139-97/gdoc/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-05", "name": "Epiphany"},
+        {"date": "2026-01-21", "name": "Our Lady of Altagracia"},
+        {"date": "2026-01-26", "name": "Duarte's Birthday"},
+        {"date": "2026-02-27", "name": "Independence Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-04", "name": "Labour Day"},
+        {"date": "2026-06-04", "name": "Corpus Christi"},
+        {"date": "2026-08-16", "name": "Restoration Day"},
+        {"date": "2026-09-24", "name": "Our Lady of Mercy"},
+        {"date": "2026-11-09", "name": "Constitution Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://mt.gob.do/ministerio-de-trabajo-informa-dias-feriados-correspondientes-al-ano-2027/",
+        "https://republica-dominicana.justia.com/nacionales/leyes/ley-139-97/gdoc/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-04", "name": "Epiphany"},
+        {"date": "2027-01-21", "name": "Our Lady of Altagracia"},
+        {"date": "2027-01-25", "name": "Duarte's Birthday"},
+        {"date": "2027-02-27", "name": "Independence Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-27", "name": "Corpus Christi"},
+        {"date": "2027-08-16", "name": "Restoration Day"},
+        {"date": "2027-09-24", "name": "Our Lady of Mercy"},
+        {"date": "2027-11-06", "name": "Constitution Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://republica-dominicana.justia.com/nacionales/leyes/ley-139-97/gdoc/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-10", "name": "Epiphany"},
+        {"date": "2028-01-21", "name": "Our Lady of Altagracia"},
+        {"date": "2028-01-24", "name": "Duarte's Birthday"},
+        {"date": "2028-02-27", "name": "Independence Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-15", "name": "Corpus Christi"},
+        {"date": "2028-08-16", "name": "Restoration Day"},
+        {"date": "2028-09-24", "name": "Our Lady of Mercy"},
+        {"date": "2028-11-06", "name": "Constitution Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://republica-dominicana.justia.com/nacionales/leyes/ley-139-97/gdoc/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-06", "name": "Epiphany"},
+        {"date": "2029-01-21", "name": "Our Lady of Altagracia"},
+        {"date": "2029-01-29", "name": "Duarte's Birthday"},
+        {"date": "2029-02-27", "name": "Independence Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-30", "name": "Labour Day"},
+        {"date": "2029-05-31", "name": "Corpus Christi"},
+        {"date": "2029-08-20", "name": "Restoration Day"},
+        {"date": "2029-09-24", "name": "Our Lady of Mercy"},
+        {"date": "2029-11-05", "name": "Constitution Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

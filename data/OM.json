@@ -1,0 +1,162 @@
+{
+  "country": "OM",
+  "name": "Oman",
+  "authority": "Royal Decree 88/2022, changed by 15/2025; Council of Ministers",
+  "note": "For public offices and private companies. The decree names the occasions; the Council of Ministers sets the days for the whole year at its start, often next to a weekend. Weekends are Friday and Saturday.",
+  "next_year_by": 12,
+  "recheck_days": 60,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [12], "where": "https://omannews.gov.om/", "what": "The days of the next year, approved by the Council of Ministers (December 23, 2026 for 2027)"},
+    {"when": "before_event", "months": [2, 3, 5], "where": "https://www.omanobserver.om/search?query=holidays+announced", "what": "The notice on each Eid, one to two weeks before; the moon may move the day"}
+  ],
+  "pages": [
+    {"url": "https://www.omanobserver.om/search?query=holidays+announced", "find": "(?i)holidays? .*(announced|20\\d\\d)|announces? .*holiday", "may_be_empty": false}
+  ],
+  "publishers": {
+    "decree.om": {"name": "Decree (translations of Omani laws)", "type": "law_copy"},
+    "omannews.gov.om": {"name": "Oman News Agency, state news agency", "type": "government"},
+    "www.omanobserver.om": {"name": "Oman Observer, state newspaper", "type": "news"},
+    "timesofoman.com": {"name": "Times of Oman", "type": "news"},
+    "www.argaam.com": {"name": "Argaam", "type": "news"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "The list for 2027 was read in two news reports that quote the state news agency word for word; the page of the agency itself was not found.", "look_again": null},
+    {"kind": "watch_by_hand", "text": "The watched page repeats the same headlines every year, so a new notice may go unseen. Look by hand in December and before each Eid.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2026, "by_rule": "some", "waits_for": "The yearly decision of the Council of Ministers in December, and the moon for the two Eids"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://omannews.gov.om/topics/en/79/show/127384",
+        "https://www.omanobserver.om/article/1181777/oman/labour/except-for-eids-oman-announces-public-holidays-for-2026",
+        "https://www.omanobserver.om/article/1189816/oman/community/eid-al-adha-holidays-announced-in-oman",
+        "https://timesofoman.com/article/179437-national-day-holiday-announced-in-oman",
+        "https://decree.om/2022/rd20220088/",
+        "https://decree.om/2025/rd20250015/"
+      ],
+      "holidays": [
+        {"date": "2026-01-15", "name": "Accession Day (in place of January 11)"},
+        {"date": "2026-01-18", "name": "Isra and Mi'raj (in place of January 16)"},
+        {"date": "2026-03-19", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-23", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-05-26", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-05-29", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-05-30", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-06-18", "name": "Islamic New Year (in place of June 16)"},
+        {"date": "2026-08-27", "name": "Prophet's Birthday"},
+        {"date": "2026-11-25", "name": "National Day (in place of November 20)"},
+        {"date": "2026-11-26", "name": "National Day Holiday (in place of November 21)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.argaam.com/ar/article/articledetail/id/1963104",
+        "https://timesofoman.com/article/180736-oman-announces-public-holidays-for-2027",
+        "https://decree.om/2022/rd20220088/",
+        "https://decree.om/2025/rd20250015/"
+      ],
+      "holidays": [
+        {"date": "2027-01-13", "name": "Isra and Mi'raj"},
+        {"date": "2027-01-14", "name": "Accession Day (in place of January 11)"},
+        {"date": "2027-03-08", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-03-12", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-05-16", "name": "Eid al-Adha Holiday"},
+        {"date": "2027-05-17", "name": "Eid al-Adha"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday"},
+        {"date": "2027-05-19", "name": "Eid al-Adha Holiday"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-08-15", "name": "Prophet's Birthday"},
+        {"date": "2027-11-24", "name": "National Day (in place of November 20)"},
+        {"date": "2027-11-25", "name": "National Day Holiday (in place of November 21)"},
+        {"date": "2027-12-26", "name": "Isra and Mi'raj of the next Islamic year"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-08", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-03-12", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-05-16", "name": "Eid al-Adha Holiday"},
+        {"date": "2027-05-17", "name": "Eid al-Adha"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday"},
+        {"date": "2027-05-19", "name": "Eid al-Adha Holiday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://decree.om/2022/rd20220088/",
+        "https://decree.om/2025/rd20250015/"
+      ],
+      "holidays": [
+        {"date": "2028-01-11", "name": "Accession Day"},
+        {"date": "2028-11-20", "name": "National Day"},
+        {"date": "2028-11-21", "name": "National Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-01-11", "name": "Accession Day"},
+        {"date": "2028-11-20", "name": "National Day"},
+        {"date": "2028-11-21", "name": "National Day Holiday"}
+      ],
+      "pending": [
+        {"name": "Eid al-Fitr (from 29 Ramadan)", "expected": "2028-02-25"},
+        {"name": "Eid al-Adha (from the day of Arafah)", "expected": "2028-05-04"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"},
+        {"name": "Isra and Mi'raj", "expected": "2028-12-14"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://decree.om/2022/rd20220088/",
+        "https://decree.om/2025/rd20250015/"
+      ],
+      "holidays": [
+        {"date": "2029-01-11", "name": "Accession Day"},
+        {"date": "2029-11-20", "name": "National Day"},
+        {"date": "2029-11-21", "name": "National Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-01-11", "name": "Accession Day"},
+        {"date": "2029-11-20", "name": "National Day"},
+        {"date": "2029-11-21", "name": "National Day Holiday"}
+      ],
+      "pending": [
+        {"name": "Eid al-Fitr (from 29 Ramadan)", "expected": "2029-02-13"},
+        {"name": "Eid al-Adha (from the day of Arafah)", "expected": "2029-04-23"},
+        {"name": "Islamic New Year", "expected": "2029-05-15"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"},
+        {"name": "Isra and Mi'raj", "expected": "2029-12-04"}
+      ]
+    }
+  }
+}

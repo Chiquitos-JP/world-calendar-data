@@ -132,6 +132,9 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
   gazette lists every decree that gives a day off, and the ministry in charge of tourism may print a calendar for years ahead (Ecuador).
 - A law may hold a holiday that comes only once in some years, which yearly lists do not warn of (Panama: the day a president
   takes office, next on July 1, 2029). Read the article to its end.
+- A country may count its year from another month. Nepal's list runs from mid-April to mid-April, so one of our years needs two
+  lists, and a calendar made from only one of them misses days (January to March).
+- A decree that gives extra days may cover public bodies only (Georgia, January). Read whom it names before adding the days.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).
