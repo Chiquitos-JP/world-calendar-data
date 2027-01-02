@@ -10,9 +10,12 @@
     {"when": "yearly", "months": [5, 6, 7], "where": "https://www.gov.mo/en/public-holidays/year-2027/", "what": "The page of the next year; the year is in the address"}
   ],
   "publishers": {
+    "www.hko.gov.hk": {"name": "Hong Kong Observatory", "type": "government"},
     "www.gov.mo": {"name": "Macao SAR Government Portal", "type": "government"}
   },
-  "issues": [],
+  "issues": [
+    {"kind": "source_not_opened", "text": "2028: worked out from the days in the 2026 and 2027 lists and the official lunar table. The regulation itself was not opened.", "look_again": null}
+  ],
   "not_included": [
     {"kind": "public_employees", "text": "Compensatory rest days"},
     {"kind": "half_day", "text": "Afternoons of Lunar New Year's Eve and December 31"}
@@ -81,6 +84,40 @@
         {"date": "2027-12-22", "name": "Winter Solstice"},
         {"date": "2027-12-24", "name": "Christmas Eve"},
         {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.mo/en/public-holidays/year-2027/",
+        "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2028e.txt"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-26", "name": "Lunar New Year's Day"},
+        {"date": "2028-01-27", "name": "The second day of the Lunar New Year"},
+        {"date": "2028-01-28", "name": "The third day of the Lunar New Year"},
+        {"date": "2028-04-04", "name": "Cheng Ming Festival"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-15", "name": "The Day before Easter"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-02", "name": "The Buddha's Birthday"},
+        {"date": "2028-05-28", "name": "Tung Ng Festival"},
+        {"date": "2028-10-01", "name": "National Day"},
+        {"date": "2028-10-02", "name": "The Day following National Day"},
+        {"date": "2028-10-04", "name": "The Day following Chong Chao (Mid-Autumn) Festival"},
+        {"date": "2028-10-26", "name": "Chong Yeung Festival"},
+        {"date": "2028-11-02", "name": "All Souls' Day"},
+        {"date": "2028-12-08", "name": "Feast of Immaculate Conception"},
+        {"date": "2028-12-20", "name": "Macao S.A.R. Establishment Day"},
+        {"date": "2028-12-21", "name": "Winter Solstice"},
+        {"date": "2028-12-24", "name": "Christmas Eve"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
       ],
       "working_days": [],
       "may_move": [],
