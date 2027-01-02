@@ -196,7 +196,7 @@ def stale(code, c, today):
             out.append(where + f"missing. See {c['authority']}{draft}")
         elif y['status'] == 'estimated':
             out.append(where + f"still an estimate. See {c['authority']}")
-        elif year > today.year and ahead(c, str(year)):
+        elif ahead(c, str(year)):
             out.append(where + f"worked out before the official list. Compare it with {c['authority']}")
         elif not y['checked_on'] or (c['recheck_days'] and (
                 today - dt.date.fromisoformat(y['checked_on'])).days > c['recheck_days']):
@@ -318,7 +318,7 @@ def feed_diff(live, c, today):
         if int(year) < today.year or (not days and int(year) > today.year):
             continue
         diff = days ^ {h['date'] for h in y['holidays']}
-        if int(year) > today.year and ahead(c, year):
+        if ahead(c, year):
             out.append(f"{c['country']} {year}: published, confirm it with {c['upkeep']['machine_source']}"
                        + (f" (differs on {', '.join(sorted(diff))})" if diff else ''))
         elif diff:

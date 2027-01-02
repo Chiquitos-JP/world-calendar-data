@@ -128,6 +128,9 @@ class State(unittest.TestCase):
         self.assertEqual(check.feed_diff(live, c, DAY(2027, 1, 4)), [])
         same = check.feed_diff(live | {'2028-01-01'}, c, DAY(2027, 1, 4))
         self.assertTrue('published, confirm' in same[0] and 'differs' not in same[0])
+        # Still open once the year has begun: the reminders go on.
+        self.assertIn('2028: worked out before', ' '.join(check.stale('AA', c, DAY(2028, 1, 2))))
+        self.assertIn('published, confirm', check.feed_diff({'2028-01-01'}, c, DAY(2028, 1, 2))[0])
         self.assertIn('differs on 2028-02-01', check.feed_diff(live | {'2028-01-01', '2028-02-01'}, c, DAY(2027, 1, 4))[0])
 
     def test_wrong_entries_are_found(self):
