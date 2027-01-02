@@ -71,6 +71,27 @@
         {"date": "2027-12-26", "name": "St Stephen's Day"}
       ],
       "working_days": []
+    },
+    "2028": {
+      "status": "computed",
+      "checked_on": null,
+      "sources": [
+        "https://www.irishstatutebook.ie/eli/1997/act/20/schedule/2/enacted/en/html",
+        "https://www.irishstatutebook.ie/eli/2022/si/50/made/en/print"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-07", "name": "St Brigid's Day"},
+        {"date": "2028-03-17", "name": "St Patrick's Day"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "May Day"},
+        {"date": "2028-06-05", "name": "June Bank Holiday"},
+        {"date": "2028-08-07", "name": "August Bank Holiday"},
+        {"date": "2028-10-30", "name": "October Bank Holiday"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "St Stephen's Day"}
+      ],
+      "working_days": []
     }
   }
 }

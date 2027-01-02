@@ -73,6 +73,26 @@
         {"date": "2027-12-25", "name": "Christmas Day"}
       ],
       "working_days": []
+    },
+    "2028": {
+      "status": "computed",
+      "checked_on": null,
+      "sources": [
+        "https://werk.belgie.be/nl/themas/feestdagen-en-verloven/feestdagen"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-07-21", "name": "National Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-11-11", "name": "Armistice Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": []
     }
   }
 }

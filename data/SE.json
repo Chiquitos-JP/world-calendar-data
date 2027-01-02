@@ -78,6 +78,29 @@
         {"date": "2027-12-26", "name": "Second Day of Christmas"}
       ],
       "working_days": []
+    },
+    "2028": {
+      "status": "computed",
+      "checked_on": null,
+      "sources": [
+        "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-06", "name": "Epiphany"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "May 1"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-04", "name": "Whit Sunday"},
+        {"date": "2028-06-06", "name": "National Day"},
+        {"date": "2028-06-24", "name": "Midsummer Day"},
+        {"date": "2028-11-04", "name": "All Saints' Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": []
     }
   }
 }

@@ -79,6 +79,26 @@
         {"date": "2027-12-26", "name": "Second Day of Christmas"}
       ],
       "working_days": []
+    },
+    "2028": {
+      "status": "computed",
+      "checked_on": null,
+      "sources": [
+        "https://www.folkekirken.dk/aktuelt/nyheder/regeringen-vil-genindfoere-store-bededag-biskop-efterlyser-lovgivning"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-13", "name": "Maundy Thursday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-16", "name": "Easter Sunday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-04", "name": "Whit Sunday"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": []
     }
   }
 }
