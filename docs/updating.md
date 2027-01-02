@@ -55,6 +55,8 @@ out yet, what they wait for and when to look. A year that is not out stays out o
   - `all`: every day, for any year, until the law changes
   - `most`: nearly all. `waits_for` names the rest
   - `some`: fixed dates only. Wait for the yearly announcement
+- `next_year_by`: null where no list of a whole year is ever published (each day is announced on its own). `recheck_days`
+  must then be set, and the days to watch stand in `may_move`, `pending` and `issues.look_again`
 - `outlook.waits_for`: what nobody can know before the announcement
 
 The further ahead, the more can change: laws change, and one-off days are declared. The files hold the years that the
@@ -111,6 +113,8 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
 - Some sites refuse automated reading. Do not try to get around it: use another official source.
   A labour inspectorate, a state gazette or the agenda of the cabinet often holds the same text. Say how old that text is.
 - Addresses often carry the year or a file number. Start from the page in `watch.where`, not from last year's file.
+- Before adding a page to `pages`, look at the lines that `find` catches: a page that prints today's date would be news every
+  week. Where the official notices are drawn by script, a topic page of a newspaper lists the same notices.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).

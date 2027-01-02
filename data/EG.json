@@ -1,0 +1,188 @@
+{
+  "country": "EG",
+  "name": "Egypt",
+  "authority": "قانون العمل رقم 14 لسنة 2025، مادة 129، وقرار وزير العمل رقم 294 لسنة 2025; each day by a decision of the Prime Minister",
+  "note": "Days off for the government and the public sector, each set by a decision of the Prime Minister days before it. The Ministry of Labour extends the day to the private sector. A national holiday in midweek, the Islamic New Year and the Prophet's birthday are often moved to a Thursday. Weekends are Friday and Saturday.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [1, 3, 4, 5, 6, 7, 8, 9, 10], "where": "https://sis.gov.eg/en/media-center/news/", "what": "Decision of the Prime Minister on each holiday, one to three weeks before it, with the day it is moved to"}
+  ],
+  "pages": [
+    {"url": "https://en.amwalalghad.com/?s=holiday", "find": "(declares|announces|moves|shifts|grants|sets).*holiday", "may_be_empty": false}
+  ],
+  "publishers": {
+    "en.amwalalghad.com": {"name": "Amwal Al Ghad", "type": "news"},
+    "sis.gov.eg": {"name": "State Information Service", "type": "government"},
+    "www.arabfinance.com": {"name": "Arab Finance", "type": "news"},
+    "www.cairo.gov.eg": {"name": "Governorate of Cairo", "type": "government"},
+    "www.legal500.com": {"name": "The Legal 500 (summary of the decree)", "type": "other"},
+    "www.masrawy.com": {"name": "Masrawy", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The site of the Cabinet (cabinet.gov.eg) did not answer and that of the Presidency refuses automated reading. Six decisions were read on the State Information Service and one on the site of Cairo; Sinai Liberation Day, Eid al-Adha, June 30, July 23 and October 6 only in the press. The labour decree was read in a summary.", "look_again": null},
+    {"kind": "no_yearly_list", "text": "No decision covers a whole year, so a fixed day is known from the law but may be moved until shortly before it.", "look_again": null},
+    {"kind": "may_change", "text": "2027: no decision on January 7 was found yet. The day is a Thursday.", "look_again": "2027-01-07"},
+    {"kind": "may_change", "text": "2027: January 25 is a Monday and may be moved to a Thursday.", "look_again": "2027-01-20"},
+    {"kind": "may_change", "text": "2027: Eid al-Fitr is set by the sighting of the moon; add the days of the decision.", "look_again": "2027-03-08"},
+    {"kind": "may_change", "text": "2027: look at the decisions on April 25, May 1, Arafah Day and Eid al-Adha.", "look_again": "2027-04-20"},
+    {"kind": "may_change", "text": "2027: look at the decisions on the Islamic New Year, June 30, July 23 and the Prophet's birthday.", "look_again": "2027-06-01"}
+  ],
+  "not_included": [
+    {"kind": "optional", "text": "Holidays of Christian employees: Coptic Easter Sunday and others, under a separate decree"},
+    {"kind": "sector", "text": "Bank holidays, such as January 1. The labour decree gives the private sector two days for Eid al-Fitr, and Arafah Day with two days for Eid al-Adha"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "some", "waits_for": "Islamic dates, and the day to which each national holiday is moved"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://sis.gov.eg/en/media-center/news/pm-declares-wednesday-official-paid-holiday-for-christmas/",
+        "https://sis.gov.eg/en/media-center/news/cabinet-jan-29-paid-holiday-marking-january-25-revolution-anniversary-police-day/",
+        "https://sis.gov.eg/en/media-center/news/pm-declares-march-19-23-paid-holiday-for-eid-al-fitr/",
+        "https://www.cairo.gov.eg/en/news/news-eng/2026/3b7ca4dd41e243c888fa75480453fedb",
+        "https://www.arabfinance.com/en/news/newdetails/madbouly-announces-sinai-liberation-day-holiday",
+        "https://sis.gov.eg/en/media-center/news/pm-shifts-labor-day-holiday-to-may-7/",
+        "https://en.amwalalghad.com/egypt-declares-eid-al-adha-holiday-from-26-to-31-may/",
+        "https://sis.gov.eg/en/media-center/news/pm-declares-june-18-public-holiday-for-hijri-new-year/",
+        "https://en.amwalalghad.com/egypt-declares-2-july-public-holiday-for-30-june-revolution-anniversary/",
+        "https://en.amwalalghad.com/egypt-declares-23-july-paid-holiday-for-revolution-anniversary/",
+        "https://sis.gov.eg/en/media-center/news/pm-declares-thursday-august-27-official-holiday-marking-prophet-muhammad-s-birthday/",
+        "https://en.amwalalghad.com/egypt-declares-october-8-official-paid-holiday-for-armed-forces-day/"
+      ],
+      "holidays": [
+        {"date": "2026-01-07", "name": "Coptic Christmas Day"},
+        {"date": "2026-01-29", "name": "Revolution Day and Police Day"},
+        {"date": "2026-03-19", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-23", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-04-13", "name": "Sham El-Nessim (Spring Festival)"},
+        {"date": "2026-04-25", "name": "Sinai Liberation Day"},
+        {"date": "2026-05-07", "name": "Labour Day"},
+        {"date": "2026-05-26", "name": "Arafah Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-05-29", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-05-30", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-05-31", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-06-18", "name": "Islamic New Year"},
+        {"date": "2026-07-02", "name": "June 30 Revolution Day"},
+        {"date": "2026-07-23", "name": "July 23 Revolution Day"},
+        {"date": "2026-08-27", "name": "Prophet's Birthday"},
+        {"date": "2026-10-08", "name": "Armed Forces Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.legal500.com/intelligence/egypt/employment-and-hr/ministerial-decree-setting-official-paid-holidays-for-workers-no-294-of-2025",
+        "https://www.masrawy.com/official-holidays"
+      ],
+      "holidays": [
+        {"date": "2027-01-07", "name": "Coptic Christmas Day"},
+        {"date": "2027-01-25", "name": "Revolution Day and Police Day"},
+        {"date": "2027-04-25", "name": "Sinai Liberation Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-03", "name": "Sham El-Nessim (Spring Festival)"},
+        {"date": "2027-06-30", "name": "June 30 Revolution Day"},
+        {"date": "2027-07-23", "name": "July 23 Revolution Day"},
+        {"date": "2027-10-06", "name": "Armed Forces Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-01-25", "name": "Revolution Day and Police Day"},
+        {"date": "2027-04-25", "name": "Sinai Liberation Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-06-30", "name": "June 30 Revolution Day"},
+        {"date": "2027-07-23", "name": "July 23 Revolution Day"},
+        {"date": "2027-10-06", "name": "Armed Forces Day"}
+      ],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2027-03-09"},
+        {"name": "Arafah Day", "expected": "2027-05-15"},
+        {"name": "Eid al-Adha", "expected": "2027-05-16"},
+        {"name": "Islamic New Year", "expected": "2027-06-06"},
+        {"name": "Prophet's Birthday", "expected": "2027-08-15"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.legal500.com/intelligence/egypt/employment-and-hr/ministerial-decree-setting-official-paid-holidays-for-workers-no-294-of-2025"
+      ],
+      "holidays": [
+        {"date": "2028-01-07", "name": "Coptic Christmas Day"},
+        {"date": "2028-01-25", "name": "Revolution Day and Police Day"},
+        {"date": "2028-04-17", "name": "Sham El-Nessim (Spring Festival)"},
+        {"date": "2028-04-25", "name": "Sinai Liberation Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-30", "name": "June 30 Revolution Day"},
+        {"date": "2028-07-23", "name": "July 23 Revolution Day"},
+        {"date": "2028-10-06", "name": "Armed Forces Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-01-25", "name": "Revolution Day and Police Day"},
+        {"date": "2028-04-25", "name": "Sinai Liberation Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-30", "name": "June 30 Revolution Day"},
+        {"date": "2028-07-23", "name": "July 23 Revolution Day"},
+        {"date": "2028-10-06", "name": "Armed Forces Day"}
+      ],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": null},
+        {"name": "Arafah Day", "expected": null},
+        {"name": "Eid al-Adha", "expected": null},
+        {"name": "Islamic New Year", "expected": null},
+        {"name": "Prophet's Birthday", "expected": null}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.legal500.com/intelligence/egypt/employment-and-hr/ministerial-decree-setting-official-paid-holidays-for-workers-no-294-of-2025"
+      ],
+      "holidays": [
+        {"date": "2029-01-07", "name": "Coptic Christmas Day"},
+        {"date": "2029-01-25", "name": "Revolution Day and Police Day"},
+        {"date": "2029-04-09", "name": "Sham El-Nessim (Spring Festival)"},
+        {"date": "2029-04-25", "name": "Sinai Liberation Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-06-30", "name": "June 30 Revolution Day"},
+        {"date": "2029-07-23", "name": "July 23 Revolution Day"},
+        {"date": "2029-10-06", "name": "Armed Forces Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-01-25", "name": "Revolution Day and Police Day"},
+        {"date": "2029-04-25", "name": "Sinai Liberation Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-06-30", "name": "June 30 Revolution Day"},
+        {"date": "2029-07-23", "name": "July 23 Revolution Day"},
+        {"date": "2029-10-06", "name": "Armed Forces Day"}
+      ],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": null},
+        {"name": "Arafah Day", "expected": null},
+        {"name": "Eid al-Adha", "expected": null},
+        {"name": "Islamic New Year", "expected": null},
+        {"name": "Prophet's Birthday", "expected": null}
+      ]
+    }
+  }
+}

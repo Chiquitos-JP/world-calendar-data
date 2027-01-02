@@ -1,0 +1,147 @@
+{
+  "country": "AE",
+  "name": "United Arab Emirates",
+  "authority": "Cabinet Resolution No. 27 of 2024 concerning the Public Holidays in the State",
+  "note": "Days off shared by the federal government and the private sector. Islamic dates follow the sighting of the moon: when Ramadan has 30 days, its last day is a holiday too. The Cabinet may move a holiday other than the two Eids to the start or end of the week. One that falls on a weekend or on another holiday is not moved.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
+  "watch": [
+    {"when": "always", "months": [], "where": "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays", "what": "Changes to the list of holidays"},
+    {"when": "before_event", "months": [2, 3, 5, 6, 7, 8, 11, 12], "where": "https://www.mohre.gov.ae/en/media-center/news", "what": "Notice of each holiday for the private sector, two to five weeks before it"}
+  ],
+  "pages": [
+    {"url": "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays", "find": "January|Shawwal|Hijjah|Muharram|Awwal|December|Resolution", "may_be_empty": false},
+    {"url": "https://gulfnews.com/topic/uae-public-holidays", "find": "(announces?|announced|confirms?|declares?)\\b.*holiday", "may_be_empty": true}
+  ],
+  "publishers": {
+    "en.aletihad.ae": {"name": "Aletihad News Center", "type": "news"},
+    "gulfnews.com": {"name": "Gulf News", "type": "news"},
+    "u.ae": {"name": "Official portal of the UAE Government", "type": "government"},
+    "www.khaleejtimes.com": {"name": "Khaleej Times", "type": "news"},
+    "zetup.ae": {"name": "ZETUP (guide that quotes the resolution and the notices)", "type": "other"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The notices of the ministry (mohre.gov.ae) did not answer, those of the state news agency (wam.ae) are drawn by script, and the site of the laws (uaelegislation.gov.ae) refuses automated reading. The days were read in newspapers that report the notices, and the holidays themselves on the portal of the government.", "look_again": null},
+    {"kind": "may_change", "text": "2027: Eid Al Fitr is set by the sighting of the moon; add the announced days.", "look_again": "2027-03-09"},
+    {"kind": "may_change", "text": "2027: Arafah Day and Eid Al Adha are set by the sighting of the moon; add the announced days.", "look_again": "2027-05-10"},
+    {"kind": "may_change", "text": "2027: the Hijri New Year and the Prophet's birthday may be moved to the start or end of the week; add the announced days.", "look_again": "2027-05-31"},
+    {"kind": "may_change", "text": "2027: National Day may be moved by the Cabinet; look at the notice.", "look_again": "2027-11-20"}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "Extra days that the federal government gives to its own employees: May 25 and December 4 in 2026. Dubai, Sharjah and other emirates may give more"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "some", "waits_for": "Islamic dates, and days that the Cabinet moves"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays",
+        "https://gulfnews.com/uae/government/uae-announces-new-year-2026-holiday-for-private-sector-1.500376811",
+        "https://gulfnews.com/uae/uae-announces-first-day-of-eid-al-fitr-2026-1.500478780",
+        "https://en.aletihad.ae/news/uae/4666606/uae-announces-paid-eid-al-adha-holiday-for-private-sector-fr",
+        "https://www.khaleejtimes.com/uae/uae-announces-hijri-new-year-holiday-for-public-and-private-sectors-on-june-15",
+        "https://gulfnews.com/uae/government/uae-declares-public-holiday-for-prophets-birthday-1.500633530",
+        "https://gulfnews.com/uae/government/uae-announces-two-day-paid-eid-al-etihad-holiday-for-private-sector-1.500746419",
+        "https://zetup.ae/en/guides/uae-public-holidays"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-19", "name": "Eid Al Fitr Holiday (30 Ramadan)"},
+        {"date": "2026-03-20", "name": "Eid Al Fitr"},
+        {"date": "2026-03-21", "name": "Eid Al Fitr Holiday"},
+        {"date": "2026-03-22", "name": "Eid Al Fitr Holiday"},
+        {"date": "2026-05-26", "name": "Arafah Day"},
+        {"date": "2026-05-27", "name": "Eid Al Adha"},
+        {"date": "2026-05-28", "name": "Eid Al Adha Holiday"},
+        {"date": "2026-05-29", "name": "Eid Al Adha Holiday"},
+        {"date": "2026-06-15", "name": "Hijri New Year"},
+        {"date": "2026-08-28", "name": "Prophet's Birthday"},
+        {"date": "2026-12-02", "name": "National Day (Eid Al Etihad)"},
+        {"date": "2026-12-03", "name": "National Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays",
+        "https://gulfnews.com/uae/uae-new-year-holiday-2027-public-private-sectors-1.500782147",
+        "https://zetup.ae/en/guides/uae-public-holidays"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-12-02", "name": "National Day (Eid Al Etihad)"},
+        {"date": "2027-12-03", "name": "National Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-12-02", "name": "National Day (Eid Al Etihad)"},
+        {"date": "2027-12-03", "name": "National Day Holiday"}
+      ],
+      "pending": [
+        {"name": "Eid Al Fitr", "expected": "2027-03-09"},
+        {"name": "Arafah Day", "expected": "2027-05-15"},
+        {"name": "Eid Al Adha", "expected": "2027-05-16"},
+        {"name": "Hijri New Year", "expected": "2027-06-06"},
+        {"name": "Prophet's Birthday", "expected": "2027-08-14"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays",
+        "https://zetup.ae/en/guides/uae-public-holidays"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-12-02", "name": "National Day (Eid Al Etihad)"},
+        {"date": "2028-12-03", "name": "National Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid Al Fitr", "expected": null},
+        {"name": "Arafah Day", "expected": null},
+        {"name": "Eid Al Adha", "expected": null},
+        {"name": "Hijri New Year", "expected": null},
+        {"name": "Prophet's Birthday", "expected": null}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays",
+        "https://zetup.ae/en/guides/uae-public-holidays"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-12-02", "name": "National Day (Eid Al Etihad)"},
+        {"date": "2029-12-03", "name": "National Day Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-12-03", "name": "National Day Holiday"}
+      ],
+      "pending": [
+        {"name": "Eid Al Fitr", "expected": null},
+        {"name": "Arafah Day", "expected": null},
+        {"name": "Eid Al Adha", "expected": null},
+        {"name": "Hijri New Year", "expected": null},
+        {"name": "Prophet's Birthday", "expected": null}
+      ]
+    }
+  }
+}
