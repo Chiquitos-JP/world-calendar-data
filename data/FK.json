@@ -1,0 +1,118 @@
+{
+  "country": "FK",
+  "name": "Falkland Islands",
+  "authority": "Falkland Islands Government (public holidays 2026 to 2029)",
+  "note": "British Overseas Territory. A holiday on a Saturday or Sunday is carried over to Monday or the next free weekday, and only that day is listed. December 27 is a holiday too. Easter Monday is not a holiday.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [1, 2, 12], "where": "https://www.gov.fk/", "what": "A new edition of the list, and one-off days"}
+  ],
+  "pages": [
+    {"url": "https://www.gov.fk/", "find": "(?i)public holiday", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.gov.fk": {"name": "Falkland Islands Government", "type": "government"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "All four years come from one document of the government.", "look_again": null},
+    {"kind": "watch_by_hand", "text": "The list is a PDF whose address changes with each edition.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "Two government holidays after the Christmas Holiday, when only government departments close: December 30 and 31 in 2026 and 2027, December 28 and 29 in 2028, December 28 and 31 in 2029"},
+    {"kind": "observed", "text": "Margaret Thatcher Day (January 10) and Falkland Day (August 14)"}
+  ],
+  "outlook": {"announced_through": 2029, "by_rule": "most", "waits_for": "The list of the government, for later years"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.fk/wp-content/uploads/2026/01/Falkland-Islands-Public-Holidays-2026-2029.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-06-15", "name": "Liberation Day (moved from June 14)"},
+        {"date": "2026-10-05", "name": "Peat Cutting Monday"},
+        {"date": "2026-11-16", "name": "King's Birthday (moved from November 14)"},
+        {"date": "2026-12-08", "name": "Battle Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-28", "name": "Boxing Day (moved from December 26)"},
+        {"date": "2026-12-29", "name": "Christmas Holiday (moved from December 27)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.fk/wp-content/uploads/2026/01/Falkland-Islands-Public-Holidays-2026-2029.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-06-14", "name": "Liberation Day"},
+        {"date": "2027-10-04", "name": "Peat Cutting Monday"},
+        {"date": "2027-11-15", "name": "King's Birthday (moved from November 14)"},
+        {"date": "2027-12-08", "name": "Battle Day"},
+        {"date": "2027-12-27", "name": "Christmas Day (moved from December 25)"},
+        {"date": "2027-12-28", "name": "Boxing Day (moved from December 26)"},
+        {"date": "2027-12-29", "name": "Christmas Holiday (moved from December 27)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.fk/wp-content/uploads/2026/01/Falkland-Islands-Public-Holidays-2026-2029.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-03", "name": "New Year's Day (moved from January 1)"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-06-14", "name": "Liberation Day"},
+        {"date": "2028-10-02", "name": "Peat Cutting Monday"},
+        {"date": "2028-11-14", "name": "King's Birthday"},
+        {"date": "2028-12-08", "name": "Battle Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"},
+        {"date": "2028-12-27", "name": "Christmas Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.fk/wp-content/uploads/2026/01/Falkland-Islands-Public-Holidays-2026-2029.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-06-14", "name": "Liberation Day"},
+        {"date": "2029-10-01", "name": "Peat Cutting Monday"},
+        {"date": "2029-11-14", "name": "King's Birthday"},
+        {"date": "2029-12-10", "name": "Battle Day (moved from December 8)"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"},
+        {"date": "2029-12-27", "name": "Christmas Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

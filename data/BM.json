@@ -1,0 +1,124 @@
+{
+  "country": "BM",
+  "name": "Bermuda",
+  "authority": "Public Holidays Act 1947; Government of Bermuda (public holidays notice)",
+  "note": "British Overseas Territory. When a holiday falls on a Saturday or Sunday, the next weekday is a holiday too. Bermuda Day is the Friday before the last Monday in May. Emancipation Day and Mary Prince Day (Cup Match) are the Thursday and Friday before the first Monday in August.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [3, 4, 5], "where": "https://www.gov.bm/public-holidays", "what": "The notice that adds the next two years, and one-off days"}
+  ],
+  "pages": [
+    {"url": "https://www.gov.bm/public-holidays", "find": "(?i)(january|march|april|may|june|july|august|september|november|december)", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.gov.bm": {"name": "Government of Bermuda", "type": "government"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "All four years come from one page of the government. The gazette notice itself did not open.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2029, "by_rule": "most", "waits_for": "The notice of the government, for later years"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.bm/public-holidays"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-22", "name": "Bermuda Day"},
+        {"date": "2026-06-15", "name": "National Heroes Day"},
+        {"date": "2026-07-30", "name": "Emancipation Day"},
+        {"date": "2026-07-31", "name": "Mary Prince Day"},
+        {"date": "2026-09-07", "name": "Labour Day"},
+        {"date": "2026-11-11", "name": "Remembrance Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"},
+        {"date": "2026-12-28", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.bm/public-holidays"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-05-28", "name": "Bermuda Day"},
+        {"date": "2027-06-21", "name": "National Heroes Day"},
+        {"date": "2027-07-29", "name": "Emancipation Day"},
+        {"date": "2027-07-30", "name": "Mary Prince Day"},
+        {"date": "2027-09-06", "name": "Labour Day"},
+        {"date": "2027-11-11", "name": "Remembrance Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"},
+        {"date": "2027-12-27", "name": "Christmas Day (in lieu)"},
+        {"date": "2027-12-28", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.bm/public-holidays"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-03", "name": "New Year's Day (in lieu)"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-26", "name": "Bermuda Day"},
+        {"date": "2028-06-19", "name": "National Heroes Day"},
+        {"date": "2028-08-03", "name": "Emancipation Day"},
+        {"date": "2028-08-04", "name": "Mary Prince Day"},
+        {"date": "2028-09-04", "name": "Labour Day"},
+        {"date": "2028-11-11", "name": "Remembrance Day"},
+        {"date": "2028-11-13", "name": "Remembrance Day (in lieu)"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.bm/public-holidays"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-05-25", "name": "Bermuda Day"},
+        {"date": "2029-06-18", "name": "National Heroes Day"},
+        {"date": "2029-08-02", "name": "Emancipation Day"},
+        {"date": "2029-08-03", "name": "Mary Prince Day"},
+        {"date": "2029-09-03", "name": "Labour Day"},
+        {"date": "2029-11-11", "name": "Remembrance Day"},
+        {"date": "2029-11-12", "name": "Remembrance Day (in lieu)"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

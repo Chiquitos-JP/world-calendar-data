@@ -1,0 +1,148 @@
+{
+  "country": "VG",
+  "name": "British Virgin Islands",
+  "authority": "Public Holidays Act (Cap. 199); Cabinet and the Deputy Governor's Office (yearly list)",
+  "note": "British Overseas Territory, officially the Virgin Islands. The Cabinet approves the list each autumn. A holiday on a weekend moves to the next weekday, and the list gives only the day kept. The birthday of Hamilton Lavity Stoutt (March 7) is kept on a Monday near it.",
+  "next_year_by": 11,
+  "recheck_days": null,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [10, 11, 12], "where": "https://www.gov.vg/bvi-public-holidays", "what": "The list of the next year"},
+    {"when": "before_event", "months": [3, 4, 5, 6], "where": "https://www.gov.vg/bvi-public-holidays", "what": "The day of the Sovereign's Birthday"}
+  ],
+  "pages": [
+    {"url": "https://www.gov.vg/bvi-public-holidays", "find": "(?i)20\\d\\d|monday|friday", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.gov.vg": {"name": "Government of the Virgin Islands", "type": "government"},
+    "gov.vg": {"name": "Government of the Virgin Islands", "type": "government"},
+    "bvi.org.uk": {"name": "BVI London Office", "type": "government"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "The list for 2027 gives June 11 for the Sovereign's Birthday as still to be confirmed.", "look_again": null},
+    {"kind": "may_change", "text": "The Monday for the birthday of Hamilton Lavity Stoutt is set each year: March 3, 2025, March 9, 2026 and March 8, 2027.", "look_again": null},
+    {"kind": "source_not_opened", "text": "The act was not opened. 2028 and 2029 follow the pattern of the lists for 2025 to 2027.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly list of the Cabinet, above all for the birthday of Hamilton Lavity Stoutt and the Sovereign's Birthday"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://gov.vg/print/pdf/node/2181",
+        "https://bvi.org.uk/?p=87"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-09", "name": "Birthday of Hamilton Lavity Stoutt"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-06-12", "name": "Sovereign's Birthday"},
+        {"date": "2026-06-30", "name": "250th Anniversary of Freedom at Nottingham Estate (one time only)"},
+        {"date": "2026-07-06", "name": "Virgin Islands Day"},
+        {"date": "2026-08-03", "name": "Emancipation Monday"},
+        {"date": "2026-08-04", "name": "Emancipation Tuesday"},
+        {"date": "2026-08-05", "name": "Emancipation Wednesday"},
+        {"date": "2026-10-19", "name": "Heroes and Foreparents Day"},
+        {"date": "2026-11-23", "name": "Commemoration of the Great March of 1949"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-28", "name": "Boxing Day (moved from December 26)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.vg/bvi-public-holidays",
+        "https://bvi.org.uk/?p=87"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-08", "name": "Birthday of Hamilton Lavity Stoutt"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-06-11", "name": "Sovereign's Birthday"},
+        {"date": "2027-07-05", "name": "Virgin Islands Day"},
+        {"date": "2027-08-02", "name": "Emancipation Monday"},
+        {"date": "2027-08-03", "name": "Emancipation Tuesday"},
+        {"date": "2027-08-04", "name": "Emancipation Wednesday"},
+        {"date": "2027-10-18", "name": "Heroes and Foreparents Day"},
+        {"date": "2027-11-22", "name": "Commemoration of the Great March of 1949"},
+        {"date": "2027-12-27", "name": "Christmas Day (moved from December 25)"},
+        {"date": "2027-12-28", "name": "Boxing Day (moved from December 26)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-06-11", "name": "Sovereign's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.gov.vg/bvi-public-holidays",
+        "https://bvi.org.uk/?p=87"
+      ],
+      "holidays": [
+        {"date": "2028-01-03", "name": "New Year's Day (moved from January 1)"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-07-03", "name": "Virgin Islands Day"},
+        {"date": "2028-08-07", "name": "Emancipation Monday"},
+        {"date": "2028-08-08", "name": "Emancipation Tuesday"},
+        {"date": "2028-08-09", "name": "Emancipation Wednesday"},
+        {"date": "2028-10-16", "name": "Heroes and Foreparents Day"},
+        {"date": "2028-11-27", "name": "Commemoration of the Great March of 1949"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Birthday of Hamilton Lavity Stoutt", "expected": "2028-03-06"},
+        {"name": "Sovereign's Birthday", "expected": "2028-06-09"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.gov.vg/bvi-public-holidays",
+        "https://bvi.org.uk/?p=87"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-07-02", "name": "Virgin Islands Day"},
+        {"date": "2029-08-06", "name": "Emancipation Monday"},
+        {"date": "2029-08-07", "name": "Emancipation Tuesday"},
+        {"date": "2029-08-08", "name": "Emancipation Wednesday"},
+        {"date": "2029-10-15", "name": "Heroes and Foreparents Day"},
+        {"date": "2029-11-26", "name": "Commemoration of the Great March of 1949"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Birthday of Hamilton Lavity Stoutt", "expected": "2029-03-05"},
+        {"name": "Sovereign's Birthday", "expected": "2029-06-08"}
+      ]
+    }
+  }
+}

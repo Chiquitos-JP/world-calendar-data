@@ -1,0 +1,142 @@
+{
+  "country": "KY",
+  "name": "Cayman Islands",
+  "authority": "Public Holidays Act (2007 Revision) and orders of the Cabinet",
+  "note": "British Overseas Territory. New Year's Day, Christmas and Boxing Day move to the next weekdays when they fall on a weekend; the official list gives only the day kept. The other holidays have fixed weekdays. Remembrance Day is the Monday after Remembrance Sunday. Polling day of a general election is a holiday too.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12, 1, 2], "where": "https://gov.ky/public-holidays", "what": "The list of the year, the day of the King's Birthday, and new orders"}
+  ],
+  "pages": [
+    {"url": "https://gov.ky/public-holidays", "find": "(?i)\\d\\d (january|february|march|april|may|june|july|august|september|october|november|december) 20\\d\\d|king.s birthday", "may_be_empty": false}
+  ],
+  "publishers": {
+    "gov.ky": {"name": "Cayman Islands Government", "type": "government"},
+    "web.archive.org": {"name": "Internet Archive (copy of the act from legislation.gov.ky)", "type": "law_copy"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "The King's Birthday is the Monday after the official birthday in the United Kingdom. The government says the day for 2027 will be confirmed in 2027.", "look_again": null},
+    {"kind": "may_change", "text": "The next general election is due in 2029. Its polling day will be a holiday by law.", "look_again": null},
+    {"kind": "source_not_opened", "text": "The site with the laws gave an error. The act was read in a copy of the Internet Archive.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The day of the King's Birthday, which follows the United Kingdom"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://gov.ky/w/cayman-islands-2026-public-holidays",
+        "https://web.archive.org/web/20250227060525/https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1964/1964-0140/PublicHolidaysAct_2007%20Revision_g.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-26", "name": "National Heroes Day"},
+        {"date": "2026-02-18", "name": "Ash Wednesday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-04", "name": "Emancipation Day"},
+        {"date": "2026-05-18", "name": "Discovery Day"},
+        {"date": "2026-06-15", "name": "King's Birthday"},
+        {"date": "2026-07-06", "name": "Constitution Day"},
+        {"date": "2026-11-09", "name": "Remembrance Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-28", "name": "Boxing Day (moved from December 26)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://gov.ky/public-holidays",
+        "https://gov.ky/w/public-holidays-order-2026-lg63-s1",
+        "https://web.archive.org/web/20250227060525/https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1964/1964-0140/PublicHolidaysAct_2007%20Revision_g.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-25", "name": "National Heroes Day"},
+        {"date": "2027-02-10", "name": "Ash Wednesday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-03", "name": "Emancipation Day"},
+        {"date": "2027-05-17", "name": "Discovery Day"},
+        {"date": "2027-07-05", "name": "Constitution Day"},
+        {"date": "2027-10-11", "name": "National Day of Wellness"},
+        {"date": "2027-11-15", "name": "Remembrance Day"},
+        {"date": "2027-12-27", "name": "Christmas Day (moved from December 25)"},
+        {"date": "2027-12-28", "name": "Boxing Day (moved from December 26)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "King's Birthday", "expected": "2027-06-14"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://web.archive.org/web/20250227060525/https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1964/1964-0140/PublicHolidaysAct_2007%20Revision_g.pdf",
+        "https://gov.ky/public-holidays",
+        "https://gov.ky/w/public-holidays-order-2026-lg63-s1"
+      ],
+      "holidays": [
+        {"date": "2028-01-03", "name": "New Year's Day (moved from January 1)"},
+        {"date": "2028-01-24", "name": "National Heroes Day"},
+        {"date": "2028-03-01", "name": "Ash Wednesday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Emancipation Day"},
+        {"date": "2028-05-15", "name": "Discovery Day"},
+        {"date": "2028-07-03", "name": "Constitution Day"},
+        {"date": "2028-10-09", "name": "National Day of Wellness"},
+        {"date": "2028-11-13", "name": "Remembrance Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "King's Birthday", "expected": "2028-06-12"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://web.archive.org/web/20250227060525/https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1964/1964-0140/PublicHolidaysAct_2007%20Revision_g.pdf",
+        "https://gov.ky/public-holidays",
+        "https://gov.ky/w/public-holidays-order-2026-lg63-s1"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-22", "name": "National Heroes Day"},
+        {"date": "2029-02-14", "name": "Ash Wednesday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-07", "name": "Emancipation Day"},
+        {"date": "2029-05-21", "name": "Discovery Day"},
+        {"date": "2029-07-02", "name": "Constitution Day"},
+        {"date": "2029-10-08", "name": "National Day of Wellness"},
+        {"date": "2029-11-12", "name": "Remembrance Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "King's Birthday", "expected": "2029-06-11"}
+      ]
+    }
+  }
+}
