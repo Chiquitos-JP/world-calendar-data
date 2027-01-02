@@ -18,7 +18,7 @@
     "op.gov.gm": {"name": "Office of the President of The Gambia", "type": "government"}
   },
   "issues": [
-    {"kind": "no_yearly_list", "text": "There is no list for a year. A government page names the holidays, but without Assumption Day and Boxing Day, which the president declared in 2026.", "look_again": null},
+    {"kind": "no_yearly_list", "text": "There is no list for a year. A government page names the holidays, but without Assumption Day and Boxing Day, which the president declared in 2026. For later years these two wait for a declaration.", "look_again": null},
     {"kind": "source_not_opened", "text": "No declaration was found for January 1 and February 18, 2026. Both are on the list of the government.", "look_again": null},
     {"kind": "missing_day", "text": "The presidential election was on Saturday December 5, 2026. Election Saturdays were made a holiday before (April 9, 2022), but no declaration was found for this one, so it is not listed.", "look_again": null},
     {"kind": "may_change", "text": "The president, elected again on December 5, 2026, takes office in January 2027. No day off was found for it so far.", "look_again": null}
@@ -67,7 +67,7 @@
     },
     "2027": {
       "status": "computed",
-      "state": "provisional",
+      "state": "partial",
       "checked_on": "2027-01-02",
       "sources": [
         "https://gambia.gov.gm/gambia-app/important-dates-2/",
@@ -86,9 +86,8 @@
         {"date": "2027-05-17", "name": "Tobaski Holiday (2nd day)"},
         {"date": "2027-05-25", "name": "Africa Day"},
         {"date": "2027-06-15", "name": "Ashura"},
-        {"date": "2027-08-15", "name": "Assumption Day; Prophet's Birthday"},
-        {"date": "2027-12-25", "name": "Christmas Day"},
-        {"date": "2027-12-26", "name": "Boxing Day"}
+        {"date": "2027-08-15", "name": "Prophet's Birthday"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
       ],
       "working_days": [],
       "may_move": [
@@ -99,7 +98,10 @@
         {"date": "2027-06-15", "name": "Ashura"},
         {"date": "2027-08-15", "name": "Prophet's Birthday"}
       ],
-      "pending": []
+      "pending": [
+        {"name": "Assumption Day", "expected": "2027-08-15"},
+        {"name": "Boxing Day", "expected": "2027-12-26"}
+      ]
     },
     "2028": {
       "status": "computed",
@@ -117,9 +119,7 @@
         {"date": "2028-04-17", "name": "Easter Monday"},
         {"date": "2028-05-01", "name": "Labour Day"},
         {"date": "2028-05-25", "name": "Africa Day"},
-        {"date": "2028-08-15", "name": "Assumption Day"},
-        {"date": "2028-12-25", "name": "Christmas Day"},
-        {"date": "2028-12-26", "name": "Boxing Day"}
+        {"date": "2028-12-25", "name": "Christmas Day"}
       ],
       "working_days": [],
       "may_move": [],
@@ -129,7 +129,9 @@
         {"name": "Tobaski (Eid al-Adha)", "expected": "2028-05-05"},
         {"name": "Tobaski Holiday (2nd day)", "expected": "2028-05-06"},
         {"name": "Ashura", "expected": "2028-06-03"},
-        {"name": "Prophet's Birthday", "expected": "2028-08-04"}
+        {"name": "Prophet's Birthday", "expected": "2028-08-04"},
+        {"name": "Assumption Day", "expected": "2028-08-15"},
+        {"name": "Boxing Day", "expected": "2028-12-26"}
       ]
     },
     "2029": {
@@ -148,9 +150,7 @@
         {"date": "2029-04-02", "name": "Easter Monday"},
         {"date": "2029-05-01", "name": "Labour Day"},
         {"date": "2029-05-25", "name": "Africa Day"},
-        {"date": "2029-08-15", "name": "Assumption Day"},
-        {"date": "2029-12-25", "name": "Christmas Day"},
-        {"date": "2029-12-26", "name": "Boxing Day"}
+        {"date": "2029-12-25", "name": "Christmas Day"}
       ],
       "working_days": [],
       "may_move": [],
@@ -160,7 +160,9 @@
         {"name": "Tobaski (Eid al-Adha)", "expected": "2029-04-24"},
         {"name": "Tobaski Holiday (2nd day)", "expected": "2029-04-25"},
         {"name": "Ashura", "expected": "2029-05-23"},
-        {"name": "Prophet's Birthday", "expected": "2029-07-25"}
+        {"name": "Prophet's Birthday", "expected": "2029-07-25"},
+        {"name": "Assumption Day", "expected": "2029-08-15"},
+        {"name": "Boxing Day", "expected": "2029-12-26"}
       ]
     }
   }
