@@ -187,6 +187,10 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
   Tomé and Príncipe: December 31, 2027 for January 1, 2028).
 - A government can decide to bring holidays back weeks before the decree is out (Guinea-Bissau, December 2026). Apply it from the
   next year, keep the old list for the past year, and say that the decree is missing.
+- A law and the practice of a ministry can disagree. The decree of DR Congo gives the day before a Sunday holiday, but the notices
+  of 2026 gave the next Monday. List the legal date and leave the replacement in `pending` until a notice is found.
+- When a weekend rule covers Islamic holidays, the day in lieu moves with the moon too: put it in `may_move` or `pending` as well.
+- A government page of holidays can be wrong: Rwanda's shows Good Friday 2027 on April 3. Check Easter before trusting a list.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).

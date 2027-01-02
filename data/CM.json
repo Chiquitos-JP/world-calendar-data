@@ -1,0 +1,139 @@
+{
+  "country": "CM",
+  "name": "Cameroon",
+  "authority": "Loi n° 73-5 du 7 décembre 1973 fixant le régime des fêtes légales; orders of the President",
+  "note": "When one of the four civil holidays (January 1, February 11, May 1, May 20) falls on a Sunday or on another holiday, the next day is a holiday. For a religious holiday on a Sunday the President may give the next day by order, and may also give a day between a holiday and a weekend. Such days are added only when an order is found.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8], "where": "https://www.bvm-ac.org/echos-du-marche/", "what": "Notices of the exchange on the days of the two Eids"},
+    {"when": "before_event", "months": [4, 5, 8, 12], "where": "https://www.prc.cm/fr/actualites/actes/decrets", "what": "Orders of the President that give an extra day"},
+    {"when": "yearly", "months": [12], "where": "https://www.bvm-ac.org/echos-du-marche/", "what": "The trading calendar of the exchange for the next year"}
+  ],
+  "pages": [
+    {"url": "https://www.bvm-ac.org/echos-du-marche/", "find": "(?i)calendrier|f[ée]ri|journ[ée]e du", "may_be_empty": true}
+  ],
+  "publishers": {
+    "web.archive.org": {"name": "Ministry of the Public Service, copy of the law kept by the Internet Archive", "type": "law_copy"},
+    "www.hrlex.net": {"name": "HRLex, labour law firm", "type": "other"},
+    "www.bvm-ac.org": {"name": "BVMAC, stock exchange of Central Africa (seat in Douala)", "type": "other"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "August 15, 2027 is a Sunday. Monday, August 16 is a holiday only if the President orders it.", "look_again": null},
+    {"kind": "no_yearly_list", "text": "No yearly list of the government was found. The days of the Eids and the days of 2027 were compared with the notices of the stock exchange.", "look_again": null},
+    {"kind": "missing_day", "text": "No order was found that gives an extra day in 2026, but the texts of the orders could not be searched.", "look_again": null},
+    {"kind": "source_not_opened", "text": "The address of the law at the ministry no longer answers. The copy of the Internet Archive was read.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Easter Monday, Whit Monday, October 1 and the Prophet's Birthday, which are not in the law"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the two Eids, and orders of the President for extra days"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://web.archive.org/web/20250604223955id_/https://www.minfopra.gov.cm/recueil/REPARATIONS/LOI%20N%C2%B0%2073-5%20DU%207%20DEC%201973.pdf",
+        "https://www.bvm-ac.org/echos-du-marche/avis-n009-2026-bvmac-dg-relatif-a-la-journee-du-vendredi-20-mars-2026/",
+        "https://www.bvm-ac.org/echos-du-marche/avis-n035-2026-bvmac-dg-relatif-a-la-journee-du-mercredi-27-mai-2026/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-11", "name": "Youth Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-20", "name": "National Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://web.archive.org/web/20250604223955id_/https://www.minfopra.gov.cm/recueil/REPARATIONS/LOI%20N%C2%B0%2073-5%20DU%207%20DEC%201973.pdf",
+        "https://www.bvm-ac.org/echos-du-marche/avis-n075-2026-bvmac-dg-relatif-au-calendrier-de-cotation-2027/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-11", "name": "Youth Day"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-17", "name": "Eid al-Adha"},
+        {"date": "2027-05-20", "name": "National Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-10", "name": "Eid al-Fitr"},
+        {"date": "2027-05-17", "name": "Eid al-Adha"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://web.archive.org/web/20250604223955id_/https://www.minfopra.gov.cm/recueil/REPARATIONS/LOI%20N%C2%B0%2073-5%20DU%207%20DEC%201973.pdf",
+        "https://www.hrlex.net/en/les-fetes-legales-et-les-jours-feries"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-11", "name": "Youth Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-20", "name": "National Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-27"},
+        {"name": "Eid al-Adha", "expected": "2028-05-06"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://web.archive.org/web/20250604223955id_/https://www.minfopra.gov.cm/recueil/REPARATIONS/LOI%20N%C2%B0%2073-5%20DU%207%20DEC%201973.pdf",
+        "https://www.hrlex.net/en/les-fetes-legales-et-les-jours-feries"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-11", "name": "Youth Day"},
+        {"date": "2029-02-12", "name": "Youth Day (in lieu)"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-20", "name": "National Day"},
+        {"date": "2029-05-21", "name": "National Day (in lieu)"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-15"},
+        {"name": "Eid al-Adha", "expected": "2029-04-25"}
+      ]
+    }
+  }
+}

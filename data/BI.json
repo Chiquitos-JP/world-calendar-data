@@ -1,0 +1,161 @@
+{
+  "country": "BI",
+  "name": "Burundi",
+  "authority": "Décret n° 100/150 du 7 juin 2021 portant liste et régime des jours fériés",
+  "note": "The decree says that a holiday on a Sunday is moved to the next working day when it is not suitable to keep it on the Sunday. The day after is listed here and may change. Holidays on a Saturday are not replaced.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8, 7, 10], "where": "https://www.presidence.gov.bi/", "what": "Notices or decrees on the two Eids and on holidays on a Sunday"},
+    {"when": "yearly", "months": [12, 1], "where": "https://bi.diplomatie.gouv.fr/fr/ambassade-de-france-au-burundi-section-consulaire", "what": "The closing days of the embassy, with the holidays of Burundi"}
+  ],
+  "pages": [
+    {"url": "https://bi.diplomatie.gouv.fr/fr/ambassade-de-france-au-burundi-section-consulaire", "find": "(?i)F[êe]te|Jour d|A[ïi]d|Ascension|Assomption|No[ëe]l|Nouvel An", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.presidence.gov.bi": {"name": "Presidency of Burundi", "type": "government"},
+    "bi.diplomatie.gouv.fr": {"name": "Embassy of France in Burundi", "type": "public_body"},
+    "holibase.org": {"name": "Holibase, calendar site", "type": "other"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "The days of the two Eids in 2026 are marked \"to be confirmed\" in the list of the French embassy. No notice of the government was found.", "look_again": null},
+    {"kind": "may_change", "text": "The decree leaves room to keep a holiday on the Sunday. The French embassy gave Monday, November 2, 2026 for November 1; no notice of the government was found for it.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the two Eids"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.presidence.gov.bi/wp-content/uploads/2021/06/Liste-et-regime-des-jours-feries.pdf",
+        "https://bi.diplomatie.gouv.fr/fr/ambassade-de-france-au-burundi-section-consulaire"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-05", "name": "Unity Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-04-06", "name": "President Ntaryamira Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-06-08", "name": "President Nkurunziza Day (National Day of Patriotism)"},
+        {"date": "2026-07-01", "name": "Independence Day"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-10-13", "name": "Prince Louis Rwagasore Day"},
+        {"date": "2026-10-21", "name": "President Ndadaye Day"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-11-02", "name": "All Saints' Day (in lieu)"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-11-02", "name": "All Saints' Day (in lieu)"}
+      ],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.presidence.gov.bi/wp-content/uploads/2021/06/Liste-et-regime-des-jours-feries.pdf",
+        "https://holibase.org/public-holidays/bi/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-05", "name": "Unity Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-04-06", "name": "President Ntaryamira Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha (in lieu)"},
+        {"date": "2027-06-08", "name": "President Nkurunziza Day (National Day of Patriotism)"},
+        {"date": "2027-07-01", "name": "Independence Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-08-16", "name": "Assumption Day (in lieu)"},
+        {"date": "2027-10-13", "name": "Prince Louis Rwagasore Day"},
+        {"date": "2027-10-21", "name": "President Ndadaye Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha (in lieu)"},
+        {"date": "2027-08-16", "name": "Assumption Day (in lieu)"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.presidence.gov.bi/wp-content/uploads/2021/06/Liste-et-regime-des-jours-feries.pdf",
+        "https://holibase.org/public-holidays/bi/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-02-05", "name": "Unity Day"},
+        {"date": "2028-04-06", "name": "President Ntaryamira Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-08", "name": "President Nkurunziza Day (National Day of Patriotism)"},
+        {"date": "2028-07-01", "name": "Independence Day"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-10-13", "name": "Prince Louis Rwagasore Day"},
+        {"date": "2028-10-21", "name": "President Ndadaye Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.presidence.gov.bi/wp-content/uploads/2021/06/Liste-et-regime-des-jours-feries.pdf",
+        "https://holibase.org/public-holidays/bi/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-05", "name": "Unity Day"},
+        {"date": "2029-04-06", "name": "President Ntaryamira Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-06-08", "name": "President Nkurunziza Day (National Day of Patriotism)"},
+        {"date": "2029-07-01", "name": "Independence Day"},
+        {"date": "2029-07-02", "name": "Independence Day (in lieu)"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-10-13", "name": "Prince Louis Rwagasore Day"},
+        {"date": "2029-10-21", "name": "President Ndadaye Day"},
+        {"date": "2029-10-22", "name": "President Ndadaye Day (in lieu)"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-07-02", "name": "Independence Day (in lieu)"},
+        {"date": "2029-10-22", "name": "President Ndadaye Day (in lieu)"}
+      ],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"}
+      ]
+    }
+  }
+}
