@@ -1,0 +1,56 @@
+{
+  "country": "SE",
+  "name": "Sweden",
+  "authority": "Lag (1989:253) om allmänna helgdagar",
+  "note": "Holidays under the law. Midsummer Eve, Christmas Eve and New Year's Eve are days off for many people but are not holidays by this law.",
+  "next_year_by": null,
+  "recheck_days": null,
+  "years": {
+    "2026": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-06", "name": "Epiphany"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-05", "name": "Easter Sunday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "May 1"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-24", "name": "Whit Sunday"},
+        {"date": "2026-06-06", "name": "National Day"},
+        {"date": "2026-06-20", "name": "Midsummer Day"},
+        {"date": "2026-10-31", "name": "All Saints' Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": []
+    },
+    "2027": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-06", "name": "Epiphany"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-28", "name": "Easter Sunday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "May 1"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-16", "name": "Whit Sunday"},
+        {"date": "2027-06-06", "name": "National Day"},
+        {"date": "2027-06-26", "name": "Midsummer Day"},
+        {"date": "2027-11-06", "name": "All Saints' Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": []
+    }
+  }
+}

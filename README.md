@@ -24,7 +24,7 @@ Public holidays and working-day swaps, one file per country, each with its sourc
 - `working_days`: weekend days that become working days
 - `note`: what the file covers. Regional days are usually not included
 
-Countries and regions: AT, AU, BR, CA, CN, DE, ES, FR, GB (England and Wales), HK, ID, IE, IT, JP, KR, MO, MY, NL, NZ, PH, PT, SG, TH, TR, TW, US, VN. Years: 2026 and 2027.
+Countries and regions: AT, AU, BE, BR, CA, CN, CZ, DE, DK, ES, FI, FR, GB (England and Wales), HK, ID, IE, IN, IT, JP, KR, MO, MY, NL, NO, NZ, PH, PL, PT, SE, SG, TH, TR, TW, US, VN. Years: 2026 and 2027.
 
 Countries are independent of each other: if one stops, the rest keep working. See [docs/rules.md](docs/rules.md).
 
