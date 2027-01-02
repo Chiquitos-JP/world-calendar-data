@@ -9,6 +9,9 @@
   "watch": [
     {"when": "yearly", "months": [10, 11], "where": "https://www.boe.es/", "what": "The yearly resolution with the list of working holidays"}
   ],
+  "pages": [
+    {"url": "https://www.boe.es/buscar/boe.php?campo%5B0%5D=ORIS&dato%5B0%5D%5B1%5D=1&dato%5B0%5D%5B3%5D=3&operador%5B0%5D=and&campo%5B1%5D=TITULOS&dato%5B1%5D=%22fiestas+laborales%22&operador%5B1%5D=and&page_hits=50&sort_field%5B0%5D=FPU&sort_order%5B0%5D=desc&accion=Buscar", "find": "fiestas laborales", "may_be_empty": false}
+  ],
   "publishers": {
     "www.boe.es": {"name": "Official State Gazette (BOE)", "type": "law"}
   },

@@ -10,6 +10,9 @@
     {"when": "yearly", "months": [12], "where": "https://www.gov.br/gestao/pt-br/assuntos/noticias", "what": "The yearly ordinance on holidays and optional days"},
     {"when": "always", "months": [], "where": "https://agenciagov.ebc.com.br/", "what": "Optional days added during the year"}
   ],
+  "pages": [
+    {"url": "https://www.gov.br/gestao/pt-br/assuntos/noticias", "find": "feriado|facultativo", "may_be_empty": true}
+  ],
   "publishers": {
     "www.planalto.gov.br": {"name": "Presidência da República (laws)", "type": "law"},
     "agenciagov.ebc.com.br": {"name": "Agência Gov", "type": "government"},

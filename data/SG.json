@@ -10,6 +10,9 @@
     {"when": "yearly", "months": [5, 6, 7], "where": "https://www.mom.gov.sg/employment-practices/public-holidays", "what": "Dates of the next year"},
     {"when": "always", "months": [], "where": "https://www.mom.gov.sg/employment-practices/public-holidays", "what": "Polling days, and Hari Raya dates that move"}
   ],
+  "pages": [
+    {"url": "https://www.mom.gov.sg/employment-practices/public-holidays", "find": "20\\d\\d", "may_be_empty": false}
+  ],
   "publishers": {
     "www.hko.gov.hk": {"name": "Hong Kong Observatory", "type": "government"},
     "sso.agc.gov.sg": {"name": "Singapore Statutes Online, Attorney-General's Chambers", "type": "law"},

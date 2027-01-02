@@ -9,6 +9,10 @@
   "watch": [
     {"when": "always", "months": [], "where": "https://lovdata.no/dokument/NL/lov/1995-02-24-12", "what": "Changes to the two holiday laws"}
   ],
+  "pages": [
+    {"url": "https://lovdata.no/dokument/NL/lov/1995-02-24-12", "find": "helligdag|endret", "may_be_empty": false},
+    {"url": "https://lovdata.no/dokument/NL/lov/1947-04-26-1", "find": "mai|endret", "may_be_empty": false}
+  ],
   "publishers": {
     "lovdata.no": {"name": "Lovdata", "type": "law"},
     "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"}

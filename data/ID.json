@@ -11,6 +11,9 @@
     {"when": "before_event", "months": [3, 5], "where": "https://kemenag.go.id/", "what": "Isbat session that fixes Eid al-Fitr and Eid al-Adha"},
     {"when": "always", "months": [], "where": "https://setneg.go.id/", "what": "Changes to the decree, and election days"}
   ],
+  "pages": [
+    {"url": "https://setkab.go.id/?s=libur+nasional", "find": "libur|cuti", "may_be_empty": false}
+  ],
   "publishers": {
     "setkab.go.id": {"name": "Cabinet Secretariat of Indonesia", "type": "government"},
     "kemenkopmk.go.id": {"name": "Coordinating Ministry for Human Development", "type": "government"},

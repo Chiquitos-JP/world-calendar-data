@@ -10,6 +10,10 @@
     {"when": "yearly", "months": [9], "where": "https://www.alberta.ca/alberta-general-holidays", "what": "Dates of the next year"},
     {"when": "always", "months": [], "where": "https://www.parl.ca/", "what": "New federal holidays"}
   ],
+  "pages": [
+    {"url": "https://www.alberta.ca/alberta-general-holidays", "find": "20\\d\\d|holiday", "may_be_empty": false},
+    {"url": "https://www.parl.ca/legisinfo/en/bills?keywords=holiday", "find": "holiday", "may_be_empty": false}
+  ],
   "publishers": {
     "www.alberta.ca": {"name": "Government of Alberta", "type": "government"},
     "www.parl.ca": {"name": "Parliament of Canada", "type": "law"}

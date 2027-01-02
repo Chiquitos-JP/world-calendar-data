@@ -61,6 +61,12 @@ Each rule has a number, the reason, and how it is kept.
     *Why:* in 2027 Awal Muharram (Sunday, June 6) is followed by the King's birthday, so Malaysia replaces it on Tuesday,
     June 8. Our file had left that day out.
     *Kept by:* a person, when a holiday falls on a Sunday and the next day is a holiday too.
+16. **A silent watcher is not proof that nothing changed.** Say when a page could not be read, and name the countries
+    that no machine reads.
+    *Why:* a page that moved, was rebuilt or blocks machines looks the same as a page without news. Of the 46 addresses in
+    `watch`, all answered, but several showed a machine nothing about holidays.
+    *Kept by:* `scripts/pages.py` reports a page that failed four weeks running; `scripts/check.py` refuses a country
+    without `pages` unless a machine compares it or an issue says `watch_by_hand`.
 
 ## For readers of the data
 

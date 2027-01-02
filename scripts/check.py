@@ -29,7 +29,7 @@ DATA = pathlib.Path(__file__).resolve().parent.parent / 'data'
 JP_URL = 'https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv'
 STATUS = {'official', 'computed', 'estimated'}
 KEYS = {'country', 'name', 'authority', 'note', 'next_year_by', 'recheck_days', 'years',
-        'upkeep', 'watch', 'publishers', 'issues', 'not_included', 'outlook', 'rules'}
+        'upkeep', 'watch', 'pages', 'publishers', 'issues', 'not_included', 'outlook', 'rules'}
 # What the words mean: docs/updating.md
 BASIS = {'yearly_list', 'law', 'proclamation'}
 BY_RULE = {'all', 'most', 'some'}
@@ -37,7 +37,7 @@ LATE = {'islamic_dates', 'declared_days', 'law_change', 'working_day_swaps'}
 WHEN = {'yearly', 'before_event', 'always'}
 PUBLISHER = {'government', 'law', 'law_copy', 'public_body', 'news', 'other'}
 ISSUE = {'weak_source', 'source_not_opened', 'missing_day', 'may_change', 'no_shared_date', 'no_yearly_list',
-         'address_changes'}
+         'address_changes', 'watch_by_hand'}
 LEFT_OUT = {'regional', 'half_day', 'public_employees', 'optional', 'collective_leave', 'weekend_only', 'observed',
             'sector'}
 YEARS_AHEAD = 2  # the files hold the years that the next two years fall in (docs/rules.md, rule 12)
@@ -65,6 +65,16 @@ def upkeep_problems(c):
                 out.append(f"watch is unclear: {w['what']}")
             if any(m not in range(1, 13) for m in w['months']) or (w['when'] == 'always') == bool(w['months']):
                 out.append(f"watch months are wrong: {w['what']}")
+    for p in c['pages']:
+        if shape(p, {'url', 'find', 'may_be_empty'}, 'pages') is True:
+            try:
+                unclear = not p['find'] or re.search(p['find'], '') or not p['url'].startswith('https://')
+            except re.error:
+                unclear = True
+            if unclear or type(p['may_be_empty']) is not bool:
+                out.append(f"page is unclear: {p['url']}")
+    if not c['pages'] and not u.get('machine_source') and all(i.get('kind') != 'watch_by_hand' for i in c['issues']):
+        out.append('no page is read by machine: add one to pages, or say why in an issue (watch_by_hand)')
     used = {urlsplit(s).netloc for y in c['years'].values() for s in y.get('sources', [])}
     if used != c['publishers'].keys():
         out.append(f"publishers must name every source and no other: {sorted(used ^ c['publishers'].keys())}")

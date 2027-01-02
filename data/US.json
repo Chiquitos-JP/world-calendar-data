@@ -10,6 +10,9 @@
     {"when": "yearly", "months": [9], "where": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/", "what": "Dates of the next year"},
     {"when": "always", "months": [], "where": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/", "what": "Inauguration Day, and days off ordered by the President"}
   ],
+  "pages": [
+    {"url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/", "find": "20\\d\\d|inauguration", "may_be_empty": false}
+  ],
   "publishers": {
     "www.opm.gov": {"name": "Office of Personnel Management", "type": "government"}
   },

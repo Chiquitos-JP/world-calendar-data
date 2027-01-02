@@ -10,6 +10,10 @@
     {"when": "yearly", "months": [6, 7, 8], "where": "https://www.korea.kr/briefing/pressReleaseList.do", "what": "Yearly calendar announcement (월력요항)"},
     {"when": "always", "months": [], "where": "https://www.korea.kr/briefing/pressReleaseList.do", "what": "Cabinet decisions on temporary holidays (임시공휴일), and election days"}
   ],
+  "pages": [
+    {"url": "https://www.korea.kr/briefing/pressReleaseList.do?srchWord=%EC%9E%84%EC%8B%9C%EA%B3%B5%ED%9C%B4%EC%9D%BC", "find": "임시공휴일", "may_be_empty": true},
+    {"url": "https://www.korea.kr/briefing/pressReleaseList.do?srchWord=%EC%9B%94%EB%A0%A5%EC%9A%94%ED%95%AD", "find": "월력요항", "may_be_empty": true}
+  ],
   "publishers": {
     "astro.kasi.re.kr": {"name": "Korea Astronomy and Space Science Institute", "type": "public_body"},
     "www.korea.kr": {"name": "Korea Policy Briefing (ministry releases)", "type": "government"}

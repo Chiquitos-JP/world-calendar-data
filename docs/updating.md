@@ -5,6 +5,7 @@ Every country file says how it is kept up to date, so that a person or a program
 | Field | What it answers |
 | --- | --- |
 | `watch` | Where to look, for what, and when |
+| `pages` | Which pages a machine reads every week, and which lines on them count |
 | `upkeep` | What the dates rest on, whether a machine can read the source, and what may change late |
 | `publishers` | Who stands behind each address in `sources` |
 | `issues` | What is still open or weak, and the day to look again |
@@ -26,6 +27,22 @@ python3 scripts/check.py --fresh        # what is overdue, and differences from 
 - `always`: no fixed time. Look at it now and then; `recheck_days` and `issues` say when a look is due
 
 Every Monday `watch.yml` runs `--fresh` and keeps one issue per country that needs a look.
+
+## Pages that a machine reads
+
+On the same day `scripts/pages.py` reads every page in `pages` and opens an issue (label `page:<CODE>`) with the lines it
+has never seen. A person compares the dates, corrects the file if needed and closes the issue.
+
+- `url`: `{year}` and `{next_year}` stand for the running and the next year
+- `find`: a regular expression, in the language of the page. Only lines that match count, so keep menus and dates of the day out
+- `may_be_empty`: true for news and for a page that is not there yet. Otherwise a page without a matching line counts as
+  unreadable, and is reported after four weeks
+
+What it does not see: a line that only disappears, text in a PDF or drawn by a script, and news that came and went
+between two Mondays. The lines seen so far are kept as an artifact of the last run, for 90 days. If the weekly run
+rests longer than that (GitHub stops it after 60 days without activity in the repository), the next one starts anew.
+
+Try a page before you add it: `python3 scripts/pages.py /tmp/state.json <CODE>`.
 
 ## How many years ahead
 
@@ -72,7 +89,7 @@ law changed; `--fresh` asks for that look.
 | --- | --- | --- |
 | A source that a machine can read | `upkeep.machine_source` is set | Comparing every week (now FR, GB, HK, JP and TW), and noticing that the next year is out. A person confirms the change |
 | Fixed by law | `upkeep.basis` is `law` | Drafting any year (`scripts/draft.py`). Watch for changes to the law |
-| A list every year | `upkeep.basis` is `yearly_list` | Noticing that the page changed. The dates still need to be read |
+| A list every year | `upkeep.basis` is `yearly_list` | Noticing that the page changed (`pages`, every week). The dates still need to be read |
 | Announced shortly before the day | `upkeep.basis` is `proclamation`, or `late_changes` is not empty | Reminding. The dates still need to be read |
 
 A machine never rewrites dates on its own (rule 2). It opens an issue or a pull request, and a person confirms.
@@ -84,7 +101,7 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
 - `publishers.type`: `government`, `law` (an official legal publication), `law_copy` (a copy kept by someone else),
   `public_body`, `news`, `other`
 - `issues.kind`: `weak_source`, `source_not_opened`, `missing_day`, `may_change`, `no_shared_date`, `no_yearly_list`,
-  `address_changes`. `look_again` is a date, or null when no day is known
+  `address_changes`, `watch_by_hand` (no page that a machine can read, or not reliably). `look_again` is a date, or null when no day is known
 - `not_included.kind`: `regional`, `half_day`, `public_employees`, `optional`, `collective_leave`, `weekend_only`,
   `observed` (replacement days), `sector` (banks, some companies)
 

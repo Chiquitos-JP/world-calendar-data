@@ -9,6 +9,9 @@
   "watch": [
     {"when": "always", "months": [], "where": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/", "what": "Changes to the law"}
   ],
+  "pages": [
+    {"url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/", "find": "helgdag|ändrad", "may_be_empty": false}
+  ],
   "publishers": {
     "www.riksdagen.se": {"name": "Riksdag (law text)", "type": "law"}
   },

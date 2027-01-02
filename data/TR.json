@@ -10,6 +10,9 @@
     {"when": "yearly", "months": [12], "where": "https://vakithesaplama.diyanet.gov.tr/", "what": "Religious calendar of the next year"},
     {"when": "before_event", "months": [3, 5], "where": "https://www.mevzuat.gov.tr/", "what": "Extra leave for public employees around the two feasts"}
   ],
+  "pages": [
+    {"url": "https://vakithesaplama.diyanet.gov.tr/", "find": "dini g", "may_be_empty": false}
+  ],
   "publishers": {
     "ogm.meb.gov.tr": {"name": "Ministry of National Education", "type": "government"},
     "vakithesaplama.diyanet.gov.tr": {"name": "Presidency of Religious Affairs", "type": "government"},

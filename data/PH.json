@@ -11,6 +11,9 @@
     {"when": "before_event", "months": [3, 5], "where": "https://lawphil.net/executive/proc/proc2026/proc2026.html", "what": "Proclamations for the two Eid days, one or two weeks before"},
     {"when": "always", "months": [], "where": "https://lawphil.net/executive/proc/proc2026/proc2026.html", "what": "Added days, and election days"}
   ],
+  "pages": [
+    {"url": "https://lawphil.net/executive/proc/proc{year}/proc{year}.html", "find": "throughout the (country|phil)|nationwide|entire country|regular holiday|for the year", "may_be_empty": true}
+  ],
   "publishers": {
     "lawphil.net": {"name": "Lawphil Project (copies of proclamations)", "type": "law_copy"}
   },

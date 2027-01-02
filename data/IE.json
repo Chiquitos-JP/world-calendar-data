@@ -9,6 +9,9 @@
   "watch": [
     {"when": "always", "months": [], "where": "https://www.irishstatutebook.ie/", "what": "Changes to the schedule of public holidays"}
   ],
+  "pages": [
+    {"url": "https://www.irishstatutebook.ie/eli/isbc/1997_20.html", "find": "holiday|mourning|second schedule|sch\\. 2", "may_be_empty": false}
+  ],
   "publishers": {
     "www.irishstatutebook.ie": {"name": "Irish Statute Book", "type": "law"}
   },

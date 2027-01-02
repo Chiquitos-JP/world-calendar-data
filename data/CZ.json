@@ -9,6 +9,9 @@
   "watch": [
     {"when": "always", "months": [], "where": "https://www.zakonyprolidi.cz/cs/2000-245", "what": "New versions of law 245/2000"}
   ],
+  "pages": [
+    {"url": "https://www.zakonyprolidi.cz/cs/2000-245", "find": "svát|\\d+/20\\d\\d", "may_be_empty": false}
+  ],
   "publishers": {
     "www.ema.europa.eu": {"name": "European Medicines Agency", "type": "public_body"},
     "www.zakonyprolidi.cz": {"name": "Zákony pro lidi (copy of the law)", "type": "law_copy"}

@@ -9,6 +9,9 @@
   "watch": [
     {"when": "yearly", "months": [1], "where": "https://www.rijksoverheid.nl/onderwerpen/arbeidsovereenkomst-en-cao/vraag-en-antwoord/officiele-feestdagen", "what": "The page shows this year and the next"}
   ],
+  "pages": [
+    {"url": "https://www.rijksoverheid.nl/onderwerpen/arbeidsovereenkomst-en-cao/vraag-en-antwoord/officiele-feestdagen", "find": "feestdag|20\\d\\d", "may_be_empty": false}
+  ],
   "publishers": {
     "ondernemersplein.overheid.nl": {"name": "Business portal of the Dutch government", "type": "government"},
     "www.rijksoverheid.nl": {"name": "Government of the Netherlands", "type": "government"}
