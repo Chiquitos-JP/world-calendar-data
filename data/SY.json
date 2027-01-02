@@ -1,0 +1,184 @@
+{
+  "country": "SY",
+  "name": "Syria",
+  "authority": "المرسوم رقم 188 لعام 2025; المرسوم رقم 13 لعام 2026 (Nowruz)",
+  "note": "Weekends are Friday and Saturday. A decree of October 2025 made a new list and dropped March 8 and October 6. Holidays are not replaced. The General Secretariat of the Presidency names the days of each closure shortly before and often adds a day next to it.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [3, 4, 5, 6, 8, 12], "where": "https://sana.sy/presidency/", "what": "The notice of the General Secretariat of the Presidency (تعطيل الجهات العامة)"}
+  ],
+  "pages": [
+    {"url": "https://sana.sy/presidency/", "find": "تعطيل|عطلة", "may_be_empty": true}
+  ],
+  "publishers": {
+    "sana.sy": {"name": "SANA, state news agency", "type": "government"},
+    "aawsat.com": {"name": "Asharq Al-Awsat", "type": "news"},
+    "rahhal.wego.com": {"name": "Wego (quotes the notices)", "type": "other"},
+    "egazat.com": {"name": "Egazat, calendar site (quotes the notices)", "type": "other"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "The number of days of each Eid comes from the press; the English report of the state agency gives the names only. The days of both Eids of 2026 come from sites that quote the notices.", "look_again": null},
+    {"kind": "may_change", "text": "The day before Eid al-Adha is not in the decree. It was off in 2026, and days next to other holidays were added too; the same is likely in 2027.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "Different practice where the central government was not in control for part of 2026 was not checked"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://sana.sy/en/presidency/2270978/",
+        "https://sana.sy/presidency/2376054/",
+        "https://aawsat.com/node/5193917",
+        "https://rahhal.wego.com/blog/%D8%AA%D9%82%D9%88%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%84%D8%B9%D8%A7%D9%85-%D8%AA/",
+        "https://egazat.com/ar/country/sy/2026.html",
+        "https://sana.sy/presidency/2652292/",
+        "https://sana.sy/locals/2672374/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-18", "name": "Revolution Day"},
+        {"date": "2026-03-19", "name": "Eid al-Fitr Closure (declared)"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday (2nd day); Mother's Day; Nowruz"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2026-03-23", "name": "Eid al-Fitr Closure (declared)"},
+        {"date": "2026-04-05", "name": "Easter Sunday"},
+        {"date": "2026-04-12", "name": "Orthodox Easter Sunday"},
+        {"date": "2026-04-17", "name": "Independence Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-26", "name": "Day of Arafah (declared)"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2026-05-29", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2026-05-30", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2026-06-16", "name": "Islamic New Year"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"},
+        {"date": "2026-12-08", "name": "Liberation Day"},
+        {"date": "2026-12-24", "name": "Christmas Closure (declared)"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-31", "name": "New Year's Closure (declared)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://sana.sy/en/presidency/2270978/",
+        "https://sana.sy/presidency/2376054/",
+        "https://aawsat.com/node/5193917",
+        "https://sana.sy/locals/2672374/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-03-18", "name": "Revolution Day"},
+        {"date": "2027-03-21", "name": "Mother's Day; Nowruz"},
+        {"date": "2027-03-28", "name": "Easter Sunday"},
+        {"date": "2027-04-17", "name": "Independence Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-02", "name": "Orthodox Easter Sunday"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2027-05-19", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"},
+        {"date": "2027-12-08", "name": "Liberation Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2027-05-19", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://sana.sy/en/presidency/2270978/",
+        "https://sana.sy/presidency/2376054/",
+        "https://aawsat.com/node/5193917"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-18", "name": "Revolution Day"},
+        {"date": "2028-03-21", "name": "Mother's Day; Nowruz"},
+        {"date": "2028-04-16", "name": "Easter Sunday; Orthodox Easter Sunday"},
+        {"date": "2028-04-17", "name": "Independence Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-12-08", "name": "Liberation Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2028-02-27"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2028-02-28"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2028-05-06"},
+        {"name": "Eid al-Adha Holiday (3rd day)", "expected": "2028-05-07"},
+        {"name": "Eid al-Adha Holiday (4th day)", "expected": "2028-05-08"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://sana.sy/en/presidency/2270978/",
+        "https://sana.sy/presidency/2376054/",
+        "https://aawsat.com/node/5193917"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-18", "name": "Revolution Day"},
+        {"date": "2029-03-21", "name": "Mother's Day; Nowruz"},
+        {"date": "2029-04-01", "name": "Easter Sunday"},
+        {"date": "2029-04-08", "name": "Orthodox Easter Sunday"},
+        {"date": "2029-04-17", "name": "Independence Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-12-08", "name": "Liberation Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2029-02-15"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2029-02-16"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2029-04-25"},
+        {"name": "Eid al-Adha Holiday (3rd day)", "expected": "2029-04-26"},
+        {"name": "Eid al-Adha Holiday (4th day)", "expected": "2029-04-27"},
+        {"name": "Islamic New Year", "expected": "2029-05-14"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}

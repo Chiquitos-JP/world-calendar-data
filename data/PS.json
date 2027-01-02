@@ -1,0 +1,190 @@
+{
+  "country": "PS",
+  "name": "Palestine",
+  "authority": "قرار مجلس الوزراء بالعطل الرسمية للعام 2026 (Palestinian Gazette 234)",
+  "note": "Weekends are Friday and Saturday. A decision of the Council of Ministers lists the holidays of each year. The cabinet then names the exact day of each one, and may move a holiday that falls on a weekend to a day next to it, mostly Thursday.",
+  "next_year_by": 1,
+  "recheck_days": 60,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [12, 1], "where": "https://info.wafa.ps/pages/details/29601", "what": "The decision of the Council of Ministers with the holidays of the year"},
+    {"when": "before_event", "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "where": "https://www.wafa.ps/", "what": "Weekly cabinet decisions that name the day of each holiday"}
+  ],
+  "pages": [
+    {"url": "https://info.wafa.ps/pages/details/29601", "find": "عطلة|يوم واحد", "may_be_empty": false}
+  ],
+  "publishers": {
+    "maqam.najah.edu": {"name": "An-Najah University, Maqam (copy of the official gazette)", "type": "law_copy"},
+    "info.wafa.ps": {"name": "WAFA, state news agency (information centre)", "type": "government"},
+    "www.wafa.ps": {"name": "WAFA, state news agency", "type": "government"},
+    "npa.ps": {"name": "NPA", "type": "news"},
+    "arn.ps": {"name": "ARN", "type": "news"},
+    "nn.najah.edu": {"name": "An-Najah News", "type": "news"}
+  },
+  "issues": [
+    {"kind": "no_yearly_list", "text": "The full decision for 2027 was not found. The cabinet has named January 6 and 7, 2027; the rest follows the list for 2026.", "look_again": "2027-02-01"},
+    {"kind": "weak_source", "text": "2026: no notice was found for the day off for Isra and Mi'raj (Friday, January 16) and May 1 (Friday); either may have been given on a Thursday.", "look_again": null},
+    {"kind": "may_change", "text": "The day off for January 1, 2027 was given on December 31, 2026. Other holidays on a Friday or Saturday may move in the same way.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "Further feasts for Christian and Samaritan staff only"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://maqam.najah.edu/media/uploads/2026/01/legislations/%D8%A7%D9%84%D8%B9%D8%AF%D8%AF234%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-24-28.pdf",
+        "https://info.wafa.ps/pages/details/29601",
+        "https://www.wafa.ps/news/2026/12/22/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%A4%D9%83%D8%AF-%D8%A7%D9%84%D9%85%D8%B6%D9%8A-%D9%82%D8%AF%D9%85%D9%8B%D8%A7-%D9%81%D9%8A-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA",
+        "https://arn.ps/post/299240.html",
+        "https://npa.ps/post/30131/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%B9%D8%B7%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D9%8A%D8%AF-%D8%B1%D8%B3%D9%85%D9%8A-%D8%A7",
+        "https://nn.najah.edu/news/Palestine/2026/06/09/559826/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2026-01-16", "name": "Isra and Mi'raj"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-03-19", "name": "Eid al-Fitr Eve"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2026-04-12", "name": "Easter Sunday (Orthodox date)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-26", "name": "Day of Arafah"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2026-05-29", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2026-05-30", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2026-06-16", "name": "Islamic New Year"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"},
+        {"date": "2026-11-15", "name": "Independence Day"},
+        {"date": "2026-12-24", "name": "Christmas Day (in lieu)"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-31", "name": "New Year's Day 2027 (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2026-01-16", "name": "Isra and Mi'raj"}
+      ],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.wafa.ps/news/2026/12/22/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%A4%D9%83%D8%AF-%D8%A7%D9%84%D9%85%D8%B6%D9%8A-%D9%82%D8%AF%D9%85%D9%8B%D8%A7-%D9%81%D9%8A-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA",
+        "https://info.wafa.ps/pages/details/29601"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-06", "name": "Isra and Mi'raj"},
+        {"date": "2027-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2027-03-08", "name": "Eid al-Fitr Eve; International Women's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-02", "name": "Easter Sunday (Orthodox date)"},
+        {"date": "2027-05-15", "name": "Day of Arafah"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2027-05-19", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"},
+        {"date": "2027-11-15", "name": "Independence Day"},
+        {"date": "2027-12-25", "name": "Christmas Day; Isra and Mi'raj (of 1449)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-08", "name": "Eid al-Fitr Eve"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-05-15", "name": "Day of Arafah"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2027-05-19", "name": "Eid al-Adha Holiday (4th day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"},
+        {"date": "2027-12-25", "name": "Isra and Mi'raj (of 1449)"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://info.wafa.ps/pages/details/29601",
+        "https://maqam.najah.edu/media/uploads/2026/01/legislations/%D8%A7%D9%84%D8%B9%D8%AF%D8%AF234%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-24-28.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-04-16", "name": "Easter Sunday (Orthodox date)"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-11-15", "name": "Independence Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr Eve", "expected": "2028-02-25"},
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2028-02-27"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2028-02-28"},
+        {"name": "Day of Arafah", "expected": "2028-05-04"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2028-05-06"},
+        {"name": "Eid al-Adha Holiday (3rd day)", "expected": "2028-05-07"},
+        {"name": "Eid al-Adha Holiday (4th day)", "expected": "2028-05-08"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"},
+        {"name": "Isra and Mi'raj", "expected": "2028-12-14"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://info.wafa.ps/pages/details/29601",
+        "https://maqam.najah.edu/media/uploads/2026/01/legislations/%D8%A7%D9%84%D8%B9%D8%AF%D8%AF234%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-24-28.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-07", "name": "Orthodox Christmas Day"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-04-08", "name": "Easter Sunday (Orthodox date)"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-11-15", "name": "Independence Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr Eve", "expected": "2029-02-13"},
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2029-02-15"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2029-02-16"},
+        {"name": "Day of Arafah", "expected": "2029-04-23"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2029-04-25"},
+        {"name": "Eid al-Adha Holiday (3rd day)", "expected": "2029-04-26"},
+        {"name": "Eid al-Adha Holiday (4th day)", "expected": "2029-04-27"},
+        {"name": "Islamic New Year", "expected": "2029-05-14"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"},
+        {"name": "Isra and Mi'raj", "expected": "2029-12-03"}
+      ]
+    }
+  }
+}
