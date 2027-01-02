@@ -1,0 +1,171 @@
+{
+  "country": "MP",
+  "name": "Northern Mariana Islands",
+  "authority": "1 CMC sections 311, 313 and 6508; memorandums of the governor",
+  "note": "The legal holidays of the Commonwealth. Federal offices also close on Juneteenth, which is not in the law of the Commonwealth. A holiday on a Saturday is observed on the Friday before, one on a Sunday on the Monday after. An election on a weekday is a legal holiday. The governor often gives administrative leave at the end of the year.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [1, 4, 7, 10, 11, 12], "where": "https://nmibon.info/category/cnmi-legal-holidays/", "what": "Memorandums of the governor on a holiday or on administrative leave"}
+  ],
+  "pages": [
+    {"url": "https://nmibon.info/category/cnmi-legal-holidays/", "find": "(?i)holiday|closure|administrative leave", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.cnmilaw.org": {"name": "CNMI Law Revision Commission", "type": "law"},
+    "nmibon.info": {"name": "NMI Board of Nursing (reposts the memorandums of the governor)", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The yearly memorandum with the list of legal holidays was not opened. The site of the governor refuses programs.", "look_again": null},
+    {"kind": "missing_day", "text": "January 2, 2026: the Board of Nursing was closed. Whether the whole government had leave was not confirmed, so the day is open.", "look_again": "2027-03-01"},
+    {"kind": "may_change", "text": "Election day 2028 is a legal holiday by law. Its date was worked out. A runoff would be a further holiday.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "half_day", "text": "Afternoons off in 2026 before Good Friday and on November 2"},
+    {"kind": "public_employees", "text": "Leave for disaster recovery in April 2026 and the shutdown from October 1, 2026"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.cnmilaw.org/pdf/cmc_section/T1/311.pdf",
+        "https://www.cnmilaw.org/pdf/cmc_section/T1/313.pdf",
+        "https://www.cnmilaw.org/pdf/cmc_section/T1/6508.pdf",
+        "https://nmibon.info/2026/11/02/office-closure-for-election-day-and-citizenship-day/",
+        "https://nmibon.info/2026/11/17/gov2026-831-runoff-election-day-legal-holiday/",
+        "https://nmibon.info/wp-content/uploads/2026/11/gov2026-863-administrative-leave-on-november-27-2026.pdf",
+        "https://nmibon.info/2026/12/23/gov2026-940-administrative-leave-on-christmas-eve/",
+        "https://nmibon.info/wp-content/uploads/2027/01/GOV2026-944-NEW-YEARS-EVE-ADMIN-LEAVE.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-19", "name": "Martin Luther King Jr. Day"},
+        {"date": "2026-02-16", "name": "Presidents' Day"},
+        {"date": "2026-03-24", "name": "Commonwealth Covenant Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-25", "name": "Memorial Day"},
+        {"date": "2026-07-03", "name": "Independence Day (observed)"},
+        {"date": "2026-07-04", "name": "Independence Day"},
+        {"date": "2026-09-07", "name": "Labor Day"},
+        {"date": "2026-10-12", "name": "Commonwealth Cultural Day"},
+        {"date": "2026-11-03", "name": "General Election Day"},
+        {"date": "2026-11-04", "name": "Citizenship Day"},
+        {"date": "2026-11-11", "name": "Veterans Day"},
+        {"date": "2026-11-20", "name": "Runoff Election Day (one time only)"},
+        {"date": "2026-11-26", "name": "Thanksgiving Day"},
+        {"date": "2026-11-27", "name": "Day after Thanksgiving (one time only)"},
+        {"date": "2026-12-08", "name": "Constitution Day"},
+        {"date": "2026-12-24", "name": "Christmas Eve (one time only)"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-31", "name": "New Year's Eve (one time only)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Administrative leave on January 2, 2026", "expected": null}
+      ]
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.cnmilaw.org/pdf/cmc_section/T1/311.pdf",
+        "https://www.cnmilaw.org/pdf/cmc_section/T1/313.pdf",
+        "https://www.cnmilaw.org/pdf/cmc_section/T1/6508.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-18", "name": "Martin Luther King Jr. Day"},
+        {"date": "2027-02-15", "name": "Presidents' Day"},
+        {"date": "2027-03-24", "name": "Commonwealth Covenant Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-05-31", "name": "Memorial Day"},
+        {"date": "2027-07-04", "name": "Independence Day"},
+        {"date": "2027-07-05", "name": "Independence Day (observed)"},
+        {"date": "2027-09-06", "name": "Labor Day"},
+        {"date": "2027-10-11", "name": "Commonwealth Cultural Day"},
+        {"date": "2027-11-04", "name": "Citizenship Day"},
+        {"date": "2027-11-11", "name": "Veterans Day"},
+        {"date": "2027-11-25", "name": "Thanksgiving Day"},
+        {"date": "2027-12-08", "name": "Constitution Day"},
+        {"date": "2027-12-24", "name": "Christmas Day (observed)"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-31", "name": "New Year's Day (observed)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.cnmilaw.org/pdf/cmc_section/T1/311.pdf",
+        "https://www.cnmilaw.org/pdf/cmc_section/T1/313.pdf",
+        "https://www.cnmilaw.org/pdf/cmc_section/T1/6508.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-17", "name": "Martin Luther King Jr. Day"},
+        {"date": "2028-02-21", "name": "Presidents' Day"},
+        {"date": "2028-03-24", "name": "Commonwealth Covenant Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-29", "name": "Memorial Day"},
+        {"date": "2028-07-04", "name": "Independence Day"},
+        {"date": "2028-09-04", "name": "Labor Day"},
+        {"date": "2028-10-09", "name": "Commonwealth Cultural Day"},
+        {"date": "2028-11-03", "name": "Citizenship Day (observed)"},
+        {"date": "2028-11-04", "name": "Citizenship Day"},
+        {"date": "2028-11-07", "name": "General Election Day"},
+        {"date": "2028-11-10", "name": "Veterans Day (observed)"},
+        {"date": "2028-11-11", "name": "Veterans Day"},
+        {"date": "2028-11-23", "name": "Thanksgiving Day"},
+        {"date": "2028-12-08", "name": "Constitution Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.cnmilaw.org/pdf/cmc_section/T1/311.pdf",
+        "https://www.cnmilaw.org/pdf/cmc_section/T1/313.pdf",
+        "https://www.cnmilaw.org/pdf/cmc_section/T1/6508.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-15", "name": "Martin Luther King Jr. Day"},
+        {"date": "2029-02-19", "name": "Presidents' Day"},
+        {"date": "2029-03-23", "name": "Commonwealth Covenant Day (observed)"},
+        {"date": "2029-03-24", "name": "Commonwealth Covenant Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-05-28", "name": "Memorial Day"},
+        {"date": "2029-07-04", "name": "Independence Day"},
+        {"date": "2029-09-03", "name": "Labor Day"},
+        {"date": "2029-10-08", "name": "Commonwealth Cultural Day"},
+        {"date": "2029-11-04", "name": "Citizenship Day"},
+        {"date": "2029-11-05", "name": "Citizenship Day (observed)"},
+        {"date": "2029-11-11", "name": "Veterans Day"},
+        {"date": "2029-11-12", "name": "Veterans Day (observed)"},
+        {"date": "2029-11-22", "name": "Thanksgiving Day"},
+        {"date": "2029-12-07", "name": "Constitution Day (observed)"},
+        {"date": "2029-12-08", "name": "Constitution Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

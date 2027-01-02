@@ -222,6 +222,11 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
   2029. Iran's days are written out year by year. Its year runs from March to March, so `{year}` cannot stand in the address.
 - A page can look empty to a program and open normally in a browser (the law on the site of the Iraqi cabinet). Try a browser once
   before writing that there is no official source.
+- The Australian register of legislation has an open interface with a name filter. It lists the yearly holiday notices of Christmas
+  Island and the Cocos Islands and works as an address in `pages`.
+- When a governor's site refuses programs, a small public body may repost the notices (the nursing board of the Northern Mariana
+  Islands), and a court may list the executive orders (Guam).
+- The federal offices of the United States can get one more day by executive order in December (December 24, 2026).
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).
