@@ -1,0 +1,58 @@
+{
+  "country": "CZ",
+  "name": "Czechia",
+  "authority": "Zákon č. 245/2000 Sb.",
+  "note": "State holidays and other holidays under the law. A holiday on a weekend is not moved.",
+  "next_year_by": null,
+  "recheck_days": null,
+  "years": {
+    "2026": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.zakonyprolidi.cz/cs/2000-245",
+        "https://www.ema.europa.eu/en/documents/other/european-union-member-state-public-holidays-recorded-ctis-year-2026_en.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-08", "name": "Victory Day"},
+        {"date": "2026-07-05", "name": "Saints Cyril and Methodius Day"},
+        {"date": "2026-07-06", "name": "Jan Hus Day"},
+        {"date": "2026-09-28", "name": "Czech Statehood Day"},
+        {"date": "2026-10-28", "name": "Independent Czechoslovak State Day"},
+        {"date": "2026-11-17", "name": "Struggle for Freedom and Democracy Day"},
+        {"date": "2026-12-24", "name": "Christmas Eve"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": []
+    },
+    "2027": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.zakonyprolidi.cz/cs/2000-245",
+        "https://www.ema.europa.eu/system/files/documents/other/european-union-member-state-public-holidays-recorded-ctis-2027_en.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-08", "name": "Victory Day"},
+        {"date": "2027-07-05", "name": "Saints Cyril and Methodius Day"},
+        {"date": "2027-07-06", "name": "Jan Hus Day"},
+        {"date": "2027-09-28", "name": "Czech Statehood Day"},
+        {"date": "2027-10-28", "name": "Independent Czechoslovak State Day"},
+        {"date": "2027-11-17", "name": "Struggle for Freedom and Democracy Day"},
+        {"date": "2027-12-24", "name": "Christmas Eve"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": []
+    }
+  }
+}

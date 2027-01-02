@@ -1,0 +1,52 @@
+{
+  "country": "BE",
+  "name": "Belgium",
+  "authority": "FOD Werkgelegenheid, Arbeid en Sociaal Overleg",
+  "note": "The ten legal holidays. A holiday on a Sunday or another usual day off is replaced by a day that each company chooses. Days of the communities and regions are not included.",
+  "next_year_by": null,
+  "recheck_days": null,
+  "years": {
+    "2026": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://werk.belgie.be/nl/themas/feestdagen-en-verloven/feestdagen",
+        "https://www.ema.europa.eu/en/documents/other/european-union-member-state-public-holidays-recorded-ctis-year-2026_en.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-07-21", "name": "National Day"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-11-11", "name": "Armistice Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": []
+    },
+    "2027": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://werk.belgie.be/nl/themas/feestdagen-en-verloven/feestdagen",
+        "https://www.ema.europa.eu/system/files/documents/other/european-union-member-state-public-holidays-recorded-ctis-2027_en.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-07-21", "name": "National Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-11-11", "name": "Armistice Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": []
+    }
+  }
+}

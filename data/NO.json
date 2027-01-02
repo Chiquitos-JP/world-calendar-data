@@ -1,0 +1,57 @@
+{
+  "country": "NO",
+  "name": "Norway",
+  "authority": "Lovdata (Helligdagsfredloven; Lov om 1. og 17. mai)",
+  "note": "Holidays under the two laws. A holiday on a weekend is not moved. In 2027 Constitution Day and Whit Monday fall on the same day.",
+  "next_year_by": null,
+  "recheck_days": null,
+  "years": {
+    "2026": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://lovdata.no/dokument/NL/lov/1995-02-24-12",
+        "https://lovdata.no/dokument/NL/lov/1947-04-26-1",
+        "https://www.ema.europa.eu/en/documents/other/european-union-member-state-public-holidays-recorded-ctis-year-2026_en.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-02", "name": "Maundy Thursday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-05", "name": "Easter Sunday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-17", "name": "Constitution Day"},
+        {"date": "2026-05-24", "name": "Whit Sunday"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": []
+    },
+    "2027": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://lovdata.no/dokument/NL/lov/1995-02-24-12",
+        "https://lovdata.no/dokument/NL/lov/1947-04-26-1",
+        "https://www.ema.europa.eu/system/files/documents/other/european-union-member-state-public-holidays-recorded-ctis-2027_en.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-25", "name": "Maundy Thursday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-28", "name": "Easter Sunday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-16", "name": "Whit Sunday"},
+        {"date": "2027-05-17", "name": "Constitution Day; Whit Monday"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": []
+    }
+  }
+}

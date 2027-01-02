@@ -1,0 +1,54 @@
+{
+  "country": "FI",
+  "name": "Finland",
+  "authority": "University of Helsinki Almanac Office",
+  "note": "Holidays that can fall on a weekday. Midsummer Eve and Christmas Eve are days off in most collective agreements, not by law. Holidays that always fall on a Saturday or Sunday are not included, such as Midsummer Day and All Saints Day.",
+  "next_year_by": null,
+  "recheck_days": null,
+  "years": {
+    "2026": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.helsinki.fi/fi/uutiset/kulttuuri/vuoteen-2026-mahtuu-yhdeksan-arkivapaapaivaa-maksimimaara-kymmenen",
+        "https://www.ema.europa.eu/en/documents/other/european-union-member-state-public-holidays-recorded-ctis-year-2026_en.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-06", "name": "Epiphany"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "May Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-06-19", "name": "Midsummer Eve"},
+        {"date": "2026-12-06", "name": "Independence Day"},
+        {"date": "2026-12-24", "name": "Christmas Eve"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": []
+    },
+    "2027": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.sttinfo.fi/tiedote/72486654/vuonna-2027-saadaan-kahdeksan-arkivapaapaivaa",
+        "https://www.ema.europa.eu/system/files/documents/other/european-union-member-state-public-holidays-recorded-ctis-2027_en.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-06", "name": "Epiphany"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "May Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-06-25", "name": "Midsummer Eve"},
+        {"date": "2027-12-06", "name": "Independence Day"},
+        {"date": "2027-12-24", "name": "Christmas Eve"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Second Day of Christmas"}
+      ],
+      "working_days": []
+    }
+  }
+}
