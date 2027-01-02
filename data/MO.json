@@ -1,0 +1,70 @@
+{
+  "country": "MO",
+  "name": "Macao",
+  "authority": "Macao SAR Government Portal (Public holidays)",
+  "note": "Public holidays. Compensatory rest days and half days, which are for public employees, are not included.",
+  "next_year_by": 7,
+  "recheck_days": null,
+  "years": {
+    "2026": {
+      "status": "official",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.mo/en/public-holidays/year-2026/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-17", "name": "Lunar New Year's Day"},
+        {"date": "2026-02-18", "name": "The second day of the Lunar New Year"},
+        {"date": "2026-02-19", "name": "The third day of the Lunar New Year"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-04", "name": "The Day before Easter"},
+        {"date": "2026-04-05", "name": "Cheng Ming Festival"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-24", "name": "The Buddha's Birthday"},
+        {"date": "2026-06-19", "name": "Tung Ng Festival"},
+        {"date": "2026-09-26", "name": "The Day following Chong Chao (Mid-Autumn) Festival"},
+        {"date": "2026-10-01", "name": "National Day"},
+        {"date": "2026-10-02", "name": "The Day following National Day"},
+        {"date": "2026-10-18", "name": "Chong Yeung Festival"},
+        {"date": "2026-11-02", "name": "All Souls' Day"},
+        {"date": "2026-12-08", "name": "Feast of Immaculate Conception"},
+        {"date": "2026-12-20", "name": "Macao S.A.R. Establishment Day"},
+        {"date": "2026-12-22", "name": "Winter Solstice"},
+        {"date": "2026-12-24", "name": "Christmas Eve"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": []
+    },
+    "2027": {
+      "status": "official",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.mo/en/public-holidays/year-2027/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-06", "name": "Lunar New Year's Day"},
+        {"date": "2027-02-07", "name": "The second day of the Lunar New Year"},
+        {"date": "2027-02-08", "name": "The third day of the Lunar New Year"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-27", "name": "The Day before Easter"},
+        {"date": "2027-04-05", "name": "Cheng Ming Festival"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-13", "name": "The Buddha's Birthday"},
+        {"date": "2027-06-09", "name": "Tung Ng Festival"},
+        {"date": "2027-09-16", "name": "The Day following Chong Chao (Mid-Autumn) Festival"},
+        {"date": "2027-10-01", "name": "National Day"},
+        {"date": "2027-10-02", "name": "The Day following National Day"},
+        {"date": "2027-10-08", "name": "Chong Yeung Festival"},
+        {"date": "2027-11-02", "name": "All Souls' Day"},
+        {"date": "2027-12-08", "name": "Feast of Immaculate Conception"},
+        {"date": "2027-12-20", "name": "Macao S.A.R. Establishment Day"},
+        {"date": "2027-12-22", "name": "Winter Solstice"},
+        {"date": "2027-12-24", "name": "Christmas Eve"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": []
+    }
+  }
+}
