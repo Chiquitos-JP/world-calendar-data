@@ -96,6 +96,31 @@
         {"date": "2028-10-29", "name": "Republic Day"}
       ],
       "working_days": []
+    },
+    "2029": {
+      "status": "official",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2429.pdf",
+        "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=194"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-14", "name": "Ramadan Feast"},
+        {"date": "2029-02-15", "name": "Ramadan Feast"},
+        {"date": "2029-02-16", "name": "Ramadan Feast"},
+        {"date": "2029-04-23", "name": "National Sovereignty and Children's Day"},
+        {"date": "2029-04-24", "name": "Sacrifice Feast"},
+        {"date": "2029-04-25", "name": "Sacrifice Feast"},
+        {"date": "2029-04-26", "name": "Sacrifice Feast"},
+        {"date": "2029-04-27", "name": "Sacrifice Feast"},
+        {"date": "2029-05-01", "name": "Labour and Solidarity Day"},
+        {"date": "2029-05-19", "name": "Commemoration of Atatürk, Youth and Sports Day"},
+        {"date": "2029-07-15", "name": "Democracy and National Unity Day"},
+        {"date": "2029-08-30", "name": "Victory Day"},
+        {"date": "2029-10-29", "name": "Republic Day"}
+      ],
+      "working_days": []
     }
   }
 }

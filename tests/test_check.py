@@ -230,8 +230,8 @@ class Fresh(unittest.TestCase):
         self.assertIn('2028: missing', check.stale('AA', country(), DAY(2027, 12, 1))[0])
 
     def test_a_year_too_far_ahead_is_reported(self):
-        self.assertEqual(check.stale('AA', country(), DAY(2026, 1, 4))[0][:8], 'AA 2026:')
-        self.assertIn('too far ahead', check.stale('AA', country(), DAY(2025, 1, 4))[0])
+        self.assertEqual([x for x in check.stale('AA', country(), DAY(2025, 1, 4)) if 'too far' in x], [])
+        self.assertIn('too far ahead', check.stale('AA', country(), DAY(2024, 12, 31))[0])
 
     def test_estimate_and_recheck(self):
         self.assertIn('estimate', check.stale('AA', country(status='estimated'), DAY(2027, 1, 4))[0])

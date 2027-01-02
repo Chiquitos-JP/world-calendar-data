@@ -30,7 +30,7 @@ Public holidays and working-day swaps, one file per country, each with its sourc
 - `rules`: the rule behind each day, where every day follows from the law
 - `watch`, `upkeep`: where to look, for what, and when. See [docs/updating.md](docs/updating.md)
 
-Countries and regions: AT, AU, BE, BR, CA, CN, CZ, DE, DK, ES, FI, FR, GB (England and Wales), HK, ID, IE, IN, IT, JP, KR, MO, MY, NL, NO, NZ, PH, PL, PT, SE, SG, TH, TR, TW, US, VN. Years: 2026 and 2027, and 2028 where it is published or follows from the law. Later years are not held; `outlook` says how far they are known.
+Countries and regions: AT, AU, BE, BR, CA, CN, CZ, DE, DK, ES, FI, FR, GB (England and Wales), HK, ID, IE, IN, IT, JP, KR, MO, MY, NL, NO, NZ, PH, PL, PT, SE, SG, TH, TR, TW, US, VN. Years: 2026 and 2027, and 2028 and 2029 where they are published or follow from the law. The files hold the years that the next two years fall in; `outlook` says how far they are known.
 
 Countries are independent of each other: if one stops, the rest keep working. See [docs/rules.md](docs/rules.md).
 

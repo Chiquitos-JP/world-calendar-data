@@ -40,6 +40,7 @@ ISSUE = {'weak_source', 'source_not_opened', 'missing_day', 'may_change', 'no_sh
          'address_changes'}
 LEFT_OUT = {'regional', 'half_day', 'public_employees', 'optional', 'collective_leave', 'weekend_only', 'observed',
             'sector'}
+YEARS_AHEAD = 2  # the files hold the years that the next two years fall in (docs/rules.md, rule 12)
 YEAR_KEYS = {'status', 'checked_on', 'sources', 'holidays', 'working_days'}
 
 
@@ -150,7 +151,7 @@ def stale(code, c, today):
     if c['next_year_by'] and today.month > c['next_year_by']:
         due.append(today.year + 1)
     out = [f'{code} {year}: too far ahead, take it out (docs/rules.md, rule 12)' for year in c['years']
-           if int(year) > today.year + 1]
+           if int(year) > today.year + YEARS_AHEAD]
     for year in due:
         y = c['years'].get(str(year))
         where = f"{code} {year}: "

@@ -39,8 +39,8 @@ Every Monday `watch.yml` runs `--fresh` and keeps one issue per country that nee
   - `some`: fixed dates only. Wait for the yearly announcement
 - `outlook.waits_for`: what nobody can know before the announcement
 
-The further ahead, the more can change: laws change, and one-off days are declared. The files hold this year and the next
-(rule 12); look up later years only when you need them.
+The further ahead, the more can change: laws change, and one-off days are declared. The files hold the years that the
+next two years fall in (rule 12); look up later years only when you need them.
 
 ## Drafting a year from the law
 
