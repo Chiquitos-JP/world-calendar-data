@@ -2,34 +2,29 @@
   "country": "EC",
   "name": "Ecuador",
   "authority": "Código del Trabajo, artículo 65 (reforma: Registro Oficial, Suplemento 906, 20 de diciembre de 2016); decretos ejecutivos",
-  "note": "The law moves a holiday on a Tuesday to Monday, on a Wednesday or Thursday to Friday, on a Saturday to Friday, and on a Sunday to Monday. New Year, Christmas and Carnival stay. Two holidays in a row have rules of their own (November 2 and 3). Dates here are the days off. The president often adds a day off for everyone by decree: four in 2026.",
+  "note": "The law moves a holiday on a Tuesday to Monday, on a Wednesday or Thursday to Friday, on a Saturday to Friday, and on a Sunday to Monday. New Year, Christmas and Carnival stay, also on a weekend (the government calendar for 2025 to 2030 says so). Two holidays in a row have rules of their own (November 2 and 3). Dates here are the days off. The president often adds a day off for everyone by decree: four in 2026.",
   "next_year_by": null,
   "recheck_days": 60,
   "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
   "watch": [
-    {"when": "always", "months": [], "where": "https://boletincontable.com/?s=feriado", "what": "Decrees that suspend work on one more day; the last one of 2026 came on the evening before"},
-    {"when": "yearly", "months": [9, 10, 11, 12, 1], "where": "https://www.turismo.gob.ec/", "what": "The calendar of the Vice Ministry of Tourism and the yearly decree with the schedule (the site did not answer in January 2027: look in the press too)"}
+    {"when": "always", "months": [], "where": "https://www.registroficial.gob.ec/?s=suspende+la+jornada+de+trabajo", "what": "Decrees that suspend work on one more day, in the official gazette; the last one of 2026 came on the evening before"},
+    {"when": "yearly", "months": [11, 12, 1], "where": "https://www.produccion.gob.ec/", "what": "A new calendar of national holidays from the ministry in charge of tourism"}
   ],
   "pages": [
-    {"url": "https://boletincontable.com/?s=feriado", "find": "(?i)feriado.*20[2-9][0-9]|decreto", "may_be_empty": false}
+    {"url": "https://www.registroficial.gob.ec/?s=suspende+la+jornada+de+trabajo", "find": "(?i)suspende[nr]? la jornada de trabajo en", "may_be_empty": false}
   ],
   "publishers": {
-    "files.eluniverso.com": {"name": "El Universo (copy of the Registro Oficial)", "type": "law_copy"},
-    "www.expreso.ec": {"name": "Expreso", "type": "news"},
-    "www.lexis.com.ec": {"name": "Lexis, legal publisher", "type": "law_copy"},
-    "procuraduria.utpl.edu.ec": {"name": "UTPL (copy of the Registro Oficial)", "type": "law_copy"},
-    "www.primicias.ec": {"name": "Primicias (copy of the decree)", "type": "law_copy"},
-    "boletincontable.com": {"name": "Boletín Contable", "type": "news"}
+    "www.produccion.gob.ec": {"name": "Ministry in charge of production and tourism", "type": "government"},
+    "www.asambleanacional.gob.ec": {"name": "Asamblea Nacional (Registro Oficial, Suplemento 906)", "type": "law"},
+    "esacc.corteconstitucional.gob.ec": {"name": "Registro Oficial, official gazette", "type": "law"}
   },
   "issues": [
-    {"kind": "weak_source", "text": "The sites of the ministries did not answer. The calendar of the Vice Ministry of Tourism for 2026 to 2030 was read in the press; it gives the same days off as the law.", "look_again": null},
-    {"kind": "may_change", "text": "Christmas 2027 and New Year 2028 fall on a Saturday. The calendar of the Vice Ministry leaves them there; the sentence of the law on Saturdays does not name them as an exception. A decree may settle it.", "look_again": "2027-12-01"},
-    {"kind": "may_change", "text": "No decree with the schedule of 2027 was found. It may add days that join a holiday to a weekend.", "look_again": "2027-02-01"}
+    {"kind": "may_change", "text": "No decree for 2027 was found. The president may add days that join a holiday to a weekend.", "look_again": "2027-02-01"}
   ],
   "not_included": [
     {"kind": "regional", "text": "Holidays of provinces and cities, such as December 6 in Quito and July 25 in Guayaquil"}
   ],
-  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The yearly decree with the schedule, and days added by decree"},
+  "outlook": {"announced_through": 2029, "by_rule": "most", "waits_for": "Days added by decree"},
   "rules": [],
   "years": {
     "2026": {
@@ -37,12 +32,12 @@
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
-        "https://www.expreso.ec/actualidad/calendario-de-feriados-en-ecuador-fechas-y-dias-de-descanso-hasta-el-2030-255534.html",
-        "https://files.eluniverso.com/archivos/2017/05/ro-sup-906-ref-serv-pub-cod-tra-20-12-2016.pdf",
-        "https://www.lexis.com.ec/noticias/gobierno-suspende-jornada-laboral-del-2-de-enero-de-2026-para-fomentar-el-turismo-interno",
-        "https://procuraduria.utpl.edu.ec/NormativaExterna/DECRETO%20No.%20354.pdf",
-        "https://www.primicias.ec/uploads/files/2026/06/25/Decreto_Ejecutivo_No._431.pdf",
-        "https://boletincontable.com/2026/09/23/feriado-20-de-noviembre-2026-presidente-noboa-emite-el-decreto-507/"
+        "https://www.produccion.gob.ec/wp-content/uploads/2026/11/Calendario-feriados-nacionales-2025-2030-1.pdf",
+        "https://www.asambleanacional.gob.ec/es/system/files/ro-sup-906-ref-serv-pub-cod-tra-20-12-2016.pdf",
+        "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYjk5ZGQ3ODUtNWNkYS00YmIzLTg5Y2MtMmNhMmU0MGM4YjIxLnBkZiJ9",
+        "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiODZiYzA5NzktZDI4MC00YWFlLTg4NTktMzk2ZDdjMWUxMjk4LnBkZiJ9",
+        "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMmRkZGY4NzItNTRhZi00MTFkLTkxYmMtNTZhMzI1NmY2OTdjLnBkZiJ9",
+        "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZDZlNzE1YzgtODBmNy00ODgwLWI2MzktZmY0NTFmZGY3YWRmLnBkZiJ9"
       ],
       "holidays": [
         {"date": "2026-01-01", "name": "New Year's Day"},
@@ -67,11 +62,11 @@
     },
     "2027": {
       "status": "official",
-      "state": "provisional",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
-        "https://www.expreso.ec/actualidad/calendario-de-feriados-en-ecuador-fechas-y-dias-de-descanso-hasta-el-2030-255534.html",
-        "https://files.eluniverso.com/archivos/2017/05/ro-sup-906-ref-serv-pub-cod-tra-20-12-2016.pdf"
+        "https://www.produccion.gob.ec/wp-content/uploads/2026/11/Calendario-feriados-nacionales-2025-2030-1.pdf",
+        "https://www.asambleanacional.gob.ec/es/system/files/ro-sup-906-ref-serv-pub-cod-tra-20-12-2016.pdf"
       ],
       "holidays": [
         {"date": "2027-01-01", "name": "New Year's Day"},
@@ -87,18 +82,16 @@
         {"date": "2027-12-25", "name": "Christmas Day"}
       ],
       "working_days": [],
-      "may_move": [
-        {"date": "2027-12-25", "name": "Christmas Day"}
-      ],
+      "may_move": [],
       "pending": []
     },
     "2028": {
-      "status": "computed",
-      "state": "provisional",
+      "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
-        "https://files.eluniverso.com/archivos/2017/05/ro-sup-906-ref-serv-pub-cod-tra-20-12-2016.pdf",
-        "https://www.expreso.ec/actualidad/calendario-de-feriados-en-ecuador-fechas-y-dias-de-descanso-hasta-el-2030-255534.html"
+        "https://www.produccion.gob.ec/wp-content/uploads/2026/11/Calendario-feriados-nacionales-2025-2030-1.pdf",
+        "https://www.asambleanacional.gob.ec/es/system/files/ro-sup-906-ref-serv-pub-cod-tra-20-12-2016.pdf"
       ],
       "holidays": [
         {"date": "2028-01-01", "name": "New Year's Day"},
@@ -114,18 +107,16 @@
         {"date": "2028-12-25", "name": "Christmas Day"}
       ],
       "working_days": [],
-      "may_move": [
-        {"date": "2028-01-01", "name": "New Year's Day"}
-      ],
+      "may_move": [],
       "pending": []
     },
     "2029": {
-      "status": "computed",
-      "state": "provisional",
+      "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
-        "https://files.eluniverso.com/archivos/2017/05/ro-sup-906-ref-serv-pub-cod-tra-20-12-2016.pdf",
-        "https://www.expreso.ec/actualidad/calendario-de-feriados-en-ecuador-fechas-y-dias-de-descanso-hasta-el-2030-255534.html"
+        "https://www.produccion.gob.ec/wp-content/uploads/2026/11/Calendario-feriados-nacionales-2025-2030-1.pdf",
+        "https://www.asambleanacional.gob.ec/es/system/files/ro-sup-906-ref-serv-pub-cod-tra-20-12-2016.pdf"
       ],
       "holidays": [
         {"date": "2029-01-01", "name": "New Year's Day"},
