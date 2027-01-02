@@ -1,0 +1,139 @@
+{
+  "country": "ZA",
+  "name": "South Africa",
+  "authority": "Public Holidays Act, 1994 (Act No. 36 of 1994)",
+  "note": "Public holidays under the act. When one falls on a Sunday, the Monday after it is a holiday too. One that falls on a Saturday is not moved.",
+  "next_year_by": 12,
+  "recheck_days": 120,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [1, 12], "where": "https://www.gov.za/about-sa/public-holidays", "what": "The list of the year after next"},
+    {"when": "always", "months": [], "where": "https://www.sanews.gov.za/", "what": "Days that the President declares under section 2A, such as election days"}
+  ],
+  "pages": [
+    {"url": "https://www.gov.za/about-sa/public-holidays", "find": "^20\\d\\d$|^\\d+ [A-Z][a-z]+ ?: ", "may_be_empty": false},
+    {"url": "https://www.sanews.gov.za/south-africa", "find": "public holiday", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.gov.za": {"name": "South African Government", "type": "government"},
+    "www.sanews.gov.za": {"name": "South African Government News Agency", "type": "government"}
+  },
+  "issues": [
+    {"kind": "missing_day", "text": "2027: the list on the site of the government leaves out December 27. December 26 is a Sunday, so section 2 of the act makes that Monday a holiday.", "look_again": null},
+    {"kind": "may_change", "text": "2029: a general election is due, and its day is usually declared a holiday.", "look_again": "2029-01-15"}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "Days that the President declares, such as election days"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.za/about-sa/public-holidays",
+        "https://www.gov.za/sites/default/files/gcis_document/201409/act36of1994.pdf",
+        "https://www.sanews.gov.za/node/84344"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-21", "name": "Human Rights Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Family Day"},
+        {"date": "2026-04-27", "name": "Freedom Day"},
+        {"date": "2026-05-01", "name": "Workers' Day"},
+        {"date": "2026-06-16", "name": "Youth Day"},
+        {"date": "2026-08-09", "name": "National Women's Day"},
+        {"date": "2026-08-10", "name": "National Women's Day Holiday"},
+        {"date": "2026-09-24", "name": "Heritage Day"},
+        {"date": "2026-11-04", "name": "Local Government Election Day"},
+        {"date": "2026-12-16", "name": "Day of Reconciliation"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Day of Goodwill"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.za/about-sa/public-holidays",
+        "https://www.gov.za/sites/default/files/gcis_document/201409/act36of1994.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-21", "name": "Human Rights Day"},
+        {"date": "2027-03-22", "name": "Human Rights Day Holiday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Family Day"},
+        {"date": "2027-04-27", "name": "Freedom Day"},
+        {"date": "2027-05-01", "name": "Workers' Day"},
+        {"date": "2027-06-16", "name": "Youth Day"},
+        {"date": "2027-08-09", "name": "National Women's Day"},
+        {"date": "2027-09-24", "name": "Heritage Day"},
+        {"date": "2027-12-16", "name": "Day of Reconciliation"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Day of Goodwill"},
+        {"date": "2027-12-27", "name": "Day of Goodwill Holiday"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.za/sites/default/files/gcis_document/201409/act36of1994.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-21", "name": "Human Rights Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Family Day"},
+        {"date": "2028-04-27", "name": "Freedom Day"},
+        {"date": "2028-05-01", "name": "Workers' Day"},
+        {"date": "2028-06-16", "name": "Youth Day"},
+        {"date": "2028-08-09", "name": "National Women's Day"},
+        {"date": "2028-09-24", "name": "Heritage Day"},
+        {"date": "2028-09-25", "name": "Heritage Day Holiday"},
+        {"date": "2028-12-16", "name": "Day of Reconciliation"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Day of Goodwill"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.za/sites/default/files/gcis_document/201409/act36of1994.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-21", "name": "Human Rights Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Family Day"},
+        {"date": "2029-04-27", "name": "Freedom Day"},
+        {"date": "2029-05-01", "name": "Workers' Day"},
+        {"date": "2029-06-16", "name": "Youth Day"},
+        {"date": "2029-08-09", "name": "National Women's Day"},
+        {"date": "2029-09-24", "name": "Heritage Day"},
+        {"date": "2029-12-16", "name": "Day of Reconciliation"},
+        {"date": "2029-12-17", "name": "Day of Reconciliation Holiday"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Day of Goodwill"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

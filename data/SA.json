@@ -1,0 +1,150 @@
+{
+  "country": "SA",
+  "name": "Saudi Arabia",
+  "authority": "اللائحة التنفيذية لنظام العمل، المادة 24",
+  "note": "Holidays of the private and non-profit sectors under article 24 of the regulation. Eid al-Fitr is four days from the day after 29 Ramadan in the Umm al-Qura calendar, whatever day the moon is seen. Eid al-Adha is four days from the Day of Arafah, which follows the sighting of the moon. Weekends are Friday and Saturday: a holiday on one gives each employee another day off, before or after, so no fixed date is listed.",
+  "next_year_by": null,
+  "recheck_days": 90,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [1], "where": "https://www.sama.gov.sa/en-us/Supervision/pages/holidayschedules.aspx", "what": "Holidays of banks for the coming years"},
+    {"when": "before_event", "months": [2, 3, 4, 5, 9], "where": "https://saudigazette.com.sa/", "what": "Notice of each holiday by the Ministry of Human Resources, one to two weeks before it"}
+  ],
+  "pages": [
+    {"url": "https://www.sama.gov.sa/en-us/Supervision/pages/holidayschedules.aspx", "find": "^14\\d\\dH|^(Starts|Ends) on|^If the National Day", "may_be_empty": false}
+  ],
+  "publishers": {
+    "saudigazette.com.sa": {"name": "Saudi Gazette", "type": "news"},
+    "www.hrsd.gov.sa": {"name": "Ministry of Human Resources and Social Development", "type": "law"},
+    "www.khaleejtimes.com": {"name": "Khaleej Times", "type": "news"},
+    "www.sama.gov.sa": {"name": "Saudi Central Bank", "type": "public_body"},
+    "www.siasat.com": {"name": "The Siasat Daily", "type": "news"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "2026: the ministry gives its notices on a social network, so each was read in the press. All agree with the regulation, which was read on the site of the ministry.", "look_again": null},
+    {"kind": "may_change", "text": "2027: Eid al-Adha may move by a day when the moon is sighted.", "look_again": "2027-05-08"}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "Longer Eid holidays of government offices and schools, and the days they get in place of a weekend"},
+    {"kind": "sector", "text": "Banks close on other days around the two Eids, and get a Thursday or Sunday for a national holiday on a weekend"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The sighting of the moon for Eid al-Adha"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.hrsd.gov.sa/sites/default/files/2025-04/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9%20%D9%84%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7.pdf",
+        "https://www.sama.gov.sa/en-us/Supervision/pages/holidayschedules.aspx",
+        "https://www.siasat.com/saudi-arabia-announces-founding-day-holiday-for-private-non-profit-sectors-3358775/",
+        "https://saudigazette.com.sa/article/659444",
+        "https://www.khaleejtimes.com/world/gulf/eid-al-adha-2026-holidays-announced-in-these-gulf-nations",
+        "https://saudigazette.com.sa/article/664443"
+      ],
+      "holidays": [
+        {"date": "2026-02-22", "name": "Founding Day"},
+        {"date": "2026-03-19", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday"},
+        {"date": "2026-05-26", "name": "Day of Arafah"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-05-29", "name": "Eid al-Adha Holiday"},
+        {"date": "2026-09-23", "name": "National Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.hrsd.gov.sa/sites/default/files/2025-04/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9%20%D9%84%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7.pdf",
+        "https://www.sama.gov.sa/en-us/Supervision/pages/holidayschedules.aspx"
+      ],
+      "holidays": [
+        {"date": "2027-02-22", "name": "Founding Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-03-12", "name": "Eid al-Fitr Holiday"},
+        {"date": "2027-05-15", "name": "Day of Arafah"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday"},
+        {"date": "2027-09-23", "name": "National Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-05-15", "name": "Day of Arafah"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.hrsd.gov.sa/sites/default/files/2025-04/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9%20%D9%84%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7.pdf",
+        "https://www.sama.gov.sa/en-us/Supervision/pages/holidayschedules.aspx"
+      ],
+      "holidays": [
+        {"date": "2028-02-22", "name": "Founding Day"},
+        {"date": "2028-02-26", "name": "Eid al-Fitr Holiday"},
+        {"date": "2028-02-27", "name": "Eid al-Fitr Holiday"},
+        {"date": "2028-02-28", "name": "Eid al-Fitr Holiday"},
+        {"date": "2028-02-29", "name": "Eid al-Fitr Holiday"},
+        {"date": "2028-05-04", "name": "Day of Arafah"},
+        {"date": "2028-05-05", "name": "Eid al-Adha"},
+        {"date": "2028-05-06", "name": "Eid al-Adha Holiday"},
+        {"date": "2028-05-07", "name": "Eid al-Adha Holiday"},
+        {"date": "2028-09-23", "name": "National Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-05-04", "name": "Day of Arafah"},
+        {"date": "2028-05-05", "name": "Eid al-Adha"},
+        {"date": "2028-05-06", "name": "Eid al-Adha Holiday"},
+        {"date": "2028-05-07", "name": "Eid al-Adha Holiday"}
+      ],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.hrsd.gov.sa/sites/default/files/2025-04/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9%20%D9%84%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%88%D9%85%D9%84%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7.pdf",
+        "https://www.sama.gov.sa/en-us/Supervision/pages/holidayschedules.aspx"
+      ],
+      "holidays": [
+        {"date": "2029-02-14", "name": "Eid al-Fitr Holiday"},
+        {"date": "2029-02-15", "name": "Eid al-Fitr Holiday"},
+        {"date": "2029-02-16", "name": "Eid al-Fitr Holiday"},
+        {"date": "2029-02-17", "name": "Eid al-Fitr Holiday"},
+        {"date": "2029-02-22", "name": "Founding Day"},
+        {"date": "2029-04-23", "name": "Day of Arafah"},
+        {"date": "2029-04-24", "name": "Eid al-Adha"},
+        {"date": "2029-04-25", "name": "Eid al-Adha Holiday"},
+        {"date": "2029-04-26", "name": "Eid al-Adha Holiday"},
+        {"date": "2029-09-23", "name": "National Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-04-23", "name": "Day of Arafah"},
+        {"date": "2029-04-24", "name": "Eid al-Adha"},
+        {"date": "2029-04-25", "name": "Eid al-Adha Holiday"},
+        {"date": "2029-04-26", "name": "Eid al-Adha Holiday"}
+      ],
+      "pending": []
+    }
+  }
+}
