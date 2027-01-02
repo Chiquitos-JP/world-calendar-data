@@ -1,0 +1,56 @@
+{
+  "country": "PT",
+  "name": "Portugal",
+  "authority": "Código do Trabalho, artigo 234.º",
+  "note": "Mandatory holidays under the labour code. Carnival Tuesday and municipal holidays are optional and not included.",
+  "next_year_by": null,
+  "recheck_days": null,
+  "years": {
+    "2026": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=1047A0234&nid=1047&tabela=leis"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-05", "name": "Easter Sunday"},
+        {"date": "2026-04-25", "name": "Freedom Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-06-04", "name": "Corpus Christi"},
+        {"date": "2026-06-10", "name": "Portugal Day"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-10-05", "name": "Republic Day"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-12-01", "name": "Restoration of Independence"},
+        {"date": "2026-12-08", "name": "Immaculate Conception"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": []
+    },
+    "2027": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=1047A0234&nid=1047&tabela=leis"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-28", "name": "Easter Sunday"},
+        {"date": "2027-04-25", "name": "Freedom Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-27", "name": "Corpus Christi"},
+        {"date": "2027-06-10", "name": "Portugal Day"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-10-05", "name": "Republic Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-01", "name": "Restoration of Independence"},
+        {"date": "2027-12-08", "name": "Immaculate Conception"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": []
+    }
+  }
+}

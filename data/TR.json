@@ -1,0 +1,59 @@
+{
+  "country": "TR",
+  "name": "Türkiye",
+  "authority": "2429 sayılı Kanun・Diyanet İşleri Başkanlığı",
+  "note": "Full days only. The afternoons before Ramadan Feast, Sacrifice Feast and Republic Day are also holidays by law but are not included. Extra leave for public employees is not included.",
+  "next_year_by": null,
+  "recheck_days": null,
+  "years": {
+    "2026": {
+      "status": "official",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2429.pdf",
+        "https://vakithesaplama.diyanet.gov.tr/dinigunler.php?yil=2026"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-20", "name": "Ramadan Feast"},
+        {"date": "2026-03-21", "name": "Ramadan Feast"},
+        {"date": "2026-03-22", "name": "Ramadan Feast"},
+        {"date": "2026-04-23", "name": "National Sovereignty and Children's Day"},
+        {"date": "2026-05-01", "name": "Labour and Solidarity Day"},
+        {"date": "2026-05-19", "name": "Commemoration of Atatürk, Youth and Sports Day"},
+        {"date": "2026-05-27", "name": "Sacrifice Feast"},
+        {"date": "2026-05-28", "name": "Sacrifice Feast"},
+        {"date": "2026-05-29", "name": "Sacrifice Feast"},
+        {"date": "2026-05-30", "name": "Sacrifice Feast"},
+        {"date": "2026-07-15", "name": "Democracy and National Unity Day"},
+        {"date": "2026-08-30", "name": "Victory Day"},
+        {"date": "2026-10-29", "name": "Republic Day"}
+      ],
+      "working_days": []
+    },
+    "2027": {
+      "status": "official",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2429.pdf",
+        "https://ogm.meb.gov.tr/meb_iys_dosyalar/2026_10/6adf124463704466145949_6a685726ce555039621132_2026-2027_E%C4%9Fitim-%C3%96%C4%9Fretim_Y%C4%B1l%C4%B1_%C3%87al%C4%B1%C5%9Fma_Takvimi.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-09", "name": "Ramadan Feast"},
+        {"date": "2027-03-10", "name": "Ramadan Feast"},
+        {"date": "2027-03-11", "name": "Ramadan Feast"},
+        {"date": "2027-04-23", "name": "National Sovereignty and Children's Day"},
+        {"date": "2027-05-01", "name": "Labour and Solidarity Day"},
+        {"date": "2027-05-16", "name": "Sacrifice Feast"},
+        {"date": "2027-05-17", "name": "Sacrifice Feast"},
+        {"date": "2027-05-18", "name": "Sacrifice Feast"},
+        {"date": "2027-05-19", "name": "Sacrifice Feast; Commemoration of Atatürk, Youth and Sports Day"},
+        {"date": "2027-07-15", "name": "Democracy and National Unity Day"},
+        {"date": "2027-08-30", "name": "Victory Day"},
+        {"date": "2027-10-29", "name": "Republic Day"}
+      ],
+      "working_days": []
+    }
+  }
+}

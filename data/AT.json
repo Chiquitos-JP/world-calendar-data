@@ -1,0 +1,58 @@
+{
+  "country": "AT",
+  "name": "Austria",
+  "authority": "Arbeitsruhegesetz § 7",
+  "note": "Holidays for the whole country under the law on rest periods. A holiday on a weekend is not moved.",
+  "next_year_by": null,
+  "recheck_days": null,
+  "years": {
+    "2026": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.jusline.at/gesetz/arg/paragraf/7",
+        "https://www.wko.at/oe/arbeitszeit/arbeiten-feiertage"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-06", "name": "Epiphany"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "National Holiday (May 1)"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-06-04", "name": "Corpus Christi"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-10-26", "name": "National Day"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-12-08", "name": "Immaculate Conception"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "St. Stephen's Day"}
+      ],
+      "working_days": []
+    },
+    "2027": {
+      "status": "computed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.jusline.at/gesetz/arg/paragraf/7",
+        "https://www.wien.gv.at/amtshelfer/feiertage/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-06", "name": "Epiphany"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "National Holiday (May 1)"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-05-27", "name": "Corpus Christi"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-10-26", "name": "National Day"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-08", "name": "Immaculate Conception"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "St. Stephen's Day"}
+      ],
+      "working_days": []
+    }
+  }
+}
