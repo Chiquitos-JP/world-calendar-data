@@ -37,6 +37,8 @@ has never seen. A person compares the dates, corrects the file if needed and clo
 - `find`: a regular expression, in the language of the page. Only lines that match count, so keep menus and dates of the day out
 - `may_be_empty`: true for news and for a page that is not there yet. Otherwise a page without a matching line counts as
   unreadable, and is reported after four weeks
+- `links` (only when needed, always true): adds the address behind a link to its line. Use it where every notice has the same
+  title, so that a new one is still seen as new
 
 What it does not see: a line that only disappears, text in a PDF or drawn by a script, and news that came and went
 between two Mondays. The lines seen so far are kept as an artifact of the last run, for 90 days. If the weekly run
@@ -174,6 +176,12 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
 - A day that needs a new proclamation each year goes to `pending` with its usual date in `expected`, also when the pattern looks
   stable (Antigua's day of prayer, Good Friday in Cuba). `may_move` is for days that are certain to come.
 - Do not write a year into an address in `pages`: use `{year}` and `{next_year}`, or the watch stays on an old list for ever.
+- A law can be replaced in the first days of a year (Burkina Faso, January 9, 2026). Check the holidays before that day against
+  the old law and the rest of the year against the new one.
+- When the site of a ministry is down or needs a browser, look for the state newspaper or news agency. Le Sahel (Niger) prints
+  every notice and AMI (Mauritania) reports the decrees.
+- For an election, check whether earlier election days were made a holiday. If they were and no notice is found for this one,
+  write a `missing_day` issue and do not list the day.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).

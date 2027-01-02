@@ -1,0 +1,135 @@
+{
+  "country": "MR",
+  "name": "Mauritania",
+  "authority": "Loi n° 92-018 du 7 décembre 1992 fixant les fêtes légales; the presidency (decrees)",
+  "note": "Holidays stay on their date and are not replaced on a weekend. The president often adds the days between a holiday and the weekend by a decree one or two days before. The national moon commission names the Islamic days.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8, 11, 12], "where": "https://www.ami.mr/", "what": "The news of a decree of the presidency (jour férié chômé et payé), and what the moon commission says"}
+  ],
+  "pages": [
+    {"url": "https://www.ami.mr/", "find": "عطلة|الأهلة", "may_be_empty": true}
+  ],
+  "publishers": {
+    "ami.mr": {"name": "Agence Mauritanienne d'Information (state news agency)", "type": "public_body"},
+    "egazat.com": {"name": "Egazat (quotes the law and the notices)", "type": "other"},
+    "elhadeth.mr": {"name": "Elhadeth", "type": "news"},
+    "rahhal.wego.com": {"name": "Wego travel blog (quotes the labour texts)", "type": "other"},
+    "www.ami.mr": {"name": "Agence Mauritanienne d'Information (state news agency)", "type": "public_body"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The law is on the site of the ministry of public service, which did not answer (error 500). Its list was read as quoted by two other sites.", "look_again": null},
+    {"kind": "may_change", "text": "Extra days by decree are common: in 2026 on January 2 and on May 28 and 29. They are not foreseen for later years.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "December 25, for workers under the general collective agreement"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://ami.mr/fr/archives/286627",
+        "https://ami.mr/fr/archives/291592",
+        "https://ami.mr/fr/archives/296004",
+        "https://www.ami.mr/archives/261781",
+        "https://elhadeth.mr/node/33552",
+        "https://egazat.com/en/country/mr/2026.html"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday (one time only)"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-25", "name": "Africa Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday (2nd day, by decree)"},
+        {"date": "2026-05-29", "name": "Eid al-Adha Holiday (3rd day, by decree)"},
+        {"date": "2026-06-17", "name": "Islamic New Year"},
+        {"date": "2026-08-26", "name": "Prophet's Birthday"},
+        {"date": "2026-11-28", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://egazat.com/en/country/mr/2026.html",
+        "https://rahhal.wego.com/blog/%D8%A7%D9%84%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7-2027/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-25", "name": "Africa Day"},
+        {"date": "2027-06-07", "name": "Islamic New Year"},
+        {"date": "2027-08-15", "name": "Prophet's Birthday"},
+        {"date": "2027-11-28", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-06-07", "name": "Islamic New Year"},
+        {"date": "2027-08-15", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://egazat.com/en/country/mr/2026.html",
+        "https://rahhal.wego.com/blog/%D8%A7%D9%84%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7-2027/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Africa Day"},
+        {"date": "2028-11-28", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Islamic New Year", "expected": "2028-05-26"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-04"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://egazat.com/en/country/mr/2026.html",
+        "https://rahhal.wego.com/blog/%D8%A7%D9%84%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7-2027/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-25", "name": "Africa Day"},
+        {"date": "2029-11-28", "name": "Independence Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Islamic New Year", "expected": "2029-05-15"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-25"}
+      ]
+    }
+  }
+}
