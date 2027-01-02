@@ -1,0 +1,134 @@
+{
+  "country": "BB",
+  "name": "Barbados",
+  "authority": "Public Holidays Act (Cap. 352), First Schedule; Labour Department (yearly list)",
+  "note": "A holiday on a Sunday moves to the next Monday. When August 1 is a Sunday or a Monday, Emancipation Day moves to the Tuesday, because Kadooment Day is the first Monday in August. Holidays on a Saturday stay.",
+  "next_year_by": 1,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [10, 11, 12, 1, 4], "where": "https://labour.gov.bb/?s=public+holidays", "what": "The list \"Public Holidays for the Year\""}
+  ],
+  "pages": [
+    {"url": "https://labour.gov.bb/?s=public+holidays", "find": "(?i)public holidays", "may_be_empty": false}
+  ],
+  "publishers": {
+    "barbadosparliament-laws.com": {"name": "Parliament of Barbados", "type": "law"},
+    "labour.gov.bb": {"name": "Labour Department", "type": "government"},
+    "www.greaterbelize.com": {"name": "Greater Belize Media", "type": "news"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "The list for 2027 was not found yet. The dates follow from the act and agree with the official list for 2021, a year with the same weekdays. Some calendars wrongly keep Emancipation Day 2027 on Sunday, August 1.", "look_again": "2027-02-01"}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2026, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://labour.gov.bb/wp-content/uploads/2026/04/Public-Holidays-for-the-Year-2026.pdf",
+        "https://barbadosparliament-laws.com/uploads/Barbados-cs/Public_Holidays.pdf",
+        "https://www.greaterbelize.com/holiday-declared-in-barbados-after-election-marked-by-low-turnout/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-21", "name": "Errol Barrow Day"},
+        {"date": "2026-02-13", "name": "Holiday after the general election (one time only)"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-28", "name": "National Heroes Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-08-01", "name": "Emancipation Day"},
+        {"date": "2026-08-03", "name": "Kadooment Day"},
+        {"date": "2026-11-30", "name": "Independence Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://barbadosparliament-laws.com/uploads/Barbados-cs/Public_Holidays.pdf",
+        "https://labour.gov.bb/wp-content/uploads/2020/04/Public-Holidays-for-the-Year-2021.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-21", "name": "Errol Barrow Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-28", "name": "National Heroes Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-08-02", "name": "Kadooment Day"},
+        {"date": "2027-08-03", "name": "Emancipation Day"},
+        {"date": "2027-11-30", "name": "Independence Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-27", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://barbadosparliament-laws.com/uploads/Barbados-cs/Public_Holidays.pdf",
+        "https://labour.gov.bb/wp-content/uploads/2020/04/Public-Holidays-for-the-Year-2021.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-21", "name": "Errol Barrow Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-04-28", "name": "National Heroes Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-08-01", "name": "Emancipation Day"},
+        {"date": "2028-08-07", "name": "Kadooment Day"},
+        {"date": "2028-11-30", "name": "Independence Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://barbadosparliament-laws.com/uploads/Barbados-cs/Public_Holidays.pdf",
+        "https://labour.gov.bb/wp-content/uploads/2020/04/Public-Holidays-for-the-Year-2021.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-22", "name": "Errol Barrow Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-28", "name": "National Heroes Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-08-01", "name": "Emancipation Day"},
+        {"date": "2029-08-06", "name": "Kadooment Day"},
+        {"date": "2029-11-30", "name": "Independence Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

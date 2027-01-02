@@ -1,0 +1,129 @@
+{
+  "country": "JM",
+  "name": "Jamaica",
+  "authority": "Holidays (Public General) Act, Schedule; Ministry of Labour and Social Security",
+  "note": "New Year's Day, Emancipation Day and Independence Day move to Monday when they fall on a Sunday. Labour Day also moves from a Saturday. Other holidays on a Saturday stay. When Christmas Day is a Sunday, December 26 and 27 are holidays.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [12], "where": "https://jis.gov.jm/", "what": "What the Ministry of Labour says about Christmas and Boxing Day"},
+    {"when": "yearly", "months": [1, 12], "where": "https://www.jamaicaobserver.com/tag/public-holiday/", "what": "New or moved holidays"}
+  ],
+  "pages": [
+    {"url": "https://www.jamaicaobserver.com/tag/public-holiday/", "find": "(?i)public holiday", "may_be_empty": true}
+  ],
+  "publishers": {
+    "laws.moj.gov.jm": {"name": "Ministry of Justice of Jamaica", "type": "law"},
+    "jis.gov.jm": {"name": "Jamaica Information Service", "type": "government"},
+    "www.jamaicaobserver.com": {"name": "Jamaica Observer", "type": "news"},
+    "jamaicaobserver.com": {"name": "Jamaica Observer", "type": "news"},
+    "www.officeholidays.com": {"name": "Office Holidays", "type": "other"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "In 2027 Boxing Day is a Sunday. The act gives no Monday for it, but in 2021, with the same weekdays, the minister made Monday, December 27 a holiday by order. Look for the same order; the day is not in the list yet.", "look_again": "2027-12-10"}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://laws.moj.gov.jm/library/statute/the-holidays-public-general-act/download",
+        "https://www.jamaicaobserver.com/2026/12/16/labour-ministry-confirms-boxing-day-will-observed-dec-26/",
+        "https://www.officeholidays.com/countries/jamaica/2026"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-02-18", "name": "Ash Wednesday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-25", "name": "Labour Day"},
+        {"date": "2026-08-01", "name": "Emancipation Day"},
+        {"date": "2026-08-06", "name": "Independence Day"},
+        {"date": "2026-10-19", "name": "National Heroes Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://laws.moj.gov.jm/library/statute/the-holidays-public-general-act/download",
+        "https://jis.gov.jm/information/get-the-facts/jamaican-public-holidays-2017/",
+        "https://jamaicaobserver.com/2021/12/13/boxing-day-to-be-observed-on-monday-december-27"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-02-10", "name": "Ash Wednesday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-24", "name": "Labour Day"},
+        {"date": "2027-08-02", "name": "Emancipation Day"},
+        {"date": "2027-08-06", "name": "Independence Day"},
+        {"date": "2027-10-18", "name": "National Heroes Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://laws.moj.gov.jm/library/statute/the-holidays-public-general-act/download",
+        "https://jis.gov.jm/information/get-the-facts/jamaican-public-holidays-2017/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-01", "name": "Ash Wednesday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-23", "name": "Labour Day"},
+        {"date": "2028-08-01", "name": "Emancipation Day"},
+        {"date": "2028-08-07", "name": "Independence Day"},
+        {"date": "2028-10-16", "name": "National Heroes Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://laws.moj.gov.jm/library/statute/the-holidays-public-general-act/download",
+        "https://jis.gov.jm/information/get-the-facts/jamaican-public-holidays-2017/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-02-14", "name": "Ash Wednesday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-23", "name": "Labour Day"},
+        {"date": "2029-08-01", "name": "Emancipation Day"},
+        {"date": "2029-08-06", "name": "Independence Day"},
+        {"date": "2029-10-15", "name": "National Heroes Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

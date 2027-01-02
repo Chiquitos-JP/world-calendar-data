@@ -1,0 +1,162 @@
+{
+  "country": "TT",
+  "name": "Trinidad and Tobago",
+  "authority": "Public Holidays and Festivals Act (Chap. 19:05), section 3 and Schedule; the President names the days of Eid-ul-Fitr and Divali",
+  "note": "When a holiday falls on a Sunday, or two fall on the same day, the next day that is not a holiday is a holiday too. Holidays on a Saturday are not moved. In 2029 Good Friday falls on March 30, so Saturday, March 31 is a holiday. Most businesses also close on Carnival Monday and Tuesday, which are not holidays.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 10], "where": "https://www.printery.gov.tt/", "what": "The legal notice under the Public Holidays and Festivals Act for Eid-ul-Fitr (some days before) and for Divali (two to three weeks before)"}
+  ],
+  "pages": [
+    {"url": "https://namaste.community/festivals/diwali/trinidad-and-tobago", "find": "(?i)president appoints|public holiday in Trinidad", "may_be_empty": false}
+  ],
+  "publishers": {
+    "rgd.legalaffairs.gov.tt": {"name": "Ministry of the Attorney General and Legal Affairs", "type": "law"},
+    "otp.tt": {"name": "Office of the President", "type": "government"},
+    "foreign.gov.tt": {"name": "High Commission in London", "type": "government"},
+    "www.printery.gov.tt": {"name": "Government Printery (gazette)", "type": "law"},
+    "namaste.community": {"name": "Namaste Community", "type": "other"},
+    "www.officeholidays.com": {"name": "Office Holidays", "type": "other"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "Eid-ul-Fitr 2026: March 20 comes from the list of the High Commission in London, marked as interim. The legal notice was not found, and one calendar has March 21.", "look_again": null},
+    {"kind": "may_change", "text": "Divali 2027 was worked out from the new moon (Thursday, October 28); Friday, October 29 is the date in India and in some calendars. Eid-ul-Fitr 2027 (March 10) is an estimate too; some calendars have March 9.", "look_again": "2027-10-10"},
+    {"kind": "watch_by_hand", "text": "The notices are PDF files with numbers only, so a program cannot pick them out. The page read every week is not official.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Carnival Monday and Carnival Tuesday (February 16 and 17, 2026; February 8 and 9, 2027): businesses close by custom, not by law"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The notices of the President for Eid-ul-Fitr and Divali"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://rgd.legalaffairs.gov.tt/laws2/alphabetical_list/lawspdfs/19.05.pdf",
+        "https://foreign.gov.tt/documents/1696/HC_Lon_2026_Holidays_INTERIMm.pdf",
+        "https://www.printery.gov.tt/e-gazette/2026/Legal%20Notices/Legal_Notice_No._832_of_2026.pdf",
+        "https://www.officeholidays.com/countries/trinidad-and-tobago/2026"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-20", "name": "Eid-ul-Fitr"},
+        {"date": "2026-03-30", "name": "Spiritual Baptist (Shouter) Liberation Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-30", "name": "Indian Arrival Day"},
+        {"date": "2026-06-04", "name": "Corpus Christi"},
+        {"date": "2026-06-19", "name": "Labour Day"},
+        {"date": "2026-08-01", "name": "Emancipation Day"},
+        {"date": "2026-08-31", "name": "Independence Day"},
+        {"date": "2026-09-24", "name": "Republic Day"},
+        {"date": "2026-11-08", "name": "Divali"},
+        {"date": "2026-11-09", "name": "Divali (in lieu)"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://rgd.legalaffairs.gov.tt/laws2/alphabetical_list/lawspdfs/19.05.pdf",
+        "https://otp.tt/trinidad-and-tobago/national-holidays-and-awards/",
+        "https://namaste.community/festivals/diwali/trinidad-and-tobago",
+        "https://www.officeholidays.com/countries/trinidad-and-tobago/2027"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-10", "name": "Eid-ul-Fitr"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-03-30", "name": "Spiritual Baptist (Shouter) Liberation Day"},
+        {"date": "2027-05-27", "name": "Corpus Christi"},
+        {"date": "2027-05-30", "name": "Indian Arrival Day"},
+        {"date": "2027-05-31", "name": "Indian Arrival Day (in lieu)"},
+        {"date": "2027-06-19", "name": "Labour Day"},
+        {"date": "2027-08-01", "name": "Emancipation Day"},
+        {"date": "2027-08-02", "name": "Emancipation Day (in lieu)"},
+        {"date": "2027-08-31", "name": "Independence Day"},
+        {"date": "2027-09-24", "name": "Republic Day"},
+        {"date": "2027-10-28", "name": "Divali"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"},
+        {"date": "2027-12-27", "name": "Boxing Day (in lieu)"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-10", "name": "Eid-ul-Fitr"},
+        {"date": "2027-10-28", "name": "Divali"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://rgd.legalaffairs.gov.tt/laws2/alphabetical_list/lawspdfs/19.05.pdf",
+        "https://otp.tt/trinidad-and-tobago/national-holidays-and-awards/"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-30", "name": "Spiritual Baptist (Shouter) Liberation Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-30", "name": "Indian Arrival Day"},
+        {"date": "2028-06-15", "name": "Corpus Christi"},
+        {"date": "2028-06-19", "name": "Labour Day"},
+        {"date": "2028-08-01", "name": "Emancipation Day"},
+        {"date": "2028-08-31", "name": "Independence Day"},
+        {"date": "2028-09-24", "name": "Republic Day"},
+        {"date": "2028-09-25", "name": "Republic Day (in lieu)"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid-ul-Fitr", "expected": "2028-02-27"},
+        {"name": "Divali", "expected": "2028-10-17"},
+        {"name": "Eid-ul-Fitr (in lieu)", "expected": "2028-02-28"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://rgd.legalaffairs.gov.tt/laws2/alphabetical_list/lawspdfs/19.05.pdf",
+        "https://otp.tt/trinidad-and-tobago/national-holidays-and-awards/"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday; Spiritual Baptist (Shouter) Liberation Day"},
+        {"date": "2029-03-31", "name": "Spiritual Baptist (Shouter) Liberation Day (in lieu)"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-30", "name": "Indian Arrival Day"},
+        {"date": "2029-05-31", "name": "Corpus Christi"},
+        {"date": "2029-06-19", "name": "Labour Day"},
+        {"date": "2029-08-01", "name": "Emancipation Day"},
+        {"date": "2029-08-31", "name": "Independence Day"},
+        {"date": "2029-09-24", "name": "Republic Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid-ul-Fitr", "expected": "2029-02-15"},
+        {"name": "Divali", "expected": "2029-11-05"}
+      ]
+    }
+  }
+}
