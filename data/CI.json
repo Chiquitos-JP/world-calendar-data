@@ -13,6 +13,7 @@
     {"url": "https://news.abidjan.net/", "find": "(?i)f[ée]ri[ée]", "may_be_empty": true}
   ],
   "publishers": {
+    "paris.diplomatie.gouv.ci": {"name": "Embassy of Côte d'Ivoire in France", "type": "government"},
     "loidici.biz": {"name": "Loidici (text of the decrees)", "type": "law_copy"},
     "africapaierh.com": {"name": "Africa Paie RH", "type": "other"},
     "news.abidjan.net": {"name": "Abidjan.net", "type": "news"},
@@ -31,6 +32,7 @@
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
+        "https://paris.diplomatie.gouv.ci/jours_feries.php?lang=&num=0",
         "https://loidici.biz/2022/05/15/quels-sont-les-jours-feries-en-cote-divoire/reposes-aux-questions/24567/naty/",
         "https://news.abidjan.net/articles/747124/cote-divoire-jeune-musulman-le-lundi-16-mars-2026-declare-jour-ferie-et-chome-apres-la-nuit-du-destin",
         "https://news.abidjan.net/articles/747183/cote-divoire-le-vendredi-20-mars-2026-declare-ferie-et-chome-pour-la-fete-de-ramadan",
@@ -62,6 +64,7 @@
       "state": "provisional",
       "checked_on": "2027-01-02",
       "sources": [
+        "https://paris.diplomatie.gouv.ci/jours_feries.php?lang=&num=0",
         "https://loidici.biz/2022/05/15/quels-sont-les-jours-feries-en-cote-divoire/reposes-aux-questions/24567/naty/",
         "https://africapaierh.com/jours-feries-conges-2027-cote-divoire/"
       ],
@@ -96,6 +99,7 @@
       "state": "partial",
       "checked_on": null,
       "sources": [
+        "https://paris.diplomatie.gouv.ci/jours_feries.php?lang=&num=0",
         "https://loidici.biz/2022/05/15/quels-sont-les-jours-feries-en-cote-divoire/reposes-aux-questions/24567/naty/",
         "https://africapaierh.com/jours-feries-conges-2027-cote-divoire/"
       ],
@@ -125,6 +129,7 @@
       "state": "partial",
       "checked_on": null,
       "sources": [
+        "https://paris.diplomatie.gouv.ci/jours_feries.php?lang=&num=0",
         "https://loidici.biz/2022/05/15/quels-sont-les-jours-feries-en-cote-divoire/reposes-aux-questions/24567/naty/",
         "https://africapaierh.com/jours-feries-conges-2027-cote-divoire/"
       ],

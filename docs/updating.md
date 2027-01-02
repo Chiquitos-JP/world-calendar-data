@@ -72,6 +72,8 @@ next two years fall in (rule 12); look up later years only when you need them.
 - the official list came out for a year that was worked out before it: compare every day, set `status` to `official`, name
   the list in `sources` and raise `outlook.announced_through`
 
+A year without a law, a copy of a law or a page of a public body in `sources` cannot be `confirmed` (rule 22).
+
 `confirmed` does not rule out one-off days that a government adds later; `upkeep.late_changes` says where that happens.
 
 ## Drafting a year from the law

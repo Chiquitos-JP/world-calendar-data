@@ -329,6 +329,13 @@ class Fresh(unittest.TestCase):
         self.assertEqual(check.stale('AA', country(), DAY(2027, 11, 30)), [])
         self.assertIn('2028: missing', check.stale('AA', country(), DAY(2027, 12, 1))[0])
 
+    def test_a_year_on_press_alone_is_not_confirmed(self):
+        c = country()
+        self.assertFalse(check.unfounded(c, '2027'))
+        c['publishers']['example.org']['type'] = 'news'
+        self.assertTrue(check.unfounded(c, '2027'))
+        self.assertTrue(any('state must be provisional' in p for p in check.problems('AA', c)))
+
     def test_a_year_too_far_ahead_is_reported(self):
         self.assertEqual([x for x in check.stale('AA', country(), DAY(2025, 1, 4)) if 'too far' in x], [])
         self.assertIn('too far ahead', check.stale('AA', country(), DAY(2024, 12, 31))[0])

@@ -14,6 +14,7 @@
     {"url": "https://publicservice.go.ug/", "find": "(?i)public holiday", "may_be_empty": true}
   ],
   "publishers": {
+    "luanda.mofa.go.ug": {"name": "Ministry of Foreign Affairs (embassy in Luanda)", "type": "government"},
     "www.uggovagent.ug": {"name": "Uganda Government Agent (events page)", "type": "other"},
     "afriref.dev": {"name": "afriref (quotes the act)", "type": "law_copy"},
     "dailypost.ug": {"name": "Daily Post Uganda", "type": "news"},
@@ -36,6 +37,7 @@
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
+        "https://luanda.mofa.go.ug/basic-page/public-holidays",
         "https://afriref.dev/ug/public-holidays",
         "http://dailypost.ug/eid-al-fitr-set-for-friday/",
         "https://www.newvision.co.ug/category/news/eid-al-adha-2026-govt-declares-wednesday-publ-NV_234386_052026",
@@ -69,6 +71,7 @@
       "state": "provisional",
       "checked_on": "2027-01-02",
       "sources": [
+        "https://luanda.mofa.go.ug/basic-page/public-holidays",
         "https://afriref.dev/ug/public-holidays",
         "https://www.uggovagent.ug/events"
       ],
@@ -100,6 +103,7 @@
       "state": "partial",
       "checked_on": null,
       "sources": [
+        "https://luanda.mofa.go.ug/basic-page/public-holidays",
         "https://afriref.dev/ug/public-holidays",
         "https://www.uggovagent.ug/events"
       ],
@@ -129,6 +133,7 @@
       "state": "partial",
       "checked_on": null,
       "sources": [
+        "https://luanda.mofa.go.ug/basic-page/public-holidays",
         "https://afriref.dev/ug/public-holidays",
         "https://www.uggovagent.ug/events"
       ],

@@ -14,14 +14,16 @@
     {"url": "https://primature.sn/", "find": "(?i)f[ée]ri[ée]|ch[ôo]m[ée]", "may_be_empty": true}
   ],
   "publishers": {
+    "www.vie-publique.sn": {"name": "Vie publique Sénégal (scans of the official journal)", "type": "law_copy"},
+    "www.seneweb.com": {"name": "Seneweb", "type": "news"},
     "socium.link": {"name": "Socium, HR software (quotes the law)", "type": "other"},
     "izipaie.com": {"name": "Izipaie, payroll software (quotes the law)", "type": "other"},
     "fr.allafrica.com": {"name": "allAfrica", "type": "news"},
     "www.exclusif.net": {"name": "Exclusif.net", "type": "news"}
   },
   "issues": [
-    {"kind": "source_not_opened", "text": "The official journal did not answer, so the law was read as quoted by two payroll firms.", "look_again": null},
-    {"kind": "weak_source", "text": "2026: notices were found for Korité and Tabaski. Tamkharit, the Grand Magal and the birthday of the Prophet come from one list.", "look_again": null},
+    {"kind": "source_not_opened", "text": "The site of the official journal did not answer. Another site has scans of the law of 1974 and of the change of 2013; the present list was read as quoted by two payroll firms.", "look_again": null},
+    {"kind": "weak_source", "text": "2026: notices were found for Korité, Tabaski and the Grand Magal. Tamkharit and the birthday of the Prophet come from one list.", "look_again": null},
     {"kind": "may_change", "text": "Some communities keep Korité and Tabaski a day before the date of CONACOC.", "look_again": null}
   ],
   "not_included": [
@@ -35,6 +37,9 @@
       "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
+        "https://www.vie-publique.sn/documents/6757/loi-n-74-52-du-4-n-vembre-1974-relative-a-la-fete-nationale-et-aux-fetes-legales-6757",
+        "https://www.vie-publique.sn/documents/1638/JO-6762-du-12-decembre-2013",
+        "https://www.seneweb.com/en/news/8/magal-de-touba-ce-lundi-3-aout-est-il-ferie-ou-pas_n_500169.html",
         "https://socium.link/ressources/articles/jours-feries-senegal-2026",
         "https://www.exclusif.net/Senegal-la-Korite-celebree-le-samedi-21-mars-2026-CONACOC_a62233.html",
         "https://fr.allafrica.com/stories/202605180185.html"
@@ -64,6 +69,8 @@
       "state": "provisional",
       "checked_on": "2027-01-02",
       "sources": [
+        "https://www.vie-publique.sn/documents/6757/loi-n-74-52-du-4-n-vembre-1974-relative-a-la-fete-nationale-et-aux-fetes-legales-6757",
+        "https://www.vie-publique.sn/documents/1638/JO-6762-du-12-decembre-2013",
         "https://socium.link/ressources/articles/jours-feries-senegal-2026",
         "https://izipaie.com/ressources/jours-feries-senegal-2027"
       ],
@@ -96,6 +103,8 @@
       "state": "partial",
       "checked_on": null,
       "sources": [
+        "https://www.vie-publique.sn/documents/6757/loi-n-74-52-du-4-n-vembre-1974-relative-a-la-fete-nationale-et-aux-fetes-legales-6757",
+        "https://www.vie-publique.sn/documents/1638/JO-6762-du-12-decembre-2013",
         "https://socium.link/ressources/articles/jours-feries-senegal-2026",
         "https://izipaie.com/ressources/jours-feries-senegal-2027"
       ],
@@ -125,6 +134,8 @@
       "state": "partial",
       "checked_on": null,
       "sources": [
+        "https://www.vie-publique.sn/documents/6757/loi-n-74-52-du-4-n-vembre-1974-relative-a-la-fete-nationale-et-aux-fetes-legales-6757",
+        "https://www.vie-publique.sn/documents/1638/JO-6762-du-12-decembre-2013",
         "https://socium.link/ressources/articles/jours-feries-senegal-2026",
         "https://izipaie.com/ressources/jours-feries-senegal-2027"
       ],
