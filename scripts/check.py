@@ -149,7 +149,8 @@ def stale(code, c, today):
     due = [today.year]
     if c['next_year_by'] and today.month > c['next_year_by']:
         due.append(today.year + 1)
-    out = []
+    out = [f'{code} {year}: too far ahead, take it out (docs/rules.md, rule 12)' for year in c['years']
+           if int(year) > today.year + 1]
     for year in due:
         y = c['years'].get(str(year))
         where = f"{code} {year}: "

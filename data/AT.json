@@ -88,8 +88,9 @@
     },
     "2028": {
       "status": "computed",
-      "checked_on": null,
+      "checked_on": "2027-01-02",
       "sources": [
+        "https://www.wien.gv.at/amtshelfer/feiertage/",
         "https://www.jusline.at/gesetz/arg/paragraf/7"
       ],
       "holidays": [
