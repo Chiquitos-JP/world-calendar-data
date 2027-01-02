@@ -37,6 +37,8 @@ has never seen. A person compares the dates, corrects the file if needed and clo
 - `find`: a regular expression, in the language of the page. Only lines that match count, so keep menus and dates of the day out
 - `may_be_empty`: true for news and for a page that is not there yet. Otherwise a page without a matching line counts as
   unreadable, and is reported after four weeks
+- `links` (only when needed, always true): adds the address behind a link to its line. Use it where every notice has the same
+  title, so that a new one is still seen as new
 
 What it does not see: a line that only disappears, text in a PDF or drawn by a script, and news that came and went
 between two Mondays. The lines seen so far are kept as an artifact of the last run, for 90 days. If the weekly run

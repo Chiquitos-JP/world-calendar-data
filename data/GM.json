@@ -10,7 +10,7 @@
     {"when": "before_event", "months": [2, 3, 4, 5, 6, 8, 1, 12], "where": "https://op.gov.gm/", "what": "The press release \"Declaration of Public Holiday\""}
   ],
   "pages": [
-    {"url": "https://op.gov.gm/", "find": "(?i)public holiday", "may_be_empty": true}
+    {"url": "https://op.gov.gm/", "find": "(?i)public holiday", "may_be_empty": true, "links": true}
   ],
   "publishers": {
     "gambia.gov.gm": {"name": "Government of The Gambia", "type": "government"},

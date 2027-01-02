@@ -66,12 +66,12 @@ def upkeep_problems(c):
             if any(m not in range(1, 13) for m in w['months']) or (w['when'] == 'always') == bool(w['months']):
                 out.append(f"watch months are wrong: {w['what']}")
     for p in c['pages']:
-        if shape(p, {'url', 'find', 'may_be_empty'}, 'pages') is True:
+        if shape(p, {'url', 'find', 'may_be_empty'} | ({'links'} & set(p)), 'pages') is True:
             try:
                 unclear = not p['find'] or re.search(p['find'], '') or not p['url'].startswith('https://')
             except re.error:
                 unclear = True
-            if unclear or type(p['may_be_empty']) is not bool:
+            if unclear or type(p['may_be_empty']) is not bool or p.get('links', True) is not True:
                 out.append(f"page is unclear: {p['url']}")
     if not c['pages'] and not u.get('machine_source') and all(i.get('kind') != 'watch_by_hand' for i in c['issues']):
         out.append('no page is read by machine: add one to pages, or say why in an issue (watch_by_hand)')

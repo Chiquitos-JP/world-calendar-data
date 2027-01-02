@@ -29,6 +29,13 @@ class Read(unittest.TestCase):
         raw = b'<script>holiday = 1</script><td>May <b>1</b></td><td>a\n  holiday<br>next</td>'
         self.assertEqual(pages.lines(raw), ['May 1', 'a holiday', 'next'])
 
+    def test_notices_with_the_same_title_differ_by_their_address(self):
+        raw = b'<h3><a href="/n-1"><span>Public Holiday</span></a></h3><h3><a href="/n-2">Public Holiday</a></h3>'
+        self.assertEqual(pages.lines(raw), ['Public Holiday', 'Public Holiday'])
+        self.assertEqual(pages.lines(raw, links=True), ['Public Holiday [/n-1]', 'Public Holiday [/n-2]'])
+        self.assertEqual(pages.read({**page(find='Public'), 'links': True}, DAY, lambda url: (raw, 'text/html', 'utf-8')),
+                         ['Public Holiday [/n-1]', 'Public Holiday [/n-2]'])
+
     def test_charset_comes_from_the_page(self):
         self.assertEqual(pages.lines('<meta charset="iso-8859-1"><p>é</p>'.encode('latin-1')), ['é'])
         self.assertEqual(pages.lines(b'<meta charset="no-such"><p>e</p>'), ['e'])

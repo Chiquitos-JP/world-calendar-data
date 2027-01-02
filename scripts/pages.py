@@ -35,9 +35,10 @@ INLINE = {'a', 'abbr', 'b', 'em', 'font', 'i', 'mark', 'small', 'span', 'strong'
 
 
 class Text(html.parser.HTMLParser):
-    def __init__(self):
+    def __init__(self, links=False):
         super().__init__()
         self.lines, self.now, self.skip = [], '', 0
+        self.links, self.href = links, None
 
     def end_line(self):
         if line := ' '.join(self.now.split()):
@@ -46,11 +47,16 @@ class Text(html.parser.HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         self.skip += tag in SKIP
+        if tag == 'a' and self.links:
+            self.href = dict(attrs).get('href')
         if tag not in INLINE:
             self.end_line()
 
     def handle_endtag(self, tag):
         self.skip = max(0, self.skip - (tag in SKIP))
+        if tag == 'a' and self.href and not self.skip:
+            self.now += f' [{self.href}]'
+            self.href = None
         if tag not in INLINE:
             self.end_line()
 
@@ -59,8 +65,8 @@ class Text(html.parser.HTMLParser):
             self.now += data
 
 
-def lines(raw, kind='text/html', charset=None):
-    """The visible lines of a page."""
+def lines(raw, kind='text/html', charset=None, links=False):
+    """The visible lines of a page, with the address behind each link when `links` is true."""
     if not charset:
         m = re.search(rb'<meta[^>]+charset=["\']?([\w-]+)', raw[:4096], re.I)
         charset = m[1].decode() if m else 'utf-8'
@@ -72,7 +78,7 @@ def lines(raw, kind='text/html', charset=None):
         return [x.strip() for x in json.dumps(json.loads(text), ensure_ascii=False, indent=1).splitlines()]
     if not kind.endswith(('html', 'xml')):
         raise ValueError(f'cannot read {kind}')
-    parser = Text()
+    parser = Text(links)
     parser.feed(text)
     parser.close()
     parser.end_line()
@@ -108,7 +114,7 @@ def address(page, today):
 def read(page, today, fetch=patient):
     """The lines that count, or an exception when the page cannot be used."""
     got = fetch(address(page, today))
-    found = [] if got is None else [x for x in lines(*got)
+    found = [] if got is None else [x for x in lines(*got, links=page.get('links', False))
                                          if re.search(page['find'], x, re.I) and not NOISE.search(x)]
     if not found and not page['may_be_empty']:
         raise ValueError('the page is gone' if got is None else 'no line matches: moved, rebuilt or blocked')
