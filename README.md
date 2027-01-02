@@ -39,7 +39,7 @@ Public holidays and working-day swaps, one file per country, each with its sourc
 - `rules`: the rule behind each day, where every day follows from the law
 - `watch`, `pages`, `upkeep`: where to look, for what, and when. See [docs/updating.md](docs/updating.md)
 
-Countries and regions: AE, AM, AR, AT, AU, AZ, BD, BE, BG, BH, BO, BR, CA, CH, CI, CL, CN, CO, CR, CY, CZ, DE, DK, DO, DZ, EC, EE, EG, ES, ET, FI, FR, GB (England and Wales), GE, GH, GR, GT, HK, HN, HR, HU, ID, IE, IL, IN, IS, IT, JO, JP, KE, KH, KR, KW, KZ, LK, LT, LU, LV, MA, MM, MO, MT, MX, MY, NG, NI, NL, NO, NP, NZ, OM, PA, PE, PH, PK, PL, PT, PY, QA, RO, RS, SA, SE, SG, SI, SK, SN, SV, TH, TN, TR, TW, TZ, UA, UG, US, UY, UZ, VN, ZA, ZM. Years: 2026 and 2027, and 2028 and 2029 where they are published, or can be worked out fully or partly. The files hold the years that the next two years fall in; `outlook` says how far they are known.
+Countries and regions: AD, AE, AM, AR, AT, AU, AZ, BD, BE, BG, BH, BO, BR, CA, CH, CI, CL, CN, CO, CR, CY, CZ, DE, DK, DO, DZ, EC, EE, EG, ES, ET, FI, FO, FR, GB (England and Wales), GE, GH, GL, GR, GT, HK, HN, HR, HU, ID, IE, IL, IN, IS, IT, JO, JP, KE, KH, KR, KW, KZ, LI, LK, LT, LU, LV, MA, MC, MM, MO, MT, MX, MY, NG, NI, NL, NO, NP, NZ, OM, PA, PE, PH, PK, PL, PT, PY, QA, RO, RS, SA, SE, SG, SI, SK, SM, SN, SV, TH, TN, TR, TW, TZ, UA, UG, US, UY, UZ, VA, VN, XK, ZA, ZM. Years: 2026 and 2027, and 2028 and 2029 where they are published, or can be worked out fully or partly. The files hold the years that the next two years fall in; `outlook` says how far they are known.
 
 Countries are independent of each other: if one stops, the rest keep working. See [docs/rules.md](docs/rules.md).
 

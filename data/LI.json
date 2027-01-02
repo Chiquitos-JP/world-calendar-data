@@ -1,0 +1,139 @@
+{
+  "country": "LI",
+  "name": "Liechtenstein",
+  "authority": "Arbeitsgesetz (LGBl. 1967 Nr. 6), Art. 18",
+  "note": "The 13 holidays that the labour law treats like a Sunday. A holiday on a weekend is not moved. Good Friday, February 2 and March 19 are not in that law, although many offices and banks close.",
+  "next_year_by": 12,
+  "recheck_days": 365,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12], "where": "https://www.llv.li/", "what": "The calendar of the administration for the next year (Kalender der LLV)"},
+    {"when": "always", "months": [], "where": "https://www.gesetze.li/konso/1967006000", "what": "A new version of article 18 of the labour law"}
+  ],
+  "pages": [
+    {"url": "https://www.gesetze.li/konso/1967006000", "find": "^\\W*01\\.\\d\\d\\.\\d{4}", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.gesetze.li": {"name": "Lilex, law of Liechtenstein", "type": "law"},
+    "www.llv.li": {"name": "Liechtensteinische Landesverwaltung", "type": "government"}
+  },
+  "issues": [
+    {"kind": "no_shared_date", "text": "Lists differ on Good Friday, February 2 and March 19: the administration and several calendars show them as holidays, the labour law does not. This file follows the law.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "Good Friday, Candlemas (February 2), Saint Joseph (March 19), January 2, Shrove Tuesday, December 24 and 31: days off in the administration, and some of them in banks"},
+    {"kind": "public_employees", "text": "Bridge days after Ascension Day and Corpus Christi"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "01-06", "name": "Epiphany"}, {"day": "easter+1", "name": "Easter Monday"}, {"day": "05-01", "name": "Labour Day"}, {"day": "easter+39", "name": "Ascension Day"}, {"day": "easter+50", "name": "Whit Monday"}, {"day": "easter+60", "name": "Corpus Christi"}, {"day": "08-15", "name": "Assumption Day; National Day"}, {"day": "09-08", "name": "Nativity of Mary"}, {"day": "11-01", "name": "All Saints' Day"}, {"day": "12-08", "name": "Immaculate Conception"}, {"day": "12-25", "name": "Christmas Day"}, {"day": "12-26", "name": "Saint Stephen's Day"}],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gesetze.li/konso/html/1967006000?version=14",
+        "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-personal-und-organisation/kalender-der-llv/kalender-2027.pdf"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-06", "name": "Epiphany"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-06-04", "name": "Corpus Christi"},
+        {"date": "2026-08-15", "name": "Assumption Day; National Day"},
+        {"date": "2026-09-08", "name": "Nativity of Mary"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-12-08", "name": "Immaculate Conception"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Saint Stephen's Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gesetze.li/konso/html/1967006000?version=14",
+        "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-personal-und-organisation/kalender-der-llv/kalender-2027.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-06", "name": "Epiphany"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-05-27", "name": "Corpus Christi"},
+        {"date": "2027-08-15", "name": "Assumption Day; National Day"},
+        {"date": "2027-09-08", "name": "Nativity of Mary"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-08", "name": "Immaculate Conception"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Saint Stephen's Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.gesetze.li/konso/html/1967006000?version=14",
+        "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-personal-und-organisation/kalender-der-llv/kalender-2027.pdf"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-06", "name": "Epiphany"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-06-15", "name": "Corpus Christi"},
+        {"date": "2028-08-15", "name": "Assumption Day; National Day"},
+        {"date": "2028-09-08", "name": "Nativity of Mary"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-12-08", "name": "Immaculate Conception"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Saint Stephen's Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.gesetze.li/konso/html/1967006000?version=14",
+        "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-personal-und-organisation/kalender-der-llv/kalender-2027.pdf"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-06", "name": "Epiphany"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-05-31", "name": "Corpus Christi"},
+        {"date": "2029-08-15", "name": "Assumption Day; National Day"},
+        {"date": "2029-09-08", "name": "Nativity of Mary"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-12-08", "name": "Immaculate Conception"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Saint Stephen's Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "country": "MC",
+  "name": "Monaco",
+  "authority": "Loi n° 798 du 18 février 1966 portant fixation des jours fériés légaux",
+  "note": "When New Year, May 1, Assumption Day, All Saints' Day, the Prince's Day or Christmas Day falls on a Sunday, the next Monday is a holiday too. Other holidays are not moved, nor is one on a Saturday.",
+  "next_year_by": 12,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [11, 12], "where": "https://monentreprise.gouv.mc/en/themes/employment/employment-regulations/leave-and-leave-sharing/public-holidays", "what": "The list of the next year"}
+  ],
+  "pages": [
+    {"url": "https://monentreprise.gouv.mc/en/themes/employment/employment-regulations/leave-and-leave-sharing/public-holidays", "find": "(?i)public holidays 20|observed on", "may_be_empty": false}
+  ],
+  "publishers": {
+    "legimonaco.mc": {"name": "Legimonaco", "type": "law"},
+    "monentreprise.gouv.mc": {"name": "Gouvernement Princier de Monaco", "type": "government"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "The government page says that the Immaculate Conception is kept on December 9 when December 8 is a Sunday. The text of the law does not say so. It next happens in 2030.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": 2027, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://legimonaco.mc/tnc/loi/1966/02-18-798/",
+        "https://monentreprise.gouv.mc/en/themes/employment/employment-regulations/leave-and-leave-sharing/public-holidays"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-27", "name": "Saint Devota's Day"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-06-04", "name": "Corpus Christi"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-11-02", "name": "All Saints' Day (in lieu)"},
+        {"date": "2026-11-19", "name": "The Prince's Day"},
+        {"date": "2026-12-08", "name": "Immaculate Conception"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://legimonaco.mc/tnc/loi/1966/02-18-798/",
+        "https://monentreprise.gouv.mc/en/themes/employment/employment-regulations/leave-and-leave-sharing/public-holidays"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-27", "name": "Saint Devota's Day"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-17", "name": "Whit Monday"},
+        {"date": "2027-05-27", "name": "Corpus Christi"},
+        {"date": "2027-08-15", "name": "Assumption Day"},
+        {"date": "2027-08-16", "name": "Assumption Day (in lieu)"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-11-19", "name": "The Prince's Day"},
+        {"date": "2027-12-08", "name": "Immaculate Conception"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://legimonaco.mc/tnc/loi/1966/02-18-798/",
+        "https://monentreprise.gouv.mc/en/themes/employment/employment-regulations/leave-and-leave-sharing/public-holidays"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-27", "name": "Saint Devota's Day"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-06-15", "name": "Corpus Christi"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-11-19", "name": "The Prince's Day"},
+        {"date": "2028-11-20", "name": "The Prince's Day (in lieu)"},
+        {"date": "2028-12-08", "name": "Immaculate Conception"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://legimonaco.mc/tnc/loi/1966/02-18-798/",
+        "https://monentreprise.gouv.mc/en/themes/employment/employment-regulations/leave-and-leave-sharing/public-holidays"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-27", "name": "Saint Devota's Day"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-05-31", "name": "Corpus Christi"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-11-19", "name": "The Prince's Day"},
+        {"date": "2029-12-08", "name": "Immaculate Conception"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
