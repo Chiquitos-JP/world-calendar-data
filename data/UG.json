@@ -1,0 +1,157 @@
+{
+  "country": "UG",
+  "name": "Uganda",
+  "authority": "Public Holidays Act (Cap. 174); Ministry of Public Service for declared days",
+  "note": "Holidays stay on their date, also on a weekend. The two Eids are declared when the moon is seen, often the day before. The president may declare further days.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5], "where": "https://publicservice.go.ug/", "what": "The notice that declares Eid al-Fitr and Eid al-Adha"},
+    {"when": "yearly", "months": [1], "where": "https://www.uggovagent.ug/events", "what": "The list for the year"}
+  ],
+  "pages": [
+    {"url": "https://publicservice.go.ug/", "find": "(?i)public holiday", "may_be_empty": true}
+  ],
+  "publishers": {
+    "www.uggovagent.ug": {"name": "Uganda Government Agent (events page)", "type": "other"},
+    "afriref.dev": {"name": "afriref (quotes the act)", "type": "law_copy"},
+    "dailypost.ug": {"name": "Daily Post Uganda", "type": "news"},
+    "www.newvision.co.ug": {"name": "New Vision", "type": "news"},
+    "nilepost.co.ug": {"name": "Nile Post", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The site with the act refuses programs, so the act was read as quoted. Liberation Day is missing from its 2023 edition but is still kept.", "look_again": null},
+    {"kind": "weak_source", "text": "January 15 and 16, 2026 (elections) come from one list that quotes the declarations; some calendars have only one of them.", "look_again": null},
+    {"kind": "may_change", "text": "The act also names the birthday of the Prophet, but no day off was declared for it in 2026.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Easter Sunday"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://afriref.dev/ug/public-holidays",
+        "http://dailypost.ug/eid-al-fitr-set-for-friday/",
+        "https://www.newvision.co.ug/category/news/eid-al-adha-2026-govt-declares-wednesday-publ-NV_234386_052026",
+        "https://nilepost.co.ug/news/340382/museveni-swearing-in-government-confirms-tuesday-public-holiday"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-15", "name": "General elections (one time only)"},
+        {"date": "2026-01-16", "name": "General elections, second day (one time only)"},
+        {"date": "2026-01-26", "name": "NRM Liberation Day"},
+        {"date": "2026-02-16", "name": "Archbishop Janani Luwum Day"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-12", "name": "Swearing-in of the president (one time only)"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-06-03", "name": "Martyrs' Day"},
+        {"date": "2026-06-09", "name": "National Heroes' Day"},
+        {"date": "2026-10-09", "name": "Independence Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://afriref.dev/ug/public-holidays",
+        "https://www.uggovagent.ug/events"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-26", "name": "NRM Liberation Day"},
+        {"date": "2027-02-16", "name": "Archbishop Janani Luwum Day"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-17", "name": "Eid al-Adha"},
+        {"date": "2027-06-03", "name": "Martyrs' Day"},
+        {"date": "2027-06-09", "name": "National Heroes' Day"},
+        {"date": "2027-10-09", "name": "Independence Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-10", "name": "Eid al-Fitr"},
+        {"date": "2027-05-17", "name": "Eid al-Adha"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://afriref.dev/ug/public-holidays",
+        "https://www.uggovagent.ug/events"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-26", "name": "NRM Liberation Day"},
+        {"date": "2028-02-16", "name": "Archbishop Janani Luwum Day"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-03", "name": "Martyrs' Day"},
+        {"date": "2028-06-09", "name": "National Heroes' Day"},
+        {"date": "2028-10-09", "name": "Independence Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-27"},
+        {"name": "Eid al-Adha", "expected": "2028-05-06"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://afriref.dev/ug/public-holidays",
+        "https://www.uggovagent.ug/events"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-26", "name": "NRM Liberation Day"},
+        {"date": "2029-02-16", "name": "Archbishop Janani Luwum Day"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-06-03", "name": "Martyrs' Day"},
+        {"date": "2029-06-09", "name": "National Heroes' Day"},
+        {"date": "2029-10-09", "name": "Independence Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-15"},
+        {"name": "Eid al-Adha", "expected": "2029-04-25"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "country": "ZM",
+  "name": "Zambia",
+  "authority": "Public Holidays Act (Cap. 272) and statutory instruments; Cabinet Office for declared days",
+  "note": "When a holiday falls on a Sunday, the next Monday is a holiday. One on a Saturday is not moved.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [1, 12], "where": "https://www.parliament.gov.zm/", "what": "A new statutory instrument, or a new bill to end the Monday rule (one was withdrawn in May 2026)"}
+  ],
+  "pages": [
+    {"url": "https://www.explorelusaka.com/post/zambia-public-holidays-2027-full-list-and-long-weekends-updated-oct-2026", "find": "(?i)october|amendment|declare", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.parliament.gov.zm": {"name": "National Assembly of Zambia", "type": "law"},
+    "www.explorelusaka.com": {"name": "Explore Lusaka", "type": "other"},
+    "www.wherewework.com": {"name": "WhereWeWork (quotes the act and the instrument)", "type": "other"},
+    "www.digifyworld.com": {"name": "DigifyWorld (quotes the Cabinet Office)", "type": "other"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The instruments that added Women's Day, Kenneth Kaunda Day and December 29 were read only in the press. The act on the site of parliament is the text as of 1987.", "look_again": null},
+    {"kind": "may_change", "text": "October 18 was a holiday from 2015 to 2025. It was ended on October 9, 2026, nine days before the date, and replaced by December 29.", "look_again": null}
+  ],
+  "not_included": [],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.parliament.gov.zm/sites/default/files/documents/acts/Public%20Holidays%20Act.pdf",
+        "https://www.wherewework.com/zm/en/news-articles/public-holidays-zambia-2027-long-weekends-743",
+        "https://www.digifyworld.com/holidays/zambia/",
+        "https://www.explorelusaka.com/post/zambia-public-holidays-2027-full-list-and-long-weekends-updated-oct-2026"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-08", "name": "International Women's Day"},
+        {"date": "2026-03-09", "name": "International Women's Day (in lieu)"},
+        {"date": "2026-03-12", "name": "Youth Day"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-04", "name": "Holy Saturday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-04-28", "name": "Kenneth Kaunda Day"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-25", "name": "Africa Freedom Day"},
+        {"date": "2026-07-06", "name": "Heroes' Day"},
+        {"date": "2026-07-07", "name": "Unity Day"},
+        {"date": "2026-08-03", "name": "Farmers' Day"},
+        {"date": "2026-08-13", "name": "General election (one time only)"},
+        {"date": "2026-09-01", "name": "Swearing-in of the president (one time only)"},
+        {"date": "2026-10-24", "name": "Independence Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-29", "name": "National Day of Prayer and Christian Heritage"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.parliament.gov.zm/sites/default/files/documents/acts/Public%20Holidays%20Act.pdf",
+        "https://www.explorelusaka.com/post/zambia-public-holidays-2027-full-list-and-long-weekends-updated-oct-2026"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-08", "name": "International Women's Day"},
+        {"date": "2027-03-12", "name": "Youth Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-27", "name": "Holy Saturday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-28", "name": "Kenneth Kaunda Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-25", "name": "Africa Freedom Day"},
+        {"date": "2027-07-05", "name": "Heroes' Day"},
+        {"date": "2027-07-06", "name": "Unity Day"},
+        {"date": "2027-08-02", "name": "Farmers' Day"},
+        {"date": "2027-10-24", "name": "Independence Day"},
+        {"date": "2027-10-25", "name": "Independence Day (in lieu)"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-29", "name": "National Day of Prayer and Christian Heritage"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.parliament.gov.zm/sites/default/files/documents/acts/Public%20Holidays%20Act.pdf",
+        "https://www.explorelusaka.com/post/zambia-public-holidays-2027-full-list-and-long-weekends-updated-oct-2026"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-03-08", "name": "International Women's Day"},
+        {"date": "2028-03-12", "name": "Youth Day"},
+        {"date": "2028-03-13", "name": "Youth Day (in lieu)"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-15", "name": "Holy Saturday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-04-28", "name": "Kenneth Kaunda Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Africa Freedom Day"},
+        {"date": "2028-07-03", "name": "Heroes' Day"},
+        {"date": "2028-07-04", "name": "Unity Day"},
+        {"date": "2028-08-07", "name": "Farmers' Day"},
+        {"date": "2028-10-24", "name": "Independence Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-29", "name": "National Day of Prayer and Christian Heritage"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.parliament.gov.zm/sites/default/files/documents/acts/Public%20Holidays%20Act.pdf",
+        "https://www.explorelusaka.com/post/zambia-public-holidays-2027-full-list-and-long-weekends-updated-oct-2026"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-08", "name": "International Women's Day"},
+        {"date": "2029-03-12", "name": "Youth Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-03-31", "name": "Holy Saturday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-28", "name": "Kenneth Kaunda Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-25", "name": "Africa Freedom Day"},
+        {"date": "2029-07-02", "name": "Heroes' Day"},
+        {"date": "2029-07-03", "name": "Unity Day"},
+        {"date": "2029-08-06", "name": "Farmers' Day"},
+        {"date": "2029-10-24", "name": "Independence Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-29", "name": "National Day of Prayer and Christian Heritage"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "country": "DZ",
+  "name": "Algeria",
+  "authority": "Loi n° 63-278 fixant la liste des fêtes légales; ministère du Travail et DGFP (communiqués)",
+  "note": "Weekends are Friday and Saturday. Holidays stay on their date and are not replaced on a weekend. The two Eids have three days each since 2023. A joint notice names the day of each Islamic holiday a few days before.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8], "where": "https://www.aps.dz/fr/algerie/societe", "what": "The joint notice of the ministry of labour and the DGFP (jours chômés et payés)"}
+  ],
+  "pages": [
+    {"url": "https://www.aps.dz/fr/algerie/societe", "find": "(?i)chôm[ée]", "may_be_empty": true}
+  ],
+  "publishers": {
+    "portailjuridique.esi.dz": {"name": "École nationale supérieure d'Informatique (legal portal)", "type": "public_body"},
+    "winalco.dz": {"name": "Winalco, payroll software", "type": "other"},
+    "www.algerie360.com": {"name": "Algérie360", "type": "news"},
+    "www.wherewework.com": {"name": "WhereWeWork", "type": "other"},
+    "www.aps.dz": {"name": "Algérie Presse Service", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The law was read as listed on a school's legal portal and quoted by others; the sites of the ministry of labour and the DGFP did not answer.", "look_again": null},
+    {"kind": "weak_source", "text": "Eid al-Adha and the Islamic New Year 2026 come from a site that quotes the notices; the notices for Eid al-Fitr, Ashura and the birthday of the Prophet were found in the press.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "sector", "text": "Christian and Jewish feasts, which the law gives only to workers of those faiths"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://portailjuridique.esi.dz/fran%C3%A7ais/f%C3%AAtes-et-cong%C3%A9s-l%C3%A9gales",
+        "https://www.algerie360.com/la-dgfp-annonce-trois-jours-chomes-et-payes-pour-les-travailleurs-en-algerie/",
+        "https://www.wherewework.com/dz/en/news-articles/public-holidays-in-algeria-2026-official-dates-and-long-weekends-465",
+        "https://www.aps.dz/fr/algerie/societe/mqph1tla-jeudi-prochain-chome-et-paye",
+        "https://www.algerie360.com/mawlid-ennabaoui-2026-cette-date-declare-journee-feriee-et-chomee/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-12", "name": "Amazigh New Year (Yennayer)"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2026-05-29", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2026-06-16", "name": "Islamic New Year"},
+        {"date": "2026-06-25", "name": "Ashura"},
+        {"date": "2026-07-05", "name": "Independence Day"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"},
+        {"date": "2026-11-01", "name": "Revolution Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://portailjuridique.esi.dz/fran%C3%A7ais/f%C3%AAtes-et-cong%C3%A9s-l%C3%A9gales",
+        "https://winalco.dz/actualites/jours-feries-algerie-liste-paie"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-12", "name": "Amazigh New Year (Yennayer)"},
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-06-15", "name": "Ashura"},
+        {"date": "2027-07-05", "name": "Independence Day"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"},
+        {"date": "2027-11-01", "name": "Revolution Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-09", "name": "Eid al-Fitr"},
+        {"date": "2027-03-10", "name": "Eid al-Fitr Holiday (2nd day)"},
+        {"date": "2027-03-11", "name": "Eid al-Fitr Holiday (3rd day)"},
+        {"date": "2027-05-16", "name": "Eid al-Adha"},
+        {"date": "2027-05-17", "name": "Eid al-Adha Holiday (2nd day)"},
+        {"date": "2027-05-18", "name": "Eid al-Adha Holiday (3rd day)"},
+        {"date": "2027-06-06", "name": "Islamic New Year"},
+        {"date": "2027-06-15", "name": "Ashura"},
+        {"date": "2027-08-14", "name": "Prophet's Birthday"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://portailjuridique.esi.dz/fran%C3%A7ais/f%C3%AAtes-et-cong%C3%A9s-l%C3%A9gales",
+        "https://winalco.dz/actualites/jours-feries-algerie-liste-paie"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-12", "name": "Amazigh New Year (Yennayer)"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-07-05", "name": "Independence Day"},
+        {"date": "2028-11-01", "name": "Revolution Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-26"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2028-02-27"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2028-02-28"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2028-05-06"},
+        {"name": "Eid al-Adha Holiday (3rd day)", "expected": "2028-05-07"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Ashura", "expected": "2028-06-03"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://portailjuridique.esi.dz/fran%C3%A7ais/f%C3%AAtes-et-cong%C3%A9s-l%C3%A9gales",
+        "https://winalco.dz/actualites/jours-feries-algerie-liste-paie"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-12", "name": "Amazigh New Year (Yennayer)"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-07-05", "name": "Independence Day"},
+        {"date": "2029-11-01", "name": "Revolution Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-14"},
+        {"name": "Eid al-Fitr Holiday (2nd day)", "expected": "2029-02-15"},
+        {"name": "Eid al-Fitr Holiday (3rd day)", "expected": "2029-02-16"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"},
+        {"name": "Eid al-Adha Holiday (2nd day)", "expected": "2029-04-25"},
+        {"name": "Eid al-Adha Holiday (3rd day)", "expected": "2029-04-26"},
+        {"name": "Islamic New Year", "expected": "2029-05-14"},
+        {"name": "Ashura", "expected": "2029-05-23"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}

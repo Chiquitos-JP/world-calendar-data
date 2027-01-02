@@ -1,0 +1,153 @@
+{
+  "country": "SN",
+  "name": "Senegal",
+  "authority": "Loi n° 74-52 du 4 novembre 1974, modifiée par la loi n° 2013-06; CONACOC for the Islamic days",
+  "note": "Holidays stay on their date. Only when Korité or Tabaski falls on a Sunday is the next Monday a holiday. The national commission (CONACOC) names the Islamic days after the moon is seen, often a day later than in Saudi Arabia.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 8, 7], "where": "https://www.exclusif.net/", "what": "What CONACOC announces the evening before Korité, and about ten days before the others"},
+    {"when": "yearly", "months": [12], "where": "https://primature.sn/", "what": "A decree that gives a day off after the Grand Magal; a bill of August 2026 asks for it"}
+  ],
+  "pages": [
+    {"url": "https://primature.sn/", "find": "(?i)f[ée]ri[ée]|ch[ôo]m[ée]", "may_be_empty": true}
+  ],
+  "publishers": {
+    "socium.link": {"name": "Socium, HR software (quotes the law)", "type": "other"},
+    "izipaie.com": {"name": "Izipaie, payroll software (quotes the law)", "type": "other"},
+    "fr.allafrica.com": {"name": "allAfrica", "type": "news"},
+    "www.exclusif.net": {"name": "Exclusif.net", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "The official journal did not answer, so the law was read as quoted by two payroll firms.", "look_again": null},
+    {"kind": "weak_source", "text": "2026: notices were found for Korité and Tabaski. Tamkharit, the Grand Magal and the birthday of the Prophet come from one list.", "look_again": null},
+    {"kind": "may_change", "text": "Some communities keep Korité and Tabaski a day before the date of CONACOC.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "observed", "text": "Easter Sunday and Whit Sunday"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The moon, for the Islamic holidays"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://socium.link/ressources/articles/jours-feries-senegal-2026",
+        "https://www.exclusif.net/Senegal-la-Korite-celebree-le-samedi-21-mars-2026-CONACOC_a62233.html",
+        "https://fr.allafrica.com/stories/202605180185.html"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-21", "name": "Korité (Eid al-Fitr)"},
+        {"date": "2026-04-04", "name": "Independence Day"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-14", "name": "Ascension Day"},
+        {"date": "2026-05-25", "name": "Whit Monday"},
+        {"date": "2026-05-28", "name": "Tabaski (Eid al-Adha)"},
+        {"date": "2026-06-25", "name": "Tamkharit (Ashura)"},
+        {"date": "2026-08-02", "name": "Grand Magal of Touba"},
+        {"date": "2026-08-15", "name": "Assumption Day"},
+        {"date": "2026-08-25", "name": "Gamou (Prophet's Birthday)"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://socium.link/ressources/articles/jours-feries-senegal-2026",
+        "https://izipaie.com/ressources/jours-feries-senegal-2027"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-10", "name": "Korité (Eid al-Fitr)"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-04-04", "name": "Independence Day"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-06", "name": "Ascension Day"},
+        {"date": "2027-05-17", "name": "Tabaski (Eid al-Adha); Whit Monday"},
+        {"date": "2027-06-15", "name": "Tamkharit (Ashura)"},
+        {"date": "2027-07-23", "name": "Grand Magal of Touba"},
+        {"date": "2027-08-15", "name": "Assumption Day; Gamou (Prophet's Birthday)"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-03-10", "name": "Korité (Eid al-Fitr)"},
+        {"date": "2027-05-17", "name": "Tabaski (Eid al-Adha)"},
+        {"date": "2027-06-15", "name": "Tamkharit (Ashura)"},
+        {"date": "2027-07-23", "name": "Grand Magal of Touba"},
+        {"date": "2027-08-15", "name": "Gamou (Prophet's Birthday)"}
+      ],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://socium.link/ressources/articles/jours-feries-senegal-2026",
+        "https://izipaie.com/ressources/jours-feries-senegal-2027"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-04", "name": "Independence Day"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Ascension Day"},
+        {"date": "2028-06-05", "name": "Whit Monday"},
+        {"date": "2028-08-15", "name": "Assumption Day"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Korité (Eid al-Fitr)", "expected": "2028-02-27"},
+        {"name": "Tabaski (Eid al-Adha)", "expected": "2028-05-06"},
+        {"name": "Tamkharit (Ashura)", "expected": "2028-06-03"},
+        {"name": "Grand Magal of Touba", "expected": "2028-07-11"},
+        {"name": "Gamou (Prophet's Birthday)", "expected": "2028-08-04"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://socium.link/ressources/articles/jours-feries-senegal-2026",
+        "https://izipaie.com/ressources/jours-feries-senegal-2027"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-04-04", "name": "Independence Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-10", "name": "Ascension Day"},
+        {"date": "2029-05-21", "name": "Whit Monday"},
+        {"date": "2029-08-15", "name": "Assumption Day"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Korité (Eid al-Fitr)", "expected": "2029-02-15"},
+        {"name": "Tabaski (Eid al-Adha)", "expected": "2029-04-25"},
+        {"name": "Tamkharit (Ashura)", "expected": "2029-05-23"},
+        {"name": "Grand Magal of Touba", "expected": "2029-06-30"},
+        {"name": "Gamou (Prophet's Birthday)", "expected": "2029-07-25"}
+      ]
+    }
+  }
+}
