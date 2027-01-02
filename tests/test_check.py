@@ -24,7 +24,8 @@ def country(code='AA', status='official', checked='2027-01-02', recheck=None):
             'issues': [{'kind': 'may_change', 'text': 'a day may move', 'look_again': '2027-06-01'}],
             'outlook': {'announced_through': 2027, 'by_rule': 'some', 'waits_for': 'the list'}, 'rules': [],
             'not_included': [{'kind': 'regional', 'text': 'local days'}], 'years': {'2027': {
-                'status': status, 'checked_on': checked, 'sources': ['https://example.org'],
+                'status': status, 'state': 'confirmed' if checked and status != 'estimated' else 'provisional',
+                'may_move': [], 'pending': [], 'checked_on': checked, 'sources': ['https://example.org'],
                 'holidays': [{'date': '2027-01-01', 'name': 'New Year'}, {'date': '2027-02-05', 'name': 'Spring'}],
                 'working_days': ['2027-02-14']}}}
 
@@ -91,6 +92,34 @@ class Upkeep(unittest.TestCase):
         self.assertIn('published', check.feed_diff(both, c, DAY(2027, 1, 4))[0])
 
 
+class State(unittest.TestCase):
+    """Rule 13: confirmed, provisional and partly open years are told apart."""
+
+    def test_state_follows_from_the_year(self):
+        def state(**change):
+            return check.state({**country()['years']['2027'], **change})
+        self.assertEqual(state(), 'confirmed')
+        self.assertEqual(state(checked_on=None), 'provisional')
+        self.assertEqual(state(status='estimated'), 'provisional')
+        self.assertEqual(state(may_move=[{'date': '2027-02-05', 'name': 'Spring'}]), 'provisional')
+        self.assertEqual(state(pending=[{'name': 'Feast', 'expected': None}]), 'partial')
+
+    def test_wrong_entries_are_found(self):
+        for change in ({'state': 'provisional'},
+                       {'state': 'provisional', 'may_move': [{'date': '2027-02-06', 'name': 'Spring'}]},
+                       {'state': 'partial', 'pending': [{'name': 'Spring', 'expected': None}]},
+                       {'state': 'partial', 'pending': [{'name': 'Feast', 'expected': '2028-01-01'}]}):
+            c = country()
+            c['years']['2027'].update(change)
+            self.assertTrue(check.problems('AA', c), change)
+        c = country()
+        c['years']['2027'].update(state='partial', may_move=[{'date': '2027-02-05', 'name': 'Spring'}],
+                                  pending=[{'name': 'Feast', 'expected': '2027-03-01'}])
+        self.assertEqual(check.problems('AA', c), [])
+        self.assertEqual(check.stale('AA', c, DAY(2027, 2, 5)), [])
+        self.assertEqual(len(check.stale('AA', c, DAY(2027, 3, 2))), 2)
+
+
 class Rules(unittest.TestCase):
     def test_easter(self):
         known = {2000: (4, 23), 2008: (3, 23), 2019: (4, 21), 2024: (3, 31), 2026: (4, 5), 2027: (3, 28), 2038: (4, 25)}
@@ -143,9 +172,9 @@ class Rules(unittest.TestCase):
 
     def test_outlook_says_which_years_are_not_out_yet(self):
         got = check.outlook('AA', country(), DAY(2027, 1, 4))
-        self.assertIn('2027 official\t2028 not yet\t2029 not yet', got[0])
+        self.assertIn('2027 confirmed\t2028 not yet\t2029 not yet', got[0])
         self.assertIn('the list (look in month 11)', got[1])
-        self.assertIn('2027 official, unchecked', check.outlook('AA', country(checked=None), DAY(2027, 1, 4))[0])
+        self.assertIn('2027 provisional', check.outlook('AA', country(checked=None), DAY(2027, 1, 4))[0])
 
     def test_draft_adds_one_year_and_keeps_the_rest(self):
         text = json.dumps(self.by_rule(), indent=2) + '\n'

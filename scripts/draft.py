@@ -32,9 +32,9 @@ def add_year(text, year):
     if not text.endswith(end):
         raise ValueError('the file does not end as expected')
     new = text[:-len(end)] + (
-        f'\n    }},\n    "{year}": {{\n      "status": "computed",\n      "checked_on": null,\n'
+        f'\n    }},\n    "{year}": {{\n      "status": "computed",\n      "state": "provisional",\n      "checked_on": null,\n'
         f'      "sources": {rows(sources)},\n      "holidays": {rows(holidays(c["rules"], year))},\n'
-        f'      "working_days": []') + end
+        f'      "working_days": [],\n      "may_move": [],\n      "pending": []') + end
     json.loads(new)
     return new
 

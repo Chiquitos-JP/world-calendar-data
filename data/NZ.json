@@ -23,6 +23,7 @@
   "years": {
     "2026": {
       "status": "computed",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates"
@@ -40,10 +41,13 @@
         {"date": "2026-12-25", "name": "Christmas Day"},
         {"date": "2026-12-28", "name": "Boxing Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "computed",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates"
@@ -61,7 +65,9 @@
         {"date": "2027-12-27", "name": "Christmas Day"},
         {"date": "2027-12-28", "name": "Boxing Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     }
   }
 }

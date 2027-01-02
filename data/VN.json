@@ -26,6 +26,7 @@
   "years": {
     "2026": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-gio-to-hung-vuong-30-4-1-5-quoc-khanh-2-9-nam-2026-119260222115822151.htm",
@@ -54,10 +55,13 @@
         {"date": "2026-09-02", "name": "National Day"},
         {"date": "2026-11-24", "name": "Vietnam Culture Day"}
       ],
-      "working_days": ["2026-08-22"]
+      "working_days": ["2026-08-22"],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.vietnamplus.vn/chot-lich-nghi-dip-ngay-van-hoa-viet-nam-2026-tet-nguyen-dan-va-quoc-khanh-nam-2027-post1139707.vnp"
@@ -80,7 +84,9 @@
         {"date": "2027-09-03", "name": "National Day Holiday"},
         {"date": "2027-11-24", "name": "Vietnam Culture Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     }
   }
 }

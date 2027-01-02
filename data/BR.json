@@ -28,6 +28,7 @@
   "years": {
     "2026": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://files.cercomp.ufg.br/weby/up/67/o/Portaria_MGI_N%C2%BA_11.460_2025.pdf",
@@ -48,10 +49,13 @@
         {"date": "2026-11-20", "name": "Black Consciousness Day"},
         {"date": "2026-12-25", "name": "Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
@@ -71,7 +75,9 @@
         {"date": "2027-11-20", "name": "Black Consciousness Day"},
         {"date": "2027-12-25", "name": "Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     }
   }
 }

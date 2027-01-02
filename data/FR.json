@@ -33,6 +33,7 @@
   "years": {
     "2026": {
       "status": "computed",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://calendrier.api.gouv.fr/jours-feries/metropole.json"
@@ -50,10 +51,13 @@
         {"date": "2026-11-11", "name": "Armistice Day"},
         {"date": "2026-12-25", "name": "Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "computed",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://calendrier.api.gouv.fr/jours-feries/metropole.json"
@@ -71,10 +75,13 @@
         {"date": "2027-11-11", "name": "Armistice Day"},
         {"date": "2027-12-25", "name": "Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2028": {
       "status": "computed",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://calendrier.api.gouv.fr/jours-feries/metropole.json"
@@ -92,10 +99,13 @@
         {"date": "2028-11-11", "name": "Armistice Day"},
         {"date": "2028-12-25", "name": "Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2029": {
       "status": "computed",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://calendrier.api.gouv.fr/jours-feries/metropole.json"
@@ -113,7 +123,9 @@
         {"date": "2029-11-11", "name": "Armistice Day"},
         {"date": "2029-12-25", "name": "Christmas Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     }
   }
 }

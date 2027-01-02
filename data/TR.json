@@ -25,6 +25,7 @@
   "years": {
     "2026": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2429.pdf",
@@ -46,10 +47,13 @@
         {"date": "2026-08-30", "name": "Victory Day"},
         {"date": "2026-10-29", "name": "Republic Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2027": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2429.pdf",
@@ -70,10 +74,13 @@
         {"date": "2027-08-30", "name": "Victory Day"},
         {"date": "2027-10-29", "name": "Republic Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2028": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2429.pdf",
@@ -95,10 +102,13 @@
         {"date": "2028-08-30", "name": "Victory Day"},
         {"date": "2028-10-29", "name": "Republic Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     },
     "2029": {
       "status": "official",
+      "state": "confirmed",
       "checked_on": "2027-01-02",
       "sources": [
         "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2429.pdf",
@@ -120,7 +130,9 @@
         {"date": "2029-08-30", "name": "Victory Day"},
         {"date": "2029-10-29", "name": "Republic Day"}
       ],
-      "working_days": []
+      "working_days": [],
+      "may_move": [],
+      "pending": []
     }
   }
 }
