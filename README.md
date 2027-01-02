@@ -25,7 +25,8 @@ Public holidays and working-day swaps, one file per country, each with its sourc
 - `status`: `official` (announced), `computed` (fixed by a rule in law) or `estimated` (not announced yet)
 - `state`: how settled the year is
   - `confirmed`: every day is announced or fixed by law, and checked
-  - `provisional`: every day is listed, but some may still move (`may_move`), or nobody has checked the year yet
+  - `provisional`: every day is listed, but some may still move (`may_move`), nobody has checked the year yet,
+    or it was worked out before the official list came out
   - `partial`: some holidays have no date yet (`pending`, with the day they are expected)
 - `checked_on`: null when no check has been recorded yet
 - `working_days`: weekend days that become working days
@@ -38,7 +39,7 @@ Public holidays and working-day swaps, one file per country, each with its sourc
 - `rules`: the rule behind each day, where every day follows from the law
 - `watch`, `upkeep`: where to look, for what, and when. See [docs/updating.md](docs/updating.md)
 
-Countries and regions: AT, AU, BE, BR, CA, CN, CZ, DE, DK, ES, FI, FR, GB (England and Wales), HK, ID, IE, IN, IT, JP, KR, MO, MY, NL, NO, NZ, PH, PL, PT, SE, SG, TH, TR, TW, US, VN. Years: 2026 and 2027, and 2028 and 2029 where they are published or follow from the law. The files hold the years that the next two years fall in; `outlook` says how far they are known.
+Countries and regions: AT, AU, BE, BR, CA, CN, CZ, DE, DK, ES, FI, FR, GB (England and Wales), HK, ID, IE, IN, IT, JP, KR, MO, MY, NL, NO, NZ, PH, PL, PT, SE, SG, TH, TR, TW, US, VN. Years: 2026 and 2027, and 2028 and 2029 where they are published, or can be worked out fully or partly. The files hold the years that the next two years fall in; `outlook` says how far they are known.
 
 Countries are independent of each other: if one stops, the rest keep working. See [docs/rules.md](docs/rules.md).
 

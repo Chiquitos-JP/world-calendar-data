@@ -50,7 +50,13 @@ Each rule has a number, the reason, and how it is kept.
     holiday without a date is in `pending` and never in `holidays`.
     *Why:* `status` only says where the dates come from. An announced date can still move: in 2026 India moved Bakrid five
     days before.
-    *Kept by:* `scripts/check.py` works out `state` again and compares; `--fresh` asks once such a day has passed.
+    *Kept by:* `scripts/check.py` works out `state` again and compares; `--fresh` asks once such a day has passed. A year
+    worked out before the official list is never `confirmed`, and `--fresh` asks to compare it when the list is due.
+14. **A lunar date belongs to a country.** Take it from that country's own table, never from a neighbour's.
+    *Why:* the same new moon can fall on two dates in two time zones. In 2028 the Lunar New Year is January 26 in Hong Kong
+    and January 27 in Korea.
+    *Kept by:* the source of the year: HK, MO, SG and TW use the table of the Hong Kong Observatory (same time zone), KR the
+    table of its own observatory.
 
 ## For readers of the data
 

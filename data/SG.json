@@ -11,6 +11,8 @@
     {"when": "always", "months": [], "where": "https://www.mom.gov.sg/employment-practices/public-holidays", "what": "Polling days, and Hari Raya dates that move"}
   ],
   "publishers": {
+    "www.hko.gov.hk": {"name": "Hong Kong Observatory", "type": "government"},
+    "sso.agc.gov.sg": {"name": "Singapore Statutes Online, Attorney-General's Chambers", "type": "law"},
     "www.mom.gov.sg": {"name": "Ministry of Manpower", "type": "government"}
   },
   "issues": [
@@ -75,6 +77,32 @@
         {"date": "2027-05-17", "name": "Hari Raya Haji"}
       ],
       "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://sso.agc.gov.sg/Act/HA1998",
+        "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2028e.txt"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-26", "name": "Chinese New Year"},
+        {"date": "2028-01-27", "name": "Chinese New Year"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-08-09", "name": "National Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Hari Raya Puasa", "expected": null},
+        {"name": "Hari Raya Haji", "expected": null},
+        {"name": "Vesak Day", "expected": null},
+        {"name": "Deepavali", "expected": null}
+      ]
     }
   }
 }

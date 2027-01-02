@@ -108,17 +108,23 @@ def rule_problems(c):
     return out
 
 
-def state(y):
+def ahead(c, year):
+    """True for a year worked out from rules before the official list, in a country where such a list decides."""
+    return (c['years'][year]['status'] == 'computed' and c['outlook']['by_rule'] != 'all'
+            and int(year) > (c['outlook']['announced_through'] or 0))
+
+
+def state(y, early=False):
     """How settled a year is. Stored in the file for readers, and worked out again here so that it cannot go wrong."""
     if y['pending']:
         return 'partial'
-    if y['may_move'] or not y['checked_on'] or y['status'] == 'estimated':
+    if early or y['may_move'] or not y['checked_on'] or y['status'] == 'estimated':
         return 'provisional'
     return 'confirmed'
 
 
-def state_problems(year, y):
-    out = []
+def state_problems(c, year, y):
+    out, want = [], state(y, ahead(c, year))
     names = {h['date']: h['name'] for h in y['holidays']}
     for m in y['may_move']:
         if m.keys() != {'date', 'name'} or m['name'] not in names.get(m['date'], '').split('; '):
@@ -130,8 +136,8 @@ def state_problems(year, y):
             out.append(f"{year} pending has {p['expected']}")
         elif any(p['name'] in n.split('; ') for n in names.values()):
             out.append(f"{year} {p['name']} is both pending and listed")
-    if y['state'] != state(y):
-        out.append(f"{year} state must be {state(y)}, not {y['state']}")
+    if y['state'] != want:
+        out.append(f"{year} state must be {want}, not {y['state']}")
     return out
 
 
@@ -151,7 +157,7 @@ def problems(code, c):
             continue
         if y['status'] not in STATUS:
             bad(f"{year} unknown status {y['status']}")
-        for text in state_problems(year, y):
+        for text in state_problems(c, year, y):
             bad(text)
         if y['checked_on']:
             dt.date.fromisoformat(y['checked_on'])
@@ -190,6 +196,8 @@ def stale(code, c, today):
             out.append(where + f"missing. See {c['authority']}{draft}")
         elif y['status'] == 'estimated':
             out.append(where + f"still an estimate. See {c['authority']}")
+        elif year > today.year and ahead(c, str(year)):
+            out.append(where + f"worked out before the official list. Compare it with {c['authority']}")
         elif not y['checked_on'] or (c['recheck_days'] and (
                 today - dt.date.fromisoformat(y['checked_on'])).days > c['recheck_days']):
             out.append(where + f"check again, days may have been added (last: {y['checked_on'] or 'never'})")
@@ -216,16 +224,16 @@ def agenda(code, c, today):
 
 
 def outlook(code, c, today):
-    """What the file holds for each year of the window, what a missing year waits for, and when it may come out."""
+    """What the file holds for each year of the window, what an open year waits for, and when it may come out."""
     o = c['outlook']
-    held, missing = [], False
+    held, waiting = [], False
     for year in range(today.year, today.year + YEARS_AHEAD + 1):
         y = c['years'].get(str(year))
-        missing = missing or y is None
+        waiting = waiting or y is None or ahead(c, str(year))
         held.append(f"{year} {'not yet' if y is None else y['state']}")
     months = sorted({m for w in c['watch'] if w['when'] == 'yearly' for m in w['months']})
     out = ['\t'.join([code, *held, f"known through {o['announced_through'] or 'the law'}", f"by rule: {o['by_rule']}"])]
-    if missing:
+    if waiting:
         when = f" (look in month {', '.join(map(str, months))})" if months else ''
         out.append(f"\twaits for: {o['waits_for'] or 'the yearly list'}{when}")
     return out
@@ -310,7 +318,10 @@ def feed_diff(live, c, today):
         if int(year) < today.year or (not days and int(year) > today.year):
             continue
         diff = days ^ {h['date'] for h in y['holidays']}
-        if diff:
+        if int(year) > today.year and ahead(c, year):
+            out.append(f"{c['country']} {year}: published, confirm it with {c['upkeep']['machine_source']}"
+                       + (f" (differs on {', '.join(sorted(diff))})" if diff else ''))
+        elif diff:
             out.append(f"{c['country']} {year}: differs from {c['upkeep']['machine_source']} on {', '.join(sorted(diff))}")
     return out
 
@@ -335,17 +346,6 @@ def parse_jp(text):
     return got
 
 
-def jp_diff(live, c, today):
-    out = []
-    for year, y in c['years'].items():
-        if int(year) < today.year:
-            continue
-        diff = {d for d in live if d.startswith(year)} ^ {h['date'] for h in y['holidays']}
-        if diff:
-            out.append(f'JP {year}: differs from the Cabinet Office on {", ".join(sorted(diff))}')
-    return out
-
-
 def fetch(url):
     for attempt in range(3):
         try:
@@ -359,7 +359,7 @@ def fetch(url):
 
 
 # Countries with a source a machine can compare with. Each reader is called only for its own country.
-LIVE = {'JP': lambda c, today: jp_diff(parse_jp(fetch(JP_URL).decode('cp932')), c, today),
+LIVE = {'JP': lambda c, today: feed_diff(parse_jp(fetch(JP_URL).decode('cp932')), c, today),
         'TW': lambda c, today: tw_diff(c, today, fetch),
         'GB': feed(parse_gb), 'FR': feed(parse_fr), 'HK': feed(parse_hk)}
 

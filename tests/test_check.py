@@ -104,6 +104,32 @@ class State(unittest.TestCase):
         self.assertEqual(state(may_move=[{'date': '2027-02-05', 'name': 'Spring'}]), 'provisional')
         self.assertEqual(state(pending=[{'name': 'Feast', 'expected': None}]), 'partial')
 
+    def early(self):
+        """A country that waits for a yearly list, with the next year worked out before that list."""
+        c = country()
+        c['years']['2028'] = {**c['years']['2027'], 'status': 'computed', 'state': 'provisional', 'working_days': [],
+                              'holidays': [{'date': '2028-01-01', 'name': 'New Year'}]}
+        return c
+
+    def test_a_year_before_the_official_list_is_not_confirmed(self):
+        c = self.early()
+        self.assertEqual(check.problems('AA', c), [])
+        c['years']['2028']['state'] = 'confirmed'
+        self.assertTrue(check.problems('AA', c))
+        c['outlook']['announced_through'] = 2028
+        self.assertEqual(check.problems('AA', c), [])
+
+    def test_a_year_before_the_official_list_is_reported_when_due(self):
+        c = self.early()
+        self.assertEqual(check.stale('AA', c, DAY(2027, 11, 4)), [])
+        self.assertIn('Compare it with', check.stale('AA', c, DAY(2027, 12, 4))[0])
+        self.assertIn('waits for', check.outlook('AA', c, DAY(2027, 1, 4))[1])
+        live = {h['date'] for h in c['years']['2027']['holidays']}
+        self.assertEqual(check.feed_diff(live, c, DAY(2027, 1, 4)), [])
+        same = check.feed_diff(live | {'2028-01-01'}, c, DAY(2027, 1, 4))
+        self.assertTrue('published, confirm' in same[0] and 'differs' not in same[0])
+        self.assertIn('differs on 2028-02-01', check.feed_diff(live | {'2028-01-01', '2028-02-01'}, c, DAY(2027, 1, 4))[0])
+
     def test_wrong_entries_are_found(self):
         for change in ({'state': 'provisional'},
                        {'state': 'provisional', 'may_move': [{'date': '2027-02-06', 'name': 'Spring'}]},
@@ -278,9 +304,10 @@ class Fresh(unittest.TestCase):
     def test_japan(self):
         csv = 'date,name\n' + '\n'.join(f'2027/{m}/{d},x' for m in range(1, 9) for d in (1, 2))
         live = check.parse_jp(csv)
-        c = {'years': {'2027': {'holidays': [{'date': d} for d in live]}}}
-        self.assertEqual(check.jp_diff(live, c, DAY(2027, 1, 4)), [])
-        self.assertEqual(len(check.jp_diff(live | {'2027-12-30'}, c, DAY(2027, 1, 4))), 1)
+        c = country()
+        c['years']['2027']['holidays'] = [{'date': d, 'name': 'x'} for d in live]
+        self.assertEqual(check.feed_diff(live, c, DAY(2027, 1, 4)), [])
+        self.assertEqual(len(check.feed_diff(live | {'2027-12-30'}, c, DAY(2027, 1, 4))), 1)
         for bad in ('<html>', csv + '\nbroken'):
             with self.assertRaises(ValueError):
                 check.parse_jp(bad)

@@ -11,6 +11,8 @@
     {"when": "always", "months": [], "where": "https://data.gov.tw/dataset/14718", "what": "Corrected versions of the CSV. Compared by machine every week"}
   ],
   "publishers": {
+    "www.hko.gov.hk": {"name": "Hong Kong Observatory", "type": "government"},
+    "law.moj.gov.tw": {"name": "Laws and Regulations Database, Ministry of Justice", "type": "law"},
     "data.gov.tw": {"name": "Government open data platform", "type": "government"},
     "www.dgpa.gov.tw": {"name": "Directorate-General of Personnel Administration", "type": "government"}
   },
@@ -20,7 +22,7 @@
   "not_included": [
     {"kind": "regional", "text": "Typhoon days"}
   ],
-  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "The length of the Lunar New Year break and days moved for it. Lunar dates can be calculated"},
+  "outlook": {"announced_through": 2027, "by_rule": "most", "waits_for": "Days moved to make long weekends. Lunar dates can be calculated, and the law sets the length of each holiday"},
   "rules": [],
   "years": {
     "2026": {
@@ -96,6 +98,39 @@
       "working_days": [],
       "may_move": [],
       "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020095",
+        "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2028e.txt"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "Founding Day of the ROC"},
+        {"date": "2028-01-24", "name": "Lunar New Year Holiday"},
+        {"date": "2028-01-25", "name": "Lunar New Year's Eve"},
+        {"date": "2028-01-26", "name": "Chinese New Year"},
+        {"date": "2028-01-27", "name": "Lunar New Year Holiday"},
+        {"date": "2028-01-28", "name": "Lunar New Year Holiday"},
+        {"date": "2028-02-28", "name": "Peace Memorial Day"},
+        {"date": "2028-04-03", "name": "Children's Day Holiday"},
+        {"date": "2028-04-04", "name": "Children's Day; Tomb Sweeping Day"},
+        {"date": "2028-05-01", "name": "Labor Day"},
+        {"date": "2028-05-28", "name": "Dragon Boat Festival"},
+        {"date": "2028-05-29", "name": "Dragon Boat Festival Holiday"},
+        {"date": "2028-09-28", "name": "Teachers' Day"},
+        {"date": "2028-10-03", "name": "Mid-Autumn Festival"},
+        {"date": "2028-10-10", "name": "National Day"},
+        {"date": "2028-10-25", "name": "Taiwan Retrocession Day"},
+        {"date": "2028-12-25", "name": "Constitution Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Days moved to make long weekends, and the working days in return", "expected": null}
+      ]
     }
   }
 }

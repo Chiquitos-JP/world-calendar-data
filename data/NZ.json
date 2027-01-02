@@ -11,9 +11,12 @@
     {"when": "always", "months": [], "where": "https://www.employment.govt.nz/", "what": "One-off days of mourning"}
   ],
   "publishers": {
+    "www.tepapa.govt.nz": {"name": "Museum of New Zealand Te Papa Tongarewa", "type": "public_body"},
     "www.employment.govt.nz": {"name": "Employment New Zealand", "type": "government"}
   },
-  "issues": [],
+  "issues": [
+    {"kind": "may_change", "text": "2028: the government announces changes to leave from 2028. Check whether public holidays are affected.", "look_again": null}
+  ],
   "not_included": [
     {"kind": "regional", "text": "Provincial anniversary days"},
     {"kind": "observed", "text": "2026: the Saturday itself for people who normally work on it (Anzac Day, Boxing Day)"}
@@ -64,6 +67,31 @@
         {"date": "2027-10-25", "name": "Labour Day"},
         {"date": "2027-12-27", "name": "Christmas Day"},
         {"date": "2027-12-28", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates",
+        "https://www.tepapa.govt.nz/digital-museum/explore-digital-museum/matariki-maori-new-year/dates-for-matariki-public-holiday"
+      ],
+      "holidays": [
+        {"date": "2028-01-03", "name": "New Year's Day"},
+        {"date": "2028-01-04", "name": "Day after New Year's Day"},
+        {"date": "2028-02-07", "name": "Waitangi Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-04-25", "name": "Anzac Day"},
+        {"date": "2028-06-05", "name": "King's Birthday"},
+        {"date": "2028-07-14", "name": "Matariki"},
+        {"date": "2028-10-23", "name": "Labour Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
       ],
       "working_days": [],
       "may_move": [],

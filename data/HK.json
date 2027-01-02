@@ -11,9 +11,12 @@
     {"when": "always", "months": [], "where": "https://www.1823.gov.hk/common/ical/en.json", "what": "Compared by machine every week"}
   ],
   "publishers": {
+    "www.hko.gov.hk": {"name": "Hong Kong Observatory", "type": "government"},
     "www.gov.hk": {"name": "GovHK", "type": "government"}
   },
-  "issues": [],
+  "issues": [
+    {"kind": "source_not_opened", "text": "2028: worked out from the days and substitute rules seen in the 2026 and 2027 lists and the official lunar table. The General Holidays Ordinance (Cap. 149) could not be read by a program.", "look_again": null}
+  ],
   "not_included": [
     {"kind": "weekend_only", "text": "Sundays, which are general holidays too"}
   ],
@@ -75,6 +78,37 @@
         {"date": "2027-10-08", "name": "Chung Yeung Festival"},
         {"date": "2027-12-25", "name": "Christmas Day"},
         {"date": "2027-12-27", "name": "The first weekday after Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gov.hk/en/about/abouthk/holiday/2027.htm",
+        "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2028e.txt"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "The first day of January"},
+        {"date": "2028-01-26", "name": "Lunar New Year’s Day"},
+        {"date": "2028-01-27", "name": "The second day of Lunar New Year"},
+        {"date": "2028-01-28", "name": "The third day of Lunar New Year"},
+        {"date": "2028-04-04", "name": "Ching Ming Festival"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-15", "name": "The day following Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-02", "name": "The Birthday of the Buddha"},
+        {"date": "2028-05-29", "name": "The day following Tuen Ng Festival"},
+        {"date": "2028-07-01", "name": "Hong Kong Special Administrative Region Establishment Day"},
+        {"date": "2028-10-02", "name": "The day following National Day"},
+        {"date": "2028-10-04", "name": "The day following the Chinese Mid-Autumn Festival"},
+        {"date": "2028-10-26", "name": "Chung Yeung Festival"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "The first weekday after Christmas Day"}
       ],
       "working_days": [],
       "may_move": [],

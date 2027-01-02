@@ -50,6 +50,8 @@ next two years fall in (rule 12); look up later years only when you need them.
 - a day in `may_move` has passed or was confirmed: correct the date if it moved, and take it out of `may_move`
 - a day in `pending` was announced: move it to `holidays`, with its source
 - a draft was checked: set `checked_on`
+- the official list came out for a year that was worked out before it: compare every day, set `status` to `official`, name
+  the list in `sources` and raise `outlook.announced_through`
 
 `confirmed` does not rule out one-off days that a government adds later; `upkeep.late_changes` says where that happens.
 
