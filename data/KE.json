@@ -1,0 +1,141 @@
+{
+  "country": "KE",
+  "name": "Kenya",
+  "authority": "Public Holidays Act, Cap. 110; notices in the Kenya Gazette",
+  "note": "When a holiday of the Act falls on a Sunday, the next day that is not a holiday takes its place. Saturdays are not moved. Eid al-Adha is by law a holiday for Muslims; the government has declared it for everyone, as in 2026.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5], "where": "https://new.kenyalaw.org/gazettes/", "what": "The notices on Eid al-Fitr and Eid al-Adha, one or two days before"},
+    {"when": "always", "months": [], "where": "https://www.interior.go.ke/", "what": "Single days declared by the Cabinet Secretary for the Interior"}
+  ],
+  "pages": [
+    {"url": "https://businessradar.co.ke/kenya-public-holidays-2026-and-2027-mashujaa-jamhuri-christmas/", "find": "(?i)gazette", "may_be_empty": true}
+  ],
+  "publishers": {
+    "new.kenyalaw.org": {"name": "Kenya Law, National Council for Law Reporting", "type": "law"},
+    "citizen.digital": {"name": "Citizen Digital", "type": "news"},
+    "businessradar.co.ke": {"name": "Business Radar", "type": "news"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "2026: the two notices on Eid were read in the press, which gives their numbers (3955 and 7653).", "look_again": null},
+    {"kind": "watch_by_hand", "text": "Kenya Law opens in a browser, and gives an empty answer to a program.", "look_again": null},
+    {"kind": "may_change", "text": "August 10, 2027 is the day of the general election. The Act makes it a holiday, as well as the day when the President-elect is sworn in, whose date depends on the result.", "look_again": "2027-08-02"}
+  ],
+  "not_included": [
+    {"kind": "optional", "text": "Diwali, a holiday by law for Hindus"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "The notices on the two Eids, and single days declared by the government"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://new.kenyalaw.org/akn/ke/act/1912/21/eng@2024-04-26",
+        "https://citizen.digital/article/govt-declares-friday-a-public-holiday-to-celebrate-idd-ul-fitr-n379280",
+        "https://citizen.digital/article/govt-declares-may-27-public-holiday-to-mark-eid-ul-adha-n383374"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-06", "name": "Easter Monday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-06-01", "name": "Madaraka Day"},
+        {"date": "2026-10-10", "name": "Mazingira Day"},
+        {"date": "2026-10-20", "name": "Mashujaa Day"},
+        {"date": "2026-12-12", "name": "Jamhuri Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://new.kenyalaw.org/akn/ke/act/1912/21/eng@2024-04-26",
+        "https://businessradar.co.ke/kenya-public-holidays-2026-and-2027-mashujaa-jamhuri-christmas/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-29", "name": "Easter Monday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-06-01", "name": "Madaraka Day"},
+        {"date": "2027-08-10", "name": "General Election Day"},
+        {"date": "2027-10-11", "name": "Mazingira Day"},
+        {"date": "2027-10-20", "name": "Mashujaa Day"},
+        {"date": "2027-12-13", "name": "Jamhuri Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"},
+        {"date": "2027-12-27", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2027-03-10"},
+        {"name": "Eid al-Adha", "expected": "2027-05-17"},
+        {"name": "Inauguration of the President", "expected": null}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://new.kenyalaw.org/akn/ke/act/1912/21/eng@2024-04-26"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-17", "name": "Easter Monday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-01", "name": "Madaraka Day"},
+        {"date": "2028-10-10", "name": "Mazingira Day"},
+        {"date": "2028-10-20", "name": "Mashujaa Day"},
+        {"date": "2028-12-12", "name": "Jamhuri Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"},
+        {"date": "2028-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2028-02-27"},
+        {"name": "Eid al-Adha", "expected": "2028-05-05"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://new.kenyalaw.org/akn/ke/act/1912/21/eng@2024-04-26"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-04-02", "name": "Easter Monday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-06-01", "name": "Madaraka Day"},
+        {"date": "2029-10-10", "name": "Mazingira Day"},
+        {"date": "2029-10-20", "name": "Mashujaa Day"},
+        {"date": "2029-12-12", "name": "Jamhuri Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"},
+        {"date": "2029-12-26", "name": "Boxing Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Eid al-Fitr", "expected": "2029-02-15"},
+        {"name": "Eid al-Adha", "expected": "2029-04-24"}
+      ]
+    }
+  }
+}

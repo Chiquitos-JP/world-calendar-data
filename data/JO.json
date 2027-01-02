@@ -1,0 +1,147 @@
+{
+  "country": "JO",
+  "name": "Jordan",
+  "authority": "رئاسة الوزراء (بلاغات رسمية)",
+  "note": "Each holiday is set by a circular of the Prime Minister for public offices, a few days or weeks before. In 2026, holidays on a Friday were moved to the Thursday before: Labour Day to April 30, and New Year 2027 to December 31, 2026. Weekends are Friday and Saturday.",
+  "next_year_by": null,
+  "recheck_days": 60,
+  "upkeep": {"basis": "yearly_list", "machine_source": null, "late_changes": ["islamic_dates", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [2, 3, 4, 5, 6, 7, 8, 12], "where": "https://www.pm.gov.jo/ar/Pages/PublicNotice", "what": "The circular on each holiday; a second circular may move the day"},
+    {"when": "yearly", "months": [12, 1], "where": "https://www.sdc.com.jo/ar/holidays", "what": "The list of the new year of the Securities Depository Center, with expected dates"}
+  ],
+  "pages": [
+    {"url": "https://www.pm.gov.jo/Default/Ar", "find": "بلاغ رسمي.*عطلة", "may_be_empty": true},
+    {"url": "https://www.sdc.com.jo/ar/holidays", "find": "^ايام العطل 20\\d\\d|^\\d+ (كانون|شباط|آذار|نيسان|أيار|حزيران|تموز|آب|أيلول|تشرين)", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.pm.gov.jo": {"name": "Prime Ministry", "type": "government"},
+    "www.sdc.com.jo": {"name": "Securities Depository Center", "type": "public_body"},
+    "royanews.tv": {"name": "Roya News", "type": "news"},
+    "al-ain.com": {"name": "Al-Ain News", "type": "news"},
+    "www.aqabatodaynews.com": {"name": "Aqaba Today News", "type": "news"},
+    "www.addustour.com": {"name": "Ad-Dustour", "type": "news"},
+    "www.joflows.com": {"name": "JoFlows", "type": "other"}
+  },
+  "issues": [
+    {"kind": "weak_source", "text": "2026: the circulars on December 24, 25 and 31 were read at the source; the earlier ones in the press.", "look_again": null},
+    {"kind": "no_shared_date", "text": "The circulars name public offices. By press reports the Ministry of Labour applies holidays to private companies too; whether that holds for a day that was moved to a Thursday was not found.", "look_again": null},
+    {"kind": "may_change", "text": "2027: Labour Day and Christmas fall on a Saturday and may be moved. January 1, 2027 is left out, since circular No. 20 of 2026 put December 31, 2026 in its place.", "look_again": "2027-04-15"}
+  ],
+  "not_included": [
+    {"kind": "optional", "text": "Days for Christian employees and pupils, such as December 26, 2026 and Easter"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "some", "waits_for": "The circular on each holiday"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.pm.gov.jo/EBV4.0/Root_Storage/AR/EB_HomePage/B182026.jpg",
+        "https://www.pm.gov.jo/EBV4.0/Root_Storage/AR/EB_HomePage/B202026.jpg",
+        "https://royanews.tv/news/376626",
+        "https://al-ain.com/article/minister-suspend-workingoccasion-jordan",
+        "https://www.aqabatodaynews.com/?p=15194",
+        "https://www.addustour.com/articles/1570848",
+        "https://www.joflows.com/guide/jordan-prophets-birthday-holiday/"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-03-20", "name": "Eid al-Fitr"},
+        {"date": "2026-03-21", "name": "Eid al-Fitr"},
+        {"date": "2026-03-22", "name": "Eid al-Fitr"},
+        {"date": "2026-03-23", "name": "Eid al-Fitr"},
+        {"date": "2026-04-30", "name": "Labour Day (in place of May 1)"},
+        {"date": "2026-05-25", "name": "Independence Day"},
+        {"date": "2026-05-26", "name": "Eid al-Adha"},
+        {"date": "2026-05-27", "name": "Eid al-Adha"},
+        {"date": "2026-05-28", "name": "Eid al-Adha"},
+        {"date": "2026-05-29", "name": "Eid al-Adha"},
+        {"date": "2026-05-30", "name": "Eid al-Adha"},
+        {"date": "2026-06-16", "name": "Islamic New Year"},
+        {"date": "2026-08-25", "name": "Prophet's Birthday"},
+        {"date": "2026-12-24", "name": "Christmas Eve"},
+        {"date": "2026-12-25", "name": "Christmas Day"},
+        {"date": "2026-12-31", "name": "New Year's Day (in place of January 1, 2027)"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.pm.gov.jo/EBV4.0/Root_Storage/AR/EB_HomePage/B202026.jpg",
+        "https://www.sdc.com.jo/ar/holidays"
+      ],
+      "holidays": [
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-25", "name": "Independence Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "pending": [
+        {"name": "Eid al-Fitr (four days)", "expected": "2027-03-09"},
+        {"name": "Eid al-Adha (five days, from the Day of Arafah)", "expected": "2027-05-15"},
+        {"name": "Islamic New Year", "expected": "2027-06-06"},
+        {"name": "Prophet's Birthday", "expected": "2027-08-14"}
+      ]
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.sdc.com.jo/ar/holidays"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-05-25", "name": "Independence Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2028-01-01", "name": "New Year's Day"}
+      ],
+      "pending": [
+        {"name": "Eid al-Fitr (four days)", "expected": "2028-02-26"},
+        {"name": "Eid al-Adha (five days, from the Day of Arafah)", "expected": "2028-05-04"},
+        {"name": "Islamic New Year", "expected": "2028-05-25"},
+        {"name": "Prophet's Birthday", "expected": "2028-08-03"}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.sdc.com.jo/ar/holidays"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-25", "name": "Independence Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [
+        {"date": "2029-05-25", "name": "Independence Day"}
+      ],
+      "pending": [
+        {"name": "Eid al-Fitr (four days)", "expected": "2029-02-14"},
+        {"name": "Eid al-Adha (five days, from the Day of Arafah)", "expected": "2029-04-23"},
+        {"name": "Islamic New Year", "expected": "2029-05-15"},
+        {"name": "Prophet's Birthday", "expected": "2029-07-24"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "country": "PE",
+  "name": "Peru",
+  "authority": "Decreto Legislativo 713, artículo 6",
+  "note": "Holidays for the public and the private sector. They are kept on their own date, also on a weekend.",
+  "next_year_by": 11,
+  "recheck_days": null,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "yearly", "months": [1, 2, 11, 12], "where": "https://www.gob.pe/feriados", "what": "The list of the year, and the days off for public offices"},
+    {"when": "always", "months": [], "where": "https://diariooficial.elperuano.pe/Normas", "what": "A law that moves holidays to Mondays"}
+  ],
+  "pages": [
+    {"url": "https://www.gob.pe/feriados", "find": "20\\d\\d|\\d+ de (enero|marzo|abril|mayo|junio|julio|agosto|octubre|noviembre|diciembre)|No hay feriados", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.gob.pe": {"name": "Plataforma del Estado Peruano", "type": "government"},
+    "gestion.pe": {"name": "Gestión", "type": "news"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "A bill of the government, sent to Congress in December 2026, would move six holidays of 2027 to a Monday, among them June 29, July 23, August 6, October 8 and December 8. It was not passed by January 2, 2027.", "look_again": "2027-02-15"},
+    {"kind": "source_not_opened", "text": "The sites of Congress and of the official gazette did not answer, so the text of the decree was not read there. The days come from the list of holidays of past years and a notice of the labour inspectorate on gob.pe, and agree with the press.", "look_again": null}
+  ],
+  "not_included": [
+    {"kind": "public_employees", "text": "Days off for public offices, set by decree, such as January 2 and July 27, 2026; private employers may agree to them"},
+    {"kind": "regional", "text": "Regional holidays"}
+  ],
+  "outlook": {"announced_through": null, "by_rule": "all", "waits_for": ""},
+  "rules": [{"day": "01-01", "name": "New Year's Day"}, {"day": "easter-3", "name": "Maundy Thursday"}, {"day": "easter-2", "name": "Good Friday"}, {"day": "05-01", "name": "Labour Day"}, {"day": "06-07", "name": "Battle of Arica and Flag Day"}, {"day": "06-29", "name": "Saint Peter and Saint Paul"}, {"day": "07-23", "name": "Peruvian Air Force Day"}, {"day": "07-28", "name": "Independence Day"}, {"day": "07-29", "name": "Independence Day (Second Day)"}, {"day": "08-06", "name": "Battle of Junín"}, {"day": "08-30", "name": "Saint Rose of Lima"}, {"day": "10-08", "name": "Battle of Angamos"}, {"day": "11-01", "name": "All Saints' Day"}, {"day": "12-08", "name": "Immaculate Conception"}, {"day": "12-09", "name": "Battle of Ayacucho"}, {"day": "12-25", "name": "Christmas Day"}],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gob.pe/feriados/51-dia-de-san-pedro-y-san-pablo",
+        "https://www.gob.pe/institucion/sunafil/noticias/686926-sabes-cuales-son-los-feriados-que-deben-ser-remunerados-para-este-ano-2023"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-02", "name": "Maundy Thursday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-06-07", "name": "Battle of Arica and Flag Day"},
+        {"date": "2026-06-29", "name": "Saint Peter and Saint Paul"},
+        {"date": "2026-07-23", "name": "Peruvian Air Force Day"},
+        {"date": "2026-07-28", "name": "Independence Day"},
+        {"date": "2026-07-29", "name": "Independence Day (Second Day)"},
+        {"date": "2026-08-06", "name": "Battle of Junín"},
+        {"date": "2026-08-30", "name": "Saint Rose of Lima"},
+        {"date": "2026-10-08", "name": "Battle of Angamos"},
+        {"date": "2026-11-01", "name": "All Saints' Day"},
+        {"date": "2026-12-08", "name": "Immaculate Conception"},
+        {"date": "2026-12-09", "name": "Battle of Ayacucho"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.gob.pe/feriados/51-dia-de-san-pedro-y-san-pablo",
+        "https://www.gob.pe/institucion/sunafil/noticias/686926-sabes-cuales-son-los-feriados-que-deben-ser-remunerados-para-este-ano-2023",
+        "https://gestion.pe/mix/respuestas/feriados-2027-en-peru-el-calendario-completo-y-cuando-habra-fines-de-semana-largos-dias-no-laborables-dias-no-laborales-nnda-nnlt-noticia/"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-25", "name": "Maundy Thursday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-06-07", "name": "Battle of Arica and Flag Day"},
+        {"date": "2027-06-29", "name": "Saint Peter and Saint Paul"},
+        {"date": "2027-07-23", "name": "Peruvian Air Force Day"},
+        {"date": "2027-07-28", "name": "Independence Day"},
+        {"date": "2027-07-29", "name": "Independence Day (Second Day)"},
+        {"date": "2027-08-06", "name": "Battle of Junín"},
+        {"date": "2027-08-30", "name": "Saint Rose of Lima"},
+        {"date": "2027-10-08", "name": "Battle of Angamos"},
+        {"date": "2027-11-01", "name": "All Saints' Day"},
+        {"date": "2027-12-08", "name": "Immaculate Conception"},
+        {"date": "2027-12-09", "name": "Battle of Ayacucho"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.gob.pe/feriados/51-dia-de-san-pedro-y-san-pablo",
+        "https://www.gob.pe/institucion/sunafil/noticias/686926-sabes-cuales-son-los-feriados-que-deben-ser-remunerados-para-este-ano-2023"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-13", "name": "Maundy Thursday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-07", "name": "Battle of Arica and Flag Day"},
+        {"date": "2028-06-29", "name": "Saint Peter and Saint Paul"},
+        {"date": "2028-07-23", "name": "Peruvian Air Force Day"},
+        {"date": "2028-07-28", "name": "Independence Day"},
+        {"date": "2028-07-29", "name": "Independence Day (Second Day)"},
+        {"date": "2028-08-06", "name": "Battle of Junín"},
+        {"date": "2028-08-30", "name": "Saint Rose of Lima"},
+        {"date": "2028-10-08", "name": "Battle of Angamos"},
+        {"date": "2028-11-01", "name": "All Saints' Day"},
+        {"date": "2028-12-08", "name": "Immaculate Conception"},
+        {"date": "2028-12-09", "name": "Battle of Ayacucho"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.gob.pe/feriados/51-dia-de-san-pedro-y-san-pablo",
+        "https://www.gob.pe/institucion/sunafil/noticias/686926-sabes-cuales-son-los-feriados-que-deben-ser-remunerados-para-este-ano-2023"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-29", "name": "Maundy Thursday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-06-07", "name": "Battle of Arica and Flag Day"},
+        {"date": "2029-06-29", "name": "Saint Peter and Saint Paul"},
+        {"date": "2029-07-23", "name": "Peruvian Air Force Day"},
+        {"date": "2029-07-28", "name": "Independence Day"},
+        {"date": "2029-07-29", "name": "Independence Day (Second Day)"},
+        {"date": "2029-08-06", "name": "Battle of Junín"},
+        {"date": "2029-08-30", "name": "Saint Rose of Lima"},
+        {"date": "2029-10-08", "name": "Battle of Angamos"},
+        {"date": "2029-11-01", "name": "All Saints' Day"},
+        {"date": "2029-12-08", "name": "Immaculate Conception"},
+        {"date": "2029-12-09", "name": "Battle of Ayacucho"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
