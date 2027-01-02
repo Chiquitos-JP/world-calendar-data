@@ -1,0 +1,142 @@
+{
+  "country": "HN",
+  "name": "Honduras",
+  "authority": "Código del Trabajo, artículo 339; Decretos 78-2015 y 50-2003",
+  "note": "April 14 is taken on the Monday of the next week when it falls on a working day, and stays on its date on a weekend. The holidays of October 3, 12 and 21 are taken together from the first Wednesday of October: three days in public offices, from noon on Wednesday to noon on Saturday in private companies. Other holidays are not moved or replaced.",
+  "next_year_by": null,
+  "recheck_days": 90,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["law_change", "declared_days"]},
+  "watch": [
+    {"when": "before_event", "months": [3, 4, 9], "where": "https://cohep.com/", "what": "The notice of the business council (COHEP) on Holy Week, April 14 and Morazán Week"},
+    {"when": "yearly", "months": [12], "where": "https://leyes.hn/feriados", "what": "Changes of the rules: the page names the decrees in force"}
+  ],
+  "pages": [
+    {"url": "https://leyes.hn/feriados", "find": "(?i)decreto \\d+-20\\d\\d|^(lunes|martes|mi.rcoles|jueves|viernes|s.bado|domingo) \\d", "may_be_empty": false}
+  ],
+  "publishers": {
+    "www.trabajo.gob.hn": {"name": "Secretaría de Trabajo y Seguridad Social", "type": "government"},
+    "leyes.hn": {"name": "Leyes.HN", "type": "law_copy"},
+    "dnh.gob.hn": {"name": "Diario Nacional de Honduras", "type": "government"},
+    "www.hondudiario.com": {"name": "Hondudiario", "type": "news"}
+  },
+  "issues": [
+    {"kind": "source_not_opened", "text": "Decree 50-2003, which moves April 14 to a Monday, was read only as quoted by the business council and a law site.", "look_again": null},
+    {"kind": "no_shared_date", "text": "On the Wednesday of Morazán Week private companies work until noon; they also rest on Saturday until noon.", "look_again": null},
+    {"kind": "missing_day", "text": "In 2028 April 14 is Good Friday. The code lets an employer pay one day for the two; whether a Monday is given for it is not known.", "look_again": "2028-03-01"}
+  ],
+  "not_included": [
+    {"kind": "half_day", "text": "The Saturday of Morazán Week, until noon, for private companies"},
+    {"kind": "public_employees", "text": "Extra days for public employees, such as the Monday and Tuesday of Holy Week and of Morazán Week; part of them count as leave"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "Notices for each holiday; they have followed the law"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "computed",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.trabajo.gob.hn/wp-content/uploads/2022/09/Codigo-del-Trabajo-y-sus-Reformas.pdf",
+        "https://leyes.hn/ley/reforma-al-decreto-75-2014-sobre-traslado-de-feriados-civicos-de-octubre-78-2015",
+        "https://leyes.hn/feriados",
+        "https://www.hondudiario.com/2026/03/09/cohep-confirma-dias-feriados-de-semana-santa-y-traslado-del-14-de-abril/",
+        "https://dnh.gob.hn/diario/semana-morazanica-2026-estos-son-los-dias-de-asueto-para-empleados-publicos"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-04-02", "name": "Maundy Thursday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-04-04", "name": "Holy Saturday"},
+        {"date": "2026-04-20", "name": "Day of the Americas (moved from April 14)"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-09-15", "name": "Independence Day"},
+        {"date": "2026-10-07", "name": "Morazán Week"},
+        {"date": "2026-10-08", "name": "Morazán Week"},
+        {"date": "2026-10-09", "name": "Morazán Week"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.trabajo.gob.hn/wp-content/uploads/2022/09/Codigo-del-Trabajo-y-sus-Reformas.pdf",
+        "https://leyes.hn/ley/reforma-al-decreto-75-2014-sobre-traslado-de-feriados-civicos-de-octubre-78-2015",
+        "https://leyes.hn/feriados"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-03-25", "name": "Maundy Thursday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-03-27", "name": "Holy Saturday"},
+        {"date": "2027-04-19", "name": "Day of the Americas (moved from April 14)"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-09-15", "name": "Independence Day"},
+        {"date": "2027-10-06", "name": "Morazán Week"},
+        {"date": "2027-10-07", "name": "Morazán Week"},
+        {"date": "2027-10-08", "name": "Morazán Week"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "partial",
+      "checked_on": null,
+      "sources": [
+        "https://www.trabajo.gob.hn/wp-content/uploads/2022/09/Codigo-del-Trabajo-y-sus-Reformas.pdf",
+        "https://leyes.hn/ley/reforma-al-decreto-75-2014-sobre-traslado-de-feriados-civicos-de-octubre-78-2015",
+        "https://leyes.hn/feriados"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-04-13", "name": "Maundy Thursday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-04-15", "name": "Holy Saturday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-09-15", "name": "Independence Day"},
+        {"date": "2028-10-04", "name": "Morazán Week"},
+        {"date": "2028-10-05", "name": "Morazán Week"},
+        {"date": "2028-10-06", "name": "Morazán Week"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": [
+        {"name": "Day of the Americas", "expected": null}
+      ]
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.trabajo.gob.hn/wp-content/uploads/2022/09/Codigo-del-Trabajo-y-sus-Reformas.pdf",
+        "https://leyes.hn/ley/reforma-al-decreto-75-2014-sobre-traslado-de-feriados-civicos-de-octubre-78-2015",
+        "https://leyes.hn/feriados"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-03-29", "name": "Maundy Thursday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-03-31", "name": "Holy Saturday"},
+        {"date": "2029-04-14", "name": "Day of the Americas"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-09-15", "name": "Independence Day"},
+        {"date": "2029-10-03", "name": "Morazán Week"},
+        {"date": "2029-10-04", "name": "Morazán Week"},
+        {"date": "2029-10-05", "name": "Morazán Week"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}

@@ -139,6 +139,10 @@ A machine never rewrites dates on its own (rule 2). It opens an issue or a pull 
   to become days off). Read the text that was signed, and give the address of its newest version.
 - Most calendars list the holidays of Ukraine, but under martial law none of them is a day off. Check after every prolongation.
 - A page drawn by a script looks empty to a program (Myanmar). Open it in a browser before calling it empty.
+- An official calendar may print the number of working days in the year. Count ours and compare: it catches a missing day off that
+  other calendars also miss (Azerbaijan 2026: five days off in place of weekends, 241 working days).
+- A rule for holidays on a weekend may depend on which days the law calls working days. In Bolivia a Saturday is one, so only a
+  Sunday holiday gives a Monday.
 - A page that still shows last year's list is not proof that nothing changed.
 - Official lists that cover many countries (the EU Official Journal in December, the European Medicines Agency in
   July) are a good cross-check, but they also hold office closing days and mistakes (rule 9).

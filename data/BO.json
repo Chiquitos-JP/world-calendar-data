@@ -1,0 +1,145 @@
+{
+  "country": "BO",
+  "name": "Bolivia",
+  "authority": "Decreto Supremo Nº 2750; Ministerio de Trabajo, Empleo y Previsión Social",
+  "note": "A national holiday on a Sunday is also given on the Monday after it. A holiday on a Saturday is not replaced. A decree may add or move days for one year, as in 2026.",
+  "next_year_by": 1,
+  "recheck_days": 60,
+  "upkeep": {"basis": "law", "machine_source": null, "late_changes": ["declared_days", "law_change"]},
+  "watch": [
+    {"when": "yearly", "months": [12, 1], "where": "https://mintrabajo.gob.bo/index.php/lista-comunicados-page/", "what": "A decree with the holidays of the year: days added to make long weekends, and days moved (for 2026 they came on December 29 and January 13)"},
+    {"when": "before_event", "months": [1, 2, 3, 4, 5, 6, 8, 11, 12], "where": "https://mintrabajo.gob.bo/index.php/lista-comunicados-page/", "what": "The notice of the ministry for each holiday"}
+  ],
+  "pages": [
+    {"url": "https://mintrabajo.gob.bo/index.php/lista-comunicados-page/", "find": "(?i)feriado|navidad|a.o nuevo|carnaval|corpus|difuntos|independencia|d.a del trabajo", "may_be_empty": true}
+  ],
+  "publishers": {
+    "mintrabajo.gob.bo": {"name": "Ministerio de Trabajo, Empleo y Previsión Social", "type": "government"},
+    "www.lexivox.org": {"name": "LexiVox", "type": "law_copy"},
+    "bolivia.infoleyes.com": {"name": "InfoLeyes Bolivia", "type": "law_copy"},
+    "www.pixilegal.com": {"name": "PixiLegal", "type": "law_copy"}
+  },
+  "issues": [
+    {"kind": "may_change", "text": "2027: no decree with added or moved days was found by January 2. Only January 1 has a notice of the ministry; the rest follows from the decree on holidays.", "look_again": "2027-01-20"},
+    {"kind": "source_not_opened", "text": "The official gazette did not answer. The decrees were read on copies; the press note and notices of the ministry agree with them.", "look_again": null},
+    {"kind": "may_change", "text": "A law gives the next working day when Labour Day is on a non-working day. By the labour law only Sundays and holidays are non-working days, so Saturday, May 1, 2027 is taken as not replaced.", "look_again": "2027-04-20"}
+  ],
+  "not_included": [
+    {"kind": "regional", "text": "The anniversary of each department, such as July 16 in La Paz and September 24 in Santa Cruz"},
+    {"kind": "half_day", "text": "Mother's Day (May 27), for working mothers"}
+  ],
+  "outlook": {"announced_through": 2026, "by_rule": "most", "waits_for": "A decree that adds or moves days for the year"},
+  "rules": [],
+  "years": {
+    "2026": {
+      "status": "official",
+      "state": "confirmed",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://mintrabajo.gob.bo/index.php/nota_prensa/la-paz-22/",
+        "https://mintrabajo.gob.bo/wp-content/uploads/2026/06/COMUNICADO-DGTHSO-029-2026.pdf",
+        "https://bolivia.infoleyes.com/norma/8569/decreto-supremo-5521",
+        "https://www.pixilegal.com/normativa/decreto-5510-2025-12-29"
+      ],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day"},
+        {"date": "2026-01-02", "name": "New Year Holiday"},
+        {"date": "2026-01-23", "name": "Plurinational State Foundation Day (moved from January 22)"},
+        {"date": "2026-02-16", "name": "Carnival Monday"},
+        {"date": "2026-02-17", "name": "Carnival Tuesday"},
+        {"date": "2026-04-03", "name": "Good Friday"},
+        {"date": "2026-05-01", "name": "Labour Day"},
+        {"date": "2026-06-04", "name": "Corpus Christi"},
+        {"date": "2026-06-05", "name": "Corpus Christi Holiday"},
+        {"date": "2026-06-22", "name": "Andean New Year (moved from June 21)"},
+        {"date": "2026-08-06", "name": "Independence Day"},
+        {"date": "2026-08-07", "name": "Independence Day Holiday"},
+        {"date": "2026-11-02", "name": "All Souls' Day"},
+        {"date": "2026-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2027": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": "2027-01-02",
+      "sources": [
+        "https://www.lexivox.org/norms/BO-DS-N2750.html",
+        "https://www.lexivox.org/norms/BO-DS-N5483.html",
+        "https://www.lexivox.org/norms/BO-L-N274.html",
+        "https://mintrabajo.gob.bo/wp-content/uploads/2026/12/COMUNICADO-NAVIDAD-Y-ANO-NUEVO.pdf"
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "name": "New Year's Day"},
+        {"date": "2027-01-22", "name": "Plurinational State Foundation Day"},
+        {"date": "2027-02-08", "name": "Carnival Monday"},
+        {"date": "2027-02-09", "name": "Carnival Tuesday"},
+        {"date": "2027-03-26", "name": "Good Friday"},
+        {"date": "2027-05-01", "name": "Labour Day"},
+        {"date": "2027-05-27", "name": "Corpus Christi"},
+        {"date": "2027-06-21", "name": "Andean New Year"},
+        {"date": "2027-08-06", "name": "Independence Day"},
+        {"date": "2027-11-02", "name": "All Souls' Day"},
+        {"date": "2027-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2028": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.lexivox.org/norms/BO-DS-N2750.html",
+        "https://www.lexivox.org/norms/BO-DS-N5483.html",
+        "https://www.lexivox.org/norms/BO-L-N274.html"
+      ],
+      "holidays": [
+        {"date": "2028-01-01", "name": "New Year's Day"},
+        {"date": "2028-01-22", "name": "Plurinational State Foundation Day"},
+        {"date": "2028-02-28", "name": "Carnival Monday"},
+        {"date": "2028-02-29", "name": "Carnival Tuesday"},
+        {"date": "2028-04-14", "name": "Good Friday"},
+        {"date": "2028-05-01", "name": "Labour Day"},
+        {"date": "2028-06-15", "name": "Corpus Christi"},
+        {"date": "2028-06-21", "name": "Andean New Year"},
+        {"date": "2028-08-06", "name": "Independence Day"},
+        {"date": "2028-08-07", "name": "Day off for Independence Day"},
+        {"date": "2028-11-02", "name": "All Souls' Day"},
+        {"date": "2028-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    },
+    "2029": {
+      "status": "computed",
+      "state": "provisional",
+      "checked_on": null,
+      "sources": [
+        "https://www.lexivox.org/norms/BO-DS-N2750.html",
+        "https://www.lexivox.org/norms/BO-DS-N5483.html",
+        "https://www.lexivox.org/norms/BO-L-N274.html"
+      ],
+      "holidays": [
+        {"date": "2029-01-01", "name": "New Year's Day"},
+        {"date": "2029-01-22", "name": "Plurinational State Foundation Day"},
+        {"date": "2029-02-12", "name": "Carnival Monday"},
+        {"date": "2029-02-13", "name": "Carnival Tuesday"},
+        {"date": "2029-03-30", "name": "Good Friday"},
+        {"date": "2029-05-01", "name": "Labour Day"},
+        {"date": "2029-05-31", "name": "Corpus Christi"},
+        {"date": "2029-06-21", "name": "Andean New Year"},
+        {"date": "2029-08-06", "name": "Independence Day"},
+        {"date": "2029-11-02", "name": "All Souls' Day"},
+        {"date": "2029-12-25", "name": "Christmas Day"}
+      ],
+      "working_days": [],
+      "may_move": [],
+      "pending": []
+    }
+  }
+}
